@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-11-28T13:17:55.530104+00:00",
+  "generated_at": "2026-11-28T21:06:05.254382+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -49,6 +49,52 @@
       "updated_at": "2026-11-28T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-11-28T13:17:50.304629+00:00"
+    },
+    {
+      "id": "99b154eb98ceb09283c1ca2ca234332e7d1c8bee4e4b96b9bb8cb7124792fb14",
+      "title": "[移植游戏]X战警前传：金刚狼|X-Men Origins: Wolverine汉化",
+      "original_url": "https://nsthwj.cn/game/switch/138475",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.1.34",
+      "updated_at": "2026-11-28T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-11-28T21:06:02.286508+00:00"
+    },
+    {
+      "id": "723a396e6d65076eab9c9bb6ceba83ab183c9c73d818585c0a1bf9f9cd2c076d",
+      "title": "[移植游戏]真人快打：少林武僧|Mortal Kombat: Shaolin Monks",
+      "original_url": "https://nsthwj.cn/game/switch/138476",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 真人快打：少林武僧人 进入游戏 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.5.0",
+      "updated_at": "2026-11-28T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-11-28T21:06:03.253446+00:00"
     },
     {
       "id": "b970beb9de3e7dcc55c57bec75477bea7d12b250fce5b8622b83d662c912a9e8",
@@ -1048,52 +1094,6 @@
       "summary_checked_at": "2026-11-26T20:18:37.080524+00:00"
     },
     {
-      "id": "d0c41052dff510f2bad5f8e7cae4a3c86f85de3aec1dfeb19da93ec88bfdf7a9",
-      "title": "接管|The TakeOver汉化",
-      "original_url": "https://nsthwj.cn/game/switch/1138",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "一款以 90 年代的经典街机游戏为灵感制作的全新街机风动作游戏。 游戏延续了经典街机的战斗系统，并且加入了全新的连招系统，支持单人及本地双人合作闯关，玩家能够选择 4 名角色挑战 7 个不同的关卡，玩家可以自由的选择三种模式，享受最为纯粹的动作街机战斗体验。",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-11-26T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-26T20:18:38.535861+00:00"
-    },
-    {
-      "id": "86c6add4731df510cbcc960a747218d52dab8b8ff1fcb031dbfff682519de1c4",
-      "title": "[移植游戏]光环：战斗进化|Halo: Combat Evolved汉化",
-      "original_url": "https://nsthwj.cn/game/switch/137320",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 nsp前端拖入5盘安装 [本体补丁两个文件都要安装] 2.回到桌面打开游戏选择游戏按 A 键打开 3.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.8",
-      "updated_at": "2026-11-26T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-26T20:18:39.741555+00:00"
-    },
-    {
       "id": "6a592f75fe8426e20ccbe46a1e3ed8f3dece5f6ac7e7d447274e3ce11e1dd106",
       "title": "骗子酒吧|Liar's Bar",
       "original_url": "https://nsthwj.cn/game/pc/138440",
@@ -1250,11 +1250,11 @@
       "summary_checked_at": "2026-11-26T11:08:28.658140+00:00"
     },
     {
-      "id": "4cc04c5c56a29ac5e317e4b8c49ef584ddb70663b717e90e7323233f57013225",
-      "title": "[移植游戏]宝可梦肉鸽|PokéRogue中文",
-      "original_url": "https://nsthwj.cn/game/switch/138441",
+      "id": "d0c41052dff510f2bad5f8e7cae4a3c86f85de3aec1dfeb19da93ec88bfdf7a9",
+      "title": "接管|The TakeOver汉化",
+      "original_url": "https://nsthwj.cn/game/switch/1138",
       "source_name": "NS头号玩家 SWITCH",
-      "summary": "宝可梦肉鸽(pokerogue)是一款由玩家制作的魔改版宝可梦游戏，将经典宝可梦元素和肉鸽玩法结合。玩家将化身为一名充满潜力的训练师，选择一只初始宝可梦作为伙伴，踏入一个充满未知的冒险。对宝可梦对战和肉鸽玩法感兴趣的玩家快来下载体验吧。",
+      "summary": "一款以 90 年代的经典街机游戏为灵感制作的全新街机风动作游戏。 游戏延续了经典街机的战斗系统，并且加入了全新的连招系统，支持单人及本地双人合作闯关，玩家能够选择 4 名角色挑战 7 个不同的关卡，玩家可以自由的选择三种模式，享受最为纯粹的动作街机战斗体验。",
       "summary_origin": "publisher_description",
       "content": "",
       "image_url": "",
@@ -1267,10 +1267,10 @@
       ],
       "category": "discovery",
       "download_status": "not_verified",
-      "version": "最新版本：1.12.2.8",
+      "version": "最新版本：1.0.0",
       "updated_at": "2026-11-26T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-11-27T02:58:49.794257+00:00"
+      "summary_checked_at": "2026-11-26T20:18:38.535861+00:00"
     },
     {
       "id": "175b4cc931c77b6665cfd8c7cef7375a180c59ac63c8b785edf6d0b46e6ba95a",

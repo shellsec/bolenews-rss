@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-11-28T13:17:43.643985+00:00",
+  "generated_at": "2026-11-28T21:06:00.907563+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -49,6 +49,52 @@
       "updated_at": "2026-11-28T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-11-28T13:17:50.304629+00:00"
+    },
+    {
+      "id": "99b154eb98ceb09283c1ca2ca234332e7d1c8bee4e4b96b9bb8cb7124792fb14",
+      "title": "[移植游戏]X战警前传：金刚狼|X-Men Origins: Wolverine汉化",
+      "original_url": "https://nsthwj.cn/game/switch/138475",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.1.34",
+      "updated_at": "2026-11-28T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-11-28T21:06:02.286508+00:00"
+    },
+    {
+      "id": "723a396e6d65076eab9c9bb6ceba83ab183c9c73d818585c0a1bf9f9cd2c076d",
+      "title": "[移植游戏]真人快打：少林武僧|Mortal Kombat: Shaolin Monks",
+      "original_url": "https://nsthwj.cn/game/switch/138476",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 真人快打：少林武僧人 进入游戏 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.5.0",
+      "updated_at": "2026-11-28T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-11-28T21:06:03.253446+00:00"
     },
     {
       "id": "7aae8983b9fd9fd17fd8edf846c8e0b2add4bf2ea93de6c22d1fcd1f9e6985c4",
@@ -2260,52 +2306,6 @@
         "firmware_update"
       ],
       "summary_checked_at": "2026-11-19T22:18:54.858859+00:00"
-    },
-    {
-      "id": "80e5f82f2db2335d8d7928966d1851214ecc889417c86e38140187d39375102c",
-      "title": "[移植游戏]街头赛车：火力全开|Blur",
-      "original_url": "https://nsthwj.cn/game/switch/138324",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 nsp前端拖入5盘安装 2.回到桌面打开游戏选择游戏按 A 键打开 3.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-11-19T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-19T22:18:55.926411+00:00"
-    },
-    {
-      "id": "93878046f53f8f2d969dc13f370dd3dc551dd11e2c817005be72e0a896b19415",
-      "title": "希尔维娅：败北传承|Cielvia-Inherited By Defeat-中文",
-      "original_url": "https://nsthwj.cn/game/switch/138323",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "年轻的少女西尔维娅继续在充满怪物的世界中战斗着。 光明形态擅长远程攻击，而黑暗形态则优势在于近战。你可以在这两种形态之间切换，从而应对成群的敌人以及强大的首领。 失败并非终点。你可以通过战斗获得新的能力，打造属于自己的独特战斗风格，不断挑战自我。 【在光明形态与黑暗形态之间切换】 光明形态让你能够发动范围广泛的远程攻…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.01",
-      "updated_at": "2026-11-19T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-19T22:18:57.271426+00:00"
     }
   ]
 }
