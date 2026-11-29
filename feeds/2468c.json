@@ -1,9 +1,27 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-11-28T21:05:37.680003+00:00",
+  "generated_at": "2026-11-29T02:20:02.181475+00:00",
   "source_url": "https://2468c.com/wp-json/wp/v2/posts?categories=53,65,111,112,141,146,147&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "侠盗猎车手6.Grand Theft Auto Vl",
+      "original_url": "https://2468c.com/122376.html",
+      "published_at": "2026-11-28T02:40:32Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-11-29T00:54:52Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5",
+      "summary_checked_at": "2026-11-29T02:20:04.358273+00:00"
+    },
     {
       "title": "被遗忘的我们.War Mongrels",
       "original_url": "https://2468c.com/100764.html",
@@ -238,23 +256,6 @@
       "language": "zh-Hans",
       "evidence": "community",
       "updated_at": "2026-11-28T03:01:19Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "侠盗猎车手6.Grand Theft Auto Vl",
-      "original_url": "https://2468c.com/122376.html",
-      "published_at": "2026-11-28T02:40:32Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-28T02:46:50Z",
       "platform": [
         "ps5"
       ],
