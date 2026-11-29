@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-11-29T02:20:14.006268+00:00",
+  "generated_at": "2026-11-29T10:43:21.541544+00:00",
   "source_url": "https://www.a9vg.com/",
   "items": [
     {
@@ -15,7 +15,7 @@
       "evidence": "community",
       "language": "zh-Hans",
       "content_scope": "metadata",
-      "summary_checked_at": "2026-11-28T21:05:52.071475+00:00"
+      "summary_checked_at": "2026-11-29T10:43:28.600255+00:00"
     },
     {
       "id": "10170203b71618388d4261e526d39ae2f475ecad0ffeb3be97a55c2492c678a2",
@@ -28,7 +28,7 @@
       "evidence": "community",
       "language": "zh-Hans",
       "content_scope": "metadata",
-      "summary_checked_at": "2026-11-28T21:05:55.223325+00:00"
+      "summary_checked_at": "2026-11-29T10:43:31.955513+00:00"
     },
     {
       "id": "2838a1dbbff68f49f8765d7532ba8dc5f9e4d7f15f214c4d4d0542863472c486",
@@ -55,7 +55,7 @@
       "evidence": "community",
       "language": "zh-Hans",
       "content_scope": "metadata",
-      "summary_checked_at": "2026-11-28T21:05:56.345260+00:00"
+      "summary_checked_at": "2026-11-29T10:43:32.600524+00:00"
     },
     {
       "id": "d443e73893e48649df3c76de7158ef9daa8db6e2d4317ea6bc18926c22b8e8cb",
@@ -68,7 +68,7 @@
       "evidence": "community",
       "language": "zh-Hans",
       "content_scope": "metadata",
-      "summary_checked_at": "2026-11-28T21:05:57.501772+00:00"
+      "summary_checked_at": "2026-11-29T10:43:33.452473+00:00"
     },
     {
       "id": "438caa189fd677324f3eb98d948fccc0e605d3f9add7a94c9de7c395df94b629",
@@ -319,7 +319,7 @@
       "evidence": "community",
       "language": "zh-Hans",
       "content_scope": "metadata",
-      "summary_checked_at": "2026-11-28T21:05:58.352002+00:00"
+      "summary_checked_at": "2026-11-29T10:43:34.662728+00:00"
     },
     {
       "id": "28eae1d8be16f4f6648fd21f98fa20b0a77618b18b63584f61b60a95f27d51cc",
@@ -346,7 +346,7 @@
       "evidence": "community",
       "language": "zh-Hans",
       "content_scope": "metadata",
-      "summary_checked_at": "2026-11-28T21:05:59.931672+00:00"
+      "summary_checked_at": "2026-11-29T10:43:36.033584+00:00"
     },
     {
       "id": "655eddeafc21739f04d1f82db240da5a78e6dcafe0a13e3a4a14bdb4d40270fa",
@@ -549,7 +549,7 @@
       "evidence": "community",
       "language": "zh-Hans",
       "content_scope": "metadata",
-      "summary_checked_at": "2026-11-28T21:05:49.885459+00:00"
+      "summary_checked_at": "2026-11-29T10:43:25.210166+00:00"
     },
     {
       "id": "74e4cba70b600f200a6bc42400f5757cc1d8827a44345075795b32013a9e5992",
@@ -800,7 +800,7 @@
       "evidence": "community",
       "language": "zh-Hans",
       "content_scope": "metadata",
-      "summary_checked_at": "2026-11-28T21:05:52.974738+00:00"
+      "summary_checked_at": "2026-11-29T10:43:29.334584+00:00"
     },
     {
       "id": "7dfd5646a20e699661f0cbd33ae61f8445f32adee28ccc41d34c4efe69b0e9a4",
@@ -813,7 +813,7 @@
       "evidence": "community",
       "language": "zh-Hans",
       "content_scope": "metadata",
-      "summary_checked_at": "2026-11-28T21:05:54.347382+00:00"
+      "summary_checked_at": "2026-11-29T10:43:30.579044+00:00"
     },
     {
       "id": "ba8ae0c69c06614b039713e13c1bbf13accf29460ff1beb681e538a09c5eaaa8",
@@ -1122,7 +1122,7 @@
       "evidence": "community",
       "language": "zh-Hans",
       "content_scope": "metadata",
-      "summary_checked_at": "2026-11-28T21:05:51.219620+00:00"
+      "summary_checked_at": "2026-11-29T10:43:27.622018+00:00"
     },
     {
       "id": "5fc252f86ed26b005a3f4557b363d3fb9e24bbd74e973fb133c486b6b3c54fd7",
@@ -1203,7 +1203,7 @@
       "evidence": "community",
       "language": "zh-Hans",
       "content_scope": "metadata",
-      "summary_checked_at": "2026-11-28T21:05:59.096778+00:00"
+      "summary_checked_at": "2026-11-29T10:43:35.377833+00:00"
     },
     {
       "id": "4d570700170769bb3cb68b67af67fb434e6962fa7e957d233f7a0922004166f4",
@@ -1218,6 +1218,20 @@
       "content_scope": "metadata",
       "summary_origin": "publisher_description",
       "summary_checked_at": "2026-11-28T13:17:28.711038+00:00"
+    },
+    {
+      "id": "d2543f1b89357f9b9bd43038d5dc8ffed63b1847c388b66a5bd8bb5e64f81880",
+      "title": "《NAUTUS》试玩前瞻：轻松奇趣与深海悬疑共存 以“海面建设调剂深海风险、任务线索驱动区域解锁”为骨架，搭建起一套兼具探索感与养成感的双层世界框架。",
+      "original_url": "https://www.a9vg.com/article/247506",
+      "summary": "A9VG电玩部落,中国电玩及主机游戏行业的领先平台,致力于为玩家报道最新主机游戏独家资讯，PS4和Xbox One等主机电视游戏攻略,更有A9VG论坛为电玩主机游戏爱好者提供交流平台。",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "evidence": "community",
+      "language": "zh-Hans",
+      "content_scope": "summary",
+      "summary_checked_at": "2026-11-29T10:43:23.409895+00:00",
+      "summary_origin": "publisher_description"
     }
   ]
 }

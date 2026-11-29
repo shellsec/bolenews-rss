@@ -1,9 +1,101 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-11-29T02:20:27.981118+00:00",
+  "generated_at": "2026-11-29T10:43:37.156511+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
+    {
+      "id": "710ef323cc627bf9f1dbf52ad6e1c5b8fe05998788302ca31c1976ab0986eea5",
+      "title": "战国无双4DX|Samurai Warriors 4 DX汉化",
+      "original_url": "https://nsthwj.cn/game/switch/706",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "以战国时代为舞台的动作游戏“战国无双”系列第四弹的完整版。 可以欣赏55名武将们交织而成的战国画卷。 在主模式“无双演武”中，从描绘全国武将们活跃的“地方篇”，到描绘战国时代终结的“天下统一篇”，展开了以史实为基础的故事。 另外，还搭载了伊迪特武将在全国旅行的模式“流浪演武”。 从一开始就收录了至今为止发布的服装、武…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-11-29T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-11-29T10:43:38.944253+00:00"
+    },
+    {
+      "id": "b8f152401adac76afa260cfce8832b55f999a356ad2acbb4bb9c7adc0d1a954c",
+      "title": "游戏王Rush Duel：最强大逃杀|遊戯王ラッシュデュエル 最強バトルロイヤル汉化",
+      "original_url": "https://nsthwj.cn/game/switch/4362",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "不断召唤怪物！大量抽卡助力实现逆转！享受充满刺激、直至最后都令人心跳加速的决斗体验！ ——这就是“急速决斗”！ 在动画《游戏王SEVENS》的背景地——戈哈市中展开冒险，尽情享受急速决斗的乐趣吧！ 【剧情简介】 实际上掌控着戈哈市的“戈哈公司”，突然宣布要举办“戈哈急速决斗大逃杀”比赛。与戈哈市的决斗者们一起参与这场…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.3.0",
+      "updated_at": "2026-11-29T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-11-29T10:43:40.405982+00:00"
+    },
+    {
+      "id": "7813b7da10878f65ebfd9ecca0634e3dd06d9217e84f6f16d1467ee12b599025",
+      "title": "[移植游戏]轩辕剑外传：云之遥|Xuan-Yuan Sword: The Clouds Faraway中文",
+      "original_url": "https://nsthwj.cn/game/switch/138478",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "《轩辕剑外传云之遥》与《轩辕剑伍 一剑凌云山海情》、《轩辕剑外传 汉之云》并称「轩辕剑伍系列三部曲」，数据片《兰茵篇》，更是被玩家们誉为「三部曲」最不可错过的点睛之笔。 《云之遥》故事时间点比《轩辕剑五》和《汉之云》更早，描写另外一位「轩辕剑的转世者」──徐暮云，他的悲欢离合故事。 恰和以蜀汉为观点的前作《汉之云》相…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-11-29T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-11-29T10:43:41.475286+00:00"
+    },
+    {
+      "id": "ba1ab90268249ed82a10237b6b20eaa5906c2862534b68f9c0439fe988eb897a",
+      "title": "[移植游戏]死刑犯2：充血|Condemned 2: Bloodshot汉化",
+      "original_url": "https://nsthwj.cn/game/switch/138477",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 死刑犯2：充血 进入游戏 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.2.1",
+      "updated_at": "2026-11-29T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-11-29T10:43:42.765719+00:00"
+    },
     {
       "id": "2318991567b9afbc260a4929fcdbebb16df6cae3468c9f8ec79554a42420455d",
       "title": "[移植游戏]FIFA街头足球2|FIFA Street 2",
@@ -95,6 +187,29 @@
       "updated_at": "2026-11-28T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-11-28T21:06:03.253446+00:00"
+    },
+    {
+      "id": "fd9c79e30c46c7acffcb0b7d7a9a60503a9507b86dc7d76824ac55b7b2554d59",
+      "title": "[移植游戏]轩辕剑外传：汉之云|Xuan-Yuan Sword: The Han Clouds中文",
+      "original_url": "https://nsthwj.cn/game/switch/138479",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "《轩辕剑外传 汉之云》是一款单人回合制角色扮演游戏，游戏背景设定为英雄辈出的三国乱世。本作与《轩辕剑伍 一剑凌云山海情》、《轩辕剑外传 云之遥》合称「轩辕剑伍系列三部曲」。《轩辕剑外传 汉之云》故事发生在《轩辕剑外传 云之遥》之后、《轩辕剑伍 一剑凌云山海情》之前。 游戏故事 纪元二二○年，立国四百余年的大汉帝国，疆…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-11-28T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-11-29T10:43:44.113062+00:00"
     },
     {
       "id": "7aae8983b9fd9fd17fd8edf846c8e0b2add4bf2ea93de6c22d1fcd1f9e6985c4",
@@ -2188,124 +2303,6 @@
       "updated_at": "2026-11-19T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-11-19T13:33:45.963519+00:00"
-    },
-    {
-      "id": "9d99ee9897bb634bc2c1b966ef0e00752306abb2ddf8b329528b0ce902633461",
-      "title": "打骨折超市日记|Discounty中文",
-      "original_url": "https://nsthwj.cn/game/switch/11753",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "在这款温馨的经营模拟 RPG 游戏中经营自己的超市，探索布洛姆克斯特关系紧密的社区，在揭晓城镇秘密的过程中结交朋友或树立敌人！ 踏入古怪的海港城镇布洛姆克斯特，接受你姨妈的委托，经营这里唯一一家超市。设计和整理店面，管理库存水平，妥善处理结账，并达成贸易协议。与有趣的当地人结交，壮大你的商业帝国，同时处理各种社区关系…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.2.2含1.2.1金手指",
-      "updated_at": "2026-11-19T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-19T13:33:47.602067+00:00"
-    },
-    {
-      "id": "9ba1dfe3982a982fc029e16d6c29c4708c9873caf8e1fc288e29231698fb71b7",
-      "title": "[移植游戏]狂野飙车8：极速凌云|Asphalt 8: Airborne中文",
-      "original_url": "https://nsthwj.cn/game/switch/137366",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 2.回到桌面打开相册点击 [应用仓库]Sphaira 没有的话换系统包  3.选择需要安装前端的游戏 按X键 4.选择 Install Forwarder 选项 5.选择 Enab…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-11-19T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-19T13:33:48.716359+00:00"
-    },
-    {
-      "id": "7d7625c1c2acc129924c0f018fe5217cbc4f8a0e507205990d5f12058bff47f1",
-      "title": "[移植游戏]登山赛车|Hill Climb Racing",
-      "original_url": "https://nsthwj.cn/game/switch/138302",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-11-19T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-19T13:33:51.520883+00:00"
-    },
-    {
-      "id": "636cc2564e16ef1ef6b982d777bffe7862442cd97c925e75280e28b84a4c7350",
-      "title": "[移植游戏]寄生前夜高清版|Parasite Eve中文国语版",
-      "original_url": "https://nsthwj.cn/game/switch/138263",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "故事讲述了纽约市警官阿雅·布莱亚（Aya Brea）在1997年的六天时间里，试图阻止正在引发人类自燃，从而毁灭人类的怪物。玩家可以在几个开放的环境中自由移动，同时利用一个可暂停的实时战斗系统，游戏包含了一些角色扮演游戏元素。",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-11-19T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-19T13:33:53.023692+00:00"
-    },
-    {
-      "id": "f42929a5b7e35004ab85f188da767ae0e61aa9e64a36c7608b34ce23b4b5b90d",
-      "title": "★[工具]大气层整合包1.12.2+Hekate6.5.5(含23.5.0固件包)",
-      "original_url": "https://nsthwj.cn/game/switch/3220",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "###升级须知### 1.建议读卡器 传输系统文件 不建议用数据线传输系统文件 2.建议win系统 传输系统 不建议用苹果系统传输系统文件 3. 国行机器要先转换为国际版之后再升级固件 4. 游戏都能运行情况下建议不用升级 5.如 担心升级系统导致游戏存档丢失请务必提前使用JKSV备份存档 6. 升级完大气层如有无可…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "1.12.2",
-      "updated_at": "2026-11-19T00:00:00+08:00",
-      "update_date_precision": "day",
-      "tags": [
-        "firmware_update"
-      ],
-      "summary_checked_at": "2026-11-19T22:18:54.858859+00:00"
     }
   ]
 }

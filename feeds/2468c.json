@@ -1,9 +1,197 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-11-29T02:20:02.181475+00:00",
+  "generated_at": "2026-11-29T10:43:10.161263+00:00",
   "source_url": "https://2468c.com/wp-json/wp/v2/posts?categories=53,65,111,112,141,146,147&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "魔药经济学：大师之作版.Potionomics: Masterwork Edition",
+      "original_url": "https://2468c.com/106288.html",
+      "published_at": "2026-11-29T02:25:04Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-11-29T02:51:02Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5",
+      "summary_checked_at": "2026-11-29T10:43:12.044404+00:00"
+    },
+    {
+      "title": "无限神速斩：勇者斗恶龙 – 达伊的大冒险.Infinity Strash: Dragon Quest – The Adventure of Dai",
+      "original_url": "https://2468c.com/106284.html",
+      "published_at": "2026-11-29T02:48:54Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-11-29T02:49:25Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "失落迷城：群星的诅咒 Asterigos: Curse of the Stars",
+      "original_url": "https://2468c.com/107384.html",
+      "published_at": "2026-11-29T02:45:06Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-11-29T02:47:54Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "星之海洋6：神圣力量.Star Ocean: The Divine Force",
+      "original_url": "https://2468c.com/106296.html",
+      "published_at": "2026-11-29T02:43:35Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-11-29T02:45:45Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "塔罗斯的法则 2 The Talos Principle II",
+      "original_url": "https://2468c.com/106685.html",
+      "published_at": "2026-11-29T02:42:30Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-11-29T02:43:32Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "海贼王：时光旅诗 One Piece Odyssey",
+      "original_url": "https://2468c.com/106090.html",
+      "published_at": "2026-11-29T02:39:33Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-11-29T02:42:01Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "蓝精灵：毒叶大作战 The Smurfs: Mission Vileaf",
+      "original_url": "https://2468c.com/107354.html",
+      "published_at": "2026-11-29T02:25:10Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-11-29T02:36:44Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "暗影火炬城 F.I.S.T. Forged In Shadow Torch",
+      "original_url": "https://2468c.com/107379.html",
+      "published_at": "2026-11-29T02:32:11Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-11-29T02:34:53Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "皇家骑士团：重生.Tactics Ogre: Reborn",
+      "original_url": "https://2468c.com/106294.html",
+      "published_at": "2026-11-29T02:30:23Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-11-29T02:32:41Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "践踏2：超级机甲联盟 – 终极版.Override 2: Super Mech League – Ultraman Edition",
+      "original_url": "https://2468c.com/83178.html",
+      "published_at": "2026-11-29T02:28:00Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-11-29T02:30:26Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "龙与地下城：黑暗联盟.Dungeons & Dragons: Dark Alliance",
+      "original_url": "https://2468c.com/82981.html",
+      "published_at": "2026-11-29T02:26:34Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-11-29T02:28:44Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
     {
       "title": "侠盗猎车手6.Grand Theft Auto Vl",
       "original_url": "https://2468c.com/122376.html",
@@ -1522,193 +1710,6 @@
       "language": "zh-Hans",
       "evidence": "community",
       "updated_at": "2026-11-24T06:50:49Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "酷玩乱斗.Arcadegeddon",
-      "original_url": "https://2468c.com/58269.html",
-      "published_at": "2023-12-11T12:23:17Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-24T06:50:14Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "海的呼唤.Call of the Sea",
-      "original_url": "https://2468c.com/58302.html",
-      "published_at": "2023-12-11T12:29:18Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-24T06:49:40Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "扫射.STRAFE",
-      "original_url": "https://2468c.com/58314.html",
-      "published_at": "2023-12-11T12:30:27Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-24T06:49:09Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "无界术士：增强版.The Wizards – Enhanced Edition",
-      "original_url": "https://2468c.com/58323.html",
-      "published_at": "2023-12-11T12:31:27Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-24T06:48:27Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "小偷模拟器.Thief Simulator",
-      "original_url": "https://2468c.com/58391.html",
-      "published_at": "2023-12-11T12:39:50Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-24T06:47:40Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "盗贼遗产2.Rogue Legacy 2",
-      "original_url": "https://2468c.com/58399.html",
-      "published_at": "2023-12-11T12:40:59Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-24T06:47:01Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "终末：灭绝永恒.Endling: Extinction is Forever",
-      "original_url": "https://2468c.com/59030.html",
-      "published_at": "2023-12-11T16:21:00Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-24T06:46:20Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "嗜血本性.Bloodroots",
-      "original_url": "https://2468c.com/59042.html",
-      "published_at": "2023-12-11T16:22:42Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-24T06:45:53Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "小人物拯救世界.Nobody Saves the World",
-      "original_url": "https://2468c.com/59008.html",
-      "published_at": "2023-12-11T16:18:25Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-24T06:05:48Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "卡普空街机合集2.Capcom Arcade 2nd Stadium",
-      "original_url": "https://2468c.com/58244.html",
-      "published_at": "2023-12-11T12:20:10Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-24T06:03:00Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "破门而入：行动小队.Door Kickers: Action Squad",
-      "original_url": "https://2468c.com/58233.html",
-      "published_at": "2023-12-11T12:18:00Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-24T06:02:42Z",
       "platform": [
         "ps4"
       ],

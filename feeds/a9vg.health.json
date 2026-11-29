@@ -1,8 +1,8 @@
 {
   "source": "a9vg",
-  "attempted_at": "2026-11-29T02:20:14.006268+00:00",
+  "attempted_at": "2026-11-29T10:43:21.541544+00:00",
   "status": "ok",
-  "summary_count": 65,
+  "summary_count": 66,
   "summary_attempts": 12,
   "summary_missing": 23,
   "summary_errors": [
@@ -12,9 +12,9 @@
     "Cross-site or non-HTTPS redirect rejected",
     "Cross-site or non-HTTPS redirect rejected"
   ],
-  "count": 88,
-  "fetched_count": 42,
-  "retained_count": 46,
+  "count": 89,
+  "fetched_count": 41,
+  "retained_count": 48,
   "input_urls": [
     "https://www.a9vg.com/"
   ],

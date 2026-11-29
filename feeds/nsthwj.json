@@ -1,9 +1,101 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-11-29T02:20:31.803693+00:00",
+  "generated_at": "2026-11-29T10:43:47.017666+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
+    {
+      "id": "710ef323cc627bf9f1dbf52ad6e1c5b8fe05998788302ca31c1976ab0986eea5",
+      "title": "战国无双4DX|Samurai Warriors 4 DX汉化",
+      "original_url": "https://nsthwj.cn/game/switch/706",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "以战国时代为舞台的动作游戏“战国无双”系列第四弹的完整版。 可以欣赏55名武将们交织而成的战国画卷。 在主模式“无双演武”中，从描绘全国武将们活跃的“地方篇”，到描绘战国时代终结的“天下统一篇”，展开了以史实为基础的故事。 另外，还搭载了伊迪特武将在全国旅行的模式“流浪演武”。 从一开始就收录了至今为止发布的服装、武…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-11-29T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-11-29T10:43:38.944253+00:00"
+    },
+    {
+      "id": "b8f152401adac76afa260cfce8832b55f999a356ad2acbb4bb9c7adc0d1a954c",
+      "title": "游戏王Rush Duel：最强大逃杀|遊戯王ラッシュデュエル 最強バトルロイヤル汉化",
+      "original_url": "https://nsthwj.cn/game/switch/4362",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "不断召唤怪物！大量抽卡助力实现逆转！享受充满刺激、直至最后都令人心跳加速的决斗体验！ ——这就是“急速决斗”！ 在动画《游戏王SEVENS》的背景地——戈哈市中展开冒险，尽情享受急速决斗的乐趣吧！ 【剧情简介】 实际上掌控着戈哈市的“戈哈公司”，突然宣布要举办“戈哈急速决斗大逃杀”比赛。与戈哈市的决斗者们一起参与这场…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.3.0",
+      "updated_at": "2026-11-29T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-11-29T10:43:40.405982+00:00"
+    },
+    {
+      "id": "7813b7da10878f65ebfd9ecca0634e3dd06d9217e84f6f16d1467ee12b599025",
+      "title": "[移植游戏]轩辕剑外传：云之遥|Xuan-Yuan Sword: The Clouds Faraway中文",
+      "original_url": "https://nsthwj.cn/game/switch/138478",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "《轩辕剑外传云之遥》与《轩辕剑伍 一剑凌云山海情》、《轩辕剑外传 汉之云》并称「轩辕剑伍系列三部曲」，数据片《兰茵篇》，更是被玩家们誉为「三部曲」最不可错过的点睛之笔。 《云之遥》故事时间点比《轩辕剑五》和《汉之云》更早，描写另外一位「轩辕剑的转世者」──徐暮云，他的悲欢离合故事。 恰和以蜀汉为观点的前作《汉之云》相…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-11-29T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-11-29T10:43:41.475286+00:00"
+    },
+    {
+      "id": "ba1ab90268249ed82a10237b6b20eaa5906c2862534b68f9c0439fe988eb897a",
+      "title": "[移植游戏]死刑犯2：充血|Condemned 2: Bloodshot汉化",
+      "original_url": "https://nsthwj.cn/game/switch/138477",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 死刑犯2：充血 进入游戏 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.2.1",
+      "updated_at": "2026-11-29T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-11-29T10:43:42.765719+00:00"
+    },
     {
       "id": "2318991567b9afbc260a4929fcdbebb16df6cae3468c9f8ec79554a42420455d",
       "title": "[移植游戏]FIFA街头足球2|FIFA Street 2",
@@ -95,6 +187,29 @@
       "updated_at": "2026-11-28T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-11-28T21:06:03.253446+00:00"
+    },
+    {
+      "id": "fd9c79e30c46c7acffcb0b7d7a9a60503a9507b86dc7d76824ac55b7b2554d59",
+      "title": "[移植游戏]轩辕剑外传：汉之云|Xuan-Yuan Sword: The Han Clouds中文",
+      "original_url": "https://nsthwj.cn/game/switch/138479",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "《轩辕剑外传 汉之云》是一款单人回合制角色扮演游戏，游戏背景设定为英雄辈出的三国乱世。本作与《轩辕剑伍 一剑凌云山海情》、《轩辕剑外传 云之遥》合称「轩辕剑伍系列三部曲」。《轩辕剑外传 汉之云》故事发生在《轩辕剑外传 云之遥》之后、《轩辕剑伍 一剑凌云山海情》之前。 游戏故事 纪元二二○年，立国四百余年的大汉帝国，疆…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-11-28T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-11-29T10:43:44.113062+00:00"
     },
     {
       "id": "b970beb9de3e7dcc55c57bec75477bea7d12b250fce5b8622b83d662c912a9e8",
@@ -979,121 +1094,6 @@
       "summary_checked_at": "2026-11-26T20:18:31.115127+00:00"
     },
     {
-      "id": "967b42a97d3bec83d264d06530676bbb7aa9ff63fc580b8e1e7909a3928c072d",
-      "title": "逃脱：沉浸|Escape: Immersion中文",
-      "original_url": "https://nsthwj.cn/game/switch/138445",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "《Escape: Immersion》是一款电影化的 2.5D 恐怖冒险游戏，故事发生在一座正在坍塌的水下军事基地中。探索被淹没的走廊，解开环境谜题，躲避致命陷阱，并揭开你的过去。 你在一座正在崩塌的海底军事基地中醒来。你不知道自己是谁，也不知道为什么会在这里。唯一确定的是，时间正在流逝。 钢铁发出刺耳的声响，海水不…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-11-26T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-26T20:18:32.262256+00:00"
-    },
-    {
-      "id": "ef803c467ccd0f1d131d50f5e0056ebd5ee6769c3d53ec8112c135d2d454a096",
-      "title": "未来骑士|Future Knight中文",
-      "original_url": "https://nsthwj.cn/game/switch/138444",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "疯狂动作与 LCD 美学！在这款 2D 射击游戏中，切换机器人与其肿瘤，阻止怪诞邪教。限时 8 小时拯救人类记忆：击败怪诞 Boss，踩着 Future Board 翱翔，在复古未来东京掌控混乱。 《Future Knight》是一款 2D 动作射击游戏，将 LCD 屏幕的怀旧感与现代战斗的残酷性完美融合。想象一下，…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.5.0",
-      "updated_at": "2026-11-26T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-26T20:18:33.422554+00:00"
-    },
-    {
-      "id": "4b65d48905d2f569063edb1b8484b337a9e76ce40f146b26fc69d4f945ab873b",
-      "title": "[移植游戏]塞尔达传说：风之杖HD|The Legend of Zelda: The Wind Waker HD汉化",
-      "original_url": "https://nsthwj.cn/game/switch/137316",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 Wind Waker HD 进入游戏 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.3.0",
-      "updated_at": "2026-11-26T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-26T20:18:34.651473+00:00"
-    },
-    {
-      "id": "6d2ebad1e007ac3970ab72f1fa7d9b110bafd8cbdff2ce048595ba457913b103",
-      "title": "[移植游戏]马克思佩恩2|Max Payne 2",
-      "original_url": "https://nsthwj.cn/game/switch/138443",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 nsp前端拖入5盘安装 2.回到桌面打开游戏选择游戏按 A 键打开 3.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.0.1",
-      "updated_at": "2026-11-26T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-26T20:18:35.876123+00:00"
-    },
-    {
-      "id": "b4b95a165230199f0c963cde7ea2e4c1c1a8b5b23d7d620a947437cb3494a435",
-      "title": "[移植游戏]DMC：鬼泣|DmC: Devil May Cry汉化",
-      "original_url": "https://nsthwj.cn/game/switch/138442",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-11-26T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-26T20:18:37.080524+00:00"
-    },
-    {
       "id": "6a592f75fe8426e20ccbe46a1e3ed8f3dece5f6ac7e7d447274e3ce11e1dd106",
       "title": "骗子酒吧|Liar's Bar",
       "original_url": "https://nsthwj.cn/game/pc/138440",
@@ -1250,11 +1250,11 @@
       "summary_checked_at": "2026-11-26T11:08:28.658140+00:00"
     },
     {
-      "id": "d0c41052dff510f2bad5f8e7cae4a3c86f85de3aec1dfeb19da93ec88bfdf7a9",
-      "title": "接管|The TakeOver汉化",
-      "original_url": "https://nsthwj.cn/game/switch/1138",
+      "id": "967b42a97d3bec83d264d06530676bbb7aa9ff63fc580b8e1e7909a3928c072d",
+      "title": "逃脱：沉浸|Escape: Immersion中文",
+      "original_url": "https://nsthwj.cn/game/switch/138445",
       "source_name": "NS头号玩家 SWITCH",
-      "summary": "一款以 90 年代的经典街机游戏为灵感制作的全新街机风动作游戏。 游戏延续了经典街机的战斗系统，并且加入了全新的连招系统，支持单人及本地双人合作闯关，玩家能够选择 4 名角色挑战 7 个不同的关卡，玩家可以自由的选择三种模式，享受最为纯粹的动作街机战斗体验。",
+      "summary": "《Escape: Immersion》是一款电影化的 2.5D 恐怖冒险游戏，故事发生在一座正在坍塌的水下军事基地中。探索被淹没的走廊，解开环境谜题，躲避致命陷阱，并揭开你的过去。 你在一座正在崩塌的海底军事基地中醒来。你不知道自己是谁，也不知道为什么会在这里。唯一确定的是，时间正在流逝。 钢铁发出刺耳的声响，海水不…",
       "summary_origin": "publisher_description",
       "content": "",
       "image_url": "",
@@ -1270,7 +1270,7 @@
       "version": "最新版本：1.0.0",
       "updated_at": "2026-11-26T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-11-26T20:18:38.535861+00:00"
+      "summary_checked_at": "2026-11-26T20:18:32.262256+00:00"
     },
     {
       "id": "175b4cc931c77b6665cfd8c7cef7375a180c59ac63c8b785edf6d0b46e6ba95a",
