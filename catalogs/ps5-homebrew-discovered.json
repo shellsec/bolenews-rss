@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "config_version": 14,
+  "config_version": 15,
   "min_app_version": "0.1.4",
-  "generated_at": "2026-11-28T03:28:26.838930+00:00",
+  "generated_at": "2026-11-29T02:31:56.441243+00:00",
   "sources": [
     {
       "id": "gh-homebrew-395383178",
@@ -672,6 +672,40 @@
       "name": "ps5-dvd-helloworld",
       "url": "https://github.com/M9k/ps5-dvd-helloworld/releases.atom",
       "repo": "M9k/ps5-dvd-helloworld",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "ps5"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1471024187",
+      "name": "TrinityXSX",
+      "url": "https://github.com/grzegorz2047/TrinityXSX/releases.atom",
+      "repo": "grzegorz2047/TrinityXSX",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "ps5"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1416149359",
+      "name": "ps5-discord-rpc",
+      "url": "https://github.com/azurejelly/ps5-discord-rpc/releases.atom",
+      "repo": "azurejelly/ps5-discord-rpc",
       "category": "homebrew",
       "language": "en",
       "platforms": [

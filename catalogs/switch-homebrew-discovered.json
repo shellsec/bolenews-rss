@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "config_version": 11,
+  "config_version": 12,
   "min_app_version": "0.1.4",
-  "generated_at": "2026-11-24T05:27:42.988399+00:00",
+  "generated_at": "2026-11-29T02:31:56.441243+00:00",
   "sources": [
     {
       "id": "gh-homebrew-287271987",
@@ -519,6 +519,23 @@
       "name": "switch-shell-car",
       "url": "https://github.com/tomeoeo/switch-shell-car/releases.atom",
       "repo": "tomeoeo/switch-shell-car",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "switch1"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1447547421",
+      "name": "Bourne-NX",
+      "url": "https://github.com/zhtipu/Bourne-NX/releases.atom",
+      "repo": "zhtipu/Bourne-NX",
       "category": "homebrew",
       "language": "en",
       "platforms": [
