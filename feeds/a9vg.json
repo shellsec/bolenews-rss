@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-11-30T02:02:42.850295+00:00",
+  "generated_at": "2026-11-30T11:55:01.310710+00:00",
   "source_url": "https://www.a9vg.com/",
   "items": [
     {
@@ -372,7 +372,7 @@
       "evidence": "community",
       "language": "zh-Hans",
       "content_scope": "metadata",
-      "summary_checked_at": "2026-11-29T19:26:17.558308+00:00"
+      "summary_checked_at": "2026-11-30T11:55:15.501052+00:00"
     },
     {
       "id": "f20aeebc375d9ddfc9f4f461ded35e4b1b75f247f326e5b3ac5caff37c8445ea",
@@ -399,7 +399,7 @@
       "evidence": "community",
       "language": "zh-Hans",
       "content_scope": "metadata",
-      "summary_checked_at": "2026-11-29T19:26:19.064381+00:00"
+      "summary_checked_at": "2026-11-30T11:55:17.236594+00:00"
     },
     {
       "id": "5bd4486b124041b17ca2459677938eea0171102c6985cde457d3ce6ceb81de16",
@@ -482,7 +482,7 @@
       "evidence": "community",
       "language": "zh-Hans",
       "content_scope": "metadata",
-      "summary_checked_at": "2026-11-29T19:26:19.854708+00:00"
+      "summary_checked_at": "2026-11-30T11:55:18.014354+00:00"
     },
     {
       "id": "979b5ac62091f936a8fc75426cc5a4a46557dce413b89eb918a2abed6dda6594",
@@ -495,7 +495,7 @@
       "evidence": "community",
       "language": "zh-Hans",
       "content_scope": "metadata",
-      "summary_checked_at": "2026-11-29T19:26:20.592663+00:00"
+      "summary_checked_at": "2026-11-30T11:55:18.689884+00:00"
     },
     {
       "id": "9beea7f3a60a8a493e3b40c6775cf01ac189158daad179987104fea8ac163079",
@@ -705,7 +705,7 @@
       "evidence": "community",
       "language": "zh-Hans",
       "content_scope": "metadata",
-      "summary_checked_at": "2026-11-29T19:26:22.188780+00:00"
+      "summary_checked_at": "2026-11-30T11:55:20.339301+00:00"
     },
     {
       "id": "bc9a5d4bfb656cbff57b962c5d712232435bb8eb876b0cb22adc387f173403f4",
@@ -718,7 +718,7 @@
       "evidence": "community",
       "language": "zh-Hans",
       "content_scope": "metadata",
-      "summary_checked_at": "2026-11-29T19:26:23.109000+00:00"
+      "summary_checked_at": "2026-11-30T11:55:21.209268+00:00"
     },
     {
       "id": "7883f389ffc67bdafb2e63fc044123cb0b3467e012ff7cf90d7b70e0e132137f",
@@ -773,7 +773,7 @@
       "evidence": "community",
       "language": "zh-Hans",
       "content_scope": "metadata",
-      "summary_checked_at": "2026-11-29T19:26:15.981514+00:00"
+      "summary_checked_at": "2026-11-30T11:55:12.457810+00:00"
     },
     {
       "id": "40bd0359772998b398658df959e697681dddef0a8de932235bc1a64115734103",
@@ -1036,7 +1036,7 @@
       "evidence": "community",
       "language": "zh-Hans",
       "content_scope": "metadata",
-      "summary_checked_at": "2026-11-29T19:26:16.753749+00:00"
+      "summary_checked_at": "2026-11-30T11:55:13.190169+00:00"
     },
     {
       "id": "3b7e190b0a7bb35ff4d2d5c1367fefa050f48ab05be4d75bf8b670fc01f655c4",
@@ -1163,7 +1163,7 @@
       "evidence": "community",
       "language": "zh-Hans",
       "content_scope": "metadata",
-      "summary_checked_at": "2026-11-29T19:26:23.912588+00:00"
+      "summary_checked_at": "2026-11-30T11:55:21.906325+00:00"
     },
     {
       "id": "87657a57af548981d0eeaac01d2f71fae21e770f49172c248ede08283210dca3",
@@ -1176,7 +1176,7 @@
       "evidence": "community",
       "language": "zh-Hans",
       "content_scope": "metadata",
-      "summary_checked_at": "2026-11-29T19:26:24.575156+00:00"
+      "summary_checked_at": "2026-11-30T11:55:22.750862+00:00"
     },
     {
       "id": "233d2aca1bbcbcdc0ee9bf1c3e2943f8f4ef34a258cb2ccdd7d5254fbb2b0992",
@@ -1232,6 +1232,34 @@
       "content_scope": "metadata",
       "summary_origin": "publisher_description",
       "summary_checked_at": "2026-11-29T10:43:23.409895+00:00"
+    },
+    {
+      "id": "5f77f58766a05abc552d65210cd527a2b85716e7ba61f57e6daaa478873c6758",
+      "title": "《博德之门》《守望先锋》《冰汽时代》主创齐聚！2026「游戏制作人大师课」京沪双城开启",
+      "original_url": "https://www.a9vg.com/article/247549",
+      "summary": "A9VG电玩部落,中国电玩及主机游戏行业的领先平台,致力于为玩家报道最新主机游戏独家资讯，PS4和Xbox One等主机电视游戏攻略,更有A9VG论坛为电玩主机游戏爱好者提供交流平台。",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "evidence": "community",
+      "language": "zh-Hans",
+      "content_scope": "summary",
+      "summary_checked_at": "2026-11-30T11:55:09.207094+00:00",
+      "summary_origin": "publisher_description"
+    },
+    {
+      "id": "976eca464bb7265aa3465ffc08cfc94a09a5a7cdf81c9a221a10bfdf7c7f8669",
+      "title": "《雷顿教授》系列回顾：从触控笔的解谜奇想，到蒸汽新世界的漫长归途",
+      "original_url": "https://www.a9vg.com/article/247508",
+      "summary": "A9VG电玩部落,中国电玩及主机游戏行业的领先平台,致力于为玩家报道最新主机游戏独家资讯，PS4和Xbox One等主机电视游戏攻略,更有A9VG论坛为电玩主机游戏爱好者提供交流平台。",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "evidence": "community",
+      "language": "zh-Hans",
+      "content_scope": "summary",
+      "summary_checked_at": "2026-11-30T11:55:10.736834+00:00",
+      "summary_origin": "publisher_description"
     }
   ]
 }

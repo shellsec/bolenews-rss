@@ -1,12 +1,127 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-11-30T02:03:01.057562+00:00",
+  "generated_at": "2026-11-30T11:55:23.756940+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
+      "id": "5a5b208925465c9cba03e4580d211e6a73aae6269ef50cc2b835c10c05e2025b",
+      "title": "塞尔达无双：灾厄启示录|Hyrule Warriors: Age of Calamity中文",
+      "original_url": "https://nsthwj.cn/game/switch/2",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "继承了由任天堂发售的《萨尔达传说 旷野之息》世界观的作品。 聚焦于《旷野之息》中所描述，发生在过去的大灾厄。 100 年前发生了什么事情，发生了怎么样的战斗呢？ 充满戏剧性的故事将随着“无双”系列独有的动作一一呈现。 ■ 继承了《旷野之息》的世界观，带来无与伦比的投入感 无论是角色形象还是花草树木摇动中散发出的空气感…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.4.1",
+      "updated_at": "2026-11-30T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-11-30T11:55:25.756617+00:00"
+    },
+    {
+      "id": "aaf7df2f8e98eb3c2cf258828cf4d45b6409fdaf21734712b2a102bb29fddd92",
+      "title": "小小麻烦：温馨侦探游戏|Little Problems: A Cozy Detective Game中文",
+      "original_url": "https://nsthwj.cn/game/switch/138486",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "你睡过头了，错过了今天的第一堂课！你该交作业了，但你应该什么时候去和学习小组见面来着？这些都是日常小问题，需要动动脑筋、略微调查，然后解决它们！ Little Problems（小小麻烦）与平时具有巨大冲突性和复杂邪恶的经典剧情截然不同，令人耳目一新。这款游戏带领玩家深入探索一个轻松有趣的侦探工作世界，比如与朋友联系…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-11-30T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-11-30T11:55:27.391675+00:00"
+    },
+    {
+      "id": "82ff09630f71285dd8756ca151a33cfa34ef22ed3575b0b0d717613529593529",
+      "title": "通神榜|Noobs want to live中文",
+      "original_url": "https://nsthwj.cn/game/switch/9360",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "众英雄机缘巧合下共聚桃花林，四季流转，危机暗藏。等待他们的是成功逃脱还是……《通神榜》是一款快速战斗、生存 rogue 游戏。你可以选择各异的角色，在海量技能中组合特色的神通、发现独特的流派构筑，不断变得更强，每一局都是新体验！ 六边形战士小侠客、手搓火球的小师妹、精通召唤的机关师，再到村门口的大黄和误入凡间的二师叔…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.2.6f",
+      "updated_at": "2026-11-30T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-11-30T11:55:28.615512+00:00"
+    },
+    {
+      "id": "93a972cda4cddc24cdeed3fbe980520717ae298225c27174c63e0e29864970c4",
+      "title": "使命召唤11：高级战争|Call of Duty: Advanced Warfare",
+      "original_url": "https://nsthwj.cn/game/switch/138484",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后将四个文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.成功运行 [需要超频]",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.1.0",
+      "updated_at": "2026-11-30T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-11-30T11:55:29.976208+00:00"
+    },
+    {
+      "id": "eb1c73c244c9048c7402c913b0618e617be0968032cc81ba04ee4ca21614f436",
+      "title": "星际火狐大冒险|Star Fox Adventures",
+      "original_url": "https://nsthwj.cn/game/switch/138485",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 StarFox Adventures 进入游戏 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.4",
+      "updated_at": "2026-11-30T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-11-30T11:55:31.218198+00:00"
+    },
+    {
       "id": "710ef323cc627bf9f1dbf52ad6e1c5b8fe05998788302ca31c1976ab0986eea5",
-      "title": "战国无双4DX|Samurai Warriors 4 DX汉化",
+      "title": "战国无双4DX|Samurai Warriors 4 DX中文",
       "original_url": "https://nsthwj.cn/game/switch/706",
       "source_name": "NS头号玩家 SWITCH",
       "summary": "以战国时代为舞台的动作游戏“战国无双”系列第四弹的完整版。 可以欣赏55名武将们交织而成的战国画卷。 在主模式“无双演武”中，从描绘全国武将们活跃的“地方篇”，到描绘战国时代终结的“天下统一篇”，展开了以史实为基础的故事。 另外，还搭载了伊迪特武将在全国旅行的模式“流浪演武”。 从一开始就收录了至今为止发布的服装、武…",
@@ -25,11 +140,11 @@
       "version": "最新版本：1.0.0",
       "updated_at": "2026-11-29T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-11-29T10:43:38.944253+00:00"
+      "summary_checked_at": "2026-11-30T11:55:33.436338+00:00"
     },
     {
       "id": "b8f152401adac76afa260cfce8832b55f999a356ad2acbb4bb9c7adc0d1a954c",
-      "title": "游戏王Rush Duel：最强大逃杀|遊戯王ラッシュデュエル 最強バトルロイヤル汉化",
+      "title": "游戏王Rush Duel：最强大逃杀|遊戯王ラッシュデュエル 最強バトルロイヤル中文",
       "original_url": "https://nsthwj.cn/game/switch/4362",
       "source_name": "NS头号玩家 SWITCH",
       "summary": "不断召唤怪物！大量抽卡助力实现逆转！享受充满刺激、直至最后都令人心跳加速的决斗体验！ ——这就是“急速决斗”！ 在动画《游戏王SEVENS》的背景地——戈哈市中展开冒险，尽情享受急速决斗的乐趣吧！ 【剧情简介】 实际上掌控着戈哈市的“戈哈公司”，突然宣布要举办“戈哈急速决斗大逃杀”比赛。与戈哈市的决斗者们一起参与这场…",
@@ -48,11 +163,11 @@
       "version": "最新版本：1.3.0",
       "updated_at": "2026-11-29T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-11-29T10:43:40.405982+00:00"
+      "summary_checked_at": "2026-11-30T11:55:34.568600+00:00"
     },
     {
       "id": "7813b7da10878f65ebfd9ecca0634e3dd06d9217e84f6f16d1467ee12b599025",
-      "title": "[移植游戏]轩辕剑外传：云之遥|Xuan-Yuan Sword: The Clouds Faraway中文",
+      "title": "轩辕剑外传：云之遥|Xuan-Yuan Sword: The Clouds Faraway中文",
       "original_url": "https://nsthwj.cn/game/switch/138478",
       "source_name": "NS头号玩家 SWITCH",
       "summary": "《轩辕剑外传云之遥》与《轩辕剑伍 一剑凌云山海情》、《轩辕剑外传 汉之云》并称「轩辕剑伍系列三部曲」，数据片《兰茵篇》，更是被玩家们誉为「三部曲」最不可错过的点睛之笔。 《云之遥》故事时间点比《轩辕剑五》和《汉之云》更早，描写另外一位「轩辕剑的转世者」──徐暮云，他的悲欢离合故事。 恰和以蜀汉为观点的前作《汉之云》相…",
@@ -71,11 +186,11 @@
       "version": "最新版本：1.0.0",
       "updated_at": "2026-11-29T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-11-29T10:43:41.475286+00:00"
+      "summary_checked_at": "2026-11-30T11:55:35.807301+00:00"
     },
     {
       "id": "ba1ab90268249ed82a10237b6b20eaa5906c2862534b68f9c0439fe988eb897a",
-      "title": "[移植游戏]死刑犯2：充血|Condemned 2: Bloodshot汉化",
+      "title": "死刑犯2：充血|Condemned 2: Bloodshot中文",
       "original_url": "https://nsthwj.cn/game/switch/138477",
       "source_name": "NS头号玩家 SWITCH",
       "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 死刑犯2：充血 进入游戏 4.完美运行",
@@ -94,11 +209,11 @@
       "version": "最新版本：0.2.1",
       "updated_at": "2026-11-29T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-11-29T10:43:42.765719+00:00"
+      "summary_checked_at": "2026-11-30T11:55:37.349891+00:00"
     },
     {
       "id": "360915ccd37843a90b7dedc4b9315b4f87cef57064a21ecee511a56e1dc7e3f5",
-      "title": "[移植游戏]铁拳6|Tekken 6",
+      "title": "铁拳6|Tekken 6",
       "original_url": "https://nsthwj.cn/game/switch/138483",
       "source_name": "NS头号玩家 SWITCH",
       "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 Tekken 6 进入游戏 4.安美运行",
@@ -117,11 +232,11 @@
       "version": "最新版本：1.0.0",
       "updated_at": "2026-11-29T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-11-29T19:26:27.718782+00:00"
+      "summary_checked_at": "2026-11-30T11:55:38.503199+00:00"
     },
     {
       "id": "8396df455cd747f35b6e6a777b34f06b13b9955c2408f8883befe3505489b86f",
-      "title": "[移植游戏]NBA街头篮球2|NBA Street Vol. 2",
+      "title": "NBA街头篮球2|NBA Street Vol. 2",
       "original_url": "https://nsthwj.cn/game/switch/138482",
       "source_name": "NS头号玩家 SWITCH",
       "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 Papers, Please 进入游戏 4.安美运行",
@@ -140,11 +255,11 @@
       "version": "最新版本：1.1.0",
       "updated_at": "2026-11-29T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-11-29T19:26:30.064429+00:00"
+      "summary_checked_at": "2026-11-30T11:55:39.742683+00:00"
     },
     {
       "id": "0e0a04248cdfcd6bf27598621b1f7228f82f878d08ec057702f3f71e499f32b7",
-      "title": "[移植游戏 ]东方非想天则：追寻超弩级人偶的谜团|Touhou Hisoutensoku: Choudokyuu Ginyoru no Nazo wo Oe汉化",
+      "title": "东方非想天则：追寻超弩级人偶的谜团|Touhou Hisoutensoku: Choudokyuu Ginyoru no Nazo wo Oe中文",
       "original_url": "https://nsthwj.cn/game/switch/137997",
       "source_name": "NS头号玩家 SWITCH",
       "summary": "某个清晨，山间出现了一个巨大的人形物体，它不断冒出蒸汽，随后便消失在山雾之中。纱苗、西诺和美玲都看到了那个神秘的存在。纱苗认为那可能是一台巨型机器人；西诺则坚信那是“大太郎机器人”；而美玲则觉得那是“泰水行军”。她们三人决定去面对那个神秘的存在。",
@@ -163,15 +278,15 @@
       "version": "最新版本：1.0",
       "updated_at": "2026-11-29T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-11-29T19:26:31.248288+00:00"
+      "summary_checked_at": "2026-11-30T11:55:41.172038+00:00"
     },
     {
       "id": "d35d31cfa7026027cbd63bb8219e93ca74720586c020cd8343d61d915da4c7c1",
-      "title": "[移植游戏]植物大战僵尸2：返茂版|Plants vs. Zombies 2: Reflourished汉化",
+      "title": "植物大战僵尸2：返茂版|Plants vs. Zombies 2: Reflourished中文",
       "original_url": "https://nsthwj.cn/game/switch/136807",
       "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 nsp前端拖入5盘安装 2.回到桌面打开游戏选择游戏按 A 键打开 3.完美运行",
-      "summary_origin": "publisher_description",
+      "summary": "",
+      "summary_origin": "publisher_game_index",
       "content": "",
       "image_url": "",
       "published_at": "",
@@ -185,16 +300,15 @@
       "download_status": "not_verified",
       "version": "最新版本：1.5.0",
       "updated_at": "2026-11-29T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-29T19:26:32.605001+00:00"
+      "update_date_precision": "day"
     },
     {
       "id": "c822085f566ccddae9b2b804b3a3cec061cf6b4747c8414503f98ec12b22e31a",
-      "title": "实况力量棒球2024-2025|パワフルプロ野球2024-2025汉化",
+      "title": "实况力量棒球2024-2025|パワフルプロ野球2024-2025中文",
       "original_url": "https://nsthwj.cn/game/switch/10290",
       "source_name": "NS头号玩家 SWITCH",
-      "summary": "强棒系列30周年纪念作品！ 跨越时代的明星球员齐聚历代传奇队伍，如阪急勇士、南海鹰队、大阪近铁野牛等 老队伍也随着球衣一同再现！ 复刻已消失的阪急西宫球场和大阪球场，以及受欢迎的成功模式“职业棒球12队”现代风格的翻拍等， 内容丰富多样，回顾了强棒和职业棒球的历史！ 《游戏模式》 ・与传奇OB们梦幻对决！还能培养原创…",
-      "summary_origin": "publisher_description",
+      "summary": "",
+      "summary_origin": "publisher_game_index",
       "content": "",
       "image_url": "",
       "published_at": "",
@@ -208,16 +322,15 @@
       "download_status": "not_verified",
       "version": "最新版本：1.0.0",
       "updated_at": "2026-11-29T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-29T19:26:33.808135+00:00"
+      "update_date_precision": "day"
     },
     {
       "id": "5fe826c0fe66b45fccf5bf23608befee024cdc50de3db11053e29e16a5dfc088",
-      "title": "恸哭之后|慟哭そして汉化",
+      "title": "恸哭之后|慟哭そして中文",
       "original_url": "https://nsthwj.cn/game/switch/613",
       "source_name": "NS头号玩家 SWITCH",
-      "summary": "《恸哭之后》数码重制版的「恸哭然后…」，NintendoSwitch登场！ “逃脱”+“恋爱”+“悬疑”+“解谜” 在山脚下上学的主人公，在上学回来的巴士上遭遇事故，失去了意识。然后醒来后，被关在一间陌生的废屋里。 为什么会在这里？ 坐在巴士上的同学和老师，奇怪的老人的去向是？废屋里还有其他迷路的人。旅行中的少女们，…",
-      "summary_origin": "publisher_description",
+      "summary": "",
+      "summary_origin": "publisher_game_index",
       "content": "",
       "image_url": "",
       "published_at": "",
@@ -231,16 +344,15 @@
       "download_status": "not_verified",
       "version": "最新版本：1.0.0",
       "updated_at": "2026-11-29T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-29T19:26:35.426738+00:00"
+      "update_date_precision": "day"
     },
     {
       "id": "8c56bb9943427d988c686fe428429abb25ba5a2d07e54b3023f76852e118961f",
-      "title": "尼克卡通全明星集结大乱斗2|Nickelodeon All-Star Brawl 2汉化",
+      "title": "尼克卡通全明星集结大乱斗2|Nickelodeon All-Star Brawl 2中文",
       "original_url": "https://nsthwj.cn/game/switch/8909",
       "source_name": "NS头号玩家 SWITCH",
-      "summary": "《尼克卡通全明星集结大乱斗2》让你与迄今为止最庞大、最优秀的格斗角色阵容一决高下！选择你最喜爱的斗士，掌握他们独特的招式组合，并使用全新的强大超级招式，与好友联手或在独特的 Roguelike 战役中完成最终一击！ 《尼克卡通全明星集结大乱斗2》让你与迄今为止最庞大、最优秀的格斗角色阵容一决高下，其中包括所有全新角色…",
-      "summary_origin": "publisher_description",
+      "summary": "",
+      "summary_origin": "publisher_game_index",
       "content": "",
       "image_url": "",
       "published_at": "",
@@ -254,16 +366,15 @@
       "download_status": "not_verified",
       "version": "最新版本：1.11.0",
       "updated_at": "2026-11-29T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-29T19:26:36.720693+00:00"
+      "update_date_precision": "day"
     },
     {
       "id": "b663e58af3a9faa52eb5431523218052570301862f6c791040907f411103e94b",
-      "title": "夜行侦探：幽灵敌人|Eve: Ghost Enemies汉化",
+      "title": "夜行侦探：幽灵敌人|Eve: Ghost Enemies中文",
       "original_url": "https://nsthwj.cn/game/switch/6402",
       "source_name": "NS头号玩家 SWITCH",
-      "summary": "《夜行侦探》第一部于1995年在PC上发布，后来被移植到世嘉土星主机，并广受欢迎。《夜行侦探：幽灵敌人》是该系列中的最新作品，它扩展了在续集《夜行侦探：重生恐怖》中建立的世界观。在《夜行侦探：幽灵敌人》中，主人公小次郎将离开城市并留在乡村进行调查，让您在城市和乡村的多个景点中享受一个案件的场景发展。",
-      "summary_origin": "publisher_description",
+      "summary": "",
+      "summary_origin": "publisher_game_index",
       "content": "",
       "image_url": "",
       "published_at": "",
@@ -277,16 +388,15 @@
       "download_status": "not_verified",
       "version": "最新版本：1.0.0",
       "updated_at": "2026-11-29T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-29T19:26:37.869023+00:00"
+      "update_date_precision": "day"
     },
     {
       "id": "2cdd3adff76624efcaff1e78e4181284019ad92cffdbcaf0e6c045e036672200",
-      "title": "[移植游戏]请出示证件|Papers, Please",
+      "title": "请出示证件|Papers, Please",
       "original_url": "https://nsthwj.cn/game/switch/138480",
       "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 Papers, Please 进入游戏 4.安美运行",
-      "summary_origin": "publisher_description",
+      "summary": "",
+      "summary_origin": "publisher_game_index",
       "content": "",
       "image_url": "",
       "published_at": "",
@@ -300,16 +410,15 @@
       "download_status": "not_verified",
       "version": "最新版本：1.0.1",
       "updated_at": "2026-11-29T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-29T19:26:39.191280+00:00"
+      "update_date_precision": "day"
     },
     {
       "id": "2318991567b9afbc260a4929fcdbebb16df6cae3468c9f8ec79554a42420455d",
-      "title": "[移植游戏]FIFA街头足球2|FIFA Street 2",
+      "title": "FIFA街头足球2|FIFA Street 2",
       "original_url": "https://nsthwj.cn/game/switch/138467",
       "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 FIFA Street 2 进入游戏 4.完美运行",
-      "summary_origin": "publisher_description",
+      "summary": "",
+      "summary_origin": "publisher_game_index",
       "content": "",
       "image_url": "",
       "published_at": "",
@@ -323,16 +432,15 @@
       "download_status": "not_verified",
       "version": "最新版本：0.1.0",
       "updated_at": "2026-11-28T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-28T13:17:45.898381+00:00"
+      "update_date_precision": "day"
     },
     {
       "id": "f809cf4e6ac9c3ff29a9132143167b2129b76481526cf6bfaa88bd7c9fa8155e",
-      "title": "[移植游戏]FIFA街头足球|FIFA Street",
+      "title": "FIFA街头足球|FIFA Street",
       "original_url": "https://nsthwj.cn/game/switch/138466",
       "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 nsp前端拖入5盘安装 2.回到桌面打开游戏选择游戏按 A 键打开 3.完美运行",
-      "summary_origin": "publisher_description",
+      "summary": "",
+      "summary_origin": "publisher_game_index",
       "content": "",
       "image_url": "",
       "published_at": "",
@@ -346,16 +454,15 @@
       "download_status": "not_verified",
       "version": "最新版本：0.1.0",
       "updated_at": "2026-11-28T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-28T13:17:50.304629+00:00"
+      "update_date_precision": "day"
     },
     {
       "id": "99b154eb98ceb09283c1ca2ca234332e7d1c8bee4e4b96b9bb8cb7124792fb14",
-      "title": "[移植游戏]X战警前传：金刚狼|X-Men Origins: Wolverine汉化",
+      "title": "X战警前传：金刚狼|X-Men Origins: Wolverine中文",
       "original_url": "https://nsthwj.cn/game/switch/138475",
       "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
-      "summary_origin": "publisher_description",
+      "summary": "",
+      "summary_origin": "publisher_game_index",
       "content": "",
       "image_url": "",
       "published_at": "",
@@ -369,16 +476,15 @@
       "download_status": "not_verified",
       "version": "最新版本：0.1.34",
       "updated_at": "2026-11-28T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-28T21:06:02.286508+00:00"
+      "update_date_precision": "day"
     },
     {
       "id": "723a396e6d65076eab9c9bb6ceba83ab183c9c73d818585c0a1bf9f9cd2c076d",
-      "title": "[移植游戏]真人快打：少林武僧|Mortal Kombat: Shaolin Monks",
+      "title": "真人快打：少林武僧|Mortal Kombat: Shaolin Monks",
       "original_url": "https://nsthwj.cn/game/switch/138476",
       "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 真人快打：少林武僧人 进入游戏 4.完美运行",
-      "summary_origin": "publisher_description",
+      "summary": "",
+      "summary_origin": "publisher_game_index",
       "content": "",
       "image_url": "",
       "published_at": "",
@@ -392,16 +498,15 @@
       "download_status": "not_verified",
       "version": "最新版本：0.5.0",
       "updated_at": "2026-11-28T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-28T21:06:03.253446+00:00"
+      "update_date_precision": "day"
     },
     {
       "id": "fd9c79e30c46c7acffcb0b7d7a9a60503a9507b86dc7d76824ac55b7b2554d59",
-      "title": "[移植游戏]轩辕剑外传：汉之云|Xuan-Yuan Sword: The Han Clouds中文",
+      "title": "轩辕剑外传：汉之云|Xuan-Yuan Sword: The Han Clouds中文",
       "original_url": "https://nsthwj.cn/game/switch/138479",
       "source_name": "NS头号玩家 SWITCH",
-      "summary": "《轩辕剑外传 汉之云》是一款单人回合制角色扮演游戏，游戏背景设定为英雄辈出的三国乱世。本作与《轩辕剑伍 一剑凌云山海情》、《轩辕剑外传 云之遥》合称「轩辕剑伍系列三部曲」。《轩辕剑外传 汉之云》故事发生在《轩辕剑外传 云之遥》之后、《轩辕剑伍 一剑凌云山海情》之前。 游戏故事 纪元二二○年，立国四百余年的大汉帝国，疆…",
-      "summary_origin": "publisher_description",
+      "summary": "",
+      "summary_origin": "publisher_game_index",
       "content": "",
       "image_url": "",
       "published_at": "",
@@ -415,8 +520,7 @@
       "download_status": "not_verified",
       "version": "最新版本：1.0.0",
       "updated_at": "2026-11-28T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-29T10:43:44.113062+00:00"
+      "update_date_precision": "day"
     },
     {
       "id": "7aae8983b9fd9fd17fd8edf846c8e0b2add4bf2ea93de6c22d1fcd1f9e6985c4",
@@ -742,11 +846,11 @@
     },
     {
       "id": "e2451573daea9948e137d7ea31c7bd0457f7b51bf2113f4e9e804b5c7b200a9c",
-      "title": "[移植游戏]尼尔：型态|NieR Gestalt",
+      "title": "尼尔：型态|NieR Gestalt",
       "original_url": "https://nsthwj.cn/game/switch/138465",
       "source_name": "NS头号玩家 SWITCH",
-      "summary": "游戏开篇的序章设定于 2049 年夏天的一场暴风雪中。在一家破败的现代杂货店里，尼尔（由杰米森・普莱斯配音）为保护身患重病的小女儿约拿（由希瑟・霍根配音），奋力抵挡着空灵怪物的袭击。击败怪物后，他查看约拿的状况，发现她已开始剧烈咳嗽。画面随后跳转至 1312 年后，玩家会看到两个看似与序章中相同的角色，如今生活在一座…",
-      "summary_origin": "publisher_description",
+      "summary": "",
+      "summary_origin": "publisher_game_index",
       "content": "",
       "image_url": "",
       "published_at": "",
@@ -760,8 +864,7 @@
       "download_status": "not_verified",
       "version": "最新版本：1.0.0",
       "updated_at": "2026-11-27T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-28T04:00:53.724730+00:00"
+      "update_date_precision": "day"
     },
     {
       "id": "477f42b883e4b23e1b327b7d7fcce49401b169f4b4b42ea1ddc6fbcc48b00ab9",
@@ -2188,121 +2291,6 @@
       "updated_at": "2026-11-22T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-11-22T22:36:01.410013+00:00"
-    },
-    {
-      "id": "95824c5df6468461c051988f9499017f754e197fc2180b6fc237d6c3c1fb9096",
-      "title": "[移植游戏]轩辕剑外传：苍之涛|Xuan-Yuan Jiàn Wàizhuàn: Cāng zhī Tāo中文",
-      "original_url": "https://nsthwj.cn/game/switch/138365",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "《轩辕剑外传：苍之涛》是大宇资讯旗下经典单机角色扮演游戏《轩辕剑》系列的第七部作品。故事主要设定在群雄并起的东周春秋时期，并涉及到了距离春秋时期近千年之后，公元 383 年淝水之战的历史。本作延续并改良了前作引擎，以更纯熟的 3D 技术，更完美画面呈现古中国世界风貌。 该作的职业系统“木甲师”拥有独特木甲机关技术升级…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-11-21T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-21T11:27:56.740428+00:00"
-    },
-    {
-      "id": "4f4120b70aaf7a27d660b92a649411d53535f1d6c78d851d25a69197f3bde67b",
-      "title": "异度之刃3|异度神剑3|Xenoblade Chronicles 3中文国语版",
-      "original_url": "https://nsthwj.cn/game/switch/6507",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "分别隶属于两个敌对国家“科维斯”和“安格努斯”的 6 位少年少女，即将展开一场以“生命”为主轴的故事。 故事的舞台“艾欧尼翁”有着壮阔的自然环境、巨大的原生生物，以及用来当作军队据点的巨型移动兵器“铁巨神”。 这是一个全新的故事，连结了《异度神剑》与《异度神剑 2》两个世界的未来。",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：3.0.0含2.2.1金手指",
-      "updated_at": "2026-11-21T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-21T11:27:58.278039+00:00"
-    },
-    {
-      "id": "561ff586d276a73da4225c1d0a4cb2213603eecd7548ab1ec5c7e5b52eefb105",
-      "title": "[移植游戏]真三国无双：联合突袭|Dynasty Warriors: Strikeforce中文",
-      "original_url": "https://nsthwj.cn/game/switch/138368",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "《真·三国无双：联合作战》将采用《真三国无双 5》中的人物造型，武将在满足特定条件后即可进行“真·无双觉醒”，使用之后能力和外形均会发生变化。 游戏将以压制敌人据点为目标，在敌方据点处将有强力武将和巨型兵器登场。此外还加入了武器锻造和人物育成要素，玩家可以通过锻冶屋将所持素材对武器进行强化。游戏支持 4 人一同进行任…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-11-21T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-21T19:31:13.982732+00:00"
-    },
-    {
-      "id": "368bbcab1df14dc42ad0cd86ff65b6e3ddfd23c33fc496f9173e349bef8d28a9",
-      "title": "迪士尼梦幻星谷|Disney Dreamlight Valley中文",
-      "original_url": "https://nsthwj.cn/game/switch/6690",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "《迪士尼梦幻星谷》是一款生活模拟和冒险游戏的结合体，拥有丰富的任务、探索、以及引人入胜的活动，迪斯尼和皮克斯的新老朋友均会登场。 梦幻星谷曾是一片梦幻田园之地，迪斯尼和皮克斯的角色们在这里和睦相处——直到“大遗忘”来临。暗夜荆棘在各处肆意生长，切断了与这个神奇之地相连的美好回忆。梦幻星谷中绝望的居民们无处可去，躲进了…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.26.2含1.20.10金手指",
-      "updated_at": "2026-11-21T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-21T19:31:14.939755+00:00"
-    },
-    {
-      "id": "9944d5f287ebe40bb990773244118612591f0179e2cfb1cab9b63eab0196ba69",
-      "title": "[移植游戏]龙珠Z：武道会4|Dragon Ball Z: Budokai Tenkaichi 4",
-      "original_url": "https://nsthwj.cn/game/switch/138367",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 DBZ: Budokai Tenkaichi 4 进入游戏 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0",
-      "updated_at": "2026-11-21T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-21T19:31:15.884189+00:00"
     }
   ]
 }

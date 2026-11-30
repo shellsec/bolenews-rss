@@ -1,12 +1,35 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-11-30T02:03:04.818324+00:00",
+  "generated_at": "2026-11-30T11:55:44.185653+00:00",
   "source_url": "https://nsthwj.cn/ps4",
   "items": [
     {
+      "id": "5a4a0338a7e309a16d66419d5721185503c1a36ad941d7fac4cc2d5fe9e2f7f1",
+      "title": "原子之心|Atomic Heart中文",
+      "original_url": "https://nsthwj.cn/game/ps4/12525",
+      "source_name": "NS头号玩家 PS4",
+      "summary": "欢迎进入美妙疯狂的乌托邦世界。生死之战，一触即发。针对独特敌人制定最佳战术，升级装备，利用环境条件完成任务。想要揭开真相？那就做好流血的准备吧！",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "ps4"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.33系统要求：≥ 5.05",
+      "updated_at": "2026-11-30T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-11-30T11:55:45.802275+00:00"
+    },
+    {
       "id": "5be9809597915ffd85c4862edc0b95fa9df33787ee0e10e8e83f5ee4723cae87",
-      "title": "疯狂麦克斯|Mad Max汉化",
+      "title": "疯狂麦克斯|Mad Max中文",
       "original_url": "https://nsthwj.cn/game/ps4/13517",
       "source_name": "NS头号玩家 PS4",
       "summary": "扮演Mad Max，一位打不垮的英雄和生还者，Max欲将一切疯狂抛在脑后，只为找到属于自己的那份慰藉",
@@ -25,7 +48,7 @@
       "version": "最新版本：1.06 系统要求：≥ 5.05",
       "updated_at": "2026-11-26T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-11-26T11:08:27.137113+00:00"
+      "summary_checked_at": "2026-11-30T11:55:47.039659+00:00"
     },
     {
       "id": "699498a969188e5391753f6ac2094e04ebbda134743183f5dc70611b0bda4ba3",
@@ -98,7 +121,7 @@
     },
     {
       "id": "60cbc0f888d22d87c5b25f768a29b55a7a988387b3dd960d0bbcf97c9e209da9",
-      "title": "国王传说：最终幻想15|A King's Tale: Final Fantasy XV汉化",
+      "title": "国王传说：最终幻想15|A King's Tale: Final Fantasy XV中文",
       "original_url": "https://nsthwj.cn/game/ps4/138413",
       "source_name": "NS头号玩家 PS4",
       "summary": "本作以发生在 FFXV 的时代 30 年前的传说故事为题材，加入速度感十足的现代游戏战斗系统，并搭配怀旧的美术风格。游戏舞台是 FFXV 世界的三个地区，玩家可以自由使出攻击、魔法、召唤和本作特有的连结攻击，展开充满深度的战斗。",
@@ -117,7 +140,7 @@
       "version": "最新版本：1.00 系统要求：≥ 9.00",
       "updated_at": "2026-11-24T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-11-24T23:08:04.890661+00:00"
+      "summary_checked_at": "2026-11-30T11:55:48.256474+00:00"
     },
     {
       "id": "ba90d5480097fa36029a9cdcf327242351ba05a7bf333abcc48685c93b63a2ba",
@@ -167,7 +190,7 @@
     },
     {
       "id": "e9120fa866453301172653e76226654a15728fd101e5bb69911e3f415e187783",
-      "title": "质量效应：仙女座|Mass Effect: Andromeda汉化",
+      "title": "质量效应：仙女座|Mass Effect: Andromeda中文",
       "original_url": "https://nsthwj.cn/game/ps4/12612",
       "source_name": "NS头号玩家 PS4",
       "summary": "《Mass Effect™：Andromeda》将带着玩家探索远在银河系之外的仙女星系。",
@@ -186,7 +209,7 @@
       "version": "最新版本：1.10系统要求：≥ 5.05",
       "updated_at": "2026-11-23T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-11-24T02:23:29.083304+00:00"
+      "summary_checked_at": "2026-11-30T11:55:50.213858+00:00"
     },
     {
       "id": "eb4ccf4deb0bae2f26ca4ce64de996d5c38883d4aded7d2137371428dfbcd35f",
@@ -420,7 +443,7 @@
     },
     {
       "id": "e747014908f082cb87b930bc046d5a2c7b62ae42a7fcd84911855086132d8d3d",
-      "title": "但丁的地狱|Dante's Inferno汉化",
+      "title": "但丁的地狱|Dante's Inferno中文",
       "original_url": "https://nsthwj.cn/game/ps4/137904",
       "source_name": "NS头号玩家 PS4",
       "summary": "《但丁的地狱》（Dante's Inferno）又译为《神曲：地狱篇》中，将为游戏动作玩家们带来一段史诗般的新旅程。玩家在游戏中将扮演但丁，为了营救他最爱的比阿特丽斯而奋战，与意想不到的各种妖魔交手。 游戏改编自意大利诗人但丁的代表作《神曲》三部曲之一《地狱篇》。与原著不同的是，原著里但丁是一个吟游诗人，而女主叫贝缇…",
@@ -439,11 +462,11 @@
       "version": "最新版本：1.04 系统要求：≥ 5.05",
       "updated_at": "2026-11-06T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-11-06T17:35:17.887309+00:00"
+      "summary_checked_at": "2026-11-30T11:55:51.478481+00:00"
     },
     {
       "id": "36d68e4567fbe7e05d0e479b1510a74156c2acd7c42672d4a06140d6b6b8fae9",
-      "title": "[PS2转PS4]王国之心2|Kingdom Hearts II汉化",
+      "title": "[PS2转PS4]王国之心2|Kingdom Hearts II中文",
       "original_url": "https://nsthwj.cn/game/ps4/137352",
       "source_name": "NS头号玩家 PS4",
       "summary": "在前作里留下一个让人遗憾的结局，相信是不少玩家对王国之心最不能接受的地方；而在经过多年的酝酿，这款由 SQUARE ENIX 与迪士尼合作的角色扮演游戏，终于推出续作王国之心 2，带给玩家一个完整的结尾。 寻友之旅再开 在前作中，Sora 为了世界和平，不得不抛下米老鼠国王与好友 Riku 而将门关上；不过关门前国王…",
@@ -462,7 +485,7 @@
       "version": "最新版本：1.00 系统要求：≥ 6.72",
       "updated_at": "2026-11-06T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-11-06T17:35:18.857587+00:00"
+      "summary_checked_at": "2026-11-30T11:55:52.639847+00:00"
     },
     {
       "id": "4bf3e2aa94aee5300cd21122bfeb6d58882cf378cce32ab337d05b19615ae87d",
@@ -1784,7 +1807,7 @@
           "extraction_code": "jdsy"
         }
       ],
-      "summary_checked_at": "2026-11-30T02:03:06.422048+00:00"
+      "summary_checked_at": "2026-11-30T11:55:55.311160+00:00"
     },
     {
       "id": "ab7c206e9352b578ccd33269d35767111a6f67f2e01edcdb64c85f804f09e3b3",

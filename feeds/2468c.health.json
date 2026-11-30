@@ -1,6 +1,6 @@
 {
   "source": "2468c",
-  "attempted_at": "2026-11-30T02:02:32.073405+00:00",
+  "attempted_at": "2026-11-30T11:54:47.687560+00:00",
   "status": "ok",
   "robots_status": 403,
   "summary_count": 0,
@@ -10,7 +10,7 @@
     "HTTP Error 403: Forbidden"
   ],
   "count": 100,
-  "fetched_count": 158,
+  "fetched_count": 139,
   "retained_count": 0,
   "input_urls": [
     "https://2468c.com/wp-json/wp/v2/posts?categories=53,65,111,112,141,146,147&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",

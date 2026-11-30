@@ -1,9 +1,41 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-11-30T02:02:37.458445+00:00",
+  "generated_at": "2026-11-30T11:54:55.930524+00:00",
   "source_url": "https://vip.gamers520.com/wp-json/wp/v2/posts?categories=2&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "轩辕剑5|官方中文|移植版|",
+      "original_url": "https://vip.gamers520.com/127005.html",
+      "published_at": "2026-11-29T22:00:07Z",
+      "summary": "《轩辕剑伍》游戏发生在《轩辕剑外传汉之云》及《轩辕剑外传云之遥》之后，在故事时间轴上是【轩辕剑伍三部曲】的最后一部。 本作以古籍《山海经》为主轴，展示了十多个风格各异的山海界国家，置身游戏世界中仿若进 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-11-30T03:42:21Z",
+      "platform": [
+        "switch1"
+      ]
+    },
+    {
+      "title": "刀剑封魔录|官方中文|移植版|",
+      "original_url": "https://vip.gamers520.com/127007.html",
+      "published_at": "2026-11-29T22:02:16Z",
+      "summary": "速度快，拥有灵巧的身法让敌人不易击中同时能准确攻击敌人； 能形成高连击数的攻击，并拥有华丽的腿技； 所使用的刀法不求一刀致命旦求破坏敌人的肢体使其丧失攻击能力； 是唯一会辅助技能的角色。缺点是攻击力较 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-11-30T03:42:19Z",
+      "platform": [
+        "switch1"
+      ]
+    },
     {
       "title": "电锯甜心 重制(RePOP)|豪华中文|本体+1.22升补|NSZ|原版|",
       "original_url": "https://vip.gamers520.com/82001.html",
@@ -923,7 +955,7 @@
       "platform": [
         "switch1"
       ],
-      "summary_checked_at": "2026-11-26T11:07:50.034630+00:00"
+      "summary_checked_at": "2026-11-30T11:54:58.617018+00:00"
     },
     {
       "title": "狸狸 胖哒的夏日 TANUKI Pon’s Summer|官方中文|本体+v1.0.28494.20.12升补|NSP|",
@@ -1776,38 +1808,6 @@
         "switch1"
       ],
       "summary_checked_at": "2026-11-30T02:02:40.114583+00:00"
-    },
-    {
-      "title": "黑暗之魂2|移植版|",
-      "original_url": "https://vip.gamers520.com/124748.html",
-      "published_at": "2026-10-26T21:22:11Z",
-      "summary": "《黑暗之魂 I & II 合集》是一款由FromSoftware开发的经典动作角色扮演游戏合集，囊括了《黑暗之魂》系列的前两部作品：《黑暗之魂：重制版》和《黑暗之魂 II：原罪学者》。 该合集 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-10-27T16:30:48Z",
-      "platform": [
-        "switch1"
-      ]
-    },
-    {
-      "title": "超级马里奥赛车|移植版|",
-      "original_url": "https://vip.gamers520.com/124744.html",
-      "published_at": "2026-10-26T21:21:45Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-10-27T16:30:48Z",
-      "platform": [
-        "switch1"
-      ],
-      "summary_checked_at": "2026-11-25T17:26:34.957795+00:00"
     }
   ]
 }
