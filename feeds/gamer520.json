@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-11-29T19:26:08.960839+00:00",
+  "generated_at": "2026-11-30T02:02:37.458445+00:00",
   "source_url": "https://vip.gamers520.com/wp-json/wp/v2/posts?categories=2&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
     {
@@ -1775,7 +1775,7 @@
       "platform": [
         "switch1"
       ],
-      "summary_checked_at": "2026-11-25T05:31:37.782843+00:00"
+      "summary_checked_at": "2026-11-30T02:02:40.114583+00:00"
     },
     {
       "title": "黑暗之魂2|移植版|",
