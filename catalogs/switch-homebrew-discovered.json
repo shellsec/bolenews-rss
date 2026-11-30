@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "config_version": 12,
+  "config_version": 13,
   "min_app_version": "0.1.4",
-  "generated_at": "2026-11-29T02:31:56.441243+00:00",
+  "generated_at": "2026-11-30T02:53:33.751729+00:00",
   "sources": [
     {
       "id": "gh-homebrew-287271987",
@@ -536,6 +536,40 @@
       "name": "Bourne-NX",
       "url": "https://github.com/zhtipu/Bourne-NX/releases.atom",
       "repo": "zhtipu/Bourne-NX",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "switch1"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1477038637",
+      "name": "switch-kino",
+      "url": "https://github.com/hauko1/switch-kino/releases.atom",
+      "repo": "hauko1/switch-kino",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "switch1"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1476655226",
+      "name": "SwitchSight",
+      "url": "https://github.com/Farzin-Abdi/SwitchSight/releases.atom",
+      "repo": "Farzin-Abdi/SwitchSight",
       "category": "homebrew",
       "language": "en",
       "platforms": [
