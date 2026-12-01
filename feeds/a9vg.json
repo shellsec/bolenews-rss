@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-01T02:42:03.224848+00:00",
+  "generated_at": "2026-12-01T21:37:08.406463+00:00",
   "source_url": "https://www.a9vg.com/",
   "items": [
     {
@@ -346,7 +346,7 @@
       "evidence": "community",
       "language": "zh-Hans",
       "content_scope": "metadata",
-      "summary_checked_at": "2026-11-30T02:02:57.786795+00:00"
+      "summary_checked_at": "2026-12-01T21:37:11.736264+00:00"
     },
     {
       "id": "655eddeafc21739f04d1f82db240da5a78e6dcafe0a13e3a4a14bdb4d40270fa",
@@ -359,7 +359,7 @@
       "evidence": "community",
       "language": "zh-Hans",
       "content_scope": "metadata",
-      "summary_checked_at": "2026-11-30T02:02:59.360175+00:00"
+      "summary_checked_at": "2026-12-01T21:37:12.439069+00:00"
     },
     {
       "id": "668e31641b54c0b1064d43165b647b37fff1f78791606fc59d1c7dc59af9c266",
@@ -372,7 +372,7 @@
       "evidence": "community",
       "language": "zh-Hans",
       "content_scope": "metadata",
-      "summary_checked_at": "2026-11-30T11:55:15.501052+00:00"
+      "summary_checked_at": "2026-12-01T21:37:14.679352+00:00"
     },
     {
       "id": "f20aeebc375d9ddfc9f4f461ded35e4b1b75f247f326e5b3ac5caff37c8445ea",
@@ -399,7 +399,7 @@
       "evidence": "community",
       "language": "zh-Hans",
       "content_scope": "metadata",
-      "summary_checked_at": "2026-11-30T11:55:17.236594+00:00"
+      "summary_checked_at": "2026-12-01T21:37:15.406125+00:00"
     },
     {
       "id": "5bd4486b124041b17ca2459677938eea0171102c6985cde457d3ce6ceb81de16",
@@ -482,7 +482,7 @@
       "evidence": "community",
       "language": "zh-Hans",
       "content_scope": "metadata",
-      "summary_checked_at": "2026-11-30T11:55:18.014354+00:00"
+      "summary_checked_at": "2026-12-01T21:37:16.114622+00:00"
     },
     {
       "id": "979b5ac62091f936a8fc75426cc5a4a46557dce413b89eb918a2abed6dda6594",
@@ -495,7 +495,7 @@
       "evidence": "community",
       "language": "zh-Hans",
       "content_scope": "metadata",
-      "summary_checked_at": "2026-11-30T11:55:18.689884+00:00"
+      "summary_checked_at": "2026-12-01T21:37:17.155772+00:00"
     },
     {
       "id": "9beea7f3a60a8a493e3b40c6775cf01ac189158daad179987104fea8ac163079",
@@ -705,7 +705,7 @@
       "evidence": "community",
       "language": "zh-Hans",
       "content_scope": "metadata",
-      "summary_checked_at": "2026-11-30T11:55:20.339301+00:00"
+      "summary_checked_at": "2026-12-01T21:37:17.841422+00:00"
     },
     {
       "id": "bc9a5d4bfb656cbff57b962c5d712232435bb8eb876b0cb22adc387f173403f4",
@@ -773,7 +773,7 @@
       "evidence": "community",
       "language": "zh-Hans",
       "content_scope": "metadata",
-      "summary_checked_at": "2026-11-30T11:55:12.457810+00:00"
+      "summary_checked_at": "2026-12-01T21:37:13.253894+00:00"
     },
     {
       "id": "40bd0359772998b398658df959e697681dddef0a8de932235bc1a64115734103",
@@ -1036,7 +1036,7 @@
       "evidence": "community",
       "language": "zh-Hans",
       "content_scope": "metadata",
-      "summary_checked_at": "2026-11-30T11:55:13.190169+00:00"
+      "summary_checked_at": "2026-12-01T21:37:13.839684+00:00"
     },
     {
       "id": "3b7e190b0a7bb35ff4d2d5c1367fefa050f48ab05be4d75bf8b670fc01f655c4",
@@ -1203,7 +1203,7 @@
       "evidence": "community",
       "language": "zh-Hans",
       "content_scope": "metadata",
-      "summary_checked_at": "2026-11-30T02:02:56.622061+00:00"
+      "summary_checked_at": "2026-12-01T21:37:11.119851+00:00"
     },
     {
       "id": "4d570700170769bb3cb68b67af67fb434e6962fa7e957d233f7a0922004166f4",
@@ -1271,9 +1271,9 @@
       "published_at": "",
       "evidence": "community",
       "language": "zh-Hans",
-      "content_scope": "summary",
-      "summary_checked_at": "2026-12-01T02:42:05.226952+00:00",
-      "summary_origin": "publisher_description"
+      "content_scope": "metadata",
+      "summary_origin": "publisher_description",
+      "summary_checked_at": "2026-12-01T02:42:05.226952+00:00"
     },
     {
       "id": "1a69580880f9e46b13b7ecbc18a8bd19ce1741b79f9a84d1c1f2b765ce7cf929",
@@ -1287,6 +1287,32 @@
       "language": "zh-Hans",
       "content_scope": "metadata",
       "summary_checked_at": "2026-12-01T02:42:06.334422+00:00"
+    },
+    {
+      "id": "a2cddb1c535d26aae6d06b1ae04033f72179290d9df382d1c02e918d7520c476",
+      "title": "《雷顿教授》系列下作《雷顿教授与月咏的辉夜姬》发表",
+      "original_url": "https://www.a9vg.com/article/247593",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "evidence": "community",
+      "language": "zh-Hans",
+      "content_scope": "metadata",
+      "summary_checked_at": "2026-12-01T21:37:09.397381+00:00"
+    },
+    {
+      "id": "a499301ca759a2ebdd2f38b0cc385083b825ad655af292b00eecf6b6c951630d",
+      "title": "《黑白双翼Online》Steam期间限定体验版发布",
+      "original_url": "https://www.a9vg.com/article/247574",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "evidence": "community",
+      "language": "zh-Hans",
+      "content_scope": "metadata",
+      "summary_checked_at": "2026-12-01T21:37:10.342911+00:00"
     }
   ]
 }

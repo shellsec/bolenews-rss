@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-01T02:41:58.674436+00:00",
+  "generated_at": "2026-12-01T21:37:03.402002+00:00",
   "source_url": "https://vip.gamers520.com/wp-json/wp/v2/posts?categories=2&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
     {
@@ -1500,7 +1500,7 @@
       "platform": [
         "switch1"
       ],
-      "summary_checked_at": "2026-11-27T12:48:50.137988+00:00"
+      "summary_checked_at": "2026-12-01T21:37:05.975097+00:00"
     },
     {
       "title": "鬼灭之刃 火之神血风谭2|官方中文|本体+v2.01升补+12DLC|NSP|原版|",

@@ -1,13 +1,13 @@
 {
   "source": "4gamers-game-guides",
-  "attempted_at": "2026-12-01T02:41:57.029990+00:00",
+  "attempted_at": "2026-12-01T21:36:59.368416+00:00",
   "status": "ok",
-  "summary_count": 5,
+  "summary_count": 6,
   "summary_attempts": 0,
   "summary_missing": 0,
   "summary_errors": [],
-  "count": 5,
-  "fetched_count": 0,
+  "count": 6,
+  "fetched_count": 1,
   "retained_count": 5,
   "input_urls": [
     "https://www.4gamers.com.tw/rss/latest-news"

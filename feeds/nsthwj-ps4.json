@@ -1,9 +1,32 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-01T02:42:31.651200+00:00",
+  "generated_at": "2026-12-01T21:37:35.710590+00:00",
   "source_url": "https://nsthwj.cn/ps4",
   "items": [
+    {
+      "id": "db61c0790a21cf587ec1d371332280125c93ca64793a7eeb7d754331561a8777",
+      "title": "最后的信仰|最后的信念|The Last Faith中文",
+      "original_url": "https://nsthwj.cn/game/ps4/12711",
+      "source_name": "NS头号玩家 PS4",
+      "summary": "这款游戏是银河恶魔城和魂类游戏的极致结合。The Last Faith 中充满着无情且精密的战斗，以及供你施展的丰富的自定义处决动作。善与恶将受到同样的审判，击碎阻挡你的一切。",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "ps4"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.12系统要求：≥ 5.05",
+      "updated_at": "2026-12-01T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-01T21:37:38.163914+00:00"
+    },
     {
       "id": "5a4a0338a7e309a16d66419d5721185503c1a36ad941d7fac4cc2d5fe9e2f7f1",
       "title": "原子之心|Atomic Heart中文",
@@ -1876,7 +1899,7 @@
           "extraction_code": "jdsy"
         }
       ],
-      "summary_checked_at": "2026-12-01T02:42:35.480112+00:00"
+      "summary_checked_at": "2026-12-01T21:37:39.468069+00:00"
     },
     {
       "id": "ab7c206e9352b578ccd33269d35767111a6f67f2e01edcdb64c85f804f09e3b3",

@@ -1,9 +1,22 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-01T02:41:57.029990+00:00",
+  "generated_at": "2026-12-01T21:36:59.368416+00:00",
   "source_url": "https://www.4gamers.com.tw/rss/latest-news",
   "items": [
+    {
+      "title": "休閒解謎《箱庭電氣》好評登Steam 接下爺爺的電器行點亮12個微縮世界",
+      "original_url": "https://www.4gamers.com.tw/news/detail/83629/hakoniwa-electric",
+      "published_at": "2026-12-01T05:23:33Z",
+      "source_name": "4Gamers 中文遊戲攻略",
+      "language": "zh-Hant",
+      "summary": "日本獨立遊戲開發者 亜寝帯（ANETTAI）製作的休閒解謎探索遊戲《箱庭電氣》（Hakoniwa Electric）於 11 月 30 日在 Steam 推出，主角是剛接手爺爺電器行的新手店主「明里」，玩家將跟著她探索懷舊的微縮模型世界，並解開藏在各個角落的謎題、修復損壞物品，為街道點亮燈光。",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "evidence": "community",
+      "summary_origin": "publisher_feed_excerpt"
+    },
     {
       "title": "別人打劫他賞鳥《GTA6》玩家單日收齊60種圖鑑獲R星開發者讚賞",
       "original_url": "https://www.4gamers.com.tw/news/detail/83459/gta-6-vice-city-leonida-wildlife-birdwatching",
