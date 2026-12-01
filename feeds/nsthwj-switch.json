@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-11-30T11:55:23.756940+00:00",
+  "generated_at": "2026-12-01T02:42:18.284324+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -118,6 +118,121 @@
       "updated_at": "2026-11-30T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-11-30T11:55:31.218198+00:00"
+    },
+    {
+      "id": "989886f1dee4ae94226889268b8d5116d5615c05b26cc4d4f8e624be82d56aef",
+      "title": "ALICE＝ALICE＆BAD MEDICINE危险老师的特别授课2合1合集|ALICE＝ALICE ＆ BAD MEDICINE 2in1 PACK中文",
+      "original_url": "https://nsthwj.cn/game/switch/138503",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "由顶尖声优们演绎的精彩视觉小说游戏，堪称经典之作。 《ALICE=ALICE》与《BAD MEDICINE》这两部作品被合并在一个包装中，登陆Nintendo Switch™平台。让我们再次体验那些充满刺激的时光吧—— 【ALICE=ALICE 相关作品】 《欢迎来到爱丽丝的世界，进入这个充满禁忌的加速世界吧——》…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.1",
+      "updated_at": "2026-11-30T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-01T02:42:19.489124+00:00"
+    },
+    {
+      "id": "acd75cd6b5ef6c79f9aaa100d5ce6acfff14b8d15fa2f65fed2c82cb7c1cf968",
+      "title": "刀剑封魔录|Blade & Sword中文",
+      "original_url": "https://nsthwj.cn/game/switch/138500",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "“刀剑封魔录”简介 「刀剑封魔录」是一款动作角色扮演游戏，玩家将置身 3000 多年前的远古时代，用手中的刀剑对抗企图吞并天下的商纣阴魂。 中国首款动作 RPG，中日美俄多国发行，全球正版拷贝数 20 万，创造 21 世纪初国产单机游戏奇迹。 2003「刀剑封魔录」在美国知名游戏媒体 Gamespot 连续十天上榜角…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-11-30T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-01T02:42:20.398228+00:00"
+    },
+    {
+      "id": "3676cb10e0c6a23c6861567bb555d2dc6fa41e542dca210f87117efb2d6fec8a",
+      "title": "黑帝斯2|哈迪斯2|Hades II中文",
+      "original_url": "https://nsthwj.cn/game/switch/11860",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "在冥界之外奋勇战斗，驾驭黑暗巫术，与时之泰坦一决高下。在这款屡获殊荣的类 Rogue 迷宫探索游戏的续作中，踏上一场引人入迷的神话之旅。 作为 Supergiant Games 的首款续作，这款游戏汲取了前作神话级类 rogue 迷宫探索游戏的精髓，扎根于希腊神话中的冥界和关于巫术的传说，注定会为你带来酣畅淋漓、无穷…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.141667",
+      "updated_at": "2026-11-30T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-01T02:42:21.368421+00:00"
+    },
+    {
+      "id": "ab9e0872a2af6f2d472d5d55066e1d8bcfd6b8f11b0eaf42628b2eeedadc5a6d",
+      "title": "疾速滑雪3|SSX 3",
+      "original_url": "https://nsthwj.cn/game/switch/138498",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 Tekken 6 进入游戏 4.安美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.1.0",
+      "updated_at": "2026-11-30T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-01T02:42:22.338154+00:00"
+    },
+    {
+      "id": "312945cc71d2b7f1afc126065ed57d45be744238c7fea34164466278213151ab",
+      "title": "GT赛车Pro|GT Racing Pro中文",
+      "original_url": "https://nsthwj.cn/game/switch/138497",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "使用GT Racing PRO，您随时、无论身处何地都能尽情享受赛车带来的刺激体验！您可以驾驶高性能的GT赛车，在各种技术性高、速度极快的赛道上争夺冠军席位。无论是在大屏幕上玩游戏，还是通过掌机模式进行比赛，极致的赛车乐趣尽在掌握之中！ 功能特点： * 9款高性能GT赛车：可从多种不同的赛车中选择，每款赛车都有独特的…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-11-30T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-01T02:42:23.238334+00:00"
     },
     {
       "id": "710ef323cc627bf9f1dbf52ad6e1c5b8fe05998788302ca31c1976ab0986eea5",
@@ -285,8 +400,8 @@
       "title": "植物大战僵尸2：返茂版|Plants vs. Zombies 2: Reflourished中文",
       "original_url": "https://nsthwj.cn/game/switch/136807",
       "source_name": "NS头号玩家 SWITCH",
-      "summary": "",
-      "summary_origin": "publisher_game_index",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 nsp前端拖入5盘安装 2.回到桌面打开游戏选择游戏按 A 键打开 3.完美运行",
+      "summary_origin": "publisher_description",
       "content": "",
       "image_url": "",
       "published_at": "",
@@ -300,15 +415,16 @@
       "download_status": "not_verified",
       "version": "最新版本：1.5.0",
       "updated_at": "2026-11-29T00:00:00+08:00",
-      "update_date_precision": "day"
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-01T02:42:24.167463+00:00"
     },
     {
       "id": "c822085f566ccddae9b2b804b3a3cec061cf6b4747c8414503f98ec12b22e31a",
       "title": "实况力量棒球2024-2025|パワフルプロ野球2024-2025中文",
       "original_url": "https://nsthwj.cn/game/switch/10290",
       "source_name": "NS头号玩家 SWITCH",
-      "summary": "",
-      "summary_origin": "publisher_game_index",
+      "summary": "强棒系列30周年纪念作品！ 跨越时代的明星球员齐聚历代传奇队伍，如阪急勇士、南海鹰队、大阪近铁野牛等 老队伍也随着球衣一同再现！ 复刻已消失的阪急西宫球场和大阪球场，以及受欢迎的成功模式“职业棒球12队”现代风格的翻拍等， 内容丰富多样，回顾了强棒和职业棒球的历史！ 《游戏模式》 ・与传奇OB们梦幻对决！还能培养原创…",
+      "summary_origin": "publisher_description",
       "content": "",
       "image_url": "",
       "published_at": "",
@@ -322,15 +438,16 @@
       "download_status": "not_verified",
       "version": "最新版本：1.0.0",
       "updated_at": "2026-11-29T00:00:00+08:00",
-      "update_date_precision": "day"
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-01T02:42:25.055190+00:00"
     },
     {
       "id": "5fe826c0fe66b45fccf5bf23608befee024cdc50de3db11053e29e16a5dfc088",
       "title": "恸哭之后|慟哭そして中文",
       "original_url": "https://nsthwj.cn/game/switch/613",
       "source_name": "NS头号玩家 SWITCH",
-      "summary": "",
-      "summary_origin": "publisher_game_index",
+      "summary": "《恸哭之后》数码重制版的「恸哭然后…」，NintendoSwitch登场！ “逃脱”+“恋爱”+“悬疑”+“解谜” 在山脚下上学的主人公，在上学回来的巴士上遭遇事故，失去了意识。然后醒来后，被关在一间陌生的废屋里。 为什么会在这里？ 坐在巴士上的同学和老师，奇怪的老人的去向是？废屋里还有其他迷路的人。旅行中的少女们，…",
+      "summary_origin": "publisher_description",
       "content": "",
       "image_url": "",
       "published_at": "",
@@ -344,15 +461,16 @@
       "download_status": "not_verified",
       "version": "最新版本：1.0.0",
       "updated_at": "2026-11-29T00:00:00+08:00",
-      "update_date_precision": "day"
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-01T02:42:26.008785+00:00"
     },
     {
       "id": "8c56bb9943427d988c686fe428429abb25ba5a2d07e54b3023f76852e118961f",
       "title": "尼克卡通全明星集结大乱斗2|Nickelodeon All-Star Brawl 2中文",
       "original_url": "https://nsthwj.cn/game/switch/8909",
       "source_name": "NS头号玩家 SWITCH",
-      "summary": "",
-      "summary_origin": "publisher_game_index",
+      "summary": "《尼克卡通全明星集结大乱斗2》让你与迄今为止最庞大、最优秀的格斗角色阵容一决高下！选择你最喜爱的斗士，掌握他们独特的招式组合，并使用全新的强大超级招式，与好友联手或在独特的 Roguelike 战役中完成最终一击！ 《尼克卡通全明星集结大乱斗2》让你与迄今为止最庞大、最优秀的格斗角色阵容一决高下，其中包括所有全新角色…",
+      "summary_origin": "publisher_description",
       "content": "",
       "image_url": "",
       "published_at": "",
@@ -366,15 +484,16 @@
       "download_status": "not_verified",
       "version": "最新版本：1.11.0",
       "updated_at": "2026-11-29T00:00:00+08:00",
-      "update_date_precision": "day"
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-01T02:42:26.907267+00:00"
     },
     {
       "id": "b663e58af3a9faa52eb5431523218052570301862f6c791040907f411103e94b",
       "title": "夜行侦探：幽灵敌人|Eve: Ghost Enemies中文",
       "original_url": "https://nsthwj.cn/game/switch/6402",
       "source_name": "NS头号玩家 SWITCH",
-      "summary": "",
-      "summary_origin": "publisher_game_index",
+      "summary": "《夜行侦探》第一部于1995年在PC上发布，后来被移植到世嘉土星主机，并广受欢迎。《夜行侦探：幽灵敌人》是该系列中的最新作品，它扩展了在续集《夜行侦探：重生恐怖》中建立的世界观。在《夜行侦探：幽灵敌人》中，主人公小次郎将离开城市并留在乡村进行调查，让您在城市和乡村的多个景点中享受一个案件的场景发展。",
+      "summary_origin": "publisher_description",
       "content": "",
       "image_url": "",
       "published_at": "",
@@ -388,15 +507,16 @@
       "download_status": "not_verified",
       "version": "最新版本：1.0.0",
       "updated_at": "2026-11-29T00:00:00+08:00",
-      "update_date_precision": "day"
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-01T02:42:27.886950+00:00"
     },
     {
       "id": "2cdd3adff76624efcaff1e78e4181284019ad92cffdbcaf0e6c045e036672200",
       "title": "请出示证件|Papers, Please",
       "original_url": "https://nsthwj.cn/game/switch/138480",
       "source_name": "NS头号玩家 SWITCH",
-      "summary": "",
-      "summary_origin": "publisher_game_index",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 Papers, Please 进入游戏 4.安美运行",
+      "summary_origin": "publisher_description",
       "content": "",
       "image_url": "",
       "published_at": "",
@@ -410,15 +530,16 @@
       "download_status": "not_verified",
       "version": "最新版本：1.0.1",
       "updated_at": "2026-11-29T00:00:00+08:00",
-      "update_date_precision": "day"
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-01T02:42:28.805747+00:00"
     },
     {
       "id": "2318991567b9afbc260a4929fcdbebb16df6cae3468c9f8ec79554a42420455d",
       "title": "FIFA街头足球2|FIFA Street 2",
       "original_url": "https://nsthwj.cn/game/switch/138467",
       "source_name": "NS头号玩家 SWITCH",
-      "summary": "",
-      "summary_origin": "publisher_game_index",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 FIFA Street 2 进入游戏 4.完美运行",
+      "summary_origin": "publisher_description",
       "content": "",
       "image_url": "",
       "published_at": "",
@@ -432,7 +553,8 @@
       "download_status": "not_verified",
       "version": "最新版本：0.1.0",
       "updated_at": "2026-11-28T00:00:00+08:00",
-      "update_date_precision": "day"
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-01T02:42:29.798216+00:00"
     },
     {
       "id": "f809cf4e6ac9c3ff29a9132143167b2129b76481526cf6bfaa88bd7c9fa8155e",
@@ -2176,121 +2298,6 @@
       "updated_at": "2026-11-22T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-11-22T16:27:51.576706+00:00"
-    },
-    {
-      "id": "98a11d3b0d84892adb83fcba50ce460b61cc8bb3d09e7a972c743236b8309136",
-      "title": "星之海|Sea of Stars中文",
-      "original_url": "https://nsthwj.cn/game/switch/8499",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "《星之海》承载着 Sabotage 工作室的目标——用现代的方式重现经典角色扮演游戏：从回合制战斗到跌宕起伏的故事，从世界探索到细腻的环境交互，让大家重回独属怀旧游戏的美好旧时光。 【经典和创新结合的回合制玩法 -“易”于上手“乐”于精通】 掌控战斗的时机 – 看准时机按下交互键可以提升造成的伤害，或减少受到的伤害。…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：3.0.60151a含3.0.60151金手指",
-      "updated_at": "2026-11-22T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-22T16:27:54.340525+00:00"
-    },
-    {
-      "id": "4b49718ad6456c5801fa91e5ec6815b9fb5ef59a52a0b53a46359a9097200efc",
-      "title": "绝对魔权|Absolum中文",
-      "original_url": "https://nsthwj.cn/game/switch/11885",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "由重新定义清版动作类型的梦幻团队打造，完美融合顶级打斗动作与现代 Roguelite 元素，将经典奇幻街机游戏的氛围引入到原创世界塔拉姆大陆的沉浸式冒险当中。 由于巫师们的野心日益彰显，一场魔法灾难从天而降，普通群众对魔法失去信任，塔拉姆大陆经此浩劫，从此分崩离析。太阳王阿兹拉趁虚而入，利用这场恐慌，下令其座下腥红教…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.22含1.1金手指",
-      "updated_at": "2026-11-22T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-22T16:27:55.936223+00:00"
-    },
-    {
-      "id": "3a63c480a328c60a73ceda3f9c7af0716e80d8ddec852140398c5e66730539a1",
-      "title": "[移植游戏]马达加斯加|Madagascar",
-      "original_url": "https://nsthwj.cn/game/switch/138392",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 nsp前端拖入5盘安装 2.回到桌面打开游戏选择游戏按 A 键打开 3.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.1.8",
-      "updated_at": "2026-11-22T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-22T16:27:57.128246+00:00"
-    },
-    {
-      "id": "0c82133ee19701fa71440175d4ef921493c9f04929024a80bb6d8146c4476887",
-      "title": "苍之彼方的四重奏EXTRA1S|蒼の彼方のフォーリズム EXTRA1S汉化",
-      "original_url": "https://nsthwj.cn/game/switch/138398",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "《苍之彼方的四重奏 EXTRA 1》是由日本知名美少女游戏品牌 sprite 于 2017 年推出的以《苍之彼方的四重奏》中人气角色有坂真白为主角的 Fan Disc。虽然只是以单角色为主的 FD，但是游戏中使用了大量全新 CG 进行演出，品质优异。是热爱本系列的玩家不可错过的作品。 国际版收录了简体中文版、繁体中文…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.2",
-      "updated_at": "2026-11-22T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-22T22:36:00.149719+00:00"
-    },
-    {
-      "id": "a6d9708758bbda80b25493aa41a3b41c2511c77fa6f61a14257ff9c4e4f8c808",
-      "title": "苍之彼方的四重奏EXTRA2S|蒼の彼方のフォーリズム EXTRA2S汉化",
-      "original_url": "https://nsthwj.cn/game/switch/138397",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "《苍之彼方的四重奏 EXTRA 2》是日本美少女游戏知名品牌 sprite 所制作的超人气作品系列《苍之彼方的四重奏》于 2022 年夏天推出的最新续作，是围绕人气女主角鸢泽美咲所展开的续篇故事。游戏中使用了大量全新 CG 进行演出，品质优异。是热爱本系列的玩家不可错过的作品。 国际版收录了简体中文版、繁体中文版、英…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.2",
-      "updated_at": "2026-11-22T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-22T22:36:01.410013+00:00"
     }
   ]
 }

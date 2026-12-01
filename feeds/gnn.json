@@ -1,9 +1,48 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-11-30T11:54:50.087639+00:00",
+  "generated_at": "2026-12-01T02:41:56.576326+00:00",
   "source_url": "https://gnn.gamer.com.tw/rss.xml",
   "items": [
+    {
+      "title": "《Poker Fate》×《主播女孩重度依賴》聯動活動開啟 四名聯動角色與兔女郎限定造型同步登場",
+      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=315845",
+      "published_at": "2026-12-01T02:30:00Z",
+      "source_name": "巴哈姆特 GNN",
+      "language": "zh-Hant",
+      "summary": "美少女撲克遊戲《Poker Fate》與 TV 動畫《NEEDY GIRL OVERDOSE（主播女孩重度依賴）》推出期間限定聯動活動，活動自今日起至 2026 年 12 月 31 日止正式開跑。 本次聯動將有糖糖／超天醬、珀珀・洛麗波、獄薔薇美血華、禰智禍大人共....",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "evidence": "community",
+      "summary_origin": "publisher_feed_excerpt"
+    },
+    {
+      "title": "《雷頓教授與蒸氣新世界》今日將舉辦完成發表會並同步直播 大泉洋、今田美櫻登台挑戰謎題",
+      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=315844",
+      "published_at": "2026-12-01T00:00:01Z",
+      "source_name": "巴哈姆特 GNN",
+      "language": "zh-Hant",
+      "summary": "LEVEL5 宣布，為紀念旗下奇幻解謎冒險遊戲《雷頓教授與蒸氣新世界（レイトン教授と蒸気の新世界）》開發完成，將於今（1）日舉辦完成發表會，邀請擔任本作日語配音的大泉洋、今田美櫻、高杉真宙，以及負責謎題開發的益智娛樂團隊 QuizKnock 成員出席。活動將於台灣時間下午 3 時起透過 YouTube 進行直播....",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "evidence": "community",
+      "summary_origin": "publisher_feed_excerpt"
+    },
+    {
+      "title": "寶可夢 30 週年紀念動畫 MV「Evergreen」公開 由 Official 髭男 dism 獻唱、山田尚子執導",
+      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=315843",
+      "published_at": "2026-11-30T15:52:41Z",
+      "source_name": "巴哈姆特 GNN",
+      "language": "zh-Hant",
+      "summary": "The Pokémon Company 為紀念《寶可夢》系列迎接 30 週年，於 11 月 30 日晚間公開與日本樂團 Official 髭男 dism 合作推出的特別音樂影片「Pokémon Special Music Video『Evergreen（エバーグリーン）』」。本次影片....",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "evidence": "community",
+      "summary_origin": "publisher_feed_excerpt"
+    },
     {
       "title": "女性向性轉戀愛喜劇《KISS 魔咒》預計 2028 年上市 試玩版 G-EIGHT 2026 現場搶先玩",
       "original_url": "https://gnn.gamer.com.tw/detail.php?sn=315842",
@@ -94,10 +133,10 @@
       "summary": "華擎科技（ASRock Inc.）推出 CPU 水冷散熱器 Taichi AQUA 360 LCD，讓玩家兼享一體式水冷的安裝便利與自行規劃水路的自由。該產品延續 Taichi「無限潛能」的設計理念，以銀色鋁製冷頭襯托 ARGB 透明水道，結合雙水泵備援架構與可擴充水路設計，突破傳統一體式水冷的封閉限制。 【以下內容為廠商提供資料原文】 光映透明水道，盡現水流之美 AR",
       "content": "",
       "image_url": "",
-      "content_scope": "summary",
+      "content_scope": "metadata",
       "evidence": "community",
-      "summary_checked_at": "2026-11-30T11:54:50.682295+00:00",
-      "summary_origin": "publisher_description"
+      "summary_origin": "publisher_description",
+      "summary_checked_at": "2026-11-30T11:54:50.682295+00:00"
     },
     {
       "title": "LINE Games 預告《餘燼與刃》《噤下來》等四款作品於 12/1 INDIE Live Expo 亮相",
@@ -238,10 +277,10 @@
       "summary": "台灣 VTuber 社團「白拓 Project」，日前正式公開旗下全新女子團體「MIMIC」的消息，並陸續釋出團體形象與前導影片。 「MIMIC」是由三位來自白域的少女走進人類生活，也將各自踏上直播舞台。 以活潑元氣的藍星花女孩「棠棉ゆらり」、溫柔鄰家的神社姐姐「稻緒」以及搞怪中二的古機械「一二三未羽希」，三位八竿子打不著的少女一同組",
       "content": "",
       "image_url": "",
-      "content_scope": "summary",
+      "content_scope": "metadata",
       "evidence": "community",
-      "summary_checked_at": "2026-11-30T11:54:51.303459+00:00",
-      "summary_origin": "publisher_description"
+      "summary_origin": "publisher_description",
+      "summary_checked_at": "2026-11-30T11:54:51.303459+00:00"
     },
     {
       "title": "《Free Fire》攜手《Ben 10》展開全球聯動 可切換火焰人、X 超人的田小班風格造型登場",
@@ -1282,45 +1321,6 @@
       "source_name": "巴哈姆特 GNN",
       "language": "zh-Hant",
       "summary": "Nintendo Switch 2 軟體《瑪利歐賽車世界》對外發布了 Ver.1.9.0 免費更新資料，8 條《瑪利歐賽車世界》的既有賽道經重新編排後全新登場，同時新增 2 條生存賽路線。 【以下內容為廠商提供資料原文】 Nintendo ....",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "evidence": "community",
-      "summary_origin": "publisher_feed_excerpt"
-    },
-    {
-      "title": "《晶核》感恩節版本登場 「永罰霜獄」傳奇模式開啟、推出雪域風行時裝",
-      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=315657",
-      "published_at": "2026-11-26T09:09:09Z",
-      "source_name": "巴哈姆特 GNN",
-      "language": "zh-Hant",
-      "summary": "由 NUVERSE 研發的魔法與機械連擊動作 RPG《晶核 Crystal of Atlan》於 2026 年 11 月 26 日（週四）維護後開放感恩節回饋版本更新內容。參與感恩節活動，冒險者通關任意冒險本、討伐本等日常副本即有機率彈出驚喜禮包。同時，團本「永罰霜獄」新增傳奇模式，為冒險者帶來更高難度的挑戰與....",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "evidence": "community",
-      "summary_origin": "publisher_feed_excerpt"
-    },
-    {
-      "title": "《七騎士 Re:BIRTH》1.5 周年慶典持續進行中 「狂歡盛宴」與全新英雄「芭艾兒」登場",
-      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=315656",
-      "published_at": "2026-11-26T09:01:37Z",
-      "source_name": "巴哈姆特 GNN",
-      "language": "zh-Hant",
-      "summary": "遊戲開發與發行公司的網石集團 (Netmarble Corporation) 宣布，旗下收集型 RPG《七騎士 Re:BIRTH》推出「Re:BIRTH Day 狂歡盛宴」更新，延續 1.5 周年慶祝活動，加入全新英雄、肉鴿型 PvE 玩法以及各項特別活動等內容。 ....",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "evidence": "community",
-      "summary_origin": "publisher_feed_excerpt"
-    },
-    {
-      "title": "懸疑恐怖 BL 劇《大穢》序章體驗版於 Switch 平台開放下載",
-      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=315655",
-      "published_at": "2026-11-26T09:01:01Z",
-      "source_name": "巴哈姆特 GNN",
-      "language": "zh-Hant",
-      "summary": "HuneX 株式會社（ヒューネックス株式会社）宣布，Nintendo Switch 版《大穢》的免費體驗版已於今日 2026 年 11 月 26 日（四）起在 Nintendo eShop 正式開放下載。 以昭和 × 孤島 × 廢棄漁....",
       "content": "",
       "image_url": "",
       "content_scope": "summary",

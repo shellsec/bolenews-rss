@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-11-30T11:55:44.185653+00:00",
+  "generated_at": "2026-12-01T02:42:31.651200+00:00",
   "source_url": "https://nsthwj.cn/ps4",
   "items": [
     {
@@ -26,6 +26,75 @@
       "updated_at": "2026-11-30T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-11-30T11:55:45.802275+00:00"
+    },
+    {
+      "id": "9060b02c8d07be5679971e75aed04487275ace95162b4d74b9092284e4a4735d",
+      "title": "九张羊皮纸|Nine Parchments中文",
+      "original_url": "https://nsthwj.cn/game/ps4/138502",
+      "source_name": "NS头号玩家 PS4",
+      "summary": "《Nine Parchments》是《三位一体》系列开发商Frozenbyte新推出的魔法混战合作游戏，主打狂轰猛炸型风格！",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "ps4"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.04 系统要求：≥ 5.05",
+      "updated_at": "2026-11-30T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-01T02:42:32.750179+00:00"
+    },
+    {
+      "id": "de02e919eb805eb5f486ba5199b9cae9ede1bd477b87b88ca1da9194738c917b",
+      "title": "生化危机：代号维罗尼卡X|Resident Evil Code: Veronica X中文",
+      "original_url": "https://nsthwj.cn/game/ps4/138501",
+      "source_name": "NS头号玩家 PS4",
+      "summary": "到处寻找克里斯的克莱尔不幸成为安布雷拉的阶下囚，被带到位于地球南端的孤岛上。但小岛很快便遭到一支神秘部队的轰炸，这次袭击将她、T 病毒、安布雷拉最强的生物兵器全都解放了出来。 侥幸逃出牢房的克莱尔与少年史蒂夫的相遇，一开始相互怀疑的两人很快便消除了误会，决定携手逃出已被死亡占领的孤岛。而安布雷拉创始者的后代——疯狂的…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "ps4"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.00 系统要求：≥ 5.05",
+      "updated_at": "2026-11-30T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-01T02:42:33.630319+00:00"
+    },
+    {
+      "id": "19ac0135461decafa714a18c118d10dd2805ac9dd12c1c04408f485889847d02",
+      "title": "超次元游戏：海王星∞|Hyperspace Neptunia: Unlimited中文",
+      "original_url": "https://nsthwj.cn/game/ps4/138499",
+      "source_name": "NS头号玩家 PS4",
+      "summary": "▼故事情节 那是宣告世界末日的“第一颗陨石”。 在一切陷入绝望之际，只有女神涅普顿还留在那片白色的空间里。 神秘的声音指引着她，而她脸颊上则刻着一些数字…… ——那些数字，正是宣告着对末日的再次挑战的信号。 涅普顿的“重来”功能被激活，于是“终结”与“开始”便不断循环着。 她们遇到了新的伙伴和敌人，经历了无数次失败之…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "ps4"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.03 系统要求：≥ 11.00",
+      "updated_at": "2026-11-30T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-01T02:42:34.537619+00:00"
     },
     {
       "id": "5be9809597915ffd85c4862edc0b95fa9df33787ee0e10e8e83f5ee4723cae87",
@@ -1807,7 +1876,7 @@
           "extraction_code": "jdsy"
         }
       ],
-      "summary_checked_at": "2026-11-30T11:55:55.311160+00:00"
+      "summary_checked_at": "2026-12-01T02:42:35.480112+00:00"
     },
     {
       "id": "ab7c206e9352b578ccd33269d35767111a6f67f2e01edcdb64c85f804f09e3b3",

@@ -1,16 +1,16 @@
 {
   "source": "nsthwj-ps4",
-  "attempted_at": "2026-11-30T11:55:44.185653+00:00",
+  "attempted_at": "2026-12-01T02:42:31.651200+00:00",
   "status": "ok",
-  "summary_count": 65,
-  "summary_attempts": 7,
+  "summary_count": 68,
+  "summary_attempts": 4,
   "summary_missing": 1,
   "summary_errors": [],
   "download_items": 36,
   "download_links": 71,
-  "count": 66,
+  "count": 69,
   "fetched_count": 36,
-  "retained_count": 30,
+  "retained_count": 33,
   "input_urls": [
     "https://nsthwj.cn/ps4"
   ],
