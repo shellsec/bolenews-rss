@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "config_version": 15,
+  "config_version": 16,
   "min_app_version": "0.1.4",
-  "generated_at": "2026-11-29T02:31:56.441243+00:00",
+  "generated_at": "2026-12-01T10:08:09.276313+00:00",
   "sources": [
     {
       "id": "gh-homebrew-395383178",
@@ -706,6 +706,23 @@
       "name": "ps5-discord-rpc",
       "url": "https://github.com/azurejelly/ps5-discord-rpc/releases.atom",
       "repo": "azurejelly/ps5-discord-rpc",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "ps5"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1474864272",
+      "name": "nanoFIREWALL-Encore",
+      "url": "https://github.com/niakw/nanoFIREWALL-Encore/releases.atom",
+      "repo": "niakw/nanoFIREWALL-Encore",
       "category": "homebrew",
       "language": "en",
       "platforms": [
