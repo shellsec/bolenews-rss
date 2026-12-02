@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "config_version": 14,
+  "config_version": 15,
   "min_app_version": "0.1.4",
-  "generated_at": "2026-12-01T10:08:09.276313+00:00",
+  "generated_at": "2026-12-02T16:58:42.557732+00:00",
   "sources": [
     {
       "id": "gh-homebrew-287271987",
@@ -604,6 +604,23 @@
       "name": "Vista",
       "url": "https://github.com/aks796/Vista/releases.atom",
       "repo": "aks796/Vista",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "switch1"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1471035857",
+      "name": "Ludonimbus-NX",
+      "url": "https://github.com/Shupian0510/Ludonimbus-NX/releases.atom",
+      "repo": "Shupian0510/Ludonimbus-NX",
       "category": "homebrew",
       "language": "en",
       "platforms": [

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "config_version": 16,
+  "config_version": 17,
   "min_app_version": "0.1.4",
-  "generated_at": "2026-12-01T10:08:09.276313+00:00",
+  "generated_at": "2026-12-02T16:58:42.557732+00:00",
   "sources": [
     {
       "id": "gh-homebrew-395383178",
@@ -723,6 +723,23 @@
       "name": "nanoFIREWALL-Encore",
       "url": "https://github.com/niakw/nanoFIREWALL-Encore/releases.atom",
       "repo": "niakw/nanoFIREWALL-Encore",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "ps5"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1478580000",
+      "name": "ps5apple",
+      "url": "https://github.com/voidfnc/ps5apple/releases.atom",
+      "repo": "voidfnc/ps5apple",
       "category": "homebrew",
       "language": "en",
       "platforms": [
