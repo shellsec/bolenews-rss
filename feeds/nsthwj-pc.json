@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-01T21:37:33.936968+00:00",
+  "generated_at": "2026-12-02T17:38:45.243363+00:00",
   "source_url": "https://nsthwj.cn/pc",
   "items": [
     {
@@ -23,7 +23,117 @@
       "category": "discovery",
       "download_status": "not_verified",
       "version": "v1.0.2.1 抢先体验版（含10合1 PC转译启动器）",
-      "updated_at": "2026-12-01T00:00:00+08:00",
+      "updated_at": "2026-12-02T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "3d778b434ca3c983a45898ae645da2ee6187e7fc7b49bedf1d5b1e0264e128aa",
+      "title": "使命召唤21：黑色行动6|Call of Duty®: Black Ops 6",
+      "original_url": "https://nsthwj.cn/game/pc/138518",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《使命召唤®：黑色行动 6》（Call of Duty: Black Ops 6）v11.1 完整成品版：由 Treyarch 与 Raven Software 打造的谍战动作惊悚大片，故事背景设定在 90 年代初冷战结束后的动荡时期，引入革新性的“全向移动（Omnimovement）”动作系统，官方简体中文，支持键鼠与手柄，已封装为本站官方 V2 签名一键安装包。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "v11.1（完整战役成品版）",
+      "updated_at": "2026-12-02T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "9c03f2ea4e02801aacc76ab49c6502da9a7d847512587e07ac83a859d9364647",
+      "title": "1999：常夜大厦|1999TOKOYO Building",
+      "original_url": "https://nsthwj.cn/game/pc/138522",
+      "source_name": "NS头号玩家 PC",
+      "summary": "1999年。主人公少年灯良迷失在常夜大厦——一座充满秘密与诡异传闻的室内游乐场。他与在那里工作的形形色色的员工一起，开始了住店打工的生活，然而……你知道吗？据说在常夜大厦里有人失踪了哦。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.26482751",
+      "updated_at": "2026-12-02T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "70a635018323038a87da5ff2d4d812975453844e750755e69ac9576b91773b5a",
+      "title": "明末：力挽狂澜",
+      "original_url": "https://nsthwj.cn/game/pc/138521",
+      "source_name": "NS头号玩家 PC",
+      "summary": "正在尝试让地图大战略+AI模拟结合，看看能碰撞出怎样的火花，游戏支持传统大战略地图策略模拟的大部分要素，同时让AI替代了核心的摇骰子阶段和数值变化阶段，让游戏的自由度更上一层楼。科技，国策，人物，势力以及几乎所有的一切，不再局限于开发者的预设条目和节点。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.26482327",
+      "updated_at": "2026-12-02T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "fa6726afb80e51f9c02d352652ef7cc61457b87fd4a8bad6fec773c1954e3a35",
+      "title": "疾风群侠传",
+      "original_url": "https://nsthwj.cn/game/pc/138520",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《疾风群侠传》是一款武侠题材的多周目养成Roguelike游戏。在不断推进的江湖岁月中，自由修炼武学，加入风栖谷或凌霄门，踏上截然不同的门派道路。邂逅多位性格各异的红颜，在随机见闻、奇遇抉择与生死战斗中积累实力，探寻身世之谜，决定正邪立场，谱写独属于你的侠客传奇。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.26636528",
+      "updated_at": "2026-12-02T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "8b414fbe4d7a5b3ad97493eadd07ab6895b485f42d1089cb201bc64d5a271203",
+      "title": "15日僵尸幸存者|15 Days Zombie Survivor",
+      "original_url": "https://nsthwj.cn/game/pc/138519",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《15日僵尸幸存者》是一款半开放式的生存游戏.面对一波波不断进攻的僵尸群潮,生命的倒计时开始运转,你必须时刻保持警惕.在荒岛之中,藏匿着大量的僵尸和怪物.战斗,进化是你生存下来的唯一选择.",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.26747171",
+      "updated_at": "2026-12-02T00:00:00+08:00",
       "update_date_precision": "day"
     },
     {
@@ -2091,116 +2201,6 @@
       "category": "discovery",
       "download_status": "not_verified",
       "version": "Build.24012024",
-      "updated_at": "2026-11-21T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "16b4476a4d41cf190e6b26dbed03cfaa70b9cca8756c56a5e1d722509e352281",
-      "title": "超时空之轮|CHRONO TRIGGER",
-      "original_url": "https://nsthwj.cn/game/pc/138047",
-      "source_name": "NS头号玩家 PC",
-      "summary": "这部经典名作RPG如今以升级后的全新姿归来！前往被遗忘的古代、遥远的未来和时间的尽头。拯救星球的大冒险由此展开……",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v20230829",
-      "updated_at": "2026-11-21T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "63e356caa126c16d54db38924cd96e722e2b2aedc2ac897e004ece997a9a0520",
-      "title": "小小炼狱|Little Inferno",
-      "original_url": "https://nsthwj.cn/game/pc/138046",
-      "source_name": "NS头号玩家 PC",
-      "summary": "把你的玩具扔进火里，在熊熊燃烧的火焰中摆弄它们。这是一场几乎完全发生在壁炉前的冒险，带着你的思绪往上飘啊飘啊飘出烟囱，眺望墙壁另一端的冰冷世界。 由《粘粘世界》、《程序员升职记》和《70亿人类》的主创人员精心制作。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.10124709",
-      "updated_at": "2026-11-21T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "b2d3101e6264bd2d7f1aa5c076ec2aab64514d8f46f0b22fbcbb8fb75ea789b5",
-      "title": "轰炸机小队|Bomber Crew",
-      "original_url": "https://nsthwj.cn/game/pc/138038",
-      "source_name": "NS头号玩家 PC",
-      "summary": "队员养成、即时策略、轰炸机模拟，《轰炸机小队》让你回到二战的天空中，成为一架轰炸机的主宰！很难有一个游戏能同时带来窒息的微操和沙雕的爆笑感受！续作《星际小队》也即将发布！游戏支持中文。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.13221080",
-      "updated_at": "2026-11-21T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "b00821b2f0bfadd23ae417751c939b3c0d24393a6200abcc05eddb8a26df90db",
-      "title": "山|Mountain",
-      "original_url": "https://nsthwj.cn/game/pc/138032",
-      "source_name": "NS头号玩家 PC",
-      "summary": "Existential Nature Simulation",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v3395036",
-      "updated_at": "2026-11-21T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "c58df8837c0cc34b524ccba554403cb3c7820775a0e57e04665acd6978dc5cb6",
-      "title": "我们曾到此探险：友谊考验 - 友谊考验|We Were Here Expeditions: The FriendShip",
-      "original_url": "https://nsthwj.cn/game/pc/138010",
-      "source_name": "NS头号玩家 PC",
-      "summary": "与您的朋友在线合作，通过一起解决废弃游乐园中的谜题来测试您的友谊。在这个独立的《We Were Here》游戏体验中一起努力克服这些考验智力的挑战。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v1.0.2",
       "updated_at": "2026-11-21T00:00:00+08:00",
       "update_date_precision": "day"
     }

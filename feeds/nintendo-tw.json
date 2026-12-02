@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-01T21:37:18.230735+00:00",
+  "generated_at": "2026-12-02T17:38:25.934797+00:00",
   "source_url": "https://www.nintendo.com/tw/topics",
   "items": [
     {
@@ -594,6 +594,20 @@
       "content_scope": "metadata",
       "summary_origin": "publisher_description",
       "summary_checked_at": "2026-11-27T12:49:07.308129+00:00"
+    },
+    {
+      "id": "e7d0a52287d37c18eb83bdda36208728c7f3994864f8b2450e308c3d9ff419b9",
+      "title": "《星之卡比 躍然世界》決定於2027年3月4日發售。卡比主題的Joy-Con 2亦於同日發售。2026.12.2",
+      "original_url": "https://www.nintendo.com/tw/topics/article/4x9TBHKwUtlAJta7isZPFx",
+      "summary": "《星之卡比 躍然世界》決定於2027年3月4日發售。卡比主題的Joy-Con 2亦於同日發售。",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "evidence": "community",
+      "language": "zh-Hant",
+      "content_scope": "summary",
+      "summary_checked_at": "2026-12-02T17:38:26.466931+00:00",
+      "summary_origin": "publisher_description"
     }
   ]
 }

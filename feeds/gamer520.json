@@ -1,9 +1,583 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-01T21:37:03.402002+00:00",
+  "generated_at": "2026-12-02T17:38:08.769592+00:00",
   "source_url": "https://vip.gamers520.com/wp-json/wp/v2/posts?categories=2&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "指环王 北境之战 The Lord of the Rings|官方中文|本体+1.0.3升补|NSZ|",
+      "original_url": "https://vip.gamers520.com/119860.html",
+      "published_at": "2026-12-01T22:30:20Z",
+      "summary": "组建你的同盟。战火一触即发！ 北方阴影再起。踏入一个更加黑暗与残酷的中土大陆吧。战火已蔓延至远离护戒使者旅途的疆域。 《指环王™：北境之战™》传世版扩展了托尔金的史诗传说，揭示了阿甘达尔的残酷秘史—— …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-02T03:15:29Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.0.3"
+    },
+    {
+      "title": "浅红2|官方中文|本体+1.31升补+4DLC|NSZ|原版|",
+      "original_url": "https://vip.gamers520.com/41061.html",
+      "published_at": "2026-12-01T22:31:12Z",
+      "summary": "步兵与装甲车、坦克、大炮以及飞机协力共同参与庞大的战斗。现实地管理你的武器和装备， 和你的小队通力协作，有战术地在广袤的、 完全可破坏的开放式地图上移动。在单人、PVP 以及合作模式中体 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-02T03:15:27Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.31"
+    },
+    {
+      "title": "星之终途 Stella of The End|官方中文|本体+1.0.2升补|NSZ|原版|",
+      "original_url": "https://vip.gamers520.com/86098.html",
+      "published_at": "2026-12-01T22:33:50Z",
+      "summary": "STORY 地球已经很长一段时间不再是属于人类的世界了。 世界被超越了奇点的机器群所统治，人们在大地的角落中大气不敢出地苟活。 货运人“裘德”有一天收到了一个委托。要求他去运送一位不受奇点机器群影响的 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-02T03:15:26Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.0.2"
+    },
+    {
+      "title": "呓语小镇 Whisper of the House|官方中文|本体+1.3.0.0升补|NSZ|",
+      "original_url": "https://vip.gamers520.com/118511.html",
+      "published_at": "2026-12-01T22:34:30Z",
+      "summary": "《呓语小镇》是一款轻松治愈的装修收纳游戏。你将接受小镇居民的各种委托——搬家、整理、打扫卫生，在不经意间影响他们的生活轨迹，或许还会发现一些小秘密…… 欢迎来到《呓语小镇》——一款轻松治愈的装修收纳游 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-02T03:15:25Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.3.0.0"
+    },
+    {
+      "title": "最终夺回小分队 TheLastSalvageSquad|官方中文|本体+1.0.4升补|NSZ|",
+      "original_url": "https://vip.gamers520.com/116087.html",
+      "published_at": "2026-12-01T22:35:30Z",
+      "summary": "即使一切结束,我们仍在为完成人类赋予我们的使命而奋斗。 敌方战斗力量在这款单人2.5D FPS中,令人联想到来自复古科幻的外星武器。 ■ 故事 一天,一艘巨大的外星飞船入侵并向地球释放无数战斗武器,一 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-02T03:15:23Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.0.4"
+    },
+    {
+      "title": "离奇发现|官方中文|本体+1.0.7升补|NSZ|原版|",
+      "original_url": "https://vip.gamers520.com/43251.html",
+      "published_at": "2026-12-01T22:37:55Z",
+      "summary": "离奇发现 Unusual Findings 现在是 80 年代，圣诞节快到了，Vinny、Nick 和 Tony 都很年轻，他们的新有线信号解扰器刚刚到货。同一天晚上，当他们试图解密按次付费成人频道时 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-02T03:15:21Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.0.7"
+    },
+    {
+      "title": "异能缉凶 Staffer Case|官方中文|本体+3.2.0升补|NSZ|原版|",
+      "original_url": "https://vip.gamers520.com/93536.html",
+      "published_at": "2026-12-01T22:36:13Z",
+      "summary": "《Staffer Case – 异能缉凶》是一款别具一格的悬疑游戏。玩家需要寻找蛛丝马迹整理成文档， 并指出它们之间的矛盾，揭开一系列凶案背后的真相。 故事发生在经过虚构的1960年代。 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-02T03:15:18Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "3.2.0"
+    },
+    {
+      "title": "火灵之源 Solateria|官方中文|本体+1.0.6升补|NSZ|",
+      "original_url": "https://vip.gamers520.com/118712.html",
+      "published_at": "2026-12-01T22:37:38Z",
+      "summary": "你是一位失去记忆的小小火焰战士，为了拯救世界，踏上寻找「王」的旅程——那是拯救世界的唯一希望。 太阳之地──索拉特利亚，曾经在「初火」的祝福下繁荣昌盛。 但某一天，最致命的灾厄「暗影瘟疫」席卷而来，让 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-02T03:15:13Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.0.6"
+    },
+    {
+      "title": "战锤幸存者 Warhammer Survivors|官方中文|本体+v2.1.7升补|NSP|",
+      "original_url": "https://vip.gamers520.com/125740.html",
+      "published_at": "2026-12-01T22:38:19Z",
+      "summary": "Warhammer Survivors 《战锤幸存者》是由《Warhammer 40,000 Boltgun》开发者打造的暗黑风逆弹幕射击幸存者类游戏。游戏中有超过40位来自《战锤40,000》和《战 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-02T03:15:07Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "v2.1.7"
+    },
+    {
+      "title": "卢湖采风 Lou’s Lagoon|官方中文|本体+1.2.1升补+1DLC|NSP|",
+      "original_url": "https://vip.gamers520.com/120972.html",
+      "published_at": "2026-12-01T22:39:43Z",
+      "summary": "Lou’s Lagoon 驾驶你的水上飞机，在热带群岛开启一段探索与建造的冒险！一场毁灭性的风暴席卷了群岛，你需要使用你的“涡流 ”收集材料，重建被摧毁的社区，并揭开卢叔叔神秘失踪的真相。 关于此游戏 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-02T03:15:04Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.2.1"
+    },
+    {
+      "title": "无尽幻樱阁 Eternal Palace Sakura|官方中文|本体+1.0.1升补|NSZ|",
+      "original_url": "https://vip.gamers520.com/125435.html",
+      "published_at": "2026-12-01T22:50:22Z",
+      "summary": "磨利刀锋，踏入樱花飞舞的永恒迷宫——“无尽幻樱阁”吧！这里是无法安息的怪物四处徘徊的梦幻迷宫。在不断变化的领域中杀出重围，用奖励道具强化自己！以华丽的战斗与机智策略挑战“高难度内容”的 Rogueli …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-02T03:15:00Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.0.1"
+    },
+    {
+      "title": "超级马力欧派对 空前盛会|官方中文|本体+2.4.0升补|XCI|原版|",
+      "original_url": "https://vip.gamers520.com/97287.html",
+      "published_at": "2026-12-01T22:51:42Z",
+      "summary": "Super Mario Party Jamboree 墨境《超级马里奥派对：空前盛会》是合家欢游戏《马里奥派对》的全新作品，这次玩家将来到度假岛，共有七张地图和史上最多的22名角色供大家选择，本地最多 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-02T03:14:56Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "2.4.0"
+    },
+    {
+      "title": "亰都幻都 樱花幻舞|官方中文|本体+1.0.4升补+39DLC|NSZ|原版|",
+      "original_url": "https://vip.gamers520.com/118194.html",
+      "published_at": "2026-12-01T22:55:46Z",
+      "summary": "KYOTO XANADU -the Blooming Phantom- 关于此游戏 从亰开始走进的非日常（青涩时光） 在以亰都为首都的现代日本，少年少女们作为《符合资格者》相继觉醒，一段围绕着异界的冒 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-02T03:14:52Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.0.4"
+    },
+    {
+      "title": "火影忍者 终极风暴羁绊|港版中文|本体+1.7.1补丁+11DLC|NSZ|原版|",
+      "original_url": "https://vip.gamers520.com/67803.html",
+      "published_at": "2026-12-01T22:58:17Z",
+      "summary": "全系列最多可遊玩角色的「終極風暴」終極版 慶祝動畫「NARUTO火影忍者」20周年的「終極風暴」系列終極版登場！ ■新增數個可遊玩的角色，全系列最多的忍者在此集合 本作有超過130個忍者可操控，以及驚 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-02T03:14:02Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.7.1"
+    },
+    {
+      "title": "快货行! CarGo|官方中文|NSP|",
+      "original_url": "https://vip.gamers520.com/127151.html",
+      "published_at": "2026-12-01T22:00:33Z",
+      "summary": "下面是PC介绍和NS是一样的",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-02T02:27:38Z",
+      "platform": [
+        "switch1"
+      ]
+    },
+    {
+      "title": "死亡求生 Dead Seek|官方中文|NSP|",
+      "original_url": "https://vip.gamers520.com/127153.html",
+      "published_at": "2026-12-01T22:01:28Z",
+      "summary": "Dead Seek 每一颗子弹都是你的生命线 没有救援队。没有药品。你唯一的目标就是在一波无休止的无情僵尸浪潮中幸存下来。只需从最基本的必需品开始, 你就必须快速思考,并在每日聚集时行动得更快。战场上 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-02T02:27:37Z",
+      "platform": [
+        "switch1"
+      ]
+    },
+    {
+      "title": "挖地钻钻钻 DigDigDrill|官方中文|本体+1.0.3升补|NSP|",
+      "original_url": "https://vip.gamers520.com/127156.html",
+      "published_at": "2026-12-01T22:02:14Z",
+      "summary": "下面介绍是PC和NS是一样的",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-02T02:27:35Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.0.3"
+    },
+    {
+      "title": "掘地球升 Golfing Over It with Alva Majo|官方中文|NSP|",
+      "original_url": "https://vip.gamers520.com/127158.html",
+      "published_at": "2026-12-01T22:03:19Z",
+      "summary": "体验攀登一座不屈不挠的山峰,而不冒气管制作为挑战的一部分。 与贝内特·福迪在2017年的热门歌曲《Getting Over It》截然不同。 与阿尔瓦·马约一起打高尔夫球,是一场令人气馁的游戏,讲述了 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-02T02:27:34Z",
+      "platform": [
+        "switch1"
+      ]
+    },
+    {
+      "title": "迷你公路|官方中文|本体+1.22升补|NSZ|原版|",
+      "original_url": "https://vip.gamers520.com/31137.html",
+      "published_at": "2026-12-01T22:05:53Z",
+      "summary": "迷你公路 Mini Motorways Mini Motorways 是关于在城市发展中设计道路网的策略模拟游戏。按部就班地建设交通网络，创造繁华的大都市。 重新设计您的道路并放置高速公 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-02T02:27:32Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.22"
+    },
+    {
+      "title": "ALICE＝ALICE＆BAD MEDICINE 危险老师的特别授课2合1合集",
+      "original_url": "https://vip.gamers520.com/127161.html",
+      "published_at": "2026-12-01T22:06:39Z",
+      "summary": "人頭麥克風視覺小說遊戲的金字塔 那段刺激的時光，再次降臨—— 本作由《ALICE＝ALICE》及《BAD MEDICINE 危險老師的特別授課》合二為一，移植至Nintendo Switch™平台。 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-02T02:27:31Z",
+      "platform": [
+        "switch1"
+      ]
+    },
+    {
+      "title": "GT赛车Pro GT Racing Pro|官方中文|本体+4DLC|NSP|",
+      "original_url": "https://vip.gamers520.com/127163.html",
+      "published_at": "2026-12-01T22:07:22Z",
+      "summary": "超越極限。Race like a PRO. 隨時隨地，全速衝刺！駕駛 GT Racing PRO 中的高性能 GT 猛獸，在技術性十足的高速柏油賽道上爭奪頒獎台。 無論是在大螢幕上盡情遊玩，還是以掌機 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-02T02:27:29Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ]
+    },
+    {
+      "title": "地狱快递有限公司 HELLBOUND INC|官方中文|NSP|",
+      "original_url": "https://vip.gamers520.com/127165.html",
+      "published_at": "2026-12-01T22:08:22Z",
+      "summary": "HELLBOUND INC 是一款精準平台遊戲，你將扮演一名被困在撒旦收購的物流中心裡的亡靈快遞員。 你是亡靈，但你還是有工作 穿越充滿尖刺、火焰噴射器、惡魔機械與崩塌平台的房間。 推動箱子、切換開關 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-02T02:27:27Z",
+      "platform": [
+        "switch1"
+      ]
+    },
+    {
+      "title": "小小疑案 温馨侦探游戏 Little Problems A Cozy Detective|官方中文|NSP|",
+      "original_url": "https://vip.gamers520.com/127167.html",
+      "published_at": "2026-12-01T22:09:34Z",
+      "summary": "下面是PC介绍和NS是一样的",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-02T02:27:24Z",
+      "platform": [
+        "switch1"
+      ]
+    },
+    {
+      "title": "往左一点|官方中文|本体+3.7.2升补+2DLC|NSZ|原版|",
+      "original_url": "https://vip.gamers520.com/45461.html",
+      "published_at": "2026-12-01T22:10:01Z",
+      "summary": "向左一点 A Little to the Left 在 A Little to the Left 中将家居物品分类、堆叠和整理到恰到好处的位置， 这是一款整洁的益智游戏，里面有一只喜欢摇摆不定的淘气猫 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-02T02:27:20Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "3.7.2"
+    },
+    {
+      "title": "动物迷城 Back to the Dawn|官方中文|本体+1.0.0.5升补+3DLC|NSZ|",
+      "original_url": "https://vip.gamers520.com/109739.html",
+      "published_at": "2026-12-01T22:11:21Z",
+      "summary": "这是一款关于越狱的游戏，犯罪、阴谋、陷害交织其中，当然也少不了纷杂的感情线。你将扮演动物囚犯在严酷的监狱中生存、探索、成长以及逃脱。 此外，你也会遇到众多个性十足的角色，并置身于令人印象深刻的剧情之中 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-02T02:27:17Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.0.0.5"
+    },
+    {
+      "title": "班迪与黑暗复兴 Bendy and the Dark Revival|官方中文|本体+2.1.1升补|NSZ|原版|",
+      "original_url": "https://vip.gamers520.com/96002.html",
+      "published_at": "2026-12-01T22:12:16Z",
+      "summary": "经典邪典游戏的墨迹续作。在墨魔的魔爪下求生。 《班迪与黑暗复兴®》是一款第一人称生存恐怖游戏，也是备受期待的《班迪与墨水机器®》的续作。 扮演奥黛丽，探索一个诡异而令人毛骨悚然、彻底疯狂的动画工作室的 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-02T02:27:16Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "2.1.1"
+    },
+    {
+      "title": "苍翼 混沌效应X|官方中文|本体+V11升补+43DLC|NSZ|",
+      "original_url": "https://vip.gamers520.com/108565.html",
+      "published_at": "2026-12-01T22:11:02Z",
+      "summary": "苍翼 混沌效应X Blazblue Entropy Effect X 【超越無盡可能】 【遊戲說明】 本作為《BLAZBLUE》系列衍生的 Roguelite 動作遊戲，擁有精美的 2D 畫面、多樣化 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-02T02:27:14Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ]
+    },
+    {
+      "title": "地心护核者 Core Keeper|官方中文|本体+1.3.1.0升补|NSP|原版|",
+      "original_url": "https://vip.gamers520.com/83617.html",
+      "published_at": "2026-12-01T22:13:43Z",
+      "summary": "下载在底部 护核纪元 地心护核者(Core Keeper)是一款适合1至8名玩家的采矿沙盒冒险游戏，您将探索一个充满生物、遗迹和资源的无尽洞穴。 地心护核者获取，挖掘、建造、战斗、锻造、耕种，最终揭开 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-02T02:27:12Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.3.1.0"
+    },
+    {
+      "title": "倾听 EQQO|官方中文|本体+1.1.1升补|NSP|",
+      "original_url": "https://vip.gamers520.com/127173.html",
+      "published_at": "2026-12-01T22:15:32Z",
+      "summary": "揭开受埃塞俄比亚神话启发的诗意谜题冒险的线索。 移动的故事…… 母亲、盲人孩子和鸡蛋,充满了关于希望、爱、自然以及一切与我们相连的符号和隐喻。 • “在我与EQQO合作的最初几 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-02T02:27:10Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.1.1"
+    },
+    {
+      "title": "怪物火车2 支持者版|官方中文|本体+2.3.0升补+1DLC|NSZ|原版|",
+      "original_url": "https://vip.gamers520.com/93184.html",
+      "published_at": "2026-12-01T22:20:47Z",
+      "summary": "《怪物火车》续作归来，准备好迎接全新氏族、敌对派系、挑战、模式以及更多！感受享誉盛名的roguelike牌组构建机制，在经典的三层式纵向战场中保护自己的薪火。 Monster Train 2 关于此游 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-02T02:26:34Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "2.3.0"
+    },
     {
       "title": "小小麻烦 温馨侦探游戏 Little Problems|官方中文|本体+v1.0f8|NSP|",
       "original_url": "https://vip.gamers520.com/127078.html",
@@ -111,7 +685,7 @@
         "game_update"
       ],
       "version": "6.9.0",
-      "summary_checked_at": "2026-11-28T04:00:31.538648+00:00"
+      "summary_checked_at": "2026-12-02T17:38:11.475310+00:00"
     },
     {
       "title": "无人深空|官方中文|本体+7.15.0升补|NSZ|原版|",
@@ -1035,26 +1609,6 @@
       "version": "v1.0.3.0"
     },
     {
-      "title": "战锤幸存者 Warhammer Survivors|官方中文|本体+v2.1.2升补|NSP|",
-      "original_url": "https://vip.gamers520.com/125740.html",
-      "published_at": "2026-11-10T21:10:19Z",
-      "summary": "Warhammer Survivors 《战锤幸存者》是由《Warhammer 40,000 Boltgun》开发者打造的暗黑风逆弹幕射击幸存者类游戏。游戏中有超过40位来自《战锤40,000》和《战 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-11T03:49:33Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "v2.1.2"
-    },
-    {
       "title": "霓虹深渊2|官方中文|本体+1.0.2升补+2DLC|NSP|",
       "original_url": "https://vip.gamers520.com/124280.html",
       "published_at": "2026-11-08T19:10:43Z",
@@ -1162,22 +1716,6 @@
       "evidence": "community",
       "summary_origin": "publisher_excerpt",
       "updated_at": "2026-11-06T02:12:08Z",
-      "platform": [
-        "switch1"
-      ]
-    },
-    {
-      "title": "无尽幻樱阁 Eternal Palace Sakura|官方中文|NSZ|",
-      "original_url": "https://vip.gamers520.com/125435.html",
-      "published_at": "2026-11-05T21:00:22Z",
-      "summary": "磨利刀锋，踏入樱花飞舞的永恒迷宫——“无尽幻樱阁”吧！这里是无法安息的怪物四处徘徊的梦幻迷宫。在不断变化的领域中杀出重围，用奖励道具强化自己！以华丽的战斗与机智策略挑战“高难度内容”的 Rogueli …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-06T02:11:58Z",
       "platform": [
         "switch1"
       ]
@@ -1329,490 +1867,6 @@
       "platform": [
         "switch1"
       ]
-    },
-    {
-      "title": "豪血寺一族3|移植版|",
-      "original_url": "https://vip.gamers520.com/125091.html",
-      "published_at": "2026-10-31T20:00:28Z",
-      "summary": "1. 时代背景与世界观 本作将时间线一口气推进到了2015 年（即前作的 20 年后）。虽然游戏脱离了前两作以“豪血寺家主争夺战”为核心的传统剧情，但依然保留了家族内部错综复杂、荒诞幽默的血统纽带。 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-01T00:08:19Z",
-      "platform": [
-        "switch1"
-      ]
-    },
-    {
-      "title": "熊鼠一家疯狂派对 Grizzy and the Lemmings|官方中文|本体+v1.0.4升补|NSP|",
-      "original_url": "https://vip.gamers520.com/125097.html",
-      "published_at": "2026-10-31T20:20:37Z",
-      "summary": "把你的客厅变成一片混乱的游乐场!50个小游戏,1-4名玩家,一个目标:在朋友面前抢到尤米! 灰熊只是想要一点平静和安静……但莱明一家却另有打算!掌控这些势不可挡的小麻烦,将你的 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-01T00:08:18Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "v1.0.4"
-    },
-    {
-      "title": "樱花大战|移植版|",
-      "original_url": "https://vip.gamers520.com/125095.html",
-      "published_at": "2026-10-31T20:12:13Z",
-      "summary": "《樱花大战》（日文原名：サクラ大戦）是 SEGA 于 1996 年在 SEGA Saturn（土星）主机上首发的经典战略角色扮演游戏（S-RPG），后陆续拓展至多款续作与跨媒体作品。 1. 时代背景与 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-01T00:08:18Z",
-      "platform": [
-        "switch1"
-      ]
-    },
-    {
-      "title": "明星三缺一|移植版|",
-      "original_url": "https://vip.gamers520.com/125093.html",
-      "published_at": "2026-10-31T20:10:16Z",
-      "summary": "《明星三缺一》是一部极具特色的经典休闲麻将游戏作品。 1. 核心玩法与特色 经典麻将竞技：游戏以正统的麻将玩法为核心，结合了直观的操作界面与流畅的牌局节奏，适合各类玩家快速上手体验。 生动的视听表现： …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-01T00:08:18Z",
-      "platform": [
-        "switch1"
-      ]
-    },
-    {
-      "title": "另一个伊甸 起源 Another Eden Begins|官方中文|本体+1.1.3升补|NSZ|",
-      "original_url": "https://vip.gamers520.com/122078.html",
-      "published_at": "2026-10-30T22:10:53Z",
-      "summary": "超越浩瀚时空 踏上探险之旅 众多经典RPG的制作者加藤正人，带来跨越古代、现代和未来的宏大探险故事！ 庞大有深度的剧情架构，带来跌宕起伏的探险之旅。光田康典大师谱写的开场旋律引人入胜，Procyon …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-10-31T03:53:24Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.1.3"
-    },
-    {
-      "title": "龙珠 天下第一大冒险|移植版|",
-      "original_url": "https://vip.gamers520.com/125057.html",
-      "published_at": "2026-10-30T22:00:22Z",
-      "summary": "《龙珠：天下第一大冒险》（Dragon Ball: Revenge of King Piccolo / 天下一大冒険）是 Bandai Namco 在 Wii 平台上推出的动作冒险游戏。 核心亮点 经 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-10-31T03:53:22Z",
-      "platform": [
-        "switch1"
-      ]
-    },
-    {
-      "title": "明治东京恋语 暮光之吻 Twilight Kiss|官方中文|NSP|",
-      "original_url": "https://vip.gamers520.com/125060.html",
-      "published_at": "2026-10-30T22:02:00Z",
-      "summary": "『明治東京戀語』(通稱明戀)是一款歷史奇幻戀愛遊戲， 主人公將穿越至明治時代，與歷史偉人相遇、相戀。 描寫女高中生·芽衣穿越到有妖物存在的明治時代的東京並與偉人們戀愛的故事。 記敘了前作之後的故事， …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-10-31T03:53:20Z",
-      "platform": [
-        "switch1"
-      ]
-    },
-    {
-      "title": "蓝龙|移植版|",
-      "original_url": "https://vip.gamers520.com/125062.html",
-      "published_at": "2026-10-30T22:00:42Z",
-      "summary": "《蓝龙》是由 Mistwalker 与 Artoon 联合开发、微软发行的一款经典日式角色扮演游戏。游戏由《最终幻想》系列之父坂口博信领衔制作，著名漫画家鸟山明担任角色设计，知名作曲家植 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-10-31T03:53:19Z",
-      "platform": [
-        "switch1"
-      ]
-    },
-    {
-      "title": "梦塔比 Montabimb|官方中文|本体+1.1.3升补|NSZ|",
-      "original_url": "https://vip.gamers520.com/119569.html",
-      "published_at": "2026-10-29T21:00:53Z",
-      "summary": "收服，收集，战斗！游玩这款生物收集Roguelike卡牌构筑游戏， 组建一支所向披靡的梦塔比队伍。掌握它们的强大能力， 巧妙发挥协同优势，通过回合制战术战斗拯救城市！",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-10-30T01:38:32Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.1.3"
-    },
-    {
-      "title": "魔卓拉|官方中文|NSZ|",
-      "original_url": "https://vip.gamers520.com/124990.html",
-      "published_at": "2026-10-29T21:00:41Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-10-30T01:38:22Z",
-      "platform": [
-        "switch1"
-      ],
-      "summary_checked_at": "2026-12-01T21:37:05.975097+00:00"
-    },
-    {
-      "title": "鬼灭之刃 火之神血风谭2|官方中文|本体+v2.01升补+12DLC|NSP|原版|",
-      "original_url": "https://vip.gamers520.com/97137.html",
-      "published_at": "2026-10-28T21:10:13Z",
-      "summary": "下载在底部 Demon Slayer Kimetsu no Yaiba 使用羁绊之力斩杀恶鬼！ 灶门炭治郎的战斗即将再次展开…… 请注意：本产品为标准版。另有豪华版可供选择，请在购买前确认您所选择的版 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-10-29T16:00:28Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "v2.01"
-    },
-    {
-      "title": "超级机器人大战Y|豪华中文|本体+1.4.1升补+10DLC|NSP|原版|",
-      "original_url": "https://vip.gamers520.com/98520.html",
-      "published_at": "2026-10-28T21:32:12Z",
-      "summary": "右为灾厄、左则毁灭—— 突破宿命吧，钢之守护者 《超级机器人大战》是一款让各种动画作品中登场的机器人，超越作品界线而齐聚一堂、与共同敌人进行战斗的模拟RPG游戏。 在最新作品《超级机器人 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-10-29T15:45:05Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.4.1"
-    },
-    {
-      "title": "三国群英传7|官方中文|移植版|",
-      "original_url": "https://vip.gamers520.com/124913.html",
-      "published_at": "2026-10-28T21:50:57Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-10-29T15:44:57Z",
-      "platform": [
-        "switch1"
-      ],
-      "summary_checked_at": "2026-11-27T22:08:49.802922+00:00"
-    },
-    {
-      "title": "帝国时代2|移植版|",
-      "original_url": "https://vip.gamers520.com/124916.html",
-      "published_at": "2026-10-28T21:11:47Z",
-      "summary": "《帝国时代II》（Age of Empires II: The Age of Kings）是一款经典且备受赞誉的即时战略游戏。 游戏背景横跨中世纪至黑暗时代，玩家可以操控诸如法兰克、条顿、不列颠、蒙古 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-10-29T15:44:52Z",
-      "platform": [
-        "switch1"
-      ]
-    },
-    {
-      "title": "瑞奇与叮当|移植版|",
-      "original_url": "https://vip.gamers520.com/124918.html",
-      "published_at": "2026-10-28T21:12:09Z",
-      "summary": "《瑞奇与叮当》（Ratchet & Clank）是由Insomniac Games开发、索尼互动娱乐发行的经典动作冒险与平台跳跃游戏。 游戏讲述了毛茸茸的隆巴克斯人“瑞奇”与他的机器人伙伴“叮 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-10-29T15:44:50Z",
-      "platform": [
-        "switch1"
-      ]
-    },
-    {
-      "title": "使命召唤1|移植版|",
-      "original_url": "https://vip.gamers520.com/124920.html",
-      "published_at": "2026-10-28T21:15:21Z",
-      "summary": "《使命召唤》（Call of Duty）是由Infinity Ward开发、Activision发行的经典第一人称射击游戏。 游戏以第二次世界大战为背景，玩家将扮演美国、英国和苏联等不同同盟国的士兵， …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-10-29T15:44:48Z",
-      "platform": [
-        "switch1"
-      ]
-    },
-    {
-      "title": "街霸VS铁拳|中文汉化|移植版|",
-      "original_url": "https://vip.gamers520.com/124922.html",
-      "published_at": "2026-10-28T21:18:55Z",
-      "summary": "《街头霸王 X 铁拳》（Street Fighter X Tekken）是由卡普空（Capcom）与万代南梦宫合作开发的跨界格斗游戏。 游戏融合了两大传奇格斗IP，汇聚了《街头霸王》与《铁拳》系列中的 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-10-29T15:44:46Z",
-      "platform": [
-        "switch1"
-      ]
-    },
-    {
-      "title": "恶魔城 暗影之王|移植版|",
-      "original_url": "https://vip.gamers520.com/124924.html",
-      "published_at": "2026-10-28T21:30:54Z",
-      "summary": "《恶魔城：暗影之王》（Castlevania: Lords of Shadow）是由MercurySteam开发、科乐美发行的动作冒险游戏， 是经典IP《恶魔城》系列的3D重启之作。游戏背景设定在中世 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-10-29T15:44:45Z",
-      "platform": [
-        "switch1"
-      ]
-    },
-    {
-      "title": "主机保卫队 Mainframe Defenders|官方中文|本体+v1.0.1升补|NSP|",
-      "original_url": "https://vip.gamers520.com/124892.html",
-      "published_at": "2026-10-28T21:00:18Z",
-      "summary": "介绍使用了PC版的反正都是一样的",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-10-29T01:28:06Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "v1.0.1"
-    },
-    {
-      "title": "神探狗狗 汪者归来 Dog Man Bark in Action|官方中文|本体+v1.0.3升补|NSP|",
-      "original_url": "https://vip.gamers520.com/124894.html",
-      "published_at": "2026-10-28T21:01:36Z",
-      "summary": "介绍使用的是PC版的反正也都一样的",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-10-29T01:28:05Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "v1.0.3"
-    },
-    {
-      "title": "真人快打9|移植版|",
-      "original_url": "https://vip.gamers520.com/124843.html",
-      "published_at": "2026-10-27T21:12:21Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-10-28T16:19:24Z",
-      "platform": [
-        "switch1"
-      ],
-      "summary_checked_at": "2026-11-28T13:17:25.479259+00:00"
-    },
-    {
-      "title": "现代战争4 决战时刻|移植版|",
-      "original_url": "https://vip.gamers520.com/124845.html",
-      "published_at": "2026-10-27T21:15:48Z",
-      "summary": "《现代战争4：决战时刻》（Modern Combat 4: Zero Hour）是 Gameloft 推出的经典第一人称射击大作。以下为您整理的简短上手教程： 1. 基础操作 移动与视角：使用屏幕左侧 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-10-28T16:19:22Z",
-      "platform": [
-        "switch1"
-      ]
-    },
-    {
-      "title": "极限竞速地平线1|移植版|",
-      "original_url": "https://vip.gamers520.com/124847.html",
-      "published_at": "2026-10-27T21:21:25Z",
-      "summary": "《极限竞速：地平线》（Forza Horizon）是微软推出的一款现象级开放世界赛车大作。 核心亮点 开放世界狂欢：游戏背景设定在风景秀丽的美国科罗拉多州，融合了广袤的公路、峡谷与音乐节派对氛围，为玩 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-10-28T16:19:21Z",
-      "platform": [
-        "switch1"
-      ]
-    },
-    {
-      "title": "女王之刃 构造 Queens Blade ReBuild|官方中文|本体+1.0.1升补|NSP|",
-      "original_url": "https://vip.gamers520.com/124849.html",
-      "published_at": "2026-10-27T21:55:53Z",
-      "summary": "美闘士們登場的 Roguelite 牌組構建遊戲！ 在這個世界中，強大而美麗的女性們將挑戰名為「女王之劍（Queen’s Blade）」的競技大會。最強的美闘士將成為女王，統治一切。 玩家 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-10-28T16:19:05Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.0.1"
-    },
-    {
-      "title": "龙珠:超宇宙2|官方中文|本体+1.27.00升补+89DLC|NSZ|原版|",
-      "original_url": "https://vip.gamers520.com/5015.html",
-      "published_at": "2026-10-27T21:05:20Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-10-28T01:14:53Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.27.00",
-      "summary_checked_at": "2026-11-29T02:20:11.051290+00:00"
-    },
-    {
-      "title": "红色警戒2|移植版|",
-      "original_url": "https://vip.gamers520.com/124813.html",
-      "published_at": "2026-10-27T21:00:00Z",
-      "summary": "无需客气——如果你想赢得这场战争，就得使出浑身解数。幸好，你有一大批合法和非法技术武器，从棱镜坦克和恐怖无人机，到精神控制设备和克隆培养槽，应有尽有。善加利用。 释放愤怒——借助 80 多个单位和建筑 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-10-28T01:14:52Z",
-      "platform": [
-        "switch1"
-      ]
-    },
-    {
-      "title": "虐杀原形1+2|移植版|",
-      "original_url": "https://vip.gamers520.com/124815.html",
-      "published_at": "2026-10-27T21:01:11Z",
-      "summary": "你是个原型体，艾力克斯莫赫，一个没有记忆但却拥有能随意改变自身外形能力的人，用自己的方式回到一切阴谋的起点——你诞生的地方；让那些始作俑者受到应有的惩罚 快速且致命的变身能力:通过改变双手来解决各种难 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-10-28T01:14:44Z",
-      "platform": [
-        "switch1"
-      ]
-    },
-    {
-      "title": "虐杀原形1|中文|移植版|",
-      "original_url": "https://vip.gamers520.com/124752.html",
-      "published_at": "2026-10-26T21:25:50Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-10-27T16:30:48Z",
-      "platform": [
-        "switch1"
-      ],
-      "summary_checked_at": "2026-11-29T10:43:19.280618+00:00"
     }
   ]
 }

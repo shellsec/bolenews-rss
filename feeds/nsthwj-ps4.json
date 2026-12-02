@@ -1,9 +1,78 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-01T21:37:35.710590+00:00",
+  "generated_at": "2026-12-02T17:38:46.953877+00:00",
   "source_url": "https://nsthwj.cn/ps4",
   "items": [
+    {
+      "id": "82d6a88a64d4e8bafc47bed4b6d24e48531397ca17c53b057075a92816474468",
+      "title": "战神：斯巴达之子|God of War Sons of Sparta中文",
+      "original_url": "https://nsthwj.cn/game/ps4/138528",
+      "source_name": "NS头号玩家 PS4",
+      "summary": "跟随年轻的斯巴达之子克雷多斯和得摩斯的脚步，踏上希腊奥德赛之旅，探寻责任与荣誉的真谛。 传奇序章 每段传奇都有起点——在成神、为父之前，克雷多斯是年轻的斯巴达人！ 揭开克雷多斯人生旅程中不为人知的篇章，与弟弟得摩斯亲历斯巴达艰苦严苛的训练。经历无数次的磨练，两人的思想、体魄和心灵将成为斯巴达战士，重视责任与荣誉高于一…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "ps4"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.01 系统要求：≥ 7.02",
+      "updated_at": "2026-12-02T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-02T17:38:48.509866+00:00"
+    },
+    {
+      "id": "5eb6f636e62386f534c7cfef223d2914fac2f1066b36ea7b43c9d97f53d7460a",
+      "title": "暴走大鹅|Mighty Goose中文",
+      "original_url": "https://nsthwj.cn/game/ps4/138527",
+      "source_name": "NS头号玩家 PS4",
+      "summary": "一只奖金猎鹅的故事,一切就在宇宙爆发未见其鹅先闻其声。打倒宇宙统治者空虚王和他无数手下和枪械怪。为了击败他们,玩家必须前往遥远的星球并面临无尽危机。强大的武器发挥暴走精神击退敌人!",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "ps4"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.04 系统要求：≥ 5.05",
+      "updated_at": "2026-12-02T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-02T17:38:49.723360+00:00"
+    },
+    {
+      "id": "68146b39ddeb2b93c42daca5f91dd236580b4ccca78131257e16232a8386e263",
+      "title": "法师死斗：灵魂之力|Magicians Dead: Force of the Soul日文",
+      "original_url": "https://nsthwj.cn/game/ps4/138524",
+      "source_name": "NS头号玩家 PS4",
+      "summary": "《法师死斗》是由开发了《机动战士高达VS》和《双枪激斗》系列的工作室Byking开发的街机3D战斗动作游戏。于2016年12月首次推出，并于2017年7月再次推出《Magicians Dead NEXT Blazing》。2018年11月服务正式结束。游戏设定在魔法与念力并存的世界中，描绘了魔法师反抗迫害与通灵者试图…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "ps4"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.06 系统要求：≥ 9.00",
+      "updated_at": "2026-12-02T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-02T17:38:51.320369+00:00"
+    },
     {
       "id": "db61c0790a21cf587ec1d371332280125c93ca64793a7eeb7d754331561a8777",
       "title": "最后的信仰|最后的信念|The Last Faith中文",
@@ -26,6 +95,29 @@
       "updated_at": "2026-12-01T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-01T21:37:38.163914+00:00"
+    },
+    {
+      "id": "d49b210936eaf9cd4b4dd938d7a4801745b906a84987e2a78f87b2684f469a09",
+      "title": "合金装备崛起：复仇|Metal Gear Rising: Revengeance中文",
+      "original_url": "https://nsthwj.cn/game/ps4/138515",
+      "source_name": "NS头号玩家 PS4",
+      "summary": "Developed by Kojima Productions and PlatinumGames, METAL GEAR RISING: REVENGEANCE takes the renowned METAL GEAR franchise into exciting new territory with an a…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "ps4"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.00 系统要求：≥ 5.05",
+      "updated_at": "2026-12-01T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-02T17:38:52.479563+00:00"
     },
     {
       "id": "5a4a0338a7e309a16d66419d5721185503c1a36ad941d7fac4cc2d5fe9e2f7f1",
@@ -1899,7 +1991,7 @@
           "extraction_code": "jdsy"
         }
       ],
-      "summary_checked_at": "2026-12-01T21:37:39.468069+00:00"
+      "summary_checked_at": "2026-12-02T17:38:53.639392+00:00"
     },
     {
       "id": "ab7c206e9352b578ccd33269d35767111a6f67f2e01edcdb64c85f804f09e3b3",

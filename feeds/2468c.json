@@ -1,9 +1,163 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-01T21:36:53.794340+00:00",
+  "generated_at": "2026-12-02T17:38:03.574473+00:00",
   "source_url": "https://2468c.com/wp-json/wp/v2/posts?categories=53,65,111,112,141,146,147&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "蓝精灵：毒叶大作战 The Smurfs: Mission Vileaf",
+      "original_url": "https://2468c.com/107354.html",
+      "published_at": "2026-11-29T02:25:10Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-02T02:23:38Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5",
+      "summary_checked_at": "2026-12-02T17:38:05.686958+00:00"
+    },
+    {
+      "title": "铁血联盟3.Jagged Alliance 3",
+      "original_url": "https://2468c.com/113413.html",
+      "published_at": "2026-07-21T09:22:51Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-02T02:19:29Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "燧石枪：黎明之围.Flintlock: The Siege of Dawn",
+      "original_url": "https://2468c.com/112424.html",
+      "published_at": "2026-12-02T02:04:56Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-02T02:08:42Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "雪地奔驰 SnowRunner",
+      "original_url": "https://2468c.com/112574.html",
+      "published_at": "2026-12-02T02:05:37Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-02T02:06:15Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "驶向天际 2 Horizon Chase 2",
+      "original_url": "https://2468c.com/110144.html",
+      "published_at": "2026-12-02T02:00:39Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-02T02:03:26Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "直到黎明.Until Dawn",
+      "original_url": "https://2468c.com/103464.html",
+      "published_at": "2026-12-02T01:58:00Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-02T02:01:04Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "艾诺提亚：失落之歌.Enotria: The Last Song",
+      "original_url": "https://2468c.com/103470.html",
+      "published_at": "2026-12-02T01:56:58Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-02T01:58:37Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "上古卷轴 4：湮没 – 重制版 The Elder Scrolls IV Oblivion Remastered",
+      "original_url": "https://2468c.com/108506.html",
+      "published_at": "2026-12-02T01:50:41Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-02T01:52:46Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "侏罗纪世界：进化 3 Jurassic World Evolution 3",
+      "original_url": "https://2468c.com/112890.html",
+      "published_at": "2026-12-02T01:48:14Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-02T01:51:28Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
     {
       "title": "漫威蜘蛛侠 复刻版 Marvels Spider Man Remastered",
       "original_url": "https://2468c.com/112440.html",
@@ -582,23 +736,6 @@
       "language": "zh-Hans",
       "evidence": "community",
       "updated_at": "2026-11-29T02:42:01Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "蓝精灵：毒叶大作战 The Smurfs: Mission Vileaf",
-      "original_url": "https://2468c.com/107354.html",
-      "published_at": "2026-11-29T02:25:10Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-29T02:36:44Z",
       "platform": [
         "ps5"
       ],
@@ -1578,143 +1715,6 @@
       "updated_at": "2026-11-25T09:32:29Z",
       "platform": [
         "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "怪物猎人：崛起 Monster Hunter Rise",
-      "original_url": "https://2468c.com/122309.html",
-      "published_at": "2026-11-25T02:16:11Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-25T02:16:11Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-11-25T05:31:33.563825+00:00"
-    },
-    {
-      "title": "九日 Nine Sols",
-      "original_url": "https://2468c.com/122311.html",
-      "published_at": "2026-11-25T02:16:10Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-25T02:16:10Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "公理边缘 2 Axiom Verge 2",
-      "original_url": "https://2468c.com/122315.html",
-      "published_at": "2026-11-25T02:16:10Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-25T02:16:10Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "指环王：夏尔传说 Tales of The Shire A The Lord of The Rings Game",
-      "original_url": "https://2468c.com/122317.html",
-      "published_at": "2026-11-25T02:16:10Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-25T02:16:10Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "魔骨 Morkull Ragasts Rage",
-      "original_url": "https://2468c.com/122319.html",
-      "published_at": "2026-11-25T02:16:10Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-25T02:16:10Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "霓虹白客 Neon White",
-      "original_url": "https://2468c.com/122321.html",
-      "published_at": "2026-11-25T02:16:10Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-25T02:16:10Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "灵魂坠落 Spiritfall",
-      "original_url": "https://2468c.com/122323.html",
-      "published_at": "2026-11-25T02:16:09Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-25T02:16:09Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "丘尼卡传说 Tunic",
-      "original_url": "https://2468c.com/122325.html",
-      "published_at": "2026-11-25T02:16:09Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-25T02:16:09Z",
-      "platform": [
-        "ps5"
       ],
       "category": "hot",
       "source_name": "奥德彪计划 PS4 / PS5"
