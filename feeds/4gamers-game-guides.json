@@ -1,9 +1,22 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-02T17:38:07.369832+00:00",
+  "generated_at": "2026-12-03T19:43:42.423242+00:00",
   "source_url": "https://www.4gamers.com.tw/rss/latest-news",
   "items": [
+    {
+      "title": "仿生人維修解謎續作《D1AL+ogue : Hardwire》Steam公開 8位客人與調香玩法曝光",
+      "original_url": "https://www.4gamers.com.tw/news/detail/83695/dialogue-hardwire-come-to-steam",
+      "published_at": "2026-12-03T04:11:30Z",
+      "source_name": "4Gamers 中文遊戲攻略",
+      "language": "zh-Hant",
+      "summary": "日本 Alliance Arts（盟藝遊戲）發行、四人組成的韓國獨立遊戲團隊 CherryPicker 開發的賽博龐克維修解謎冒險遊戲《D1AL+ogue : Hardwire》（音讀 Dialogue Hardwire）公開 Steam 頁面，預計 2027 年推出，支援繁體中文介面和字幕。",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "evidence": "community",
+      "summary_origin": "publisher_feed_excerpt"
+    },
     {
       "title": "休閒解謎《箱庭電氣》好評登Steam 接下爺爺的電器行點亮12個微縮世界",
       "original_url": "https://www.4gamers.com.tw/news/detail/83629/hakoniwa-electric",

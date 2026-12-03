@@ -1,9 +1,88 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-02T17:38:08.769592+00:00",
+  "generated_at": "2026-12-03T19:43:43.911158+00:00",
   "source_url": "https://vip.gamers520.com/wp-json/wp/v2/posts?categories=2&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "勇者斗恶龙怪物仙境4|豪华中文|本体+1.0.1升补+20DLC|NSP|",
+      "original_url": "https://vip.gamers520.com/127274.html",
+      "published_at": "2026-12-03T01:01:08Z",
+      "summary": "介绍为PC版和Switch是一模一样滴 DRAGON QUEST MONSTERS: The Withered World HYPERVISOR",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-03T15:03:41Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.0.1"
+    },
+    {
+      "title": "大战略 SSB 2 Daisenryaku SSB 2|官方中文|本体+1.0.15升补|XCI|",
+      "original_url": "https://vip.gamers520.com/110032.html",
+      "published_at": "2026-12-02T22:00:51Z",
+      "summary": "驾驭超过 300 种现代武器，从喷气式飞机到坦克， 运用你的策略击败敌军。从小型岛屿到庞大的全面战争地图， 回合制战斗让新手和老手都能按照自己的节奏进行游戏。",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-03T03:30:13Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.0.15"
+    },
+    {
+      "title": "我的世界 地下城2|豪华中文|本体+1.2.2.0升补+1DLC|NSP|",
+      "original_url": "https://vip.gamers520.com/122991.html",
+      "published_at": "2026-12-02T22:02:22Z",
+      "summary": "Minecraft Dungeons II 放下镐，拿起剑，奔赴 Minecraft Dungeons II 这场惊心动魄的全新冒险！踏足未曾探索的土地与神秘之境，踏上阻止全新邪恶势力的征程，它将在不 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-03T03:30:11Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.2.2.0"
+    },
+    {
+      "title": "小猫咪大城市 Little Kitty, Big City|官方中文|本体+1.26.11.17_7693升补|NSZ|原版|",
+      "original_url": "https://vip.gamers520.com/76397.html",
+      "published_at": "2026-12-02T22:03:22Z",
+      "summary": "小猫咪大城市 Little Kitty, Big City 扮演一只个性十足的好奇小猫，踏上寻找回家之路的大冒险！ 探索这座巨大的城市，结交各色的流浪动物朋友， 戴上可爱的帽子装扮，顺便再制造一点小混 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-03T03:30:07Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ]
+    },
     {
       "title": "指环王 北境之战 The Lord of the Rings|官方中文|本体+1.0.3升补|NSZ|",
       "original_url": "https://vip.gamers520.com/119860.html",
@@ -1430,7 +1509,7 @@
         "game_update"
       ],
       "version": "v1.4.0",
-      "summary_checked_at": "2026-11-28T21:05:44.069968+00:00"
+      "summary_checked_at": "2026-12-03T19:43:46.263656+00:00"
     },
     {
       "title": "和平之怒|官方中文|本体+1.2.0升补|NSP|",
@@ -1796,74 +1875,6 @@
       "evidence": "community",
       "summary_origin": "publisher_excerpt",
       "updated_at": "2026-11-05T02:33:02Z",
-      "platform": [
-        "switch1"
-      ]
-    },
-    {
-      "title": "死亡空间1|汉化中文|移植版|",
-      "original_url": "https://vip.gamers520.com/125343.html",
-      "published_at": "2026-11-04T21:10:40Z",
-      "summary": "游戏背景设定在 26 世纪的深空，玩家扮演工程师艾萨克·克拉克（Isaac Clarke）， 前往失去联系的大型采矿星舰“石村号”（USG Ishimura）执行维修任务，却发现船员已被未知的外星异变 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-05T02:32:49Z",
-      "platform": [
-        "switch1"
-      ]
-    },
-    {
-      "title": "战国无双 真田丸|汉化中文|本体+1.0.1升补+汉化补丁+金手指|解压即撸|",
-      "original_url": "https://vip.gamers520.com/125265.html",
-      "published_at": "2026-11-03T21:00:44Z",
-      "summary": "下面使用PC介绍 和NS版一样的",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-04T01:58:24Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.0.1"
-    },
-    {
-      "title": "天地劫 三部曲|中文|移植版|",
-      "original_url": "https://vip.gamers520.com/125143.html",
-      "published_at": "2026-11-01T21:10:21Z",
-      "summary": "《天地劫》系列是由汉堂国际资讯制作、于1999年至2002年期间发行的经典国产武侠/仙侠单机游戏， 被誉为中文RPG游戏史上的巅峰之作。该系列以宏大的世界观、深邃的剧情、极具挑战性的战棋玩法和动听的音 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-02T00:27:14Z",
-      "platform": [
-        "switch1"
-      ]
-    },
-    {
-      "title": "School Days HQ|移植版|",
-      "original_url": "https://vip.gamers520.com/125145.html",
-      "published_at": "2026-11-01T21:00:16Z",
-      "summary": "《School Days HQ》是 Overflow 于 2010 年推出的经典恋爱冒险视觉小说《School Days》的高清重制版（HQ 代表 High Quality）。 核心特色与玩法 全动画 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-02T00:27:08Z",
       "platform": [
         "switch1"
       ]

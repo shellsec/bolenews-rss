@@ -1,9 +1,57 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-02T17:38:11.705356+00:00",
+  "generated_at": "2026-12-03T19:43:46.424107+00:00",
   "source_url": "https://vip.gamers520.com/wp-json/wp/v2/posts?categories=1493&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "秘密展|官方中文|NUP|",
+      "original_url": "https://vip.gamers520.com/127265.html",
+      "published_at": "2026-12-02T22:32:51Z",
+      "summary": "资源有神秘群友提供 能藉由觀看、感受、遊玩而瞭解，的「秘密」 秘密展裡共有12個展覽區，包括Switch 2、Joy-Con 2、底座等等。每個展覽區都設有多個展台，隨著遊戲推進，想必便能漸漸加深對S …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-03T03:30:05Z",
+      "platform": [
+        "switch2"
+      ]
+    },
+    {
+      "title": "塞尔达传说 王国之泪|官方中文|NUP|",
+      "original_url": "https://vip.gamers520.com/127267.html",
+      "published_at": "2026-12-02T22:35:10Z",
+      "summary": "资源有神秘群友提供 廣闊無垠的「大地」，接下來更擴張至浮雲之上的「天空」——在這個世界裡， 所往之處、所做之事，一切皆由自己作主。要在空中穿梭翱翔，或是在不可思議的空島進行探索？ 還是要 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-03T03:30:03Z",
+      "platform": [
+        "switch2"
+      ]
+    },
+    {
+      "title": "巫师3 狂猎|官方中文|NUP|",
+      "original_url": "https://vip.gamers520.com/127262.html",
+      "published_at": "2026-12-02T22:30:20Z",
+      "summary": "资源有神秘群友提供 The Witcher 3 Wild Hunt Remastered 《巫师 3：狂猎 — 重制版》为这款广受好评的角色扮演游戏带来了全方位的升级和优化。 扮演猎魔人 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-03T03:29:39Z",
+      "platform": [
+        "switch2"
+      ]
+    },
     {
       "title": "宝可梦Pokopia.Pokémon Pokopia|官方中文|v2.0.1|NUP|",
       "original_url": "https://vip.gamers520.com/125353.html",

@@ -1,9 +1,47 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-02T17:40:08.989603+00:00",
+  "generated_at": "2026-12-03T19:45:32.885850+00:00",
   "source_url": "https://g.ccplay.cc/",
   "items": [
+    {
+      "title": "光遇-时装节",
+      "original_url": "https://g.ccplay.cc/package/224251.html",
+      "published_at": "",
+      "updated_at": "2026-12-03T00:00:00+08:00",
+      "update_date_precision": "day",
+      "version": "0.16.9",
+      "summary": "《光·遇》奇妙之旅：珍珠季 《光·遇》时装节 《光·遇》宴会节 多重福利好礼··· 即将上线",
+      "image_url": "https://ws-resource.ccplay.cc/media/images/author/2026/12/03/0947-23-642/guangy.png-icon.xhuge",
+      "content": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "source_name": "虫虫助手 · Android",
+      "platform": [
+        "android"
+      ],
+      "category": "discovery"
+    },
+    {
+      "title": "米加小镇: 世界-宠物店",
+      "original_url": "https://g.ccplay.cc/package/178390.html",
+      "published_at": "",
+      "updated_at": "2026-12-03T00:00:00+08:00",
+      "update_date_precision": "day",
+      "version": "1.106",
+      "summary": "-- MIGA WORLD有超多新鲜事！ -- 在宠物店，你可以找到打理、投喂、陪伴和照顾宠物所需的一切物品。 -- 和宠物一起享受户外时光！快来逛逛商店，说不定能收获惊喜，扩充你的宠物大家庭！",
+      "image_url": "https://ws-resource.ccplay.cc/media/images/author/2026/12/02/1519-22-360/icon.png-icon.xhuge",
+      "content": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "source_name": "虫虫助手 · Android",
+      "platform": [
+        "android"
+      ],
+      "category": "discovery"
+    },
     {
       "title": "迷你世界-雪宝派对",
       "original_url": "https://g.ccplay.cc/package/132769.html",
@@ -24,7 +62,7 @@
       "category": "discovery"
     },
     {
-      "title": "无畏契约：源能行动-新频共振",
+      "title": "无畏契约：源能行动-幽海幻潮",
       "original_url": "https://g.ccplay.cc/package/146098.html",
       "published_at": "",
       "updated_at": "2026-11-26T00:00:00+08:00",
@@ -62,7 +100,7 @@
       "category": "discovery"
     },
     {
-      "title": "燕云十六声",
+      "title": "燕云十六声-全新伙伴类别",
       "original_url": "https://g.ccplay.cc/package/235348.html",
       "published_at": "",
       "updated_at": "2026-11-25T00:00:00+08:00",
@@ -157,7 +195,7 @@
       "category": "discovery"
     },
     {
-      "title": "第五人格-雪孩子联动",
+      "title": "第五人格-溯洄系列时装",
       "original_url": "https://g.ccplay.cc/package/117801.html",
       "published_at": "",
       "updated_at": "2026-11-12T00:00:00+08:00",
@@ -203,25 +241,6 @@
       "version": "1.9.59",
       "summary": "新版本“时代在召唤”预计于11月11日10时前完成版本更新。具体时间可能因实际更新情况有稍许改动，如遇特殊情况将另行告知。 全新地图-福尔丹斯克：新地图福尔丹斯克经典回归！在城市中闪转腾挪，完成合约取得奖励。即使被淘汰也可通过复活赛卷土重来。 新手感武器—西格诺50：拥有恐怖远程火力的重型半自动狙击枪，丰富的枪匠配件也为它提供了灵活的近战能力。 新战场芯片—汽水芯片：随机获得一种口味的汽水，饮用后获得相应的增益效果。 平衡性调整：斯塔提克HV削弱、50GS调整、CBR4增强！…",
       "image_url": "https://ws-resource.ccplay.cc/media/packages/2025/12/10/1012-38-117/icon-sm1210.png-icon.xhuge",
-      "content": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "source_name": "虫虫助手 · Android",
-      "platform": [
-        "android"
-      ],
-      "category": "discovery"
-    },
-    {
-      "title": "光遇-先祖复刻",
-      "original_url": "https://g.ccplay.cc/package/224251.html",
-      "published_at": "",
-      "updated_at": "2026-11-11T00:00:00+08:00",
-      "update_date_precision": "day",
-      "version": "0.16.8",
-      "summary": "《光·遇》奇妙之旅：珍珠季 《光·遇》网易云音乐联动 多重福利好礼··· 即将上线",
-      "image_url": "https://ws-resource.ccplay.cc/media/images/author/2026/11/20/1115-13-489/3ea1be774e3b3368829f99e334e1e177.png-icon.xhuge",
       "content": "",
       "content_scope": "summary",
       "language": "zh-Hans",
@@ -317,6 +336,25 @@
       "version": "12.4.0",
       "summary": "全新12.4版本【升级焕新】 新手任务调整：优化新手任务引导流程，让新手玩家更快上手，体验更顺畅。 界面体验升级：重构资源面板展示逻辑，升级弹窗视觉效果，界面呈现更清晰、更统一。 UI 与弹窗优化：打磨界面细节并新增动效，优化弹窗展示顺序，重要内容更直观、更优先。 修复了一些已知BUG：修复部分已知问题，进一步提升整体体验与运行稳定性。",
       "image_url": "https://ws-resource.ccplay.cc/media/images/author/2024/04/26/1412-02-194/icon.png-icon.xhuge",
+      "content": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "source_name": "虫虫助手 · Android",
+      "platform": [
+        "android"
+      ],
+      "category": "discovery"
+    },
+    {
+      "title": "金铲铲之战-棱彩音乐盛典",
+      "original_url": "https://g.ccplay.cc/package/170621.html",
+      "published_at": "",
+      "updated_at": "2026-09-29T00:00:00+08:00",
+      "update_date_precision": "day",
+      "version": "1.14.35",
+      "summary": "9月29日，金铲铲之战「画之灵」赛季限时返场！重游东方画卷，山河入画；全新绘境机制挥毫布阵，为对局带来更多策略；狂风奇遇颠倒乾坤，让每场战斗都变得疯狂起来；吉星焕新风水轮转，天降福运不再是梦。弈士们准备好了吗？落笔绘阵，再遇画之灵，落子成画，笔定山河！",
+      "image_url": "https://ws-resource.ccplay.cc/media/packages/2026/04/23/0957-03-169/2.png-icon.xhuge",
       "content": "",
       "content_scope": "summary",
       "language": "zh-Hans",

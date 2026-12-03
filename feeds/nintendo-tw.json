@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-02T17:38:25.934797+00:00",
+  "generated_at": "2026-12-03T19:44:02.478310+00:00",
   "source_url": "https://www.nintendo.com/tw/topics",
   "items": [
     {
@@ -605,8 +605,50 @@
       "published_at": "",
       "evidence": "community",
       "language": "zh-Hant",
+      "content_scope": "metadata",
+      "summary_origin": "publisher_description",
+      "summary_checked_at": "2026-12-02T17:38:26.466931+00:00"
+    },
+    {
+      "id": "157bc91138915f03ca57b496e997b34ec119e48041e697e89eed8b93b55a6412",
+      "title": "寵物也到遊戲裡？《Pictonico!》新增新功能。遊戲包第3彈發布中。2026.12.3",
+      "original_url": "https://www.nintendo.com/tw/topics/article/7cNPyVHOYmRoYLXCL1Apqq",
+      "summary": "寵物也到遊戲裡？《Pictonico!》新增新功能。遊戲包第3彈發布中。",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "evidence": "community",
+      "language": "zh-Hant",
       "content_scope": "summary",
-      "summary_checked_at": "2026-12-02T17:38:26.466931+00:00",
+      "summary_checked_at": "2026-12-03T19:44:02.954864+00:00",
+      "summary_origin": "publisher_description"
+    },
+    {
+      "id": "091ffaf740df3bb8d655fba06144413be99f85f2004ba021582b33e64b8a8c3a",
+      "title": "《異度神劍3 Nintendo Switch 2 Edition》的盒裝版/下載版/升級通行證於本日正式發售。2026.12.3",
+      "original_url": "https://www.nintendo.com/tw/topics/article/3sSXxQR7aok3ePptv0sqZ",
+      "summary": "《異度神劍3 Nintendo Switch 2 Edition》的盒裝版/下載版/升級通行證於本日正式發售。",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "evidence": "community",
+      "language": "zh-Hant",
+      "content_scope": "summary",
+      "summary_checked_at": "2026-12-03T19:44:03.475507+00:00",
+      "summary_origin": "publisher_description"
+    },
+    {
+      "id": "83b628a4582a2a8eeb0f10f0b1ae71a2284e569e75e1946dabedda562eeefe99",
+      "title": "《Pokémon Pokopia擴充票》第2彈最新資訊公開。《Pokémon Pokopia》免費更新也預定於12月9日發布。2026.12.3",
+      "original_url": "https://www.nintendo.com/tw/topics/article/0OvZXnWbcqAlZzFmbTKV",
+      "summary": "《Pokémon Pokopia擴充票》第2彈最新資訊公開。《Pokémon Pokopia》免費更新也預定於12月9日發布。",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "evidence": "community",
+      "language": "zh-Hant",
+      "content_scope": "summary",
+      "summary_checked_at": "2026-12-03T19:44:04.004056+00:00",
       "summary_origin": "publisher_description"
     }
   ]

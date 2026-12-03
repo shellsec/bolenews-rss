@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-02T17:38:14.030750+00:00",
+  "generated_at": "2026-12-03T19:43:48.633582+00:00",
   "source_url": "https://www.a9vg.com/",
   "items": [
     {
@@ -28,7 +28,7 @@
       "evidence": "community",
       "language": "zh-Hans",
       "content_scope": "metadata",
-      "summary_checked_at": "2026-12-01T02:42:13.871371+00:00"
+      "summary_checked_at": "2026-12-03T19:43:54.276509+00:00"
     },
     {
       "id": "2838a1dbbff68f49f8765d7532ba8dc5f9e4d7f15f214c4d4d0542863472c486",
@@ -55,7 +55,7 @@
       "evidence": "community",
       "language": "zh-Hans",
       "content_scope": "metadata",
-      "summary_checked_at": "2026-12-01T02:42:15.313924+00:00"
+      "summary_checked_at": "2026-12-03T19:43:55.668148+00:00"
     },
     {
       "id": "d443e73893e48649df3c76de7158ef9daa8db6e2d4317ea6bc18926c22b8e8cb",
@@ -68,7 +68,7 @@
       "evidence": "community",
       "language": "zh-Hans",
       "content_scope": "metadata",
-      "summary_checked_at": "2026-12-01T02:42:16.126660+00:00"
+      "summary_checked_at": "2026-12-03T19:43:56.402955+00:00"
     },
     {
       "id": "438caa189fd677324f3eb98d948fccc0e605d3f9add7a94c9de7c395df94b629",
@@ -319,7 +319,7 @@
       "evidence": "community",
       "language": "zh-Hans",
       "content_scope": "metadata",
-      "summary_checked_at": "2026-12-01T02:42:17.285806+00:00"
+      "summary_checked_at": "2026-12-03T19:43:57.204730+00:00"
     },
     {
       "id": "28eae1d8be16f4f6648fd21f98fa20b0a77618b18b63584f61b60a95f27d51cc",
@@ -346,7 +346,7 @@
       "evidence": "community",
       "language": "zh-Hans",
       "content_scope": "metadata",
-      "summary_checked_at": "2026-12-01T21:37:11.736264+00:00"
+      "summary_checked_at": "2026-12-03T19:44:00.723747+00:00"
     },
     {
       "id": "655eddeafc21739f04d1f82db240da5a78e6dcafe0a13e3a4a14bdb4d40270fa",
@@ -359,7 +359,7 @@
       "evidence": "community",
       "language": "zh-Hans",
       "content_scope": "metadata",
-      "summary_checked_at": "2026-12-01T21:37:12.439069+00:00"
+      "summary_checked_at": "2026-12-03T19:44:01.884356+00:00"
     },
     {
       "id": "668e31641b54c0b1064d43165b647b37fff1f78791606fc59d1c7dc59af9c266",
@@ -813,7 +813,7 @@
       "evidence": "community",
       "language": "zh-Hans",
       "content_scope": "metadata",
-      "summary_checked_at": "2026-12-01T02:42:13.097409+00:00"
+      "summary_checked_at": "2026-12-03T19:43:53.384963+00:00"
     },
     {
       "id": "ba8ae0c69c06614b039713e13c1bbf13accf29460ff1beb681e538a09c5eaaa8",
@@ -1203,7 +1203,7 @@
       "evidence": "community",
       "language": "zh-Hans",
       "content_scope": "metadata",
-      "summary_checked_at": "2026-12-01T21:37:11.119851+00:00"
+      "summary_checked_at": "2026-12-03T19:43:59.774450+00:00"
     },
     {
       "id": "4d570700170769bb3cb68b67af67fb434e6962fa7e957d233f7a0922004166f4",
@@ -1299,7 +1299,7 @@
       "evidence": "community",
       "language": "zh-Hans",
       "content_scope": "metadata",
-      "summary_checked_at": "2026-12-01T21:37:09.397381+00:00"
+      "summary_checked_at": "2026-12-03T19:43:58.099964+00:00"
     },
     {
       "id": "a499301ca759a2ebdd2f38b0cc385083b825ad655af292b00eecf6b6c951630d",
@@ -1312,7 +1312,7 @@
       "evidence": "community",
       "language": "zh-Hans",
       "content_scope": "metadata",
-      "summary_checked_at": "2026-12-01T21:37:10.342911+00:00"
+      "summary_checked_at": "2026-12-03T19:43:58.971748+00:00"
     },
     {
       "id": "33fa177f9bbf6a5a1698e58e3c9be65b4dc031b2afa539a1792140b0344f858a",
@@ -1324,9 +1324,9 @@
       "published_at": "",
       "evidence": "community",
       "language": "zh-Hans",
-      "content_scope": "summary",
-      "summary_checked_at": "2026-12-02T17:38:15.305830+00:00",
-      "summary_origin": "publisher_description"
+      "content_scope": "metadata",
+      "summary_origin": "publisher_description",
+      "summary_checked_at": "2026-12-02T17:38:15.305830+00:00"
     },
     {
       "id": "d431d575dd2a4438a69d48c630da905882cc01bfceaed77afdd675f745db6e7b",
@@ -1338,9 +1338,9 @@
       "published_at": "",
       "evidence": "community",
       "language": "zh-Hans",
-      "content_scope": "summary",
-      "summary_checked_at": "2026-12-02T17:38:16.148133+00:00",
-      "summary_origin": "publisher_description"
+      "content_scope": "metadata",
+      "summary_origin": "publisher_description",
+      "summary_checked_at": "2026-12-02T17:38:16.148133+00:00"
     },
     {
       "id": "52f36cd8ca67de5ea89a07bb9c0d5eeea6ab6d29e2fae2a715cb556a80f7dd6b",
@@ -1352,8 +1352,36 @@
       "published_at": "",
       "evidence": "community",
       "language": "zh-Hans",
+      "content_scope": "metadata",
+      "summary_origin": "publisher_description",
+      "summary_checked_at": "2026-12-02T17:38:17.072121+00:00"
+    },
+    {
+      "id": "b065ce315f1b3664328958d12edb47e5c918669d73fc88952b1c6e5fdc3a7071",
+      "title": "《怪物猎人：荒野》NS2版简评：画质有取舍，狩猎不掉链 《怪物猎人：荒野》Switch 2版并没有改变设计内核，它所做的是让这套内核进入一个可以随身携带的硬件环境。对于已经拥有其他平台版本的玩家，它未必是替代品；但对于希望以掌机形态持续狩猎、且能接受画面规格上明确取舍的人来说，Switch 2 版提供的是一种定位清晰的选择。",
+      "original_url": "https://www.a9vg.com/article/247645",
+      "summary": "A9VG电玩部落,中国电玩及主机游戏行业的领先平台,致力于为玩家报道最新主机游戏独家资讯，PS4和Xbox One等主机电视游戏攻略,更有A9VG论坛为电玩主机游戏爱好者提供交流平台。",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "evidence": "community",
+      "language": "zh-Hans",
       "content_scope": "summary",
-      "summary_checked_at": "2026-12-02T17:38:17.072121+00:00",
+      "summary_checked_at": "2026-12-03T19:43:51.037913+00:00",
+      "summary_origin": "publisher_description"
+    },
+    {
+      "id": "24a67517fea4e98b2e9aa4f73a79a7e08ad32e1763bb0adce315f11cb7dc2919",
+      "title": "《雷曼：传奇再叙》简评：从2D原画到3D世界的重新构筑 它更像是一部“半重制、半新作”的产品。对于未曾接触过原版的新玩家，它提供了一个重新认识这位平台跳跃老将的入口，操作门槛依然友好，而关卡上限依旧足以让人反复挑战。对于老玩家，3D化带来的视觉新鲜感与新增的飞龙关构成了重新进入那个世界的理由，但同时也需要接受一个事实：某些属于2D时代《雷曼：传奇》的独特视觉气质，在立体化之后有了一定程度的改变。从这个意义上说，育碧选择了一条独特的路线，而《雷曼：传奇再叙》最终能否让这次“再叙”显得必要，取决于玩家更看重的是原版那种近乎完美的平面表达，还是愿意在一个更立体的雷曼宇宙中，重新跑一遍那些曾经烂熟于心的路线。",
+      "original_url": "https://www.a9vg.com/article/247646",
+      "summary": "A9VG电玩部落,中国电玩及主机游戏行业的领先平台,致力于为玩家报道最新主机游戏独家资讯，PS4和Xbox One等主机电视游戏攻略,更有A9VG论坛为电玩主机游戏爱好者提供交流平台。",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "evidence": "community",
+      "language": "zh-Hans",
+      "content_scope": "summary",
+      "summary_checked_at": "2026-12-03T19:43:52.164552+00:00",
       "summary_origin": "publisher_description"
     }
   ]

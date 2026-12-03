@@ -1,14 +1,14 @@
 {
   "source": "nintendo-tw",
-  "attempted_at": "2026-12-02T17:38:25.934797+00:00",
+  "attempted_at": "2026-12-03T19:44:02.478310+00:00",
   "status": "ok",
-  "summary_count": 43,
-  "summary_attempts": 1,
+  "summary_count": 46,
+  "summary_attempts": 3,
   "summary_missing": 0,
   "summary_errors": [],
-  "count": 43,
+  "count": 46,
   "fetched_count": 24,
-  "retained_count": 19,
+  "retained_count": 22,
   "input_urls": [
     "https://www.nintendo.com/tw/topics"
   ],

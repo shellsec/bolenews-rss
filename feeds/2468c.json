@@ -1,9 +1,129 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-02T17:38:03.574473+00:00",
+  "generated_at": "2026-12-03T19:43:39.018905+00:00",
   "source_url": "https://2468c.com/wp-json/wp/v2/posts?categories=53,65,111,112,141,146,147&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "我的世界：传奇 Minecraft Legends",
+      "original_url": "https://2468c.com/106747.html",
+      "published_at": "2026-12-03T01:42:01Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-03T01:43:27Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5",
+      "summary_checked_at": "2026-12-03T19:43:40.974782+00:00"
+    },
+    {
+      "title": "零号奴隶X.Slave Zero X",
+      "original_url": "https://2468c.com/102397.html",
+      "published_at": "2026-12-03T01:30:15Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-03T01:39:46Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "僵尸治愈实验室 Zombie Cure Lab",
+      "original_url": "https://2468c.com/119976.html",
+      "published_at": "2026-12-03T01:30:36Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "experimental",
+      "updated_at": "2026-12-03T01:37:09Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "烈焰之刃 Blades of Fire",
+      "original_url": "https://2468c.com/112599.html",
+      "published_at": "2026-12-03T01:31:33Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-03T01:34:27Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "最后的信念.The Last Faith",
+      "original_url": "https://2468c.com/105697.html",
+      "published_at": "2026-12-03T01:28:06Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-03T01:30:25Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "首都高赛车.Tokyo Xtreme Racer",
+      "original_url": "https://2468c.com/111877.html",
+      "published_at": "2026-12-03T01:15:29Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-03T01:16:49Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "雷纳提斯 REYNATIS",
+      "original_url": "https://2468c.com/112392.html",
+      "published_at": "2026-12-03T01:10:26Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-03T01:13:02Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
     {
       "title": "蓝精灵：毒叶大作战 The Smurfs: Mission Vileaf",
       "original_url": "https://2468c.com/107354.html",
@@ -1594,125 +1714,6 @@
       "language": "zh-Hans",
       "evidence": "community",
       "updated_at": "2026-11-25T11:52:16Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "瑞奇与叮当.Ratchet & Clank",
-      "original_url": "https://2468c.com/60667.html",
-      "published_at": "2023-12-12T16:31:06Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-25T11:51:45Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "猎天使魔女 & 征服 十周年版.Bayonetta & Vanquish 10th Anniversary Bundle",
-      "original_url": "https://2468c.com/60659.html",
-      "published_at": "2023-12-12T16:29:00Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-25T11:51:05Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "滑流漂移.Slipstream",
-      "original_url": "https://2468c.com/60618.html",
-      "published_at": "2023-12-12T16:23:10Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-25T11:50:29Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "红视2：豪华版.Redout 2 – Deluxe Edition",
-      "original_url": "https://2468c.com/60609.html",
-      "published_at": "2023-12-12T16:21:49Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-25T11:49:58Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "Macrotis：袋狸妈妈大冒险.Macrotis: A Mother’s Journey",
-      "original_url": "https://2468c.com/60590.html",
-      "published_at": "2023-12-12T16:19:38Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-25T11:48:32Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "兽人必须死3.Orcs Must Die! 3",
-      "original_url": "https://2468c.com/60794.html",
-      "published_at": "2023-12-13T16:13:44Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-25T09:35:53Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "骑士与单车.Knights and Bikes",
-      "original_url": "https://2468c.com/60933.html",
-      "published_at": "2023-12-13T16:35:05Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-25T09:32:29Z",
       "platform": [
         "ps4"
       ],
