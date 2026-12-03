@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "config_version": 15,
+  "config_version": 16,
   "min_app_version": "0.1.4",
-  "generated_at": "2026-12-02T16:58:42.557732+00:00",
+  "generated_at": "2026-12-03T21:07:53.672586+00:00",
   "sources": [
     {
       "id": "gh-homebrew-287271987",
@@ -621,6 +621,108 @@
       "name": "Ludonimbus-NX",
       "url": "https://github.com/Shupian0510/Ludonimbus-NX/releases.atom",
       "repo": "Shupian0510/Ludonimbus-NX",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "switch1"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1482120613",
+      "name": "switch-shell",
+      "url": "https://github.com/TrueBad0ur/switch-shell/releases.atom",
+      "repo": "TrueBad0ur/switch-shell",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "switch1"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1451202113",
+      "name": "switch-playtime-tracker",
+      "url": "https://github.com/gowithme-club/switch-playtime-tracker/releases.atom",
+      "repo": "gowithme-club/switch-playtime-tracker",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "switch1"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1481458310",
+      "name": "NiuTV",
+      "url": "https://github.com/wilsonhuangau/NiuTV/releases.atom",
+      "repo": "wilsonhuangau/NiuTV",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "switch1"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1481458197",
+      "name": "Comicat",
+      "url": "https://github.com/wilsonhuangau/Comicat/releases.atom",
+      "repo": "wilsonhuangau/Comicat",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "switch1"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1481458089",
+      "name": "VidFox",
+      "url": "https://github.com/wilsonhuangau/VidFox/releases.atom",
+      "repo": "wilsonhuangau/VidFox",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "switch1"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1481512854",
+      "name": "se-hub",
+      "url": "https://github.com/lehoaian/se-hub/releases.atom",
+      "repo": "lehoaian/se-hub",
       "category": "homebrew",
       "language": "en",
       "platforms": [
