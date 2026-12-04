@@ -1,9 +1,47 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-03T19:43:43.911158+00:00",
+  "generated_at": "2026-12-04T10:22:11.942007+00:00",
   "source_url": "https://vip.gamers520.com/wp-json/wp/v2/posts?categories=2&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "Switch 23.5.0固件+1.12.2整合包系统稳定版",
+      "original_url": "https://vip.gamers520.com/122908.html",
+      "published_at": "2026-12-03T22:30:19Z",
+      "summary": "Switch 23.5.0固件+1.12.2心悦整合包=最新配套完美使用",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-04T01:27:53Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "firmware_update"
+      ]
+    },
+    {
+      "title": "Switch Firmware 历代固件+23.5.0",
+      "original_url": "https://vip.gamers520.com/61541.html",
+      "published_at": "2026-12-03T22:00:49Z",
+      "summary": "大气层整合包:点我 解压密码:laoquzhang.com Switch Firmware固件最新版、NS 历史版本获取列表： — Switch Firmware 23.5.0 百度:ht …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-04T01:25:20Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "firmware_update"
+      ]
+    },
     {
       "title": "勇者斗恶龙怪物仙境4|豪华中文|本体+1.0.1升补+20DLC|NSP|",
       "original_url": "https://vip.gamers520.com/127274.html",
@@ -1645,7 +1683,7 @@
       "platform": [
         "switch1"
       ],
-      "summary_checked_at": "2026-11-30T11:54:58.617018+00:00"
+      "summary_checked_at": "2026-12-04T10:22:14.370803+00:00"
     },
     {
       "title": "狸狸 胖哒的夏日 TANUKI Pon’s Summer|官方中文|本体+v1.0.28494.20.12升补|NSP|",
@@ -1843,38 +1881,6 @@
       "evidence": "community",
       "summary_origin": "publisher_excerpt",
       "updated_at": "2026-11-05T02:33:05Z",
-      "platform": [
-        "switch1"
-      ]
-    },
-    {
-      "title": "寂静岭PT|移植版|",
-      "original_url": "https://vip.gamers520.com/125339.html",
-      "published_at": "2026-11-04T21:05:17Z",
-      "summary": "游戏采用了极为创新的“无限循环走廊”设计，玩家将在栋看似平常却充满诡异气氛的住宅走廊中不断循环行走。 随着每一次走廊的重置，环境细节、声音效果与超自然现象会层层递进，配合逼真的视觉效果与极具压迫感的声 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-05T02:33:03Z",
-      "platform": [
-        "switch1"
-      ]
-    },
-    {
-      "title": "但丁的地狱|汉化中文|移植版|",
-      "original_url": "https://vip.gamers520.com/125341.html",
-      "published_at": "2026-11-04T21:06:42Z",
-      "summary": "游戏背景设定在第三次十字军东征时期，主角但丁为了从冥王路西法手中救回未婚妻比阿特丽斯的灵魂， 手持死神的镰刀并借助圣十字架的力量，纵身杀入地狱。玩家将依次闯过地狱的九层苦难圈（包括地狱边境、色欲、暴食 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-05T02:33:02Z",
       "platform": [
         "switch1"
       ]

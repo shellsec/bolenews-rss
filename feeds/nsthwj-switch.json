@@ -1,9 +1,101 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-03T19:44:04.232326+00:00",
+  "generated_at": "2026-12-04T10:22:32.493893+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
+    {
+      "id": "95778d464bf1068579a3aced47ebf5699b93acc73114a6efb78245aefc85d8b9",
+      "title": "直到那时|Until Then中文",
+      "original_url": "https://nsthwj.cn/game/switch/11537",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "《直到那时》在一个仍在从灾难中恢复的世界里，马克·博尔哈和他的朋友们在高中新学年的欢乐和痛苦中穿行。在典型的青少年卧室里醒来，练习钢琴，争分夺秒地完成作业，建立（和燃烧）关系，回忆高中生活的日常不安全感。 也就是说，直到一场决定性的会议引发连锁反应，颠覆了马克的生活。人们消失了，记忆变得不可靠。在这场叙事冒险中，马克…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.9",
+      "updated_at": "2026-12-04T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-04T10:22:33.798914+00:00"
+    },
+    {
+      "id": "d63063284505f62d944707643d48704d929174a5741f2ec6622632d925e0d2d8",
+      "title": "艾瑞：四季幻境|Aery - Four Season",
+      "original_url": "https://nsthwj.cn/game/switch/138555",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "《Aery – 四季》是一款充满休闲氛围、以故事为驱动的飞行探险游戏。它带领玩家穿梭于一个不断变换季节的生动世界之中。玩家扮演一只微小的鸟形精灵，随着脚下土地从开花到成熟、再到凋零、最终结冰，缓缓向前飞行——一整个年度的景象就这样在每一次羽翼拍动中逐渐展现出来。 游戏从春天的伊始开始：玩家在开满粉色和白色花朵的果园上…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-04T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-04T10:22:34.770496+00:00"
+    },
+    {
+      "id": "6abc64d6d9f62b59ea65778e55317fb36aea85966f9b127784de4a96a7a2d074",
+      "title": "缄默祸运|Mouthwashing中文",
+      "original_url": "https://nsthwj.cn/game/switch/138554",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "图尔帕号飞船的五名船员被困在空旷的太空中，情况一直在走下坡路。老天对他们弃之不顾。 《Mouthwashing》是一款第一人称恐怖游戏，讲述一艘失事太空货船上，濒临死亡的船员的故事。 谁会知道老船长丘利能做到什么？他大概以为，让船员为他陪葬是天经地义的事。但有些人连自杀都做不好。丘利现在成了残废，肢体残缺、无法说话，…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-04T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-04T10:22:35.734281+00:00"
+    },
+    {
+      "id": "b21634020ae28a6c733a6cf6351076fd281e6189d1365ca03816ee307dfe96e2",
+      "title": "网易云Switch版[听音乐工具]",
+      "original_url": "https://nsthwj.cn/game/switch/138546",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后将两个文件夹覆盖到1盘根目录 [必须用读卡器传输] 2.回到桌面打开相册点击 [应用仓库]Sphaira 没有的话换系统包  3.选择需要安装前端的工具 按X键 4.选择 安装前端应用 选项 5.点击创建前端启动器…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：6.0",
+      "updated_at": "2026-12-04T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-04T10:22:36.764683+00:00"
+    },
     {
       "id": "0b1e99949e174352fd1a5d893a5e5ca9e824ded54f4a1375622bdc560734d63b",
       "title": "星之侵略者|StarVaders中文",
@@ -1366,8 +1458,8 @@
       "title": "X战警前传：金刚狼|X-Men Origins: Wolverine中文",
       "original_url": "https://nsthwj.cn/game/switch/138475",
       "source_name": "NS头号玩家 SWITCH",
-      "summary": "",
-      "summary_origin": "publisher_game_index",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
+      "summary_origin": "publisher_description",
       "content": "",
       "image_url": "",
       "published_at": "",
@@ -1381,15 +1473,16 @@
       "download_status": "not_verified",
       "version": "最新版本：0.1.34",
       "updated_at": "2026-11-28T00:00:00+08:00",
-      "update_date_precision": "day"
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-04T10:22:37.730273+00:00"
     },
     {
       "id": "723a396e6d65076eab9c9bb6ceba83ab183c9c73d818585c0a1bf9f9cd2c076d",
       "title": "真人快打：少林武僧|Mortal Kombat: Shaolin Monks",
       "original_url": "https://nsthwj.cn/game/switch/138476",
       "source_name": "NS头号玩家 SWITCH",
-      "summary": "",
-      "summary_origin": "publisher_game_index",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 真人快打：少林武僧人 进入游戏 4.完美运行",
+      "summary_origin": "publisher_description",
       "content": "",
       "image_url": "",
       "published_at": "",
@@ -1403,15 +1496,16 @@
       "download_status": "not_verified",
       "version": "最新版本：0.5.0",
       "updated_at": "2026-11-28T00:00:00+08:00",
-      "update_date_precision": "day"
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-04T10:22:38.878541+00:00"
     },
     {
       "id": "fd9c79e30c46c7acffcb0b7d7a9a60503a9507b86dc7d76824ac55b7b2554d59",
       "title": "轩辕剑外传：汉之云|Xuan-Yuan Sword: The Han Clouds中文",
       "original_url": "https://nsthwj.cn/game/switch/138479",
       "source_name": "NS头号玩家 SWITCH",
-      "summary": "",
-      "summary_origin": "publisher_game_index",
+      "summary": "《轩辕剑外传 汉之云》是一款单人回合制角色扮演游戏，游戏背景设定为英雄辈出的三国乱世。本作与《轩辕剑伍 一剑凌云山海情》、《轩辕剑外传 云之遥》合称「轩辕剑伍系列三部曲」。《轩辕剑外传 汉之云》故事发生在《轩辕剑外传 云之遥》之后、《轩辕剑伍 一剑凌云山海情》之前。 游戏故事 纪元二二○年，立国四百余年的大汉帝国，疆…",
+      "summary_origin": "publisher_description",
       "content": "",
       "image_url": "",
       "published_at": "",
@@ -1425,7 +1519,8 @@
       "download_status": "not_verified",
       "version": "最新版本：1.0.0",
       "updated_at": "2026-11-28T00:00:00+08:00",
-      "update_date_precision": "day"
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-04T10:22:39.767272+00:00"
     },
     {
       "id": "7aae8983b9fd9fd17fd8edf846c8e0b2add4bf2ea93de6c22d1fcd1f9e6985c4",
@@ -1754,8 +1849,8 @@
       "title": "尼尔：型态|NieR Gestalt",
       "original_url": "https://nsthwj.cn/game/switch/138465",
       "source_name": "NS头号玩家 SWITCH",
-      "summary": "",
-      "summary_origin": "publisher_game_index",
+      "summary": "游戏开篇的序章设定于 2049 年夏天的一场暴风雪中。在一家破败的现代杂货店里，尼尔（由杰米森・普莱斯配音）为保护身患重病的小女儿约拿（由希瑟・霍根配音），奋力抵挡着空灵怪物的袭击。击败怪物后，他查看约拿的状况，发现她已开始剧烈咳嗽。画面随后跳转至 1312 年后，玩家会看到两个看似与序章中相同的角色，如今生活在一座…",
+      "summary_origin": "publisher_description",
       "content": "",
       "image_url": "",
       "published_at": "",
@@ -1769,7 +1864,8 @@
       "download_status": "not_verified",
       "version": "最新版本：1.0.0",
       "updated_at": "2026-11-27T00:00:00+08:00",
-      "update_date_precision": "day"
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-04T10:22:40.792312+00:00"
     },
     {
       "id": "477f42b883e4b23e1b327b7d7fcce49401b169f4b4b42ea1ddc6fbcc48b00ab9",
@@ -2207,98 +2303,6 @@
       "updated_at": "2026-11-25T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-11-25T17:26:51.277597+00:00"
-    },
-    {
-      "id": "1f09bb445ec697b19929741daf823c9b698692e0e95125abd7819372259da985",
-      "title": "[移植游戏]最终幻想13-2|Final Fantasy XIII-2",
-      "original_url": "https://nsthwj.cn/game/switch/138247",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 Final Fantasy XIII-2 进入游戏 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.1.0",
-      "updated_at": "2026-11-25T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-25T17:26:52.488581+00:00"
-    },
-    {
-      "id": "d8546a03b4c70f97f64249427f5d240ec572c5d3b3e87fe6db7fb3e61f952d57",
-      "title": "静谧田园|Village in the Shade中文",
-      "original_url": "https://nsthwj.cn/game/switch/134814",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "由“夜回”系列制作团队打造的最新作品，田园生活中的慢活体验 静谧的生活，有时 《静谧田园》是由“夜回”系列制作团队所打造， 以洋溢怀旧气氛的乡间村落为舞台的生活模拟游戏。 在投身耕作与畜牧时，还能一边享受钓鱼或狩猎的乐趣，或与村民深入交流—— 体验那令人怀念的，静谧悠闲的田园生活。 故事简介 年幼的主角迷路在山中徘徊…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.3.0含1.3.0金手指",
-      "updated_at": "2026-11-25T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-25T17:26:53.975074+00:00"
-    },
-    {
-      "id": "96d2edfb65685fe594c4aef673ade1074c7be3b8666ce79dfa8a8bd5f74521a0",
-      "title": "[移植游戏]路易的鬼屋|路易吉洋馆|Luigi's Mansion汉化",
-      "original_url": "https://nsthwj.cn/game/switch/137808",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 Luigi's Mansion 进入游戏 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-11-25T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-25T17:26:55.082314+00:00"
-    },
-    {
-      "id": "4f09f8ac7fe9c242477c4c64d9a5ac28fbe6985f9ad37026433b5aadf310eaff",
-      "title": "喵斯快跑|Muse Dash中文",
-      "original_url": "https://nsthwj.cn/game/switch/529",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "和三位可爱的小姐姐一起修复被镜像代码篡改的世界谱吧！ 这里是狂拽跑酷和传统音游结合的世界★——Muse Dash!! 是的没错 您就是我们命中注定的Master啊！ 什么？！手残？喵喵喵？tan90°！ 没有关系！就算不擅长动作类游戏, 也可以踏着动次打次的音乐节拍跨越重重难关哦！ 选择你喜爱的卡哇伊小姐姐穿过童话般…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：6.7.0",
-      "updated_at": "2026-11-25T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-25T17:26:56.271824+00:00"
     }
   ]
 }

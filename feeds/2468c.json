@@ -1,9 +1,197 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-03T19:43:39.018905+00:00",
+  "generated_at": "2026-12-04T10:22:06.714027+00:00",
   "source_url": "https://2468c.com/wp-json/wp/v2/posts?categories=53,65,111,112,141,146,147&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "马力欧赛车世界.Mario Kart World",
+      "original_url": "https://2468c.com/122526.html",
+      "published_at": "2026-12-04T02:07:17Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-04T02:07:25Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5",
+      "summary_checked_at": "2026-12-04T10:22:08.532409+00:00"
+    },
+    {
+      "title": "吉米克！2 Gimmick 2",
+      "original_url": "https://2468c.com/122524.html",
+      "published_at": "2026-12-04T01:56:24Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-04T01:56:24Z",
+      "platform": [
+        "ps4"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "不要害怕 Dont Be Afraid",
+      "original_url": "https://2468c.com/122522.html",
+      "published_at": "2026-12-04T01:52:38Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-04T01:52:38Z",
+      "platform": [
+        "ps4"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "南极 88 Antarctica 88",
+      "original_url": "https://2468c.com/122520.html",
+      "published_at": "2026-12-04T01:46:58Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-04T01:46:58Z",
+      "platform": [
+        "ps4"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "寂静岭2 – 豪华版.SILENT HILL 2 – Digital Deluxe",
+      "original_url": "https://2468c.com/103674.html",
+      "published_at": "2026-12-04T01:23:16Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-04T01:25:51Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "心灵杀手2.Alan Wake II",
+      "original_url": "https://2468c.com/112375.html",
+      "published_at": "2026-12-04T01:20:31Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-04T01:22:46Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "冲就完事模拟器.PowerWash Simulator",
+      "original_url": "https://2468c.com/104807.html",
+      "published_at": "2026-12-04T01:15:44Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-04T01:16:17Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "模拟建筑：黄金版.Construction Simulator Gold Edition",
+      "original_url": "https://2468c.com/115868.html",
+      "published_at": "2026-12-04T01:10:31Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-04T01:13:32Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "杏林物语.Potion Permit",
+      "original_url": "https://2468c.com/107474.html",
+      "published_at": "2026-12-04T01:07:19Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-04T01:08:56Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "星球大战 绝地：陨落的武士团 – 豪华版.STAR WARS Jedi: Fallen Order Deluxe Edition",
+      "original_url": "https://2468c.com/82178.html",
+      "published_at": "2026-12-04T01:04:45Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-04T01:05:41Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "终末：灭绝永恒.Endling Extinction is Forever",
+      "original_url": "https://2468c.com/108930.html",
+      "published_at": "2026-12-04T01:00:45Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-04T01:01:10Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
     {
       "title": "我的世界：传奇 Minecraft Legends",
       "original_url": "https://2468c.com/106747.html",
@@ -1527,193 +1715,6 @@
       "language": "zh-Hans",
       "evidence": "community",
       "updated_at": "2026-11-25T11:58:25Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "海上霸主.King of Seas",
-      "original_url": "https://2468c.com/60824.html",
-      "published_at": "2023-12-13T16:18:46Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-25T11:57:53Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "伤痕累累.Scars Above",
-      "original_url": "https://2468c.com/60813.html",
-      "published_at": "2023-12-13T16:16:46Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-25T11:57:11Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "山脊赛车2.Ridge Racer 2",
-      "original_url": "https://2468c.com/60804.html",
-      "published_at": "2023-12-13T16:15:10Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-25T11:56:43Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "失落余烬.LOST EMBER",
-      "original_url": "https://2468c.com/60774.html",
-      "published_at": "2023-12-13T16:11:25Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-25T11:55:56Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "超级领地.Supraland",
-      "original_url": "https://2468c.com/60766.html",
-      "published_at": "2023-12-13T16:10:27Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-25T11:55:29Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "爆破杰克.Explosive Jake",
-      "original_url": "https://2468c.com/60758.html",
-      "published_at": "2023-12-13T16:09:18Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-25T11:55:00Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "塌方.Collapsed",
-      "original_url": "https://2468c.com/60740.html",
-      "published_at": "2023-12-13T16:06:13Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-25T11:54:28Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "墨池镇.Trüberbrook",
-      "original_url": "https://2468c.com/60707.html",
-      "published_at": "2023-12-12T16:36:43Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-25T11:53:49Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "白色情人节：恐怖学校 – 终极恐惧版.White Day: A Labyrinth Named School – Ultimate Horror Edition",
-      "original_url": "https://2468c.com/60698.html",
-      "published_at": "2023-12-12T16:34:49Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-25T11:53:18Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "出击飞龙.Strider",
-      "original_url": "https://2468c.com/60689.html",
-      "published_at": "2023-12-12T16:33:36Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-25T11:52:54Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "北大西洋商业捕鱼：增强版.Fishing: North Atlantic – Enhanced Edition",
-      "original_url": "https://2468c.com/60675.html",
-      "published_at": "2023-12-12T16:32:17Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-25T11:52:16Z",
       "platform": [
         "ps4"
       ],

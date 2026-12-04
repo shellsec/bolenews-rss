@@ -1,9 +1,193 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-03T19:44:20.165897+00:00",
+  "generated_at": "2026-12-04T10:22:44.179485+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
+    {
+      "id": "95778d464bf1068579a3aced47ebf5699b93acc73114a6efb78245aefc85d8b9",
+      "title": "直到那时|Until Then中文",
+      "original_url": "https://nsthwj.cn/game/switch/11537",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "《直到那时》在一个仍在从灾难中恢复的世界里，马克·博尔哈和他的朋友们在高中新学年的欢乐和痛苦中穿行。在典型的青少年卧室里醒来，练习钢琴，争分夺秒地完成作业，建立（和燃烧）关系，回忆高中生活的日常不安全感。 也就是说，直到一场决定性的会议引发连锁反应，颠覆了马克的生活。人们消失了，记忆变得不可靠。在这场叙事冒险中，马克…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.9",
+      "updated_at": "2026-12-04T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-04T10:22:33.798914+00:00"
+    },
+    {
+      "id": "d63063284505f62d944707643d48704d929174a5741f2ec6622632d925e0d2d8",
+      "title": "艾瑞：四季幻境|Aery - Four Season",
+      "original_url": "https://nsthwj.cn/game/switch/138555",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "《Aery – 四季》是一款充满休闲氛围、以故事为驱动的飞行探险游戏。它带领玩家穿梭于一个不断变换季节的生动世界之中。玩家扮演一只微小的鸟形精灵，随着脚下土地从开花到成熟、再到凋零、最终结冰，缓缓向前飞行——一整个年度的景象就这样在每一次羽翼拍动中逐渐展现出来。 游戏从春天的伊始开始：玩家在开满粉色和白色花朵的果园上…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-04T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-04T10:22:34.770496+00:00"
+    },
+    {
+      "id": "6abc64d6d9f62b59ea65778e55317fb36aea85966f9b127784de4a96a7a2d074",
+      "title": "缄默祸运|Mouthwashing中文",
+      "original_url": "https://nsthwj.cn/game/switch/138554",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "图尔帕号飞船的五名船员被困在空旷的太空中，情况一直在走下坡路。老天对他们弃之不顾。 《Mouthwashing》是一款第一人称恐怖游戏，讲述一艘失事太空货船上，濒临死亡的船员的故事。 谁会知道老船长丘利能做到什么？他大概以为，让船员为他陪葬是天经地义的事。但有些人连自杀都做不好。丘利现在成了残废，肢体残缺、无法说话，…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-04T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-04T10:22:35.734281+00:00"
+    },
+    {
+      "id": "b21634020ae28a6c733a6cf6351076fd281e6189d1365ca03816ee307dfe96e2",
+      "title": "网易云Switch版[听音乐工具]",
+      "original_url": "https://nsthwj.cn/game/switch/138546",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后将两个文件夹覆盖到1盘根目录 [必须用读卡器传输] 2.回到桌面打开相册点击 [应用仓库]Sphaira 没有的话换系统包  3.选择需要安装前端的工具 按X键 4.选择 安装前端应用 选项 5.点击创建前端启动器…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：6.0",
+      "updated_at": "2026-12-04T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-04T10:22:36.764683+00:00"
+    },
+    {
+      "id": "b86a029aad9271b2c6aed85fa90f7094ba0f00715747e662c4859495c13c698a",
+      "title": "代号：海洋守护者|Codename: Ocean Keeper中文",
+      "original_url": "https://nsthwj.cn/game/ps4/138556",
+      "source_name": "NS头号玩家 PS4",
+      "summary": "探索地牢，迎战成群怪物，在广阔的地图上求生。这就是《Ocean Keeper》，一款融合塔防元素的动作 Roguelike 游戏。在洞穴中开采资源，自定义你的 Mech Spider，升级武器，直面绝不手下留情的危险 BOSS！",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "ps4"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.05 系统要求：≥ 5.05",
+      "updated_at": "2026-12-04T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-04T10:22:47.220238+00:00"
+    },
+    {
+      "id": "e672eecc553b4834ab5f671f8133680819133cfff677ff688499aaf63b36025a",
+      "title": "玩具总动员：复古大集合|Toy Story: Retro Roundup中文",
+      "original_url": "https://nsthwj.cn/game/ps4/138553",
+      "source_name": "NS头号玩家 PS4",
+      "summary": "与胡迪、巴斯光年等经典角色一起重返安迪的房间——《Toy Story: Retro Roundup!》来了！本合集收录了五款游戏，包括四款《Toy Story》作品和《A Bug’s Life》。所有游戏均经过体验优化与升级，并加入了幕后花絮内容。",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "ps4"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.03 系统要求：≥ 5.05",
+      "updated_at": "2026-12-04T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-04T10:22:48.245535+00:00"
+    },
+    {
+      "id": "f637b2a7b8b251899123d82900d0d1f8b621ea246c6620dce45304ad00d41e87",
+      "title": "最好的一个月|Best Month Ever中文",
+      "original_url": "https://nsthwj.cn/game/ps4/138552",
+      "source_name": "NS头号玩家 PS4",
+      "summary": "🚗 在二十世纪六十年代末的美国，与露易丝同行，开启一段人生中最重要的旅途，参与她跌宕起伏的情感历程，设法引导她的儿子米奇学会如何驾驭这个颇为残酷的现代世界。 您的选择至关重要！✅",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "ps4"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.02 系统要求：≥ 5.05",
+      "updated_at": "2026-12-04T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-04T10:22:49.137228+00:00"
+    },
+    {
+      "id": "0594f5f2fdfc4b5059be8d34b603f7f6fb82bd9eb7cdaf0483e7a4b1ad61f26c",
+      "title": "福尔摩斯的遗嘱|The Testament of Sherlock Holmes中文",
+      "original_url": "https://nsthwj.cn/game/ps4/138551",
+      "source_name": "NS头号玩家 PS4",
+      "summary": "Become the greatest detective of all time in The Testament of Sherlock Holmes, a twisting, turning investigation game set in a faithfully-reproduced London of…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "ps4"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.00 系统要求：≥ 9.00",
+      "updated_at": "2026-12-04T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-04T10:22:50.085988+00:00"
+    },
     {
       "id": "0b1e99949e174352fd1a5d893a5e5ca9e824ded54f4a1375622bdc560734d63b",
       "title": "星之侵略者|StarVaders中文",
@@ -1056,8 +1240,8 @@
       "title": "彩虹万岁|Hail to the Rainbow中文",
       "original_url": "https://nsthwj.cn/game/ps4/138530",
       "source_name": "NS头号玩家 PS4",
-      "summary": "",
-      "summary_origin": "publisher_game_index",
+      "summary": "一个名叫伊格纳特的孤独年轻人的故事，他在危险而阴暗的后末日赛博朋克世界中生存。你将面对新现实的挑战，了解可怕的秘密。",
+      "summary_origin": "publisher_description",
       "content": "",
       "image_url": "",
       "published_at": "",
@@ -1071,7 +1255,8 @@
       "download_status": "not_verified",
       "version": "最新版本：1.01 系统要求：≥ 5.05",
       "updated_at": "2026-12-02T00:00:00+08:00",
-      "update_date_precision": "day"
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-04T10:22:51.044739+00:00"
     },
     {
       "id": "989886f1dee4ae94226889268b8d5116d5615c05b26cc4d4f8e624be82d56aef",
@@ -1281,98 +1466,6 @@
       "summary_checked_at": "2026-12-01T21:37:29.550657+00:00"
     },
     {
-      "id": "9e817f6e0fab82ce05fd4ac8daa4b68401a981dfef688e4d2dd584d5602a001a",
-      "title": "吸血鬼治疗师|Vampire Therapist",
-      "original_url": "https://nsthwj.cn/game/switch/138508",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "用真正的认知行为疗法，引导吸血鬼克服数百年的情感包袱、数十年的妄想症和偶尔的自暴自弃，成为一名吸血鬼治疗师！即使是吸血鬼，也需要一个可以依靠的肩膀。",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-01T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-01T21:37:30.564196+00:00"
-    },
-    {
-      "id": "b71b0e4209ccbd19808a8a7dd0627566379d4f467ebb37460045b0f1c6906832",
-      "title": "魂灵|魂灵契约|Soulkin",
-      "original_url": "https://nsthwj.cn/game/switch/138507",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "在《Soulkin》中，世界的命运握于你手。扮演由星球之魂召唤的女英雄 Nadia，拯救即将被腐化侵蚀的 Ankiril：运用她独特的能力收集并强化魂灵，在六边形网格地图上进行回合制策略战斗，展开一场 Roguelite 冒险。",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-01T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-01T21:37:31.937184+00:00"
-    },
-    {
-      "id": "da0223e38084dc131cc11ade4f289363966106e9191af1b0824662db02268c88",
-      "title": "我们身边的狼|与狼同行：重制版|The Wolf Among Us Remastered",
-      "original_url": "https://nsthwj.cn/game/switch/138506",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "重返寓言镇，进入《与狼同行》重制版——这是 Telltale 广受赞誉的黑色叙事惊悚作品的权威版本，灵感来自 DC 获奖漫画系列《寓言》。 《与狼同行》广受评论界赞誉，成为其世代最受称颂的故事驱动冒险之一，因其令人难忘的角色、犀利的写作和有意义的玩家选择而备受好评。 本权威版本经过完全重制，拥有增强画面和现代化呈现，…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.1",
-      "updated_at": "2026-12-01T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-01T21:37:32.950147+00:00"
-    },
-    {
-      "id": "74a6565924a847f2994af1d91c34c91344a352e93976aefc5b2f201358cd0e7d",
-      "title": "周末快乐|ハッピーウィークエンド",
-      "original_url": "https://nsthwj.cn/game/switch/138505",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "大学生活——那是可以用来学习、运动、谈恋爱以及打工的时光，也是唯一可以随心安排自己时间的时期。处于这样的过渡阶段的主角山吹凑人，也尽情享受着这份自由。他喝酒、娱乐、学习、烦恼，还谈了恋爱，但渐渐开始对这种混日子的生活方式产生疑问。 到了三年级的春天，他决定改变自己的态度，于是便有了许多新的邂逅：有那些曾经照顾过他的学…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-01T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-02T17:38:44.057230+00:00"
-    },
-    {
       "id": "e890a0ce272f5dc2c8936770f78ef20aef8063716b3cc5e4118907ea51468565",
       "title": "使命召唤22：黑色行动7|Call of Duty®: Black Ops 7",
       "original_url": "https://nsthwj.cn/game/pc/138509",
@@ -1441,11 +1534,11 @@
       "summary_checked_at": "2026-12-02T17:38:52.479563+00:00"
     },
     {
-      "id": "b326ce64c2db9b79160f01a46363aef728874ffc6f47cf5b36d63f74f62b7142",
-      "title": "吸血僵尸猎人布菲|Buffy the Vampire Slayer",
-      "original_url": "https://nsthwj.cn/game/switch/138504",
+      "id": "9e817f6e0fab82ce05fd4ac8daa4b68401a981dfef688e4d2dd584d5602a001a",
+      "title": "吸血鬼治疗师|Vampire Therapist",
+      "original_url": "https://nsthwj.cn/game/switch/138508",
       "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 Buffy the Vampire Slayer 进入游戏 4.完美运行",
+      "summary": "用真正的认知行为疗法，引导吸血鬼克服数百年的情感包袱、数十年的妄想症和偶尔的自暴自弃，成为一名吸血鬼治疗师！即使是吸血鬼，也需要一个可以依靠的肩膀。",
       "summary_origin": "publisher_description",
       "content": "",
       "image_url": "",
@@ -1458,10 +1551,10 @@
       ],
       "category": "discovery",
       "download_status": "not_verified",
-      "version": "最新版本：1.0.1",
+      "version": "最新版本：1.0.0",
       "updated_at": "2026-12-01T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-03T19:44:15.907652+00:00"
+      "summary_checked_at": "2026-12-01T21:37:30.564196+00:00"
     },
     {
       "id": "a754f3876d8ddaf517e053c0cf1df622cb5e341f3da19b8fb4fc7a9b9a057918",
@@ -2177,98 +2270,6 @@
       "updated_at": "2026-11-23T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-11-24T02:23:28.072421+00:00"
-    },
-    {
-      "id": "e9120fa866453301172653e76226654a15728fd101e5bb69911e3f415e187783",
-      "title": "质量效应：仙女座|Mass Effect: Andromeda中文",
-      "original_url": "https://nsthwj.cn/game/ps4/12612",
-      "source_name": "NS头号玩家 PS4",
-      "summary": "《Mass Effect™：Andromeda》将带着玩家探索远在银河系之外的仙女星系。",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "ps4"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.10系统要求：≥ 5.05",
-      "updated_at": "2026-11-23T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-30T11:55:50.213858+00:00"
-    },
-    {
-      "id": "eb4ccf4deb0bae2f26ca4ce64de996d5c38883d4aded7d2137371428dfbcd35f",
-      "title": "地狱魅魔|Succubus中文",
-      "original_url": "https://nsthwj.cn/game/ps4/137984",
-      "source_name": "NS头号玩家 PS4",
-      "summary": "成为一个为情欲而生的恶魔女祭司，使用独特神力，向敌人发起复仇。重夺你的王国，让地狱在你的魔蹄下颤抖！不愿在你面前屈膝者都将被置于死地。",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "ps4"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.05 系统要求：≥ 5.05",
-      "updated_at": "2026-11-10T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-10T06:30:17.847489+00:00"
-    },
-    {
-      "id": "4170d2a2e89bd446eaf65e53ebe48a41f1569414045688851b6fe2c375a7c0c1",
-      "title": "旺达与巨像：重制版|Shadow of the Colossus中文",
-      "original_url": "https://nsthwj.cn/game/ps4/12517",
-      "source_name": "NS头号玩家 PS4",
-      "summary": "最后的一击 - 是那么令人痛心。 为了拯救少女的性命，汪达毫不畏惧地与比自己要巨大几十倍的巨像对峙，以智慧与勇气不断进行挑战。 一心一意为了“拯救少女”的他即将面对的，究竟是希望，抑或是…… 自 2005 年 PlayStation®2 发售以来，受到世界各地极高评价的“汪达与巨像”，将完全重制并于 PlayStat…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "ps4"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.00 系统要求：≥ 5.05",
-      "updated_at": "2026-11-08T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-08T20:37:57.581689+00:00"
-    },
-    {
-      "id": "cb84d01748e12e37c2f635abc4ef6932989ec48400e003ebcdcc75034e6bbe8f",
-      "title": "墨西哥忍者|Mexican Ninja中文",
-      "original_url": "https://nsthwj.cn/game/ps4/137976",
-      "source_name": "NS头号玩家 PS4",
-      "summary": "这是一款疯狂的快节奏roguelike清版动作游戏，充满了粗犷、嚣张和超酷的元素！在这款复古2.5D街机风作品中，化身独一无二的墨西哥忍者，在新东京的街头杀出一条血路。还等什么呢？菜鸟忍者，让我瞧瞧你的本事吧！",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "ps4"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.04 系统要求：≥ 5.05",
-      "updated_at": "2026-11-08T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-08T20:37:58.533403+00:00"
     }
   ]
 }

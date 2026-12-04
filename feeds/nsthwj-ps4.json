@@ -1,9 +1,101 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-03T19:44:20.165897+00:00",
+  "generated_at": "2026-12-04T10:22:44.179485+00:00",
   "source_url": "https://nsthwj.cn/ps4",
   "items": [
+    {
+      "id": "b86a029aad9271b2c6aed85fa90f7094ba0f00715747e662c4859495c13c698a",
+      "title": "代号：海洋守护者|Codename: Ocean Keeper中文",
+      "original_url": "https://nsthwj.cn/game/ps4/138556",
+      "source_name": "NS头号玩家 PS4",
+      "summary": "探索地牢，迎战成群怪物，在广阔的地图上求生。这就是《Ocean Keeper》，一款融合塔防元素的动作 Roguelike 游戏。在洞穴中开采资源，自定义你的 Mech Spider，升级武器，直面绝不手下留情的危险 BOSS！",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "ps4"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.05 系统要求：≥ 5.05",
+      "updated_at": "2026-12-04T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-04T10:22:47.220238+00:00"
+    },
+    {
+      "id": "e672eecc553b4834ab5f671f8133680819133cfff677ff688499aaf63b36025a",
+      "title": "玩具总动员：复古大集合|Toy Story: Retro Roundup中文",
+      "original_url": "https://nsthwj.cn/game/ps4/138553",
+      "source_name": "NS头号玩家 PS4",
+      "summary": "与胡迪、巴斯光年等经典角色一起重返安迪的房间——《Toy Story: Retro Roundup!》来了！本合集收录了五款游戏，包括四款《Toy Story》作品和《A Bug’s Life》。所有游戏均经过体验优化与升级，并加入了幕后花絮内容。",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "ps4"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.03 系统要求：≥ 5.05",
+      "updated_at": "2026-12-04T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-04T10:22:48.245535+00:00"
+    },
+    {
+      "id": "f637b2a7b8b251899123d82900d0d1f8b621ea246c6620dce45304ad00d41e87",
+      "title": "最好的一个月|Best Month Ever中文",
+      "original_url": "https://nsthwj.cn/game/ps4/138552",
+      "source_name": "NS头号玩家 PS4",
+      "summary": "🚗 在二十世纪六十年代末的美国，与露易丝同行，开启一段人生中最重要的旅途，参与她跌宕起伏的情感历程，设法引导她的儿子米奇学会如何驾驭这个颇为残酷的现代世界。 您的选择至关重要！✅",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "ps4"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.02 系统要求：≥ 5.05",
+      "updated_at": "2026-12-04T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-04T10:22:49.137228+00:00"
+    },
+    {
+      "id": "0594f5f2fdfc4b5059be8d34b603f7f6fb82bd9eb7cdaf0483e7a4b1ad61f26c",
+      "title": "福尔摩斯的遗嘱|The Testament of Sherlock Holmes中文",
+      "original_url": "https://nsthwj.cn/game/ps4/138551",
+      "source_name": "NS头号玩家 PS4",
+      "summary": "Become the greatest detective of all time in The Testament of Sherlock Holmes, a twisting, turning investigation game set in a faithfully-reproduced London of…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "ps4"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.00 系统要求：≥ 9.00",
+      "updated_at": "2026-12-04T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-04T10:22:50.085988+00:00"
+    },
     {
       "id": "3a04b64daa9d707d663249d8c08ceeecec51cacaf28689962e45c42d5f7778ea",
       "title": "幻想生活i：转圈圈的龙和偷取时间的少女|Fantasy Life i: The Girl Who Steals Time中文",
@@ -354,8 +446,8 @@
       "title": "彩虹万岁|Hail to the Rainbow中文",
       "original_url": "https://nsthwj.cn/game/ps4/138530",
       "source_name": "NS头号玩家 PS4",
-      "summary": "",
-      "summary_origin": "publisher_game_index",
+      "summary": "一个名叫伊格纳特的孤独年轻人的故事，他在危险而阴暗的后末日赛博朋克世界中生存。你将面对新现实的挑战，了解可怕的秘密。",
+      "summary_origin": "publisher_description",
       "content": "",
       "image_url": "",
       "published_at": "",
@@ -369,7 +461,8 @@
       "download_status": "not_verified",
       "version": "最新版本：1.01 系统要求：≥ 5.05",
       "updated_at": "2026-12-02T00:00:00+08:00",
-      "update_date_precision": "day"
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-04T10:22:51.044739+00:00"
     },
     {
       "id": "db61c0790a21cf587ec1d371332280125c93ca64793a7eeb7d754331561a8777",
@@ -2266,7 +2359,7 @@
           "extraction_code": "jdsy"
         }
       ],
-      "summary_checked_at": "2026-12-02T17:38:53.639392+00:00"
+      "summary_checked_at": "2026-12-04T10:22:52.240970+00:00"
     },
     {
       "id": "ab7c206e9352b578ccd33269d35767111a6f67f2e01edcdb64c85f804f09e3b3",

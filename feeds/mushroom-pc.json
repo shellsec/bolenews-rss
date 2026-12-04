@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-03T19:44:55.299427+00:00",
+  "generated_at": "2026-12-04T10:23:12.514266+00:00",
   "source_url": "https://www.xn--ogtt23ghrb.cn/SEO/%E5%88%86%E7%B1%BB/PC%E6%B8%B8%E6%88%8F.html",
   "items": [
     {
@@ -437,6 +437,28 @@
         "pc"
       ],
       "category": "discovery"
+    },
+    {
+      "title": "艾尔登法环 单机+联机 v1.17.3 全DLC 送修改器+MOD+存档（Elden Ring）免安装中文版",
+      "original_url": "https://www.xn--ogtt23ghrb.cn/SEO/%E6%B8%B8%E6%88%8F/1655008.html",
+      "published_at": "2026-02-22T00:00:00+08:00",
+      "updated_at": "2026-02-22T00:00:00+08:00",
+      "update_date_precision": "day",
+      "image_url": "https://www.oupai.xyz/%E6%B8%B8%E6%88%8F%E5%B0%81%E9%9D%A2/1655008.webp",
+      "summary": "",
+      "content": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "source_name": "蘑菇屋 · PC游戏",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "tags": [
+        "game_update"
+      ],
+      "version": "v1.17.3"
     }
   ]
 }

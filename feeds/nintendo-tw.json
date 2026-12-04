@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-03T19:44:02.478310+00:00",
+  "generated_at": "2026-12-04T10:22:31.827083+00:00",
   "source_url": "https://www.nintendo.com/tw/topics",
   "items": [
     {
@@ -619,9 +619,9 @@
       "published_at": "",
       "evidence": "community",
       "language": "zh-Hant",
-      "content_scope": "summary",
-      "summary_checked_at": "2026-12-03T19:44:02.954864+00:00",
-      "summary_origin": "publisher_description"
+      "content_scope": "metadata",
+      "summary_origin": "publisher_description",
+      "summary_checked_at": "2026-12-03T19:44:02.954864+00:00"
     },
     {
       "id": "091ffaf740df3bb8d655fba06144413be99f85f2004ba021582b33e64b8a8c3a",
@@ -633,9 +633,9 @@
       "published_at": "",
       "evidence": "community",
       "language": "zh-Hant",
-      "content_scope": "summary",
-      "summary_checked_at": "2026-12-03T19:44:03.475507+00:00",
-      "summary_origin": "publisher_description"
+      "content_scope": "metadata",
+      "summary_origin": "publisher_description",
+      "summary_checked_at": "2026-12-03T19:44:03.475507+00:00"
     },
     {
       "id": "83b628a4582a2a8eeb0f10f0b1ae71a2284e569e75e1946dabedda562eeefe99",
@@ -647,8 +647,22 @@
       "published_at": "",
       "evidence": "community",
       "language": "zh-Hant",
+      "content_scope": "metadata",
+      "summary_origin": "publisher_description",
+      "summary_checked_at": "2026-12-03T19:44:04.004056+00:00"
+    },
+    {
+      "id": "ea4d85e414bdb5836ee0c828f9fd7a61828cdfd266a8a1b7a8a3a1d131ddcf9c",
+      "title": "Nintendo eShop 新作軟體資訊 12月4日（五）2026.12.4",
+      "original_url": "https://www.nintendo.com/tw/topics/article/49EktHcQQK4gpI1t4Gu4yM",
+      "summary": "Nintendo eShop 新作軟體資訊 12月4日（五）",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "evidence": "community",
+      "language": "zh-Hant",
       "content_scope": "summary",
-      "summary_checked_at": "2026-12-03T19:44:04.004056+00:00",
+      "summary_checked_at": "2026-12-04T10:22:32.253807+00:00",
       "summary_origin": "publisher_description"
     }
   ]
