@@ -1,6 +1,6 @@
 {
   "source": "2468c",
-  "attempted_at": "2026-12-04T10:22:06.714027+00:00",
+  "attempted_at": "2026-12-04T19:18:32.107097+00:00",
   "status": "ok",
   "robots_status": 403,
   "summary_count": 0,
@@ -16,5 +16,5 @@
     "https://2468c.com/wp-json/wp/v2/posts?categories=53,65,111,112,141,146,147&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
     "https://2468c.com/wp-json/wp/v2/posts?categories=53,65,111,112,141,146,147&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt&orderby=modified&order=desc"
   ],
-  "dropped_by_limit": 32
+  "dropped_by_limit": 21
 }

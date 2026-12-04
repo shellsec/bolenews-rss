@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-04T10:22:11.942007+00:00",
+  "generated_at": "2026-12-04T19:18:39.586507+00:00",
   "source_url": "https://vip.gamers520.com/wp-json/wp/v2/posts?categories=2&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
     {
@@ -1607,7 +1607,7 @@
         "game_update"
       ],
       "version": "1.26.62",
-      "summary_checked_at": "2026-12-01T02:42:01.015424+00:00"
+      "summary_checked_at": "2026-12-04T19:18:42.264454+00:00"
     },
     {
       "title": "哥斯拉 摧毁所有怪兽搏击 重制版|官方中文|本体+1.0.3升补|NSP|",

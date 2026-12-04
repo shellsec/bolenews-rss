@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-04T10:22:31.827083+00:00",
+  "generated_at": "2026-12-04T19:18:57.648263+00:00",
   "source_url": "https://www.nintendo.com/tw/topics",
   "items": [
     {
@@ -661,9 +661,9 @@
       "published_at": "",
       "evidence": "community",
       "language": "zh-Hant",
-      "content_scope": "summary",
-      "summary_checked_at": "2026-12-04T10:22:32.253807+00:00",
-      "summary_origin": "publisher_description"
+      "content_scope": "metadata",
+      "summary_origin": "publisher_description",
+      "summary_checked_at": "2026-12-04T10:22:32.253807+00:00"
     }
   ]
 }
