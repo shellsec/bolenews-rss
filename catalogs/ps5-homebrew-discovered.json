@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "config_version": 17,
+  "config_version": 18,
   "min_app_version": "0.1.4",
-  "generated_at": "2026-12-02T16:58:42.557732+00:00",
+  "generated_at": "2026-12-04T10:46:37.704507+00:00",
   "sources": [
     {
       "id": "gh-homebrew-395383178",
@@ -740,6 +740,74 @@
       "name": "ps5apple",
       "url": "https://github.com/voidfnc/ps5apple/releases.atom",
       "repo": "voidfnc/ps5apple",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "ps5"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1438989328",
+      "name": "Solanum",
+      "url": "https://github.com/Oliv3rmoon/Solanum/releases.atom",
+      "repo": "Oliv3rmoon/Solanum",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "ps5"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1437186504",
+      "name": "Mandrake",
+      "url": "https://github.com/Oliv3rmoon/Mandrake/releases.atom",
+      "repo": "Oliv3rmoon/Mandrake",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "ps5"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1437170606",
+      "name": "Datura",
+      "url": "https://github.com/Oliv3rmoon/Datura/releases.atom",
+      "repo": "Oliv3rmoon/Datura",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "ps5"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1437123580",
+      "name": "Physalis",
+      "url": "https://github.com/Oliv3rmoon/Physalis/releases.atom",
+      "repo": "Oliv3rmoon/Physalis",
       "category": "homebrew",
       "language": "en",
       "platforms": [
