@@ -1,9 +1,214 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-04T19:18:32.107097+00:00",
+  "generated_at": "2026-12-05T01:56:10.087329+00:00",
   "source_url": "https://2468c.com/wp-json/wp/v2/posts?categories=53,65,111,112,141,146,147&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "地狱男爵：怀尔德之网 Hellboy: Web of Wyrd",
+      "original_url": "https://2468c.com/107479.html",
+      "published_at": "2026-12-05T01:50:47Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-05T01:51:50Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5",
+      "summary_checked_at": "2026-12-05T01:56:12.105070+00:00"
+    },
+    {
+      "title": "寂静岭：短讯.Silent Hill: The Short Message",
+      "original_url": "https://2468c.com/105964.html",
+      "published_at": "2026-12-05T01:48:49Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-05T01:49:30Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "蓝精灵卡丁车.Smurfs Karting",
+      "original_url": "https://2468c.com/107483.html",
+      "published_at": "2026-12-05T01:46:24Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-05T01:47:23Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "蓝精灵2：绿石之囚.The Smurfs 2: The Prisoner of the Green Stone",
+      "original_url": "https://2468c.com/107467.html",
+      "published_at": "2026-12-05T01:44:09Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-05T01:45:45Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "蟹蟹寻宝奇遇 Another Crab’s Treasure",
+      "original_url": "https://2468c.com/108508.html",
+      "published_at": "2026-12-05T01:41:24Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-05T01:42:59Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "德米欧 x 龙与地下城：战痕 Demeo x Dungeons and Dragons Battlemarked",
+      "original_url": "https://2468c.com/122542.html",
+      "published_at": "2026-12-05T01:29:57Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-05T01:29:57Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "深黑探索 Into Black",
+      "original_url": "https://2468c.com/122540.html",
+      "published_at": "2026-12-05T01:29:52Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-05T01:29:52Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "染红小镇 VR Paint the Town Red VR",
+      "original_url": "https://2468c.com/122530.html",
+      "published_at": "2026-12-05T01:29:40Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-05T01:29:40Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "渔夫的故事 A Fisherman’s Tale",
+      "original_url": "https://2468c.com/122532.html",
+      "published_at": "2026-12-05T01:29:40Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-05T01:29:40Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "又一个渔夫的故事 Another Fisherman’s Tale",
+      "original_url": "https://2468c.com/122534.html",
+      "published_at": "2026-12-05T01:29:40Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-05T01:29:40Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "钢铁卫士：救赎 IRON GUARD Salvation",
+      "original_url": "https://2468c.com/122538.html",
+      "published_at": "2026-12-05T01:29:39Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-05T01:29:39Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "流浪汉：艰难的生活 Hobo Tough Life",
+      "original_url": "https://2468c.com/122544.html",
+      "published_at": "2026-12-05T01:28:54Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-05T01:28:54Z",
+      "platform": [
+        "ps4"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
     {
       "title": "马力欧赛车世界.Mario Kart World",
       "original_url": "https://2468c.com/122526.html",
@@ -1509,212 +1714,6 @@
       "language": "zh-Hans",
       "evidence": "community",
       "updated_at": "2026-11-27T01:52:14Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "EA Sports FC 27",
-      "original_url": "https://2468c.com/120460.html",
-      "published_at": "2026-11-27T01:50:35Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-27T01:51:51Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "夜回三 Yomawari: Lost in the Dark",
-      "original_url": "https://2468c.com/106109.html",
-      "published_at": "2026-01-15T03:45:08Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-27T01:50:44Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "狂野之心.The Wild at Heart",
-      "original_url": "https://2468c.com/60525.html",
-      "published_at": "2023-12-12T16:11:35Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-25T14:39:44Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-11-25T17:26:28.765750+00:00"
-    },
-    {
-      "title": "喷气机骑士.Jet Set Knights",
-      "original_url": "https://2468c.com/60956.html",
-      "published_at": "2023-12-13T16:37:38Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-25T12:42:42Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-11-26T01:51:34.865284+00:00"
-    },
-    {
-      "title": "如龙：极2.Yakuza Kiwami 2",
-      "original_url": "https://2468c.com/62225.html",
-      "published_at": "2023-12-17T16:15:10Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-25T12:38:05Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "迪士尼午后合集.The Disney Afternoon Collection",
-      "original_url": "https://2468c.com/62296.html",
-      "published_at": "2023-12-17T16:33:22Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-25T12:37:37Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "最后人类的水下历险.The Aquatic Adventure of the Last Human",
-      "original_url": "https://2468c.com/60947.html",
-      "published_at": "2023-12-13T16:36:40Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-25T12:00:33Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "魂.Tamashii",
-      "original_url": "https://2468c.com/60923.html",
-      "published_at": "2023-12-13T16:33:17Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-25T12:00:10Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "殖民者.The Colonists",
-      "original_url": "https://2468c.com/60915.html",
-      "published_at": "2023-12-13T16:32:07Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-25T11:59:47Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "创尸纪：豪华版.Deadcraft Deluxe Edition",
-      "original_url": "https://2468c.com/60876.html",
-      "published_at": "2023-12-13T16:26:53Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-25T11:59:20Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "醉杀狂魔.Big Drunk Satanic Massacre",
-      "original_url": "https://2468c.com/60863.html",
-      "published_at": "2023-12-13T16:25:02Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-25T11:58:55Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "矿坑之下.UnderMine",
-      "original_url": "https://2468c.com/60832.html",
-      "published_at": "2023-12-13T16:20:16Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-25T11:58:25Z",
       "platform": [
         "ps4"
       ],
