@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-05T01:56:36.203848+00:00",
+  "generated_at": "2026-12-05T10:56:31.280348+00:00",
   "source_url": "https://nsthwj.cn/pc",
   "items": [
     {
@@ -23,7 +23,139 @@
       "category": "discovery",
       "download_status": "not_verified",
       "version": "v1.0.2.1 抢先体验版（v11.29.05一键帧生成版｜实测60~110帧）",
-      "updated_at": "2026-12-04T00:00:00+08:00",
+      "updated_at": "2026-12-05T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "3516ecd8f67ff45c43f163365df18cad76189cdb6676292221340d499f46fd64",
+      "title": "星球大战：银河赛车手|STAR WARS: Galactic Racer",
+      "original_url": "https://nsthwj.cn/game/pc/138587",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《星球大战：银河赛车手》（STAR WARS: Galactic Racer，又名《星球大战：银河竞速》）2026 年 10 月发售重磅星战科幻竞速新作官方简体中文成品版！帝国覆灭后的法外之地外环星域，加入地下“银河联赛”，驾驭高速悬浮载具穿梭于各大星系赛道，在混乱与冲撞中角逐银河冠军！已封装为本站官方 V2 签名一键安装包，解压即玩。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "正式成品版（官方简体中文｜含一键安装）",
+      "updated_at": "2026-12-05T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "5b43bb9010d28cc46cdc26eb33b8c1c876441c74e441aa16aa962a172e5f8962",
+      "title": "使命召唤19：现代战争2|Call of Duty®: Modern Warfare® II",
+      "original_url": "https://nsthwj.cn/game/pc/138588",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《使命召唤19：现代战争2》（Call of Duty®: Modern Warfare® II 2022）32.89 GB 官方简体中文完整战役成品版！普莱斯上尉、幽灵、肥皂与盖兹领衔第 141 特遣队重返全球反恐一线，体验好莱坞级电影化单人剧情战役与精良战术枪械手感。已封装为本站官方 V2 签名一键安装包，解压即玩。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "完整战役成品版（官方简体中文｜含一键安装）",
+      "updated_at": "2026-12-05T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "e11946ab85c87b5633e6bb048b928954cffa5ed1d71be018b01a55f8c4e3a3d9",
+      "title": "T.S.K 战线指挥官|T.S.K Commander",
+      "original_url": "https://nsthwj.cn/game/pc/138592",
+      "source_name": "NS头号玩家 PC",
+      "summary": "以时间为唯一资源的即时战略：派步兵夺取旗帜、占领工厂，工厂便会为你生产所选的坦克、机甲和直升机。相连的领土让生产更快；摧毁敌方要塞即可获胜。3 大阵营、30 关全程配音任务、在线 1v1/2v2。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27087799",
+      "updated_at": "2026-12-05T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "a4d9fab3348359e567c87fc3043bfa99b6368d77ef29af98281f77965952ef61",
+      "title": "神话猎手|MYTHHUNT",
+      "original_url": "https://nsthwj.cn/game/pc/138591",
+      "source_name": "NS头号玩家 PC",
+      "summary": "独自行动，或与最多四名玩家合作，在危机四伏的开放森林中狩猎神秘生物。搜集补给、猎捕野生动物、制作装备并改装枪械。在每次遭遇中活下来，抵达撤离点，把来之不易的战利品带回猎人小屋。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.26984770",
+      "updated_at": "2026-12-05T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "54d64769831d08c5d427af861d147d5557f7473c88e57c4614387a9673dd4425",
+      "title": "烘焙人生：咖啡馆模拟器|The Roast - Coffee Shop Simulator",
+      "original_url": "https://nsthwj.cn/game/pc/138590",
+      "source_name": "NS头号玩家 PC",
+      "summary": "经营你自己的咖啡店，并与朋友一起游玩。将咖啡豆摆满柜台，创建菜单，自由设定价格，接待顾客订单，制作美味的咖啡。装饰并扩展你的咖啡店。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27029052",
+      "updated_at": "2026-12-05T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "71a5a97c1a9dab752029fb55877e013d170e4f84f35dfe734b07159db318eed7",
+      "title": "问君可同路|Going my way?",
+      "original_url": "https://nsthwj.cn/game/pc/138589",
+      "source_name": "NS头号玩家 PC",
+      "summary": "在这个人们不再入眠的世界里，你是一位列车长。人们正逐渐失去理智，而游荡者隐匿在人群之中。你的任务看似简单：将火车开到城市，观察乘客，并且永远不要忘记这列火车需要牺牲品。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27041688",
+      "updated_at": "2026-12-05T00:00:00+08:00",
       "update_date_precision": "day"
     },
     {
@@ -2069,138 +2201,6 @@
       "category": "discovery",
       "download_status": "not_verified",
       "version": "Build.12734593",
-      "updated_at": "2026-11-21T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "21a7b431dcca7c182c975b366452444df65f5f5248174e4691ed5788a316374b",
-      "title": "城堡满是猫|A Castle Full of Cats",
-      "original_url": "https://nsthwj.cn/game/pc/138278",
-      "source_name": "NS头号玩家 PC",
-      "summary": "“城堡满是猫”是一个关于猫咪的寻物类游戏。你需要找到城堡中所有被诅咒的猫。拯救每一只小猫并释放爱的力量！",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.11365142",
-      "updated_at": "2026-11-21T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "0af290438d8227e0a323b0e015b7e246fb8bc408938a072e8e115d74b711bb59",
-      "title": "我曾是少年|I Was a Teenage Exocolonist",
-      "original_url": "https://nsthwj.cn/game/pc/138269",
-      "source_name": "NS头号玩家 PC",
-      "summary": "在这款基于卡牌战斗的叙事RPG游戏中度过你外星星球上的青春期。探索、成长、坠入爱河。你在十年中做出的选择和掌握的技能将决定你的人生轨迹和你殖民地的生死存亡。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.11802051",
-      "updated_at": "2026-11-21T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "6cd43dd80b609662d87c141806d92ce3fb09caa1c72b0e95fa81dc69d28773a6",
-      "title": "Hob",
-      "original_url": "https://nsthwj.cn/game/pc/138211",
-      "source_name": "NS头号玩家 PC",
-      "summary": "改造Hob世界！曾打造出《火炬之光》和《火炬之光II》并屡获殊荣的Runic Games工作室现推出了一款全新动作冒险游戏。你的机会来了。把它带回家吧。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v1.7.3.0",
-      "updated_at": "2026-11-21T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "7dfe20e6f74b33ef0f136fcfb56daaa37c34d3b4a3126dceeef5e1be13d59d49",
-      "title": "塞勒尼 ～凋零～|Selene ~Apoptosis~",
-      "original_url": "https://nsthwj.cn/game/pc/138194",
-      "source_name": "NS头号玩家 PC",
-      "summary": "一位曼妙的陌生人出现在了你的家门前。你会让她进来吗？在这款免费且带有神秘色彩和惊悚元素的视觉小说游戏里，潜入春色连绵的恶梦中去，决定自己身边人们的命运。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v1.1.21",
-      "updated_at": "2026-11-21T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "7c27ed112715e3cce4296946dc568e10f967564fbc9214244737be072793afad",
-      "title": "乐园|Rakuen",
-      "original_url": "https://nsthwj.cn/game/pc/138190",
-      "source_name": "NS头号玩家 PC",
-      "summary": "A hospitalized Boy comes to terms with his own story by traveling with his Mom to a beautiful fantasy world; ultimately helping his fellow patients find closure by walking a mile in their shoes.",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.13428686",
-      "updated_at": "2026-11-21T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "c1b0b76fae2ef6a6eb521f198575078bdfae5898f1248b27cd92aea390eb4da7",
-      "title": "饥饿派画家|Passpartout: The Starving Artist",
-      "original_url": "https://nsthwj.cn/game/pc/138158",
-      "source_name": "NS头号玩家 PC",
-      "summary": "即使是你，也可以成为一位伟大的画家！一边努力将自己的画作卖给粗鲁的顾客，一边进行内心抗争。 在 Passpartout，你可以扮演一位法国画家，挣扎着应对曼妙但同时也让你困惑的艺术世界。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v6370862",
       "updated_at": "2026-11-21T00:00:00+08:00",
       "update_date_precision": "day"
     }

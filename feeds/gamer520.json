@@ -1,9 +1,61 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-05T01:56:14.277544+00:00",
+  "generated_at": "2026-12-05T10:56:05.377273+00:00",
   "source_url": "https://vip.gamers520.com/wp-json/wp/v2/posts?categories=2&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "星之侵略者 StarVaders|官方中文|本体+1.0.3升补|NSP|",
+      "original_url": "https://vip.gamers520.com/127414.html",
+      "published_at": "2026-12-04T22:00:17Z",
+      "summary": "本作的灵感来源于《杀戮尖塔》、《陷阵之志》等超棒肉鸽卡牌游戏。运用机甲、驾驶员、卡组、神器、地形、怪物属性等不同元素相结合， 带来深度有趣的卡牌游戏体验。如果您喜欢《杀戮尖塔》、《陷阵之志》等卡牌游戏 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-05T02:47:22Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.0.3"
+    },
+    {
+      "title": "新绝代双骄1+2+3|官方中文|移植版|",
+      "original_url": "https://vip.gamers520.com/127416.html",
+      "published_at": "2026-12-04T22:10:21Z",
+      "summary": "《新绝代双骄》（1999年发售） 剧情主线：严格忠于古龙原著前半部分，玩家将扮演古灵精怪的“小鱼儿”，从恶人谷初出茅庐，一路闯荡江湖、智斗十大恶人与各路高手，直至击败幕后黑手“活阎王”。 游戏特色：当 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-05T02:47:20Z",
+      "platform": [
+        "switch1"
+      ]
+    },
+    {
+      "title": "GTA5侠盗猎车手5|中文|移植版|",
+      "original_url": "https://vip.gamers520.com/127418.html",
+      "published_at": "2026-12-04T22:15:24Z",
+      "summary": "GTA5一个初涉江湖的街头新丁、一个洗手多年的银行劫匪和一个丧心病狂的杀人狂魔，误打误撞中深陷犯罪集团、 美国政府和娱乐产业之间盘根错杂的恐怖困境。他们必须齐心协力，接连完成九死一生的惊天劫案， 才能 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-05T02:47:00Z",
+      "platform": [
+        "switch1"
+      ]
+    },
     {
       "title": "Switch 23.5.0固件+1.12.2整合包系统稳定版",
       "original_url": "https://vip.gamers520.com/122908.html",
@@ -1547,7 +1599,7 @@
         "game_update"
       ],
       "version": "v1.4.0",
-      "summary_checked_at": "2026-12-03T19:43:46.263656+00:00"
+      "summary_checked_at": "2026-12-05T10:56:08.082701+00:00"
     },
     {
       "title": "和平之怒|官方中文|本体+1.2.0升补|NSP|",
@@ -1833,54 +1885,6 @@
       "evidence": "community",
       "summary_origin": "publisher_excerpt",
       "updated_at": "2026-11-06T02:12:08Z",
-      "platform": [
-        "switch1"
-      ]
-    },
-    {
-      "title": "光环 战斗进化|汉化中文|移植版|",
-      "original_url": "https://vip.gamers520.com/125333.html",
-      "published_at": "2026-11-04T21:00:54Z",
-      "summary": "《光环：战斗进化》（Halo: Combat Evolved）是由Bungie开发、微软游戏工作发售的划时代第一人称射击游戏（FPS），最初作为Xbox主机的首发护航大作推出，随后推出了PC版及重制版 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-05T02:33:09Z",
-      "platform": [
-        "switch1"
-      ]
-    },
-    {
-      "title": "闪客2|移植版|",
-      "original_url": "https://vip.gamers520.com/125335.html",
-      "published_at": "2026-11-04T21:01:04Z",
-      "summary": "《闪客2》（Shank 2）是由 Klei Entertainment 开发、EA 发行的经典 2D 美漫风格横版动作过关游戏。 游戏延续了前作标志性的硬派血腥美学与流畅连招系统，玩家继续扮演前退役杀 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-05T02:33:07Z",
-      "platform": [
-        "switch1"
-      ]
-    },
-    {
-      "title": "闪客1|移植版|",
-      "original_url": "https://vip.gamers520.com/125337.html",
-      "published_at": "2026-11-04T21:01:14Z",
-      "summary": "《Shank》是一款让经典横版动作闯关游戏重焕新生的作品。在这款由屡获殊荣的开发团队 Klei Entertainment 打造、风格极其狂野火爆的游戏中， 你将扮演主角 Shank，在充斥着大量敌人 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-05T02:33:05Z",
       "platform": [
         "switch1"
       ]
