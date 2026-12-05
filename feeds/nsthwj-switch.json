@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-05T10:56:22.590521+00:00",
+  "generated_at": "2026-12-05T19:25:24.453955+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -72,6 +72,121 @@
       "updated_at": "2026-12-05T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-05T10:56:27.442513+00:00"
+    },
+    {
+      "id": "b49a48c534c087d556260bc233c85e012a7f7fa74be69427df5c459b68909e3d",
+      "title": "连咒|連呪中文",
+      "original_url": "https://nsthwj.cn/game/switch/138608",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "《连咒（れんず）》是一款逼近连锁“死亡诅咒”之谜的恐怖冒险游戏。玩家需使用照亮昏暗黑暗的手电筒，以及能拍摄到灵体的诅咒相机应用，在灵异地点中寻找并调查能感受到异常现象的地方。你能否解开降临在自己身上的诅咒呢？ 「你已被诅咒」 《连咒》是一款恐怖冒险游戏：主人公遭到神秘“诅咒”纠缠，为破解诅咒而逐步逼近事件真相。S 市…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.1",
+      "updated_at": "2026-12-05T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-05T19:25:26.568491+00:00"
+    },
+    {
+      "id": "5e8463f2ce233e74bf48c720702343892328999154dd2b9ba18c6271c2aebd41",
+      "title": "新绝代双骄3：明月孤星|Xin Juedai Shuangjiao 3中文",
+      "original_url": "https://nsthwj.cn/game/switch/138603",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "江小鱼与江无缺这对命运乖舛的兄弟，识破了邀月、怜星深亙的毒计后，终於手足相认；彼此也有了幸福的婚姻与家庭，安和的退隐於山林溪涧之间，怎奈命运总嫉妒著幸福的人们，炙烈的仇火正无情的向他们灼烧，看不见的力量，逼使著这对兄弟的后人，重覆著上一代所犯下的错误… 该怎么解开这段纠缠复杂的死结呢？小鱼儿与江无缺究竟与谁成家呢？大…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-05T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-05T19:25:27.959146+00:00"
+    },
+    {
+      "id": "38715b954cd7f1edba9b0d8f757210177502e6a842aed8ee2e4b74b9ffb4107b",
+      "title": "新绝代双骄2|Xin Juedai Shuangjiao 2中文",
+      "original_url": "https://nsthwj.cn/game/switch/138601",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "小鱼儿的痞，花无缺的柔，你一定要亲身体验… “男的不坏，女的不爱”，若是把这句话套用到被三四个女生追的小鱼儿身上，那只对了一半而已。为什么呢？小鱼儿真的是坏到骨子里了吗？不尽然喔！尽管他经常表现得像个无情无义的坏蛋，有时他只是不愿在别人面前表现得像个好人而已，在自己喜欢的女孩面前，更是把自己装成像是一个大坏蛋… 反观…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-05T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-05T19:25:29.039948+00:00"
+    },
+    {
+      "id": "392245edd77ecaf61094a1fc24003890b09d3350674b5501a70a5c4b5d665e89",
+      "title": "新绝代双骄|Xin Juedai Shuangjiao中文",
+      "original_url": "https://nsthwj.cn/game/switch/138598",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "花无缺，移花宫“明玉诀”传人，在“邀月”、“怜星”两位宫主的调教之下，尽得移花宫中绝世武学精髓；温文儒雅、玉树临风，是集人间美好于一身的翩翩贵公子。 江小鱼，自诩“天下第一聪明人”，在恶人谷“十大恶人”调教之下，自幼即看尽天下险恶奸狡，养就他机伶滑溜、吊儿啷当的性格；智计无双、骗术一流，经常表现得自己像个无情无义的坏…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-05T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-05T19:25:30.185471+00:00"
+    },
+    {
+      "id": "cfc2f6a7270ba674af809fec0a371e92783ab2e3de48db77aa30be2556e332b8",
+      "title": "使命召唤：现代战争3|Call of Duty: Modern Warfare 3中文",
+      "original_url": "https://nsthwj.cn/game/switch/138606",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "Modern Warfare®回来了。史上最畅销的第一人称动作系列游戏，带来了\"Call of Duty®: Modern Warfare® 2\"的史诗般续篇，多人游玩的\"Game of the Year\"。 在世界最黑暗的时刻，你是否愿意尽自己所能完成必须的使命？准备好投入只有 Call of Duty 才能为您带…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0",
+      "updated_at": "2026-12-05T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-05T19:25:31.524619+00:00"
     },
     {
       "id": "95778d464bf1068579a3aced47ebf5699b93acc73114a6efb78245aefc85d8b9",
@@ -2188,121 +2303,6 @@
       "updated_at": "2026-11-26T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-11-26T11:08:10.798568+00:00"
-    },
-    {
-      "id": "a81a8451f638a45f4c0164bcacdcda7491053105ed00128d11f29b7ad19186ba",
-      "title": "[移植游戏]宝可梦新星|Pokémon Nova中文",
-      "original_url": "https://nsthwj.cn/game/switch/138436",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "西班牙同人神作宝可梦新星最新汉化版，全新的剧情，究极空洞玩法，9代宝可梦肉鸽地牢，开放世界全图鉴1025，异兽区域探索、扭蛋抽奖等",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.5-b4",
-      "updated_at": "2026-11-26T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-26T11:08:12.234050+00:00"
-    },
-    {
-      "id": "6f2f9fae4ed100ee5f07923dfd7054759c7c699cbbdef1e805d00bb3310f2643",
-      "title": "[移植游戏]宝可梦复兴正传+外传|Pokémon Rejuvenation中文",
-      "original_url": "https://nsthwj.cn/game/switch/138435",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "《宝可梦复兴》走的是经典像素风，地图、对战和探索的感觉都比较纯正，玩起来会让人很自然地想继续往下推进剧情。游戏里最吸引人的地方之一，就是能自己挑初始宝可梦， 然后慢慢把队伍养起来。随着等级提升， 技能也会逐步解锁，战斗的变化会越来越多，不会一直停留在前期那种单调节奏里。如果你喜欢一边跑图边看剧情推进，这作也比较对味。…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：14.0.3-b17",
-      "updated_at": "2026-11-26T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-26T11:08:15.872142+00:00"
-    },
-    {
-      "id": "429479be26804470761d027b1d5c8dfc357abebaddbfaeeae31df9e2c248ed8e",
-      "title": "七龙珠：电光炸裂！ZERO|Dragon Ball: Sparking! Zero中文",
-      "original_url": "https://nsthwj.cn/game/switch/11974",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "“七龙珠 电光炸裂！ZERO”堂堂登场！本作超越“七龙珠 Z 电光炸裂！”（即过去“七龙珠 Z Sparking!”）到达新的境界，可操作角色的阵容令人惊艳，学习并掌握角色独特的能力、变身和技巧吧。 让你拥有毁灭性的力量，成为七龙珠史上最强的战士！ 身临其境的 3D 对战 加入紧张刺激的高速 3D 对战，忠实呈现动画…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：2.0.76",
-      "updated_at": "2026-11-26T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-26T11:08:17.156517+00:00"
-    },
-    {
-      "id": "2e99b28ae8a5b7727ec7bd1cfca9f5a5d3fc29f9b977e19129bcd584173af990",
-      "title": "[移植游戏]冒险岛[需要联网]|MapleStory中文",
-      "original_url": "https://nsthwj.cn/game/switch/138393",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "欢迎来到《MapleStory》——这款经典的横向卷轴式MMORPG，这里有精彩的冒险、激烈的战斗，还有许多好友在等待着你。游戏内容丰富，拥有数百小时的游玩时长，让你能够尽情展现自己的潜力：打造强大的英雄、挑战危险的地下城、击败可怕的BOSS、与朋友们互动……你的《MapleStory》之旅，从今天开始！",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.66",
-      "updated_at": "2026-11-26T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-26T20:18:25.443431+00:00"
-    },
-    {
-      "id": "f37606dad6246af1db1564a3e1339f810d5fb810c9654d7931a653a63bab81e9",
-      "title": "[移植游戏]战神1+2合集|God of War Collection汉化国语版",
-      "original_url": "https://nsthwj.cn/game/switch/138250",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 nsp前端拖入5盘安装 2.回到桌面打开游戏选择游戏按 A 键打开 3.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.4",
-      "updated_at": "2026-11-26T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-26T20:18:26.856994+00:00"
     }
   ]
 }

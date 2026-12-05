@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-05T10:56:33.520760+00:00",
+  "generated_at": "2026-12-05T19:25:34.565741+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -72,6 +72,121 @@
       "updated_at": "2026-12-05T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-05T10:56:27.442513+00:00"
+    },
+    {
+      "id": "b49a48c534c087d556260bc233c85e012a7f7fa74be69427df5c459b68909e3d",
+      "title": "连咒|連呪中文",
+      "original_url": "https://nsthwj.cn/game/switch/138608",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "《连咒（れんず）》是一款逼近连锁“死亡诅咒”之谜的恐怖冒险游戏。玩家需使用照亮昏暗黑暗的手电筒，以及能拍摄到灵体的诅咒相机应用，在灵异地点中寻找并调查能感受到异常现象的地方。你能否解开降临在自己身上的诅咒呢？ 「你已被诅咒」 《连咒》是一款恐怖冒险游戏：主人公遭到神秘“诅咒”纠缠，为破解诅咒而逐步逼近事件真相。S 市…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.1",
+      "updated_at": "2026-12-05T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-05T19:25:26.568491+00:00"
+    },
+    {
+      "id": "5e8463f2ce233e74bf48c720702343892328999154dd2b9ba18c6271c2aebd41",
+      "title": "新绝代双骄3：明月孤星|Xin Juedai Shuangjiao 3中文",
+      "original_url": "https://nsthwj.cn/game/switch/138603",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "江小鱼与江无缺这对命运乖舛的兄弟，识破了邀月、怜星深亙的毒计后，终於手足相认；彼此也有了幸福的婚姻与家庭，安和的退隐於山林溪涧之间，怎奈命运总嫉妒著幸福的人们，炙烈的仇火正无情的向他们灼烧，看不见的力量，逼使著这对兄弟的后人，重覆著上一代所犯下的错误… 该怎么解开这段纠缠复杂的死结呢？小鱼儿与江无缺究竟与谁成家呢？大…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-05T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-05T19:25:27.959146+00:00"
+    },
+    {
+      "id": "38715b954cd7f1edba9b0d8f757210177502e6a842aed8ee2e4b74b9ffb4107b",
+      "title": "新绝代双骄2|Xin Juedai Shuangjiao 2中文",
+      "original_url": "https://nsthwj.cn/game/switch/138601",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "小鱼儿的痞，花无缺的柔，你一定要亲身体验… “男的不坏，女的不爱”，若是把这句话套用到被三四个女生追的小鱼儿身上，那只对了一半而已。为什么呢？小鱼儿真的是坏到骨子里了吗？不尽然喔！尽管他经常表现得像个无情无义的坏蛋，有时他只是不愿在别人面前表现得像个好人而已，在自己喜欢的女孩面前，更是把自己装成像是一个大坏蛋… 反观…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-05T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-05T19:25:29.039948+00:00"
+    },
+    {
+      "id": "392245edd77ecaf61094a1fc24003890b09d3350674b5501a70a5c4b5d665e89",
+      "title": "新绝代双骄|Xin Juedai Shuangjiao中文",
+      "original_url": "https://nsthwj.cn/game/switch/138598",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "花无缺，移花宫“明玉诀”传人，在“邀月”、“怜星”两位宫主的调教之下，尽得移花宫中绝世武学精髓；温文儒雅、玉树临风，是集人间美好于一身的翩翩贵公子。 江小鱼，自诩“天下第一聪明人”，在恶人谷“十大恶人”调教之下，自幼即看尽天下险恶奸狡，养就他机伶滑溜、吊儿啷当的性格；智计无双、骗术一流，经常表现得自己像个无情无义的坏…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-05T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-05T19:25:30.185471+00:00"
+    },
+    {
+      "id": "cfc2f6a7270ba674af809fec0a371e92783ab2e3de48db77aa30be2556e332b8",
+      "title": "使命召唤：现代战争3|Call of Duty: Modern Warfare 3中文",
+      "original_url": "https://nsthwj.cn/game/switch/138606",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "Modern Warfare®回来了。史上最畅销的第一人称动作系列游戏，带来了\"Call of Duty®: Modern Warfare® 2\"的史诗般续篇，多人游玩的\"Game of the Year\"。 在世界最黑暗的时刻，你是否愿意尽自己所能完成必须的使命？准备好投入只有 Call of Duty 才能为您带…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0",
+      "updated_at": "2026-12-05T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-05T19:25:31.524619+00:00"
     },
     {
       "id": "b970beb9de3e7dcc55c57bec75477bea7d12b250fce5b8622b83d662c912a9e8",
@@ -1457,121 +1572,6 @@
       "summary_checked_at": "2026-12-02T17:38:30.156216+00:00"
     },
     {
-      "id": "a4de6c6075ca5961dc87849ca56e4997c9c911f4c8ba1c8f523dcf5fe6f139fb",
-      "title": "斯普拉遁3|喷射战士3|Splatoon 3中文",
-      "original_url": "https://nsthwj.cn/game/switch/6661",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "本作的舞台位于“尚兴地区”，那是一片烈日高照的荒芜沙漠。沙漠的中心地带是以混杂街道为主的“蛮颓镇”，许多热爱对战的鱿鱼和章鱼皆聚集于此。鱿鱼和章鱼的时尚似乎也有所改变。 以墨汁涂抹面积一决胜负的 4 对 4“占地对战”虽然和以前相同，不过当中加入了可以从半空开始比赛的“鱿鱼生成”等新动作，似乎让对战的趋势发生了变化。…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：12.0.1",
-      "updated_at": "2026-12-02T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-02T17:38:31.626916+00:00"
-    },
-    {
-      "id": "61f89f630db750781e61dbfc30b7742f9ff1c10a1e27ef4a5e4d004866fde3bc",
-      "title": "电锯甜心：重制版|Lollipop Chainsaw Repop中文",
-      "original_url": "https://nsthwj.cn/game/switch/10556",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "深受全世界喜爱的传说僵尸猎人茱丽叶以 FHD 画质回归！ 无需说明！直观享受僵尸狩猎的乐趣！！那位传说中的僵尸猎人茱丽叶已准备就绪，重新回归！！ 在全世界累计销量达 124 万套的动作游戏，以全新的画风重新归来！ 出生于僵尸猎人一家的茱丽叶，依旧穿着一身啦啦队服，以电锯作为武器，在僵尸群中大杀四方。在 RePOP 版…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.22",
-      "updated_at": "2026-12-02T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-02T17:38:33.011278+00:00"
-    },
-    {
-      "id": "cf24995aadcd93c1e8250a4e5733921026627cb4a06c357892c33b49963ac060",
-      "title": "巧克甜恋3|巧可甜恋3|あまいろショコラータ 3中文",
-      "original_url": "https://nsthwj.cn/game/switch/138529",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "豪言「我是纯爱党」的主人公。 在度过毫无情趣的大学生活时， 与相遇的女孩子意外地 在聚餐时被距离感很近的女孩子带回家 但这是在脑海中产生的究极二选一。 ※主人公的名字可以更改)",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-02T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-02T17:38:34.460354+00:00"
-    },
-    {
-      "id": "794be7fd85682e106fd43ae29d5cb8ba4cc5fb78fc12894e1adc990c7b050c4d",
-      "title": "007：黄金眼|GoldenEye 007",
-      "original_url": "https://nsthwj.cn/game/switch/138526",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 詹姆斯邦德：007黄金眼 进入游戏 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.4.0",
-      "updated_at": "2026-12-02T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-02T17:38:35.655753+00:00"
-    },
-    {
-      "id": "8e564d9fd69e5a49f18d06cea6e72a9505eb8e284ca04c44cbeb1b8c3e5ab9d5",
-      "title": "展翅翱翔|Wingspan中文",
-      "original_url": "https://nsthwj.cn/game/switch/2137",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "《展翅翱翔》官方授权电子版改编，曾荣获 2019 年德国年度桌面游戏奖，权威桌游网站 BBG 家庭类桌游位列世界第一。 你们是一群鸟类发烧友——研究员、鸟类观察家、鸟类学家和收藏家——你们一直在寻觅并试图吸引那些最美丽的鸟类栖息到自己的野生动物保护区来。每一种鸟的加入都会让你其中一块栖息地上的鸟类组合变得更为丰富多彩…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.8.817",
-      "updated_at": "2026-12-02T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-02T17:38:36.843723+00:00"
-    },
-    {
       "id": "3d778b434ca3c983a45898ae645da2ee6187e7fc7b49bedf1d5b1e0264e128aa",
       "title": "使命召唤21：黑色行动6|Call of Duty®: Black Ops 6",
       "original_url": "https://nsthwj.cn/game/pc/138518",
@@ -1774,11 +1774,11 @@
       "summary_checked_at": "2026-12-04T10:22:51.044739+00:00"
     },
     {
-      "id": "01c609d692112da3bed566a9abe889124df9b0472123b05d7fd15cd49ff17acd",
-      "title": "小猫咪，大城市|Little Kitty, Big City中文",
-      "original_url": "https://nsthwj.cn/game/switch/9986",
+      "id": "a4de6c6075ca5961dc87849ca56e4997c9c911f4c8ba1c8f523dcf5fe6f139fb",
+      "title": "斯普拉遁3|喷射战士3|Splatoon 3中文",
+      "original_url": "https://nsthwj.cn/game/switch/6661",
       "source_name": "NS头号玩家 SWITCH",
-      "summary": "扮演一只个性十足的好奇小猫，踏上寻找回家之路的大冒险！探索这座巨大的城市，结交各色的流浪动物朋友，戴上可爱的帽子装扮，顺便再制造一点小混乱… 谁让搞怪捣蛋是我们猫咪的拿手好戏呢？ 一场慵懒的猫咪午休，竟意外开启了一段奇妙冒险！ 作为一只走失的猫咪，你当然是选择……直奔回家（划掉）……立刻探索一下这个庞大的都市！ 游戏…",
+      "summary": "本作的舞台位于“尚兴地区”，那是一片烈日高照的荒芜沙漠。沙漠的中心地带是以混杂街道为主的“蛮颓镇”，许多热爱对战的鱿鱼和章鱼皆聚集于此。鱿鱼和章鱼的时尚似乎也有所改变。 以墨汁涂抹面积一决胜负的 4 对 4“占地对战”虽然和以前相同，不过当中加入了可以从半空开始比赛的“鱿鱼生成”等新动作，似乎让对战的趋势发生了变化。…",
       "summary_origin": "publisher_description",
       "content": "",
       "image_url": "",
@@ -1791,10 +1791,10 @@
       ],
       "category": "discovery",
       "download_status": "not_verified",
-      "version": "最新版本：1.26.11.17_7693",
+      "version": "最新版本：12.0.1",
       "updated_at": "2026-12-02T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-02T17:38:38.323236+00:00"
+      "summary_checked_at": "2026-12-02T17:38:31.626916+00:00"
     },
     {
       "id": "e890a0ce272f5dc2c8936770f78ef20aef8063716b3cc5e4118907ea51468565",
