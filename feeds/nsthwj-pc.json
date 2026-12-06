@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-06T01:47:50.078103+00:00",
+  "generated_at": "2026-12-06T10:36:57.084363+00:00",
   "source_url": "https://nsthwj.cn/pc",
   "items": [
     {
@@ -23,7 +23,161 @@
       "category": "discovery",
       "download_status": "not_verified",
       "version": "v1.0.2.1 抢先体验版（v11.29.05一键帧生成版｜实测60~110帧）",
-      "updated_at": "2026-12-05T00:00:00+08:00",
+      "updated_at": "2026-12-06T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "71d2c481ac3fb86288a596b373ccf443b301ce80e2aafba59bf0887dd75eca49",
+      "title": "约翰·卡朋特：毒液突击队|John Carpenter's Toxic Commando",
+      "original_url": "https://nsthwj.cn/game/pc/138623",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《约翰·卡朋特：毒液突击队》（John Carpenter's Toxic Commando）2026 年 Saber Interactive 打造、恐怖电影大师约翰·卡朋特监制的激燃僵尸 FPS 动作射击大作官方简体中文成品版！驾驭武装越野载具冲入末日废土，用重火力横扫铺天盖地的恐怖丧尸潮，体验 80 年代硬核 B 级片风味的爽快枪战。已封装为本站官方 V2 签名一键安装包，解压即玩。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "正式成品版（官方简体中文｜含一键安装）",
+      "updated_at": "2026-12-06T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "112a0bc2bbf952fa06a9127bbc16c01ac51b83a38bcba5f224a7804227831afe",
+      "title": "光之永恒|Aeterna Lucis",
+      "original_url": "https://nsthwj.cn/game/pc/138629",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《Aeterna Lucis》是我们最纯正的银河恶魔城，也是《Aeterna Noctis》的续作。化身光之女王，探索手绘的广袤互联世界，唤醒全新力量，迎战史诗级 Boss，阻止至高神混沌。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27111538",
+      "updated_at": "2026-12-06T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "d75492fdc827b49b597b45bf47b3477aac72bef14e94eeb480f731bee07a9be8",
+      "title": "神偷：暗黑计划 重制版|Thief: The Dark Project Remastered",
+      "original_url": "https://nsthwj.cn/game/pc/138628",
+      "source_name": "NS头号玩家 PC",
+      "summary": "阴影是你的盟友。化身神偷Garrett，重返城市，体验由Nightdive Studios重制的这部经典之作。在这里，信任如奢侈品，每个窃得的秘密都代价不菲，而你，将在此偷窃、潜行，以智取胜。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27108750",
+      "updated_at": "2026-12-06T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "7b9298a1464648d5f1265062e2a66288002f441a1643791c32e119b8d23fb2ad",
+      "title": "一起开电脑店|PC Store Together",
+      "original_url": "https://nsthwj.cn/game/pc/138627",
+      "source_name": "NS头号玩家 PC",
+      "summary": "和朋友一起经营电脑商店！组装和维修电脑，诊断故障，补充货架库存，制定价格，销售硬件和定制电脑，服务顾客，管理订单，升级店铺，解锁新配件，一起发展你们的生意。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "v1.3.0",
+      "updated_at": "2026-12-06T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "1b37407d775e1847ab18054de13409416239764d2be71db878c3173f14abd79c",
+      "title": "幻想铁匠铺模拟器|Fantasy Blacksmith Simulator",
+      "original_url": "https://nsthwj.cn/game/pc/138626",
+      "source_name": "NS头号玩家 PC",
+      "summary": "在这款温馨的奇幻模拟器中成为锻造大师。修复并升级你的工坊，锻造魔法武器和盔甲，制作珠宝，并为强大的装备附魔。无论是单人还是与好友联机，都能享受轻松的制作体验。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27122542",
+      "updated_at": "2026-12-06T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "9292d985b31d1a4606823e7b63ccd42eff87d7e399fb1009f53f8aeba0f9b663",
+      "title": "强制加班|Mandatory Overtime",
+      "original_url": "https://nsthwj.cn/game/pc/138625",
+      "source_name": "NS头号玩家 PC",
+      "summary": "一款以日本黑心企业为舞台的心理恐怖游戏。入职第一天，你就被上司强迫加班，深夜独自留在办公室继续工作。然而，本应空无一人的办公室里，却开始接连发生诡异的事件……",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.26857640",
+      "updated_at": "2026-12-06T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "d2707941c579b7d23a971d3fd2c4486c22d2d590ee05e1e37a0fd61b314b70ea",
+      "title": "勇闯华强北",
+      "original_url": "https://nsthwj.cn/game/pc/138624",
+      "source_name": "NS头号玩家 PC",
+      "summary": "你今年22岁，大学刚毕业，但是马上就失业了。 你决定，带着大学4年积累下来的18000元， 冲进华强北，当一回背包客。 泪水打湿猪脚饭，发誓要赚一百万！",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.26866578",
+      "updated_at": "2026-12-06T00:00:00+08:00",
       "update_date_precision": "day"
     },
     {
@@ -2047,160 +2201,6 @@
       "category": "discovery",
       "download_status": "not_verified",
       "version": "Build.20220720",
-      "updated_at": "2026-11-21T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "eda75eed3a16a53637ff3b3cb8b9e2d6365d4420840dbb2f70e74d75eab2ff12",
-      "title": "沙丘：帝国|Dune: Imperium",
-      "original_url": "https://nsthwj.cn/game/pc/138288",
-      "source_name": "NS头号玩家 PC",
-      "summary": "The award-winning board game of strategy and intrigue in the iconic universe of Dune. The Spice must flow.",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.29022024",
-      "updated_at": "2026-11-21T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "09a48dede9245cf913fadef5fd16fd1f870094f1c9a227fca32b310de8ee1f49",
-      "title": "黑暗侦探|The Darkside Detective",
-      "original_url": "https://nsthwj.cn/game/pc/138241",
-      "source_name": "NS头号玩家 PC",
-      "summary": "拿起风衣，开启第六感，加入黑暗部门，和他们一起调查双湖城离奇十足、危险重重的错综复杂案件。饥肠辘辘的触手、黑手党僵尸和偶尔失踪的袜子都不是黑暗侦探的对手。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.13723106",
-      "updated_at": "2026-11-21T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "efdb417d13335db7af3b15015c540b96b6a6574b5b48660594dc23011a3685d4",
-      "title": "猫咪机器人|Gato Roboto",
-      "original_url": "https://nsthwj.cn/game/pc/138240",
-      "source_name": "NS头号玩家 PC",
-      "summary": "跳进舒适的机甲，在外星地下世界开启一段险象环生的历险吧！那里遍布脾气暴躁的生物和机关重重的陷阱，你要鼓足勇气拯救你受困的队长和他坠毁的飞船。你还可以从科技感爆棚的庇护中脱出，迈着猫步跟着直觉穿梭在狭长的隧道和神秘水路里，一路搜刮新武器和新装备",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v4120259",
-      "updated_at": "2026-11-21T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "844cd341ee096886f5cd0ebb74d727f76f4b2f948e4ab14652a4cf14a4bfb4d4",
-      "title": "尤库的小岛速递|Yoku's Island Express",
-      "original_url": "https://nsthwj.cn/game/pc/138237",
-      "source_name": "NS头号玩家 PC",
-      "summary": "来见见我们的主人公 Yoku，Yoku's Island Express 的小小邮差！ 在独具一格的、融合了弹珠机制与平台跳跃的开放世界探索中，解开 Mokumana 岛上的秘密，帮助当地居民、唤醒古代神明，在这个全新的热带岛屿冒险中发现更多惊喜！",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v7426140",
-      "updated_at": "2026-11-21T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "4aa58d0725b96c6faeded00cb8c8e8a0bde7bc013208aa1bc724e1576e9c03d0",
-      "title": "茂林源记|Root",
-      "original_url": "https://nsthwj.cn/game/pc/138217",
-      "source_name": "NS头号玩家 PC",
-      "summary": "以丛林战争为主题的电子版桌面游戏。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v1.30.4.2049联机版",
-      "updated_at": "2026-11-21T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "79fec1a0aac7f0b1a3f7d91600edf45243a0d05bcb313b3057134e6bd164c3be",
-      "title": "往事|When the Past Was Around",
-      "original_url": "https://nsthwj.cn/game/pc/138285",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《往室》是一款点击互动式解谜冒险游戏，讲述了一段关于热恋，放手再到释怀的故事，以及其中苦乐参半的点点滴滴。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v0.64",
-      "updated_at": "2026-11-21T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "bd169b65298ce85efde1b253a75d2d2ac706eafb4c71ee06dd4d471831f6c336",
-      "title": "一栋满是猫的楼|A Building Full of Cats",
-      "original_url": "https://nsthwj.cn/game/pc/138281",
-      "source_name": "NS头号玩家 PC",
-      "summary": "“一栋满是猫的楼”是一个寻物游戏，你需要照顾楼里所有的猫。 不要丢下任何一只猫！",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.12734593",
       "updated_at": "2026-11-21T00:00:00+08:00",
       "update_date_precision": "day"
     }

@@ -1,9 +1,35 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-06T01:47:23.226711+00:00",
+  "generated_at": "2026-12-06T10:36:27.269740+00:00",
   "source_url": "https://gnn.gamer.com.tw/rss.xml",
   "items": [
+    {
+      "title": "受《GTA 6》發售影響？調查指 Steam 11 月營收首度罕見負成長",
+      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=316256",
+      "published_at": "2026-12-06T06:57:11Z",
+      "source_name": "巴哈姆特 GNN",
+      "language": "zh-Hant",
+      "summary": "根據總部位於挪威的遊戲市場數據分析機構 Alinea Analytics 發表的產業電子報 Alinea Insight 報告指出，Steam 2026 年 11 月營收較去年同旗下滑，這是 Valve 史上首度出現該年度 11 月營收較去年負成長的狀況，而研究機構推測原因應該是眾所矚目的遊戲《俠盜獵車手 6（....",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "evidence": "community",
+      "summary_origin": "publisher_feed_excerpt"
+    },
+    {
+      "title": "末日下最後兩名人類的最後一夜！恐怖視覺小說遊戲《睡前派對》電玩瘋實機試玩影片公開",
+      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=316255",
+      "published_at": "2026-12-06T06:21:47Z",
+      "source_name": "巴哈姆特 GNN",
+      "language": "zh-Hant",
+      "summary": "由獨立遊戲研發團隊 KittyWampus 開發、恐怖題材視覺小說遊戲《睡前派對》此次在 G-Eight 2026 遊戲展中開放玩家試玩，巴哈姆特電玩瘋帶來現場一手實機試玩影片，帶領玩家一窺這段在世界末日降臨之際、由地球上最後兩名少女共同度過的神秘一夜。 《睡前....",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "evidence": "community",
+      "summary_origin": "publisher_feed_excerpt"
+    },
     {
       "title": "《苔蘚綠洲》團隊新作《龜墟》於 G-eight 2026 開放試玩 在解謎的同時破譯甲骨文",
       "original_url": "https://gnn.gamer.com.tw/detail.php?sn=316254",
@@ -1290,32 +1316,6 @@
       "evidence": "community",
       "summary_checked_at": "2026-12-03T19:43:42.157401+00:00",
       "summary_origin": "publisher_description"
-    },
-    {
-      "title": "PlayStation 今日迎接 32 歲生日 再次獲得金氏世界紀錄認證為史上最暢銷家用遊戲主機品牌",
-      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=316082",
-      "published_at": "2026-12-03T09:47:57Z",
-      "source_name": "巴哈姆特 GNN",
-      "language": "zh-Hant",
-      "summary": "1994 年 12 月 3 日在日本首賣的 PlayStaion 主機，於今日（12/3）迎接誕生 32 年，並再次獲得金氏世界紀錄認證為史上最暢銷的家用遊戲主機品牌。 根據金氏世界紀錄官方公布資訊，截至 2026 年 9 月 25 日，從初代的 PlayStat....",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "evidence": "community",
-      "summary_origin": "publisher_feed_excerpt"
-    },
-    {
-      "title": "《FGO》繁中版舉辦「CBC2026 其名為但丁 ～德諾沃飯店的禮賓員～」 全新從者「但丁・阿利吉耶里」限時登場",
-      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=316081",
-      "published_at": "2026-12-03T09:47:35Z",
-      "source_name": "巴哈姆特 GNN",
-      "language": "zh-Hant",
-      "summary": "《Fate/Grand Order》繁中版（中文名：命運－冠位指定，以下簡稱《FGO》繁中版）於今（3）日舉辦限時活動「CBC2026 其名為但丁 ～德諾沃飯店的禮賓員～」，同步開放「CBC2026（迦勒底男性精選 2026）」。 《Fate/Grand Order》繁中版「CBC202....",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "evidence": "community",
-      "summary_origin": "publisher_feed_excerpt"
     }
   ]
 }

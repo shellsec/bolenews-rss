@@ -1,9 +1,22 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-06T01:47:23.806280+00:00",
+  "generated_at": "2026-12-06T10:36:27.598455+00:00",
   "source_url": "https://www.4gamers.com.tw/rss/latest-news",
   "items": [
+    {
+      "title": "消除記憶就能幸福嗎？民俗敘事解謎《忘川閣》G-EIGHT試玩探索孟婆湯背後的秘密",
+      "original_url": "https://www.4gamers.com.tw/news/detail/83750/same-time-games-reincarnation-demo",
+      "published_at": "2026-12-06T07:59:16Z",
+      "source_name": "4Gamers 中文遊戲攻略",
+      "language": "zh-Hant",
+      "summary": "雙人團隊 Same Time Games 開發、以「孟婆」為視角的劇情解謎遊戲《忘川閣》於 G-EIGHT 2026 遊戲展亮相並首次開放現場試玩。在工作守則與「歲神」監督下，玩家將扮演「孟婆」面對各懷執念的亡者，找出藥方來完成忘卻記憶的職務。",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "evidence": "community",
+      "summary_origin": "publisher_feed_excerpt"
+    },
     {
       "title": "仿生人維修解謎續作《D1AL+ogue : Hardwire》Steam公開 8位客人與調香玩法曝光",
       "original_url": "https://www.4gamers.com.tw/news/detail/83695/dialogue-hardwire-come-to-steam",

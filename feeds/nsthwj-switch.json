@@ -1,9 +1,78 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-06T01:47:47.106987+00:00",
+  "generated_at": "2026-12-06T10:36:48.374566+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
+    {
+      "id": "c384332323b55e59ee769e739d3865606b40409b3f377a885f49111d9bcb8634",
+      "title": "地球的黎明|地球战争|Earth Wars中文",
+      "original_url": "https://nsthwj.cn/game/switch/2039",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "《地球战争》叙述2020年地球被异星生物「EBE」侵略，因为既有的武器对「EBE」效果不彰，导致各国陷入灭亡状态，就连美国大部分的土地也成为异星生物「EBE」的巢穴。 最后各国靠着从「EBE」尸体中收集的身体组织与金属制作出了特殊强化兵器，并且透过改造手术与人类结合，「ANTI」特殊强化兵部队就此诞生，成为人类全新的…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-06T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-06T10:36:49.773004+00:00"
+    },
+    {
+      "id": "2c570956ebd4473bfc1351a39e100531409843ca29c3d2ebdf33dfef6c0c6386",
+      "title": "詹姆斯・卡梅隆的阿凡达|James Cameron's Avatar中文",
+      "original_url": "https://nsthwj.cn/game/switch/138631",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.1.0",
+      "updated_at": "2026-12-06T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-06T10:36:51.029696+00:00"
+    },
+    {
+      "id": "6f39057fb6ede487a6ef560973d3c1137a0b89ec9055e37664812c7a965516e3",
+      "title": "斯巴达英雄|Hero of Sparta中文",
+      "original_url": "https://nsthwj.cn/game/switch/138630",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.1.0",
+      "updated_at": "2026-12-06T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-06T10:36:53.260972+00:00"
+    },
     {
       "id": "c78de484358c78551fb5b5c5e2b22c09772d81d1e31ac97785ccfac8de2f5f20",
       "title": "模拟人生|The Sims中文",
@@ -210,6 +279,75 @@
       "updated_at": "2026-12-05T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-06T01:47:48.899879+00:00"
+    },
+    {
+      "id": "ccb8ef25aa6deb7cc133e313646de081b526e112b2a1a711a7e20f6573b3582b",
+      "title": "新绝代双骄之鱼戏江湖|Xin Juedai Shuangjiao: yu xi jiang hu中文",
+      "original_url": "https://nsthwj.cn/game/switch/138615",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "随机掉宝系统、刀法成长系统、招式技能树系统、能力配点系统、秘籍修练系统、瞬杀系统、蓄力攻击系统、“明镜止水”系统、战魂镶嵌系统、武器锻造系统、药品配制系统等丰富的游戏系统，增加游戏可玩度！ 自由搭配的人物Avatar，呈现各类华丽而具特性的装备，打造属于你自己的主角。 飞行船成立于2004年，是宇峻科技、奥汀科技与弘…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-05T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-06T10:36:54.373015+00:00"
+    },
+    {
+      "id": "e4b76355d5e7eb0106ea394579c8606038a5ffae3850c110c4037ae10192089f",
+      "title": "新绝代双骄之天下无缺|Xin Juedai Shuangjiao: Tian Xia Wu Que中文",
+      "original_url": "https://nsthwj.cn/game/switch/138612",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "武德九年，南周建孝帝突然率领大军攻入了北齐的都城，一夕之间，皇城内尸横遍野，血流成河……终于，北齐国亡，长江南北自此统一。然而建孝帝野心勃勃，一心只想统一天下，丝毫不懂体恤民情，战乱不止，令百姓深受其苦。 而武林之中，正邪大战亦无停休。以少林、武当与峨嵋三大派为首的正道人士，一直与日渐强大起来的奸邪之辈苦苦抗衡。而行…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-05T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-06T10:36:55.284986+00:00"
+    },
+    {
+      "id": "28a6430ba4ef20ce7f6eeee940575fce20f501b4f8614d31cb214559f6776d40",
+      "title": "新绝代双骄：前传|Xin Juedai Shuangjiao: Qianzhuan中文",
+      "original_url": "https://nsthwj.cn/game/switch/138610",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "《新绝代双骄前传》的故事背景发生在系列第一代《新绝代双骄》的十八年前。之所以叫做前传，是因为那时候我们熟悉的小鱼儿，花无缺等人都还没有出生，故事讲述的是他们的两位父辈：天下第一神剑燕南天，天下第一美男子玉郎江枫两人由相逢相知而结成生死莫逆的故事。透过丰富的剧情与游戏性，玩家们将感受更多来自新绝代双骄世界的感动。 乱世…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-05T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-06T10:36:56.212657+00:00"
     },
     {
       "id": "95778d464bf1068579a3aced47ebf5699b93acc73114a6efb78245aefc85d8b9",
@@ -2165,144 +2303,6 @@
       "updated_at": "2026-11-27T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-11-27T22:09:09.155909+00:00"
-    },
-    {
-      "id": "37532cb536d59363bdaa9eeaec605756ba9cf05cf2a981b9e0f6b9a0a9cfe814",
-      "title": "[移植游戏]兽化格斗：极限|Bloody Roar Extreme",
-      "original_url": "https://nsthwj.cn/game/switch/138463",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 Bloody Roar Extreme 进入游戏 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.1.0",
-      "updated_at": "2026-11-27T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-27T22:09:10.281737+00:00"
-    },
-    {
-      "id": "05ac98b2ce76d51847a394bd59401e43f72784d34c0c8bc18eb65700a6f65317",
-      "title": "[移植游戏]伊洛纳|Elona中文",
-      "original_url": "https://nsthwj.cn/game/switch/138462",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 Elona Plus 进入游戏 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：2.33",
-      "updated_at": "2026-11-27T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-27T22:09:11.339685+00:00"
-    },
-    {
-      "id": "5662320e08c69198f8a59f6fcee66ce2a2ae8b274b6b48c4a398deeb0f0afd11",
-      "title": "[移植游戏]使命召唤5：战争世界|Call of Duty: World at War汉化",
-      "original_url": "https://nsthwj.cn/game/switch/138461",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "在太平洋战区，1942年，被日军俘虏的美国海军陆战队士兵米勒在马金岛上获救，之后在罗巴克下士的指挥下继续参与佩莱利乌岛和冲绳岛的战斗。在东线战场上，1942年，苏联士兵迪米特里·佩特连科在斯大林格勒的废墟中被维克托·雷兹诺夫中士找到，两人一起设法除掉了那个犯下战争罪的德国将军。几年后的1945年，迪米特里和雷兹诺夫从…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0",
-      "updated_at": "2026-11-27T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-27T22:09:12.597862+00:00"
-    },
-    {
-      "id": "77845ea21c4944903293b27556e93674fce7196503906bf3fed6b63bfc150282",
-      "title": "[移植游戏]街头涂鸦未来版|Jet Set Radio Future",
-      "original_url": "https://nsthwj.cn/game/switch/138460",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 JSRF Unleashed NX 进入游戏 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.5.6",
-      "updated_at": "2026-11-27T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-27T22:09:13.704151+00:00"
-    },
-    {
-      "id": "e94bab280458e44285f2c6bed53c976306d1a2a02a4a7859b8acf33da7d159d2",
-      "title": "[移植游戏]新光之神话：帕鲁迪娜之镜|Kid Icarus: Uprising",
-      "original_url": "https://nsthwj.cn/game/switch/138459",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 nsp前端拖入5盘安装 2.回到桌面打开游戏选择游戏按 A 键打开 3.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-11-27T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-27T22:09:14.606768+00:00"
-    },
-    {
-      "id": "e2451573daea9948e137d7ea31c7bd0457f7b51bf2113f4e9e804b5c7b200a9c",
-      "title": "尼尔：型态|NieR Gestalt",
-      "original_url": "https://nsthwj.cn/game/switch/138465",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "游戏开篇的序章设定于 2049 年夏天的一场暴风雪中。在一家破败的现代杂货店里，尼尔（由杰米森・普莱斯配音）为保护身患重病的小女儿约拿（由希瑟・霍根配音），奋力抵挡着空灵怪物的袭击。击败怪物后，他查看约拿的状况，发现她已开始剧烈咳嗽。画面随后跳转至 1312 年后，玩家会看到两个看似与序章中相同的角色，如今生活在一座…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-11-27T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-04T10:22:40.792312+00:00"
     }
   ]
 }
