@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "config_version": 16,
+  "config_version": 17,
   "min_app_version": "0.1.4",
-  "generated_at": "2026-12-03T21:07:53.672586+00:00",
+  "generated_at": "2026-12-06T02:38:33.443060+00:00",
   "sources": [
     {
       "id": "gh-homebrew-287271987",
@@ -723,6 +723,23 @@
       "name": "se-hub",
       "url": "https://github.com/lehoaian/se-hub/releases.atom",
       "repo": "lehoaian/se-hub",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "switch1"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1288602957",
+      "name": "ChatNX",
+      "url": "https://github.com/Jonathan8520/ChatNX/releases.atom",
+      "repo": "Jonathan8520/ChatNX",
       "category": "homebrew",
       "language": "en",
       "platforms": [
