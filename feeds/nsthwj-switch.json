@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-06T10:36:48.374566+00:00",
+  "generated_at": "2026-12-06T19:24:31.130555+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -72,6 +72,52 @@
       "updated_at": "2026-12-06T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-06T10:36:53.260972+00:00"
+    },
+    {
+      "id": "da0223e38084dc131cc11ade4f289363966106e9191af1b0824662db02268c88",
+      "title": "我们身边的狼|与狼同行：重制版|The Wolf Among Us Remastered中文",
+      "original_url": "https://nsthwj.cn/game/switch/138506",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "重返寓言镇，进入《与狼同行》重制版——这是 Telltale 广受赞誉的黑色叙事惊悚作品的权威版本，灵感来自 DC 获奖漫画系列《寓言》。 《与狼同行》广受评论界赞誉，成为其世代最受称颂的故事驱动冒险之一，因其令人难忘的角色、犀利的写作和有意义的玩家选择而备受好评。 本权威版本经过完全重制，拥有增强画面和现代化呈现，…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.1",
+      "updated_at": "2026-12-06T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-06T19:24:33.624167+00:00"
+    },
+    {
+      "id": "b191c3cce87e49d98b65012311716ff957863aa69f0e33893eefa143599fb49c",
+      "title": "寄居隅怪奇事件簿|Hermitage: Strange Case Files中文",
+      "original_url": "https://nsthwj.cn/game/switch/5128",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "游戏主要讲述了旧书店“寄居隅”的店主卷入了种种神秘事件，并在寻求答案时所迫近的种种“超乎常理”的危机。 都市的夜晚并不安宁。浮华背后，暗潮在阴影中涌动。在密丹公寓楼下存在一个神秘的旧书店“Hermitage”，店长因为某种缘由被房主“送书人”收留并居身于此。在书店中的文献典籍，从日本大正年间在华学者的民俗野志，到千禧…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-06T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-06T19:24:35.033922+00:00"
     },
     {
       "id": "c78de484358c78551fb5b5c5e2b22c09772d81d1e31ac97785ccfac8de2f5f20",
@@ -1385,29 +1431,6 @@
       "summary_checked_at": "2026-12-01T21:37:31.937184+00:00"
     },
     {
-      "id": "da0223e38084dc131cc11ade4f289363966106e9191af1b0824662db02268c88",
-      "title": "我们身边的狼|与狼同行：重制版|The Wolf Among Us Remastered",
-      "original_url": "https://nsthwj.cn/game/switch/138506",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "重返寓言镇，进入《与狼同行》重制版——这是 Telltale 广受赞誉的黑色叙事惊悚作品的权威版本，灵感来自 DC 获奖漫画系列《寓言》。 《与狼同行》广受评论界赞誉，成为其世代最受称颂的故事驱动冒险之一，因其令人难忘的角色、犀利的写作和有意义的玩家选择而备受好评。 本权威版本经过完全重制，拥有增强画面和现代化呈现，…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.1",
-      "updated_at": "2026-12-01T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-01T21:37:32.950147+00:00"
-    },
-    {
       "id": "74a6565924a847f2994af1d91c34c91344a352e93976aefc5b2f201358cd0e7d",
       "title": "周末快乐|ハッピーウィークエンド",
       "original_url": "https://nsthwj.cn/game/switch/138505",
@@ -2280,29 +2303,6 @@
       "updated_at": "2026-11-27T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-11-27T12:49:21.687130+00:00"
-    },
-    {
-      "id": "8bc261d1905271318869bb9956e71a6d518ccd80e4cfdd6b38e262e92fb52900",
-      "title": "冥狱战术|Hadean Tactics中文",
-      "original_url": "https://nsthwj.cn/game/switch/138464",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "《冥狱战术》是一款融合自走棋元素的 roguelike 卡组构筑游戏，带来独特的策略体验。 使用卡牌影响单位的行动，协助你的英雄击败地狱六翼。 随机生成的路线、足以扭转战局的各种遗物、独特的单位，以及结合卡组构筑策略与半即时战斗的创新战斗系统，让《冥狱战术》的每次冒险都带来不同体验。 招募你的队伍 招募被困在冥界的灵…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-11-27T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-27T22:09:09.155909+00:00"
     }
   ]
 }

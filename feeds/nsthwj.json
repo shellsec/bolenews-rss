@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-06T10:36:59.390730+00:00",
+  "generated_at": "2026-12-06T19:24:38.039385+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -72,6 +72,52 @@
       "updated_at": "2026-12-06T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-06T10:36:53.260972+00:00"
+    },
+    {
+      "id": "da0223e38084dc131cc11ade4f289363966106e9191af1b0824662db02268c88",
+      "title": "我们身边的狼|与狼同行：重制版|The Wolf Among Us Remastered中文",
+      "original_url": "https://nsthwj.cn/game/switch/138506",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "重返寓言镇，进入《与狼同行》重制版——这是 Telltale 广受赞誉的黑色叙事惊悚作品的权威版本，灵感来自 DC 获奖漫画系列《寓言》。 《与狼同行》广受评论界赞誉，成为其世代最受称颂的故事驱动冒险之一，因其令人难忘的角色、犀利的写作和有意义的玩家选择而备受好评。 本权威版本经过完全重制，拥有增强画面和现代化呈现，…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.1",
+      "updated_at": "2026-12-06T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-06T19:24:33.624167+00:00"
+    },
+    {
+      "id": "b191c3cce87e49d98b65012311716ff957863aa69f0e33893eefa143599fb49c",
+      "title": "寄居隅怪奇事件簿|Hermitage: Strange Case Files中文",
+      "original_url": "https://nsthwj.cn/game/switch/5128",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "游戏主要讲述了旧书店“寄居隅”的店主卷入了种种神秘事件，并在寻求答案时所迫近的种种“超乎常理”的危机。 都市的夜晚并不安宁。浮华背后，暗潮在阴影中涌动。在密丹公寓楼下存在一个神秘的旧书店“Hermitage”，店长因为某种缘由被房主“送书人”收留并居身于此。在书店中的文献典籍，从日本大正年间在华学者的民俗野志，到千禧…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-06T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-06T19:24:35.033922+00:00"
     },
     {
       "id": "b970beb9de3e7dcc55c57bec75477bea7d12b250fce5b8622b83d662c912a9e8",
@@ -1294,52 +1340,6 @@
       "summary_checked_at": "2026-12-03T19:44:06.753712+00:00"
     },
     {
-      "id": "2cfa7943f00d95744b7ebbe02b768320b12a8e9b614efba29b7e669359aec242",
-      "title": "帝国时代2：帝王世纪|Age of Empires II: The Age of Kings中文",
-      "original_url": "https://nsthwj.cn/game/switch/137655",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 OpenAoe2HD 进入游戏 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.2.0",
-      "updated_at": "2026-12-03T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-03T19:44:07.973501+00:00"
-    },
-    {
-      "id": "4f32fcc42ccefcdb6f4a3844e4c61a60b685be79b20da909e8448f36a71f8888",
-      "title": "决意：绊地狱|ケツイ ～絆地獄たち～",
-      "original_url": "https://nsthwj.cn/game/switch/138542",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 Ketsui: Kizuna Jigoku Tachi 进入游戏 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-03T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-03T19:44:09.127138+00:00"
-    },
-    {
       "id": "2805966af84b85326c5ee3faa743c9a887509a436983f4ec5375f1815a8df559",
       "title": "战锤40K：战争黎明4|Warhammer 40,000: Dawn of War IV",
       "original_url": "https://nsthwj.cn/game/pc/138531",
@@ -1726,11 +1726,11 @@
       "summary_checked_at": "2026-12-03T19:44:31.665341+00:00"
     },
     {
-      "id": "9de61bc41931672bc24aa0b74007c64d692c2ff659247130b63c8b350b0b523c",
-      "title": "重力异想世界|重力眩晕|Gravity Rush",
-      "original_url": "https://nsthwj.cn/game/switch/138538",
+      "id": "2cfa7943f00d95744b7ebbe02b768320b12a8e9b614efba29b7e669359aec242",
+      "title": "帝国时代2：帝王世纪|Age of Empires II: The Age of Kings中文",
+      "original_url": "https://nsthwj.cn/game/switch/137655",
       "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 OpenAoe2HD 进入游戏 4.完美运行",
       "summary_origin": "publisher_description",
       "content": "",
       "image_url": "",
@@ -1743,10 +1743,10 @@
       ],
       "category": "discovery",
       "download_status": "not_verified",
-      "version": "最新版本：1.4.1",
+      "version": "最新版本：0.2.0",
       "updated_at": "2026-12-03T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-03T19:44:10.268191+00:00"
+      "summary_checked_at": "2026-12-03T19:44:07.973501+00:00"
     },
     {
       "id": "3d778b434ca3c983a45898ae645da2ee6187e7fc7b49bedf1d5b1e0264e128aa",

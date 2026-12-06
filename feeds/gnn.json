@@ -1,9 +1,48 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-06T10:36:27.269740+00:00",
+  "generated_at": "2026-12-06T19:24:11.998794+00:00",
   "source_url": "https://gnn.gamer.com.tw/rss.xml",
   "items": [
+    {
+      "title": "譯者穿越到 RPG 世界？《瘋狂本地化》遊玩影片出爐 同場展出開發中迷你遊戲裝置",
+      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=316259",
+      "published_at": "2026-12-06T15:44:57Z",
+      "source_name": "巴哈姆特 GNN",
+      "language": "zh-Hant",
+      "summary": "由三人獨立遊戲開發團隊「顧名不思義（Misnomer）」打造、以遊戲在地化工作為題材的冒險 RPG《瘋狂本地化（Crazy Localization）》於 2026 G-EIGHT 遊戲展開放試玩，巴哈姆特也特別帶來本作的實機遊玩影片，並於現場訪問到負責遊戲程式設計的日本遊戲開發商 LeonaSoftware ....",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "evidence": "community",
+      "summary_origin": "publisher_feed_excerpt"
+    },
+    {
+      "title": "Blizzard 創辦人 Mike Morhaime 線上訪問 分享二次創業理念與遊戲開發議題",
+      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=316258",
+      "published_at": "2026-12-06T14:03:01Z",
+      "source_name": "巴哈姆特 GNN",
+      "language": "zh-Hant",
+      "summary": "Blizzard 前總裁暨共同創辦人、現任 Dreamhaven 聯合創辦人兼執行長的 Mike Morhaime，以及旗下開發團隊 Secret Door 工作室負責人 Chris Sigaty，週六應邀以線上方式參加了 2026 G-EIGHT 遊戲展的座談會，介紹開發中之 PC 回合制戰術 Roguelit....",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "evidence": "community",
+      "summary_origin": "publisher_feed_excerpt"
+    },
+    {
+      "title": "回合制戰術 Roguelite 遊戲《影之石》核心團隊訪問 打造無止盡遊玩樂趣",
+      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=316257",
+      "published_at": "2026-12-06T12:58:41Z",
+      "source_name": "巴哈姆特 GNN",
+      "language": "zh-Hant",
+      "summary": "Blizzard 前總裁暨共同創辦人、現任 Dreamhaven 聯合創辦人兼執行長的 Mike Morhaime，以及旗下開發團隊 Secret Door 工作室負責人 Chris Sigaty，週六應邀以線上方式參加了 2026 G-EIGHT 遊戲展的座談會，分享即將在 Steam 展開搶先體驗之 PC 回....",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "evidence": "community",
+      "summary_origin": "publisher_feed_excerpt"
+    },
     {
       "title": "受《GTA 6》發售影響？調查指 Steam 11 月營收首度罕見負成長",
       "original_url": "https://gnn.gamer.com.tw/detail.php?sn=316256",
@@ -1276,46 +1315,6 @@
       "content_scope": "summary",
       "evidence": "community",
       "summary_origin": "publisher_feed_excerpt"
-    },
-    {
-      "title": "娜魯梅亞、席耶提角色造型登場！《碧藍幻想 Relink 無盡黃昏》Ver. 2.1.1 更新發布",
-      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=316085",
-      "published_at": "2026-12-03T10:06:28Z",
-      "source_name": "巴哈姆特 GNN",
-      "language": "zh-Hant",
-      "summary": "負責遊戲企劃、開發、營運事業的 Cygames, Inc.（以下簡稱 Cygames，總公司位置：東京都澀谷區，常務董事兼執行長：渡邊耕一）宣布，Nintendo Switch 2、PlayStation 5、PlayStation 4、Steam 專用動作 RPG 作品《碧藍幻想 Relink 無盡黃昏》已於....",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "evidence": "community",
-      "summary_origin": "publisher_feed_excerpt"
-    },
-    {
-      "title": "支援 4 人連線合作的破壞遊戲《拾荒小隊》亮相 砸毀機械與家具、盡情蒐集廢料",
-      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=316084",
-      "published_at": "2026-12-03T10:05:03Z",
-      "source_name": "巴哈姆特 GNN",
-      "language": "zh-Hant",
-      "summary": "獨立遊戲團隊 ROGUE GERBIL STUDIO 於「INDIE Live Expo 2026.12.1」首度公開新作《拾荒小隊（暫譯，原：JUNKERS）》宣傳影片，遊戲預計在 Steam 平台推出。 《拾荒小隊》是一款主打破壞與混亂的歡樂合作遊戲，最多支援 4 人連線同樂。本作以各....",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "evidence": "community",
-      "summary_origin": "publisher_feed_excerpt"
-    },
-    {
-      "title": "Com2uS 宣布以經典《NOM》IP 為基礎推出三款跨類型新作",
-      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=316083",
-      "published_at": "2026-12-03T09:52:29Z",
-      "source_name": "巴哈姆特 GNN",
-      "language": "zh-Hant",
-      "summary": "Com2uS Holdings 今（3）日宣布，將以旗下代表 IP《NOM》為基礎、推出三款結合創新理念的全新遊戲作品。即將將陸續公開的《NOM：Reverse》、《放置的 NOM》及《NOM：Beyond》三款新作皆為今年 1 月舉辦的「NOM IP 創意徵選活動」得獎作品。 原作《NOM》於 2003 年由 Com2uS Holdings（前身為 Gamevil）推出，以直接旋轉功能型手機機身來進行遊戲的突破性玩",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "evidence": "community",
-      "summary_checked_at": "2026-12-03T19:43:42.157401+00:00",
-      "summary_origin": "publisher_description"
     }
   ]
 }
