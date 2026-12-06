@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-05T19:25:24.453955+00:00",
+  "generated_at": "2026-12-06T01:47:47.106987+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -187,6 +187,29 @@
       "updated_at": "2026-12-05T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-05T19:25:31.524619+00:00"
+    },
+    {
+      "id": "3015965c95c3bcb054eaf3c5b25344f0334ce1b6f0bb548a3855a3e32108c124",
+      "title": "[绅士游戏]爱的初体验|First Choice中文",
+      "original_url": "https://nsthwj.cn/game/switch/138620",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "主角阿东是个爱玩恋爱游戏、现实里感情经验不多的宅男，他阴差阳错地进入了自己经常游玩的恋爱游戏的世界，遇见了自己原先只在屏幕上见过的角色。玩起来像一部可以选剧情的电影，平时观看真人拍摄的片段，到关键场景再做选择。选项会改变接下来的剧情，一些后续场景也取决于之前做过的决定。",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.2.0",
+      "updated_at": "2026-12-05T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-06T01:47:48.899879+00:00"
     },
     {
       "id": "95778d464bf1068579a3aced47ebf5699b93acc73114a6efb78245aefc85d8b9",
@@ -2280,29 +2303,6 @@
       "updated_at": "2026-11-27T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-04T10:22:40.792312+00:00"
-    },
-    {
-      "id": "477f42b883e4b23e1b327b7d7fcce49401b169f4b4b42ea1ddc6fbcc48b00ab9",
-      "title": "[移植游戏]龙之皇冠Pro|Dragon's Crown Pro中文国语版",
-      "original_url": "https://nsthwj.cn/game/switch/138416",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 nsp前端拖入5盘安装 2.回到桌面打开游戏选择游戏按 A 键打开 3.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.1.0",
-      "updated_at": "2026-11-26T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-26T11:08:10.798568+00:00"
     }
   ]
 }

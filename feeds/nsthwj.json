@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-05T19:25:34.565741+00:00",
+  "generated_at": "2026-12-06T01:47:52.108959+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -187,6 +187,29 @@
       "updated_at": "2026-12-05T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-05T19:25:31.524619+00:00"
+    },
+    {
+      "id": "3015965c95c3bcb054eaf3c5b25344f0334ce1b6f0bb548a3855a3e32108c124",
+      "title": "[绅士游戏]爱的初体验|First Choice中文",
+      "original_url": "https://nsthwj.cn/game/switch/138620",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "主角阿东是个爱玩恋爱游戏、现实里感情经验不多的宅男，他阴差阳错地进入了自己经常游玩的恋爱游戏的世界，遇见了自己原先只在屏幕上见过的角色。玩起来像一部可以选剧情的电影，平时观看真人拍摄的片段，到关键场景再做选择。选项会改变接下来的剧情，一些后续场景也取决于之前做过的决定。",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.2.0",
+      "updated_at": "2026-12-05T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-06T01:47:48.899879+00:00"
     },
     {
       "id": "b970beb9de3e7dcc55c57bec75477bea7d12b250fce5b8622b83d662c912a9e8",
@@ -1549,29 +1572,6 @@
       "summary_checked_at": "2026-12-02T17:38:28.684357+00:00"
     },
     {
-      "id": "ba1c5c94923d7be713ea6c9b61b028c312b3acc3ca44732073ddbb565ba3c53d",
-      "title": "超级马里奥派对：空前盛会|Super Mario Party Jamboree中文",
-      "original_url": "https://nsthwj.cn/game/switch/10685",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "系列史上内容最丰富的派对即将开幕！《超级玛利欧派对 空前盛会》。 全新的玛利欧派对舞台是巨大的度假胜地岛屿。首先来介绍目标是比对手获得更多星星以拿下胜利的桌游地图。 在利用电扶梯于各楼层之间进行移动的“令人兴奋的购物中心”之中，当进入限时特卖期间，就是以半价购买星星的大好机会！ 在赛道上驾驶车子前进的“骰子快速道路”…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：2.4.0",
-      "updated_at": "2026-12-02T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-02T17:38:30.156216+00:00"
-    },
-    {
       "id": "3d778b434ca3c983a45898ae645da2ee6187e7fc7b49bedf1d5b1e0264e128aa",
       "title": "使命召唤21：黑色行动6|Call of Duty®: Black Ops 6",
       "original_url": "https://nsthwj.cn/game/pc/138518",
@@ -1774,11 +1774,11 @@
       "summary_checked_at": "2026-12-04T10:22:51.044739+00:00"
     },
     {
-      "id": "a4de6c6075ca5961dc87849ca56e4997c9c911f4c8ba1c8f523dcf5fe6f139fb",
-      "title": "斯普拉遁3|喷射战士3|Splatoon 3中文",
-      "original_url": "https://nsthwj.cn/game/switch/6661",
+      "id": "ba1c5c94923d7be713ea6c9b61b028c312b3acc3ca44732073ddbb565ba3c53d",
+      "title": "超级马里奥派对：空前盛会|Super Mario Party Jamboree中文",
+      "original_url": "https://nsthwj.cn/game/switch/10685",
       "source_name": "NS头号玩家 SWITCH",
-      "summary": "本作的舞台位于“尚兴地区”，那是一片烈日高照的荒芜沙漠。沙漠的中心地带是以混杂街道为主的“蛮颓镇”，许多热爱对战的鱿鱼和章鱼皆聚集于此。鱿鱼和章鱼的时尚似乎也有所改变。 以墨汁涂抹面积一决胜负的 4 对 4“占地对战”虽然和以前相同，不过当中加入了可以从半空开始比赛的“鱿鱼生成”等新动作，似乎让对战的趋势发生了变化。…",
+      "summary": "系列史上内容最丰富的派对即将开幕！《超级玛利欧派对 空前盛会》。 全新的玛利欧派对舞台是巨大的度假胜地岛屿。首先来介绍目标是比对手获得更多星星以拿下胜利的桌游地图。 在利用电扶梯于各楼层之间进行移动的“令人兴奋的购物中心”之中，当进入限时特卖期间，就是以半价购买星星的大好机会！ 在赛道上驾驶车子前进的“骰子快速道路”…",
       "summary_origin": "publisher_description",
       "content": "",
       "image_url": "",
@@ -1791,10 +1791,10 @@
       ],
       "category": "discovery",
       "download_status": "not_verified",
-      "version": "最新版本：12.0.1",
+      "version": "最新版本：2.4.0",
       "updated_at": "2026-12-02T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-02T17:38:31.626916+00:00"
+      "summary_checked_at": "2026-12-02T17:38:30.156216+00:00"
     },
     {
       "id": "e890a0ce272f5dc2c8936770f78ef20aef8063716b3cc5e4118907ea51468565",

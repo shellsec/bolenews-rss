@@ -1,9 +1,22 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-05T19:25:00.904005+00:00",
+  "generated_at": "2026-12-06T01:47:23.226711+00:00",
   "source_url": "https://gnn.gamer.com.tw/rss.xml",
   "items": [
+    {
+      "title": "《苔蘚綠洲》團隊新作《龜墟》於 G-eight 2026 開放試玩 在解謎的同時破譯甲骨文",
+      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=316254",
+      "published_at": "2026-12-06T00:00:01Z",
+      "source_name": "巴哈姆特 GNN",
+      "language": "zh-Hant",
+      "summary": "《苔蘚綠洲（Mossasis）》開發團隊浮苔遊戲新作《龜墟（Turtle Abyss）》於 G-eight 2026 遊戲展開放試玩。 《龜墟》是一款融合視錯覺與空間邏輯的解謎遊戲，以篆刻中「陰刻」與「陽刻」的虛實交錯為核心機制，玩家在交織的維度中推移、旋轉方塊....",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "evidence": "community",
+      "summary_origin": "publisher_feed_excerpt"
+    },
     {
       "title": "見好就收還是豪賭追擊？Roguelike 自走棋新作《全軍出雞》電玩瘋實機試玩影片公開",
       "original_url": "https://gnn.gamer.com.tw/detail.php?sn=316253",
@@ -1298,19 +1311,6 @@
       "source_name": "巴哈姆特 GNN",
       "language": "zh-Hant",
       "summary": "《Fate/Grand Order》繁中版（中文名：命運－冠位指定，以下簡稱《FGO》繁中版）於今（3）日舉辦限時活動「CBC2026 其名為但丁 ～德諾沃飯店的禮賓員～」，同步開放「CBC2026（迦勒底男性精選 2026）」。 《Fate/Grand Order》繁中版「CBC202....",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "evidence": "community",
-      "summary_origin": "publisher_feed_excerpt"
-    },
-    {
-      "title": "《突擊風暴：零點》Pre-Season 3 更新上線 兩款新武器外觀等內容登場",
-      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=316080",
-      "published_at": "2026-12-03T09:47:21Z",
-      "source_name": "巴哈姆特 GNN",
-      "language": "zh-Hant",
-      "summary": "NEXON 今（3）日宣布，旗下經典戰術 FPS 《突擊風暴》重製版《突擊風暴：零點》Pre-Season 3 更新推出，開放新武器外觀以及多項活動。本次更新的重點為對戰勝利活動，即日起至 12 月 16 日，玩家可透過對戰獲勝取得精通武器寶箱，每日最多 4 個。 【以下內容為廠商提供資料原....",
       "content": "",
       "image_url": "",
       "content_scope": "summary",
