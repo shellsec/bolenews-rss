@@ -1,9 +1,129 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-06T19:24:09.864452+00:00",
+  "generated_at": "2026-12-07T01:56:32.458109+00:00",
   "source_url": "https://2468c.com/wp-json/wp/v2/posts?categories=53,65,111,112,141,146,147&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "雷曼：传奇再叙 豪华版 Rayman Legends Retold Deluxe Edition",
+      "original_url": "https://2468c.com/122566.html",
+      "published_at": "2026-12-07T01:54:24Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-07T01:54:24Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5",
+      "summary_checked_at": "2026-12-07T01:56:34.125476+00:00"
+    },
+    {
+      "title": "Hela：鼠鼠奇旅 Hela of Mice and Magic",
+      "original_url": "https://2468c.com/122564.html",
+      "published_at": "2026-12-07T01:49:09Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-07T01:49:09Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "邪吟 The Chant",
+      "original_url": "https://2468c.com/100603.html",
+      "published_at": "2026-12-07T01:32:48Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-07T01:35:26Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "勇者斗恶龙 X：觉醒的五种族 – 离线版 Dragon Quest X: Mezameshi Itsutsu no Shuzoku Offline",
+      "original_url": "https://2468c.com/116086.html",
+      "published_at": "2026-12-07T01:28:47Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-07T01:30:32Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "毁灭战士：黑暗时代 – 豪华版.DOOM: The Dark Ages Premium Edition",
+      "original_url": "https://2468c.com/107780.html",
+      "published_at": "2026-12-07T01:24:20Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-07T01:26:03Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "超级机器人大战 Y Super Robot Wars Y",
+      "original_url": "https://2468c.com/120346.html",
+      "published_at": "2026-12-07T01:18:52Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-07T01:19:50Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "女鬼桥 2：释魂路 The Bridge Curse 2 The Extrication",
+      "original_url": "https://2468c.com/104558.html",
+      "published_at": "2026-10-23T01:40:04Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-07T01:09:11Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
     {
       "title": "地狱男爵：怀尔德之网 Hellboy: Web of Wyrd",
       "original_url": "https://2468c.com/107479.html",
@@ -1603,127 +1723,6 @@
       "category": "hot",
       "source_name": "奥德彪计划 PS4 / PS5",
       "summary_checked_at": "2026-11-27T02:58:27.205963+00:00"
-    },
-    {
-      "title": "机动之翼 Relayer",
-      "original_url": "https://2468c.com/122385.html",
-      "published_at": "2026-11-27T01:52:16Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-27T01:52:16Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-11-27T12:48:40.697577+00:00"
-    },
-    {
-      "title": "沙石镇时光 My Time at Sandrock",
-      "original_url": "https://2468c.com/122387.html",
-      "published_at": "2026-11-27T01:52:15Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-27T01:52:15Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-11-27T22:08:44.894070+00:00"
-    },
-    {
-      "title": "桑塔与七神 Shantae and the Seven Sirens",
-      "original_url": "https://2468c.com/122389.html",
-      "published_at": "2026-11-27T01:52:15Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-27T01:52:15Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "F1 车队经理 2022 F1 Manager 2022",
-      "original_url": "https://2468c.com/122391.html",
-      "published_at": "2026-11-27T01:52:15Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-27T01:52:15Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "迪士尼梦幻星谷 Disney Dreamlight Valley",
-      "original_url": "https://2468c.com/122393.html",
-      "published_at": "2026-11-27T01:52:15Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-27T01:52:15Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "史莱姆牧场 2 Slime Rancher 2",
-      "original_url": "https://2468c.com/122395.html",
-      "published_at": "2026-11-27T01:52:15Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-27T01:52:15Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "魔杖与秩序：整理魔法商店！ Wand and Order Tidy Up The Magic Shop",
-      "original_url": "https://2468c.com/122397.html",
-      "published_at": "2026-11-27T01:52:14Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-27T01:52:14Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
     }
   ]
 }
