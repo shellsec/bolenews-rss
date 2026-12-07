@@ -1,9 +1,61 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-07T01:56:32.458109+00:00",
+  "generated_at": "2026-12-07T11:47:41.215762+00:00",
   "source_url": "https://2468c.com/wp-json/wp/v2/posts?categories=53,65,111,112,141,146,147&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "龙珠：超宇宙 2 Dragon Ball Xenoverse 2",
+      "original_url": "https://2468c.com/115872.html",
+      "published_at": "2026-12-07T01:30:48Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-07T02:10:19Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5",
+      "summary_checked_at": "2026-12-07T11:47:43.229030+00:00"
+    },
+    {
+      "title": "罪恶王权 Monark",
+      "original_url": "https://2468c.com/122570.html",
+      "published_at": "2026-12-07T02:05:49Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-07T02:05:49Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "记忆边缘 豪华版 Edge of Memories Digital Deluxe Edition",
+      "original_url": "https://2468c.com/122568.html",
+      "published_at": "2026-12-07T02:00:46Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-07T02:00:46Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
     {
       "title": "雷曼：传奇再叙 豪华版 Rayman Legends Retold Deluxe Edition",
       "original_url": "https://2468c.com/122566.html",
@@ -1671,58 +1723,6 @@
       ],
       "category": "hot",
       "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "海商王4.Port Royale 4",
-      "original_url": "https://2468c.com/96930.html",
-      "published_at": "2024-05-10T08:58:21Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-28T03:02:29Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "观察者：系统重制.Observer: System Redux",
-      "original_url": "https://2468c.com/83228.html",
-      "published_at": "2024-02-16T16:08:46Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-28T03:01:19Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "风帆纪元 Sailing Era",
-      "original_url": "https://2468c.com/122383.html",
-      "published_at": "2026-11-27T01:52:16Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-27T01:52:16Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-11-27T02:58:27.205963+00:00"
     }
   ]
 }

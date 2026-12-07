@@ -1,9 +1,57 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-07T01:56:36.569487+00:00",
+  "generated_at": "2026-12-07T11:47:51.103164+00:00",
   "source_url": "https://vip.gamers520.com/wp-json/wp/v2/posts?categories=2&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "X战警前传 金刚狼|汉化中文|移植版|",
+      "original_url": "https://vip.gamers520.com/130396.html",
+      "published_at": "2026-12-06T22:00:17Z",
+      "summary": "剧情设定（双线叙事）： 游戏以同名电影为蓝本，但大幅扩充了情节与 Boss 战。故事采用过去与现在交错的叙事手法：一条线是罗根在非洲丛林执行“X小队”秘密任务（此时仍是骨爪形态）， 另一条线则是他获得 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-07T02:56:10Z",
+      "platform": [
+        "switch1"
+      ]
+    },
+    {
+      "title": "辐射 新维加斯|汉化中文|移植版|",
+      "original_url": "https://vip.gamers520.com/130398.html",
+      "published_at": "2026-12-06T22:02:16Z",
+      "summary": "《辐射：新维加斯》（Fallout: New Vegas）是一款由黑曜石娱乐（Obsidian Entertainment）开发、Bethesda 于 2010 年发行的开放世界动作角色扮演游戏（AR …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-07T02:56:08Z",
+      "platform": [
+        "switch1"
+      ]
+    },
+    {
+      "title": "失落的星球3|汉化中文|移植版|",
+      "original_url": "https://vip.gamers520.com/130400.html",
+      "published_at": "2026-12-06T22:00:55Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-07T02:55:52Z",
+      "platform": [
+        "switch1"
+      ],
+      "summary_checked_at": "2026-12-07T11:47:53.860901+00:00"
+    },
     {
       "title": "星之侵略者 StarVaders|官方中文|本体+1.0.3升补|NSP|",
       "original_url": "https://vip.gamers520.com/127414.html",
@@ -1836,58 +1884,6 @@
         "game_update"
       ],
       "version": "1.1.1"
-    },
-    {
-      "title": "戴帽子的猫 雨天大乱斗|官方中文|本体+1.0.1升补|NSP|",
-      "original_url": "https://vip.gamers520.com/125589.html",
-      "published_at": "2026-11-08T19:03:59Z",
-      "summary": "下面使用的介绍为PC版 和NS版是一模一样的",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-08T23:42:41Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.0.1"
-    },
-    {
-      "title": "龙骑士之墓 重制版 Dungeon Of Dragon Knight Remake|官方中文|NSZ|",
-      "original_url": "https://vip.gamers520.com/125430.html",
-      "published_at": "2026-11-05T21:00:09Z",
-      "summary": "一款地宫角色扮演解谜冒险类游戏。你和你的探险小队被一个女巫诱导到一座地下城， 你需要通过各种机关陷阱和怪物的考验，才能解开层层谜题，找到最终隐藏的秘密。",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-06T02:12:10Z",
-      "platform": [
-        "switch1"
-      ]
-    },
-    {
-      "title": "神曲战姬 零域和鸣 Valkyrie Tune Synthesis of Souls|官方中文|NSZ|",
-      "original_url": "https://vip.gamers520.com/125433.html",
-      "published_at": "2026-11-05T21:01:18Z",
-      "summary": "本作品是由Good Smile Company开发的一款对美少女模型企划“神曲战姬：零域和鸣”进行世界观扩展的视觉小说游戏。 扮演一名从冷冻休眠中苏醒后的少年，和6名美少女一起， 在各式各样的“青春（ …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-06T02:12:08Z",
-      "platform": [
-        "switch1"
-      ]
     }
   ]
 }

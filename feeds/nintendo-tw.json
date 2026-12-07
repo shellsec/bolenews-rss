@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-07T01:57:00.999384+00:00",
+  "generated_at": "2026-12-07T11:48:10.679636+00:00",
   "source_url": "https://www.nintendo.com/tw/topics",
   "items": [
     {
@@ -675,8 +675,22 @@
       "published_at": "",
       "evidence": "community",
       "language": "zh-Hant",
+      "content_scope": "metadata",
+      "summary_origin": "publisher_description",
+      "summary_checked_at": "2026-12-07T01:57:01.463324+00:00"
+    },
+    {
+      "id": "81fd58b18a7745b8b3c9c654e68bbb83eef34eead9229eb28d9ab3c98add4f28",
+      "title": "《Fire Emblem: Fortune's Weave 擴充票》新增內容第2彈決定於12月16日發布。新增同伴「安娜」以及可獲得聯名飾品的免費更新亦將於同日發布。 2026.12.7",
+      "original_url": "https://www.nintendo.com/tw/topics/article/7E8okexVWbF01mUqUi3o8D",
+      "summary": "《Fire Emblem: Fortune's Weave 擴充票》新增內容第2彈決定於12月16日發布。新增同伴「安娜」以及可獲得聯名飾品的免費更新亦將於同日發布。",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "evidence": "community",
+      "language": "zh-Hant",
       "content_scope": "summary",
-      "summary_checked_at": "2026-12-07T01:57:01.463324+00:00",
+      "summary_checked_at": "2026-12-07T11:48:11.340926+00:00",
       "summary_origin": "publisher_description"
     }
   ]

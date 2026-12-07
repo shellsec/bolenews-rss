@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-07T01:57:03.431375+00:00",
+  "generated_at": "2026-12-07T11:48:15.746098+00:00",
   "source_url": "https://nsthwj.cn/pc",
   "items": [
     {
@@ -23,7 +23,161 @@
       "category": "discovery",
       "download_status": "not_verified",
       "version": "v1.0.2.1 抢先体验版（v11.29.05一键帧生成版｜实测60~110帧）",
-      "updated_at": "2026-12-06T00:00:00+08:00",
+      "updated_at": "2026-12-07T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "65207634e7f446b0c511865ab09db306956499eaef687300943448aa718853b2",
+      "title": "超级机器人大战Y|SUPER ROBOT WARS Y",
+      "original_url": "https://nsthwj.cn/game/pc/138668",
+      "source_name": "NS头号玩家 PC",
+      "summary": "右为灾厄、左则毁灭—— 突破宿命吧，钢之守护者 超级机器人大战，是一款让各种动画作品中登场的机器人，超越作品界线而齐聚一堂、与共同敌人进行战斗的模拟RPG游戏。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "v1.4.1",
+      "updated_at": "2026-12-07T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "03113e0e1b547b36a76c303ea843f6bfb428a4cf15f488a8ab96be390f48048f",
+      "title": "特里修斯之门|The Doors of Trithius",
+      "original_url": "https://nsthwj.cn/game/pc/138667",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《特里修斯之门》是一款开放世界RPG roguelike游戏。在一个由交战阵营、游荡巨兽和远古魔法构成的鲜活世界中，进行战术性回合制战斗。提升你的技能，烹饪，制作，并探索地下城。你会追随主线故事，还是让冒险成为你的向导？",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.26061710",
+      "updated_at": "2026-12-07T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "973d6e4b301a47974c660dab8f5c9a808f5fb1133ddbfea2e9724a6b84fd3331",
+      "title": "一砖一瓦：重建小镇|Brick by Brick: Tidy Up the Small Town!",
+      "original_url": "https://nsthwj.cn/game/pc/138666",
+      "source_name": "NS头号玩家 PC",
+      "summary": "Brick By Brick是一款轻松的整理游戏，可单人游玩，也可最多5人合作。收集、分类并摆放18,490块砖，重建一座迷人的小镇。解锁实用技能，看着散落的砖堆变成完整的建筑。一砖一瓦，慢慢搭建！",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "v1.7.1",
+      "updated_at": "2026-12-07T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "26c4d9d0e0aff2baea7442416793726eb61cc29ffc349f01417cfca205f077eb",
+      "title": "丧尸日协议|Zombie Day Protocol",
+      "original_url": "https://nsthwj.cn/game/pc/138665",
+      "source_name": "NS头号玩家 PC",
+      "summary": "激活信标，亲手招来尸潮，再杀出一条活路！在这款第一人称丧尸射击游戏中，你将踏上为期25天的列车旅途，在战斗之间回车整备、强化自己的战斗方式。履行神秘公司的协议，争取活着抵达幸存者营地——那里承诺有你的一席之地。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27009999",
+      "updated_at": "2026-12-07T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "a775631a85b59e06af7356531f1c726816d0b348665f83321632151c4aa34443",
+      "title": "电子设备大亨|Devices Tycoon",
+      "original_url": "https://nsthwj.cn/game/pc/138664",
+      "source_name": "NS头号玩家 PC",
+      "summary": "Devices Tycoon is a unique business simulator that will make you feel like the owner of a company that creates your own devices! In the game you can create your own smartphones, tablets, laptops, smart watches, headphones, operating systems…",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.26696631",
+      "updated_at": "2026-12-07T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "e5d56be8101f5af93642cef10b70284c9dce8ddabe6d0e019103992fb5248ddb",
+      "title": "钻探之城|CitaDrill",
+      "original_url": "https://nsthwj.cn/game/pc/138663",
+      "source_name": "NS头号玩家 PC",
+      "summary": "在这款融合roguelite元素的城市建造游戏中，指挥一座巨型钻探城市。深入挖掘被感染的星球，采集资源，在穹顶之下扩张你的城市，与你那勇敢又厉害的猫咪队友们共同抵御一波波恐怖生物的侵袭。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27062277",
+      "updated_at": "2026-12-07T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "40591a6469cbe8d2f9d907ce02f5f34b9cdaec8a6894283f7ce325041464a7b5",
+      "title": "温泉物语2|Hot Springs Story 2",
+      "original_url": "https://nsthwj.cn/game/pc/138662",
+      "source_name": "NS头号玩家 PC",
+      "summary": "撩开门帘，进入梦幻天国。暖雾缭绕的温泉旅馆游戏。 新增瓦缸温泉、露天温泉的豪华升级版本。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.14462571",
+      "updated_at": "2026-12-07T00:00:00+08:00",
       "update_date_precision": "day"
     },
     {
@@ -2048,160 +2202,6 @@
       "download_status": "not_verified",
       "version": "v1.41a",
       "updated_at": "2026-11-22T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "31e86280ad58dec505abe5951086f49df90e7ae9d7cad12efdb217400ded4bac",
-      "title": "洛蕾莱与激光眼|Lorelei and the Laser Eyes",
-      "original_url": "https://nsthwj.cn/game/pc/138373",
-      "source_name": "NS头号玩家 PC",
-      "summary": "场景已设定：想像一座传统的巴洛克庄园，可能是一家酒店或是博物馆，位于欧洲中部某地。一个女人在徘徊着寻找答案。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v20241203",
-      "updated_at": "2026-11-22T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "000f49b0ef18ecdda822a0af7c60ae808fe48cf57e6e2031ab7288d11590614a",
-      "title": "VR乒乓球|Eleven Table Tennis VR",
-      "original_url": "https://nsthwj.cn/game/pc/138372",
-      "source_name": "NS头号玩家 PC",
-      "summary": "We're obsessed with creating the most realistic VR table tennis simulator the world has ever seen. After 5 years and countless hours of hard work, we believe that we have accomplished that goal.: : : [Play over Oculus Link/AirLink/Virtual D…",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v354.4",
-      "updated_at": "2026-11-22T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "6b5213d0196a063ce3a1196376a8ef063444c840ead75a4ecc9f4ca33dda5101",
-      "title": "棋弈无限：围棋|Just Go",
-      "original_url": "https://nsthwj.cn/game/pc/138371",
-      "source_name": "NS头号玩家 PC",
-      "summary": "在这款游戏中，你不仅可以探索从围棋新手成长到职业棋手的过程，体验顶级的围棋联赛，还可以重温历史上著名的围棋棋局。全程的配音教程可以让身为围棋初学者的你轻松感受围棋的魅力。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v1.2.1",
-      "updated_at": "2026-11-22T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "700371a612f1efed98839313f854e9f7e987815fb43b93bef83320a513a6387d",
-      "title": "史诗战斗幻想4|Epic Battle Fantasy 4",
-      "original_url": "https://nsthwj.cn/game/pc/138370",
-      "source_name": "NS头号玩家 PC",
-      "summary": "这是款轻松愉快的回合制角色扮演游戏，深受那些经典2D老游戏的启发。游戏中你需要战胜一波接一波的可爱敌人、培养多名角色、探索大千世界、解开重重谜题，当然也包括拯救全世界。 （目前刚更新到V3版本！）",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.14083646",
-      "updated_at": "2026-11-22T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "bf8146f7756f812aae777e492f71895cb46e7ef7362983751ba0d80a778f9243",
-      "title": "我们铺的这张床|This Bed We Made",
-      "original_url": "https://nsthwj.cn/game/pc/138369",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《This Bed We Made》是一个第三人称的神秘游戏，在其中您扮演1950年代酒店的女仆，并潜入陌生人的房间以揭示他们的致命秘密。发现这个关于爱情、心碎和谋杀的故事中将客人联系在一起的内容！",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v1.0.2",
-      "updated_at": "2026-11-22T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "0b1f5af08e5faf7ab223b6ecda5621f767308b053d16ce87815cdcc2a9cdb85b",
-      "title": "回合制坦克大战|ShellShock Live",
-      "original_url": "https://nsthwj.cn/game/pc/137991",
-      "source_name": "NS头号玩家 PC",
-      "summary": "在这个紧张刺激的多人在线坦克游戏中，你可以从你的自定义的坦克中发射数以百计的可升级的武器来把你朋友给boom了。赚取经验来升级并解锁新的坦克部件、武器和装备。在团队合作亦或是各自为营的游戏中与你的朋友并肩作战或者把他们炸上天",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.02052023",
-      "updated_at": "2026-11-21T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "3f130077e1925afb62ad74defa5186094e4215e927253f0c732ab70ecaefd2e4",
-      "title": "莱拉是谁|Who's Lila?",
-      "original_url": "https://nsthwj.cn/game/pc/138312",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《莱拉是谁 Who's Lila?》是一款点击冒险游戏。但这次，你不用选择对话选项，你要手动控制角色的面部表情来探索整个故事。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.20220720",
-      "updated_at": "2026-11-21T00:00:00+08:00",
       "update_date_precision": "day"
     }
   ]

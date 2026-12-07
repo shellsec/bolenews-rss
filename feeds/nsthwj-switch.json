@@ -1,9 +1,55 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-07T01:57:01.805407+00:00",
+  "generated_at": "2026-12-07T11:48:11.638125+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
+    {
+      "id": "57212d363470cff7721a95b438de7958d789420c4a751979e23a61d14c8a3fb3",
+      "title": "战火兄弟连2：全球阵线|Brothers in Arms 2: Global Front中文",
+      "original_url": "https://nsthwj.cn/game/switch/138661",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到桌面打开相册点击 [应用仓库]Sphaira 没有的话换系统包  3.选择需要安装前端的游戏 按X键 4.选择 安装前端应用 选项 5.地址空间选择36…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-07T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-07T11:48:13.441993+00:00"
+    },
+    {
+      "id": "00abaa54340aa66255de0cbe5c3d17593f2548c23ba4b0df843798bf9aa23396",
+      "title": "失落的星球3|Lost Planet 3中文",
+      "original_url": "https://nsthwj.cn/game/switch/138658",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.1",
+      "updated_at": "2026-12-07T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-07T11:48:14.621040+00:00"
+    },
     {
       "id": "c384332323b55e59ee769e739d3865606b40409b3f377a885f49111d9bcb8634",
       "title": "地球的黎明|地球战争|Earth Wars中文",
@@ -2257,52 +2303,6 @@
       "updated_at": "2026-11-27T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-11-27T12:49:18.833664+00:00"
-    },
-    {
-      "id": "8b3f79f71a5201b6772752267ede126aa2b7f96e8f3060890a90482be99085e8",
-      "title": "[绅士游戏]美少女万华镜：被诅咒的传说少女|美少女万華鏡 -呪われし伝説の少女-汉化",
-      "original_url": "https://nsthwj.cn/game/switch/12399",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "《美少女万华镜：被诅咒的传说少女》爱上了是吸血鬼的学生（篝之雾枝）的鬼畜变态萝莉控音乐教师（斧神滋比古），在欲望的驱使下与她发生了关系，最终堕落，整日为她提供自己的精华。但女主不以为然，直到与他一直生活下去后才逐渐发现了自己的心意。最终，男主被车撞成重伤，归西之前希望把自己最后的血液提供给她，而女主没有接受，坦白了自…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.3",
-      "updated_at": "2026-11-27T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-27T12:49:20.489377+00:00"
-    },
-    {
-      "id": "f8813b91fd49adb982418c5c96a2d2476ffb54f64a7796f58718723dc744d6dd",
-      "title": "[移植游戏]黑色灵魂|黑之魂|Black Souls中文",
-      "original_url": "https://nsthwj.cn/game/switch/138447",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 Black Souls 进入游戏 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.4",
-      "updated_at": "2026-11-27T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-27T12:49:21.687130+00:00"
     }
   ]
 }
