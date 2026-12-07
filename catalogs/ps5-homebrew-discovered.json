@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "config_version": 18,
+  "config_version": 19,
   "min_app_version": "0.1.4",
-  "generated_at": "2026-12-04T10:46:37.704507+00:00",
+  "generated_at": "2026-12-07T02:48:41.979582+00:00",
   "sources": [
     {
       "id": "gh-homebrew-395383178",
@@ -808,6 +808,23 @@
       "name": "Physalis",
       "url": "https://github.com/Oliv3rmoon/Physalis/releases.atom",
       "repo": "Oliv3rmoon/Physalis",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "ps5"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1406540536",
+      "name": "genplusgxPS5",
+      "url": "https://github.com/MisterTemaki/genplusgxPS5/releases.atom",
+      "repo": "MisterTemaki/genplusgxPS5",
       "category": "homebrew",
       "language": "en",
       "platforms": [
