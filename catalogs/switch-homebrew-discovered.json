@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "config_version": 18,
+  "config_version": 19,
   "min_app_version": "0.1.4",
-  "generated_at": "2026-12-07T02:48:41.979582+00:00",
+  "generated_at": "2026-12-08T07:14:51.052359+00:00",
   "sources": [
     {
       "id": "gh-homebrew-287271987",
@@ -757,6 +757,74 @@
       "name": "Aethra",
       "url": "https://github.com/Yarkis01/Aethra/releases.atom",
       "repo": "Yarkis01/Aethra",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "switch1"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1455116427",
+      "name": "NXDock",
+      "url": "https://github.com/DeLFuS77/NXDock/releases.atom",
+      "repo": "DeLFuS77/NXDock",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "switch1"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1487814481",
+      "name": "damnationx-nx",
+      "url": "https://github.com/dxmxlxtxxn/damnationx-nx/releases.atom",
+      "repo": "dxmxlxtxxn/damnationx-nx",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "switch1"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1485138999",
+      "name": "2on1-installer",
+      "url": "https://github.com/natsumecy/2on1-installer/releases.atom",
+      "repo": "natsumecy/2on1-installer",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "switch1"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1422848207",
+      "name": "Chiral-FTP",
+      "url": "https://github.com/Herbrax/Chiral-FTP/releases.atom",
+      "repo": "Herbrax/Chiral-FTP",
       "category": "homebrew",
       "language": "en",
       "platforms": [

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "config_version": 19,
+  "config_version": 20,
   "min_app_version": "0.1.4",
-  "generated_at": "2026-12-07T02:48:41.979582+00:00",
+  "generated_at": "2026-12-08T07:14:51.052359+00:00",
   "sources": [
     {
       "id": "gh-homebrew-395383178",
@@ -825,6 +825,40 @@
       "name": "genplusgxPS5",
       "url": "https://github.com/MisterTemaki/genplusgxPS5/releases.atom",
       "repo": "MisterTemaki/genplusgxPS5",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "ps5"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1454878793",
+      "name": "PStube",
+      "url": "https://github.com/leetlamer/PStube/releases.atom",
+      "repo": "leetlamer/PStube",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "ps5"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1475849807",
+      "name": "PS5-Cafe-Timer",
+      "url": "https://github.com/BBrnen/PS5-Cafe-Timer/releases.atom",
+      "repo": "BBrnen/PS5-Cafe-Timer",
       "category": "homebrew",
       "language": "en",
       "platforms": [
