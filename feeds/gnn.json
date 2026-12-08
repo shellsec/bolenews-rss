@@ -1,9 +1,48 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-07T11:47:43.451577+00:00",
+  "generated_at": "2026-12-08T02:21:09.188602+00:00",
   "source_url": "https://gnn.gamer.com.tw/rss.xml",
   "items": [
+    {
+      "title": "《進擊的巨人 3》完成發表會報導 與「錦鯉」長谷川一模一樣的主角「雅紀」以立體機動展開戰鬥！",
+      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=316333",
+      "published_at": "2026-12-07T14:29:17Z",
+      "source_name": "巴哈姆特 GNN",
+      "language": "zh-Hant",
+      "summary": "KOEI TECMO Games 於今日（12/7）舉辦了預定於 12 月 10 日發售的人氣動漫畫改編戰術狩獵動作遊戲《進擊的巨人 3》（PC / Switch 2 / PS5 / Xbox Series X|S）完成發表會。 本作是一款能從頭到尾體驗動畫《進擊....",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "evidence": "community",
+      "summary_origin": "publisher_feed_excerpt"
+    },
+    {
+      "title": "《跑車浪漫旅》限量版 DualSense 無線控制器搶先開箱！ 融入汽車設計與性能元素",
+      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=316332",
+      "published_at": "2026-12-07T12:23:48Z",
+      "source_name": "巴哈姆特 GNN",
+      "language": "zh-Hant",
+      "summary": "索尼互動娛樂（SIE）為慶祝 Polyphony Digital 旗下《跑車浪漫旅》問世 30 週年，即將於 12 月 10 日在全球推出《跑車浪漫旅》限量版 DualSense 無線控制器。巴哈姆特 GNN 與電玩瘋在原廠協助下，搶先取得了這款控制器，以下將透過電玩瘋短影音與 GNN 圖文開箱，帶大家一窺這款....",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "evidence": "community",
+      "summary_origin": "publisher_feed_excerpt"
+    },
+    {
+      "title": "懸疑視覺小說新作《審判官謝潑德》電玩瘋實機試玩影片曝光 靠神祕粉末強化感官搜證、當庭舉證",
+      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=316331",
+      "published_at": "2026-12-07T12:07:14Z",
+      "source_name": "巴哈姆特 GNN",
+      "language": "zh-Hant",
+      "summary": "由獨立遊戲研發團隊 Narrowdeep 開發、懸疑視覺小說遊戲新作《審判官謝潑德》（Inquisitor Shepherd）此次在剛落幕的 G-Eight 2026 遊戲展中開放現場體驗，巴哈姆特電玩瘋也帶來第一手現場實機試玩影片，帶領玩家搶先一窺在宗教國度「烏克里姆」中追查異端案件、搜集線索並展開對決審判的....",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "evidence": "community",
+      "summary_origin": "publisher_feed_excerpt"
+    },
     {
       "title": "化身石像審判官以極刑超度罪人！黑色幽默像素模擬新作《地獄不空》電玩瘋一手實機試玩影片公開",
       "original_url": "https://gnn.gamer.com.tw/detail.php?sn=316330",
@@ -107,10 +146,10 @@
       "summary": "由網易遊戲旗下 Everstone Studio 打造、龍邑遊戲代理的武俠開放世界動作冒險 RPG《燕雲十六聲》2027「破界」前瞻發表會直播於日前播出，不僅確認新資料片「江南」將於 12 月 25 日上線，更首度揭露與三款 3A 遊戲 IP 的合作計劃。此外，奧斯卡影后「楊紫瓊」更於節目中亮相。 在日前播出、長約 50 分鐘的《燕雲十六聲》2027「破界」前瞻發表",
       "content": "",
       "image_url": "",
-      "content_scope": "summary",
+      "content_scope": "metadata",
       "evidence": "community",
-      "summary_checked_at": "2026-12-07T11:47:43.962605+00:00",
-      "summary_origin": "publisher_description"
+      "summary_origin": "publisher_description",
+      "summary_checked_at": "2026-12-07T11:47:43.962605+00:00"
     },
     {
       "title": "跟著羊群住進山谷！《小羊山谷：悠閒牧場》搶先體驗明年 2 月登場 將加入小羊餐廳、洗澡等",
@@ -121,10 +160,10 @@
       "summary": "由德國柏林獨立遊戲工作室 Redknot Games 開發、Vsoo Games 共同發行的療癒牧場建造遊戲《小羊山谷：悠閒牧場（Little Sheep Valley – Cozy ranch-builder）》確定將於 2027 年 2 月 5 日展開搶先體驗，試玩版搶先開放下載體驗。 《小羊山谷：悠閒牧場》是一款主打溫馨療癒的牧場建造遊戲，玩家要照顧羊群，親手打造完美的地中海牧場，並透過裝飾",
       "content": "",
       "image_url": "",
-      "content_scope": "summary",
+      "content_scope": "metadata",
       "evidence": "community",
-      "summary_checked_at": "2026-12-07T11:47:44.592739+00:00",
-      "summary_origin": "publisher_description"
+      "summary_origin": "publisher_description",
+      "summary_checked_at": "2026-12-07T11:47:44.592739+00:00"
     },
     {
       "title": "《阿索拉：星之祈願》PC 版實機試玩影片搶先看 一窺進化後的戰鬥流暢度與美術視覺",
@@ -135,10 +174,10 @@
       "summary": "NC（共同代表 金澤辰、朴炳武）「新伝奇」魔法 RPG《阿索拉：星之祈願（Astrae Oratio，開發商 Dynamis One）》日前於「AGF 2026（Anime X Game Festival 2026）」與玩家見面，同時在現場首度公開了 PC 版本並提供現場試玩體驗。 ※本文中的素材由 Dynamis One 提供。 《阿索拉：星之祈願》是一款以虛構的「89 年」東京為背景的新伝奇魔法 RPG。在現實與魔",
       "content": "",
       "image_url": "",
-      "content_scope": "summary",
+      "content_scope": "metadata",
       "evidence": "community",
-      "summary_checked_at": "2026-12-07T11:47:45.212672+00:00",
-      "summary_origin": "publisher_description"
+      "summary_origin": "publisher_description",
+      "summary_checked_at": "2026-12-07T11:47:45.212672+00:00"
     },
     {
       "title": "《鬥陣特攻》OWCS 2026 世界總決賽結果出爐 T1 以 4：3 擊敗 ZETA DIVISION 奪得世界冠軍",
@@ -214,10 +253,10 @@
       "summary": "由 Wunder Entertainment 開發、2P Games 發行的中世紀奇幻生存遊戲《神葬之島》預定 2027 年 2 月 5 日展開搶先體驗，免費測試即日起搶先登場。玩家將作為倖存者，被帶到一座建立在隕落神明遺骸之上的神秘島嶼，透過不斷探索提升自己的生存能力，並在神明遺骸上探索未知世界。 《神葬之島》是款第一人稱開放世界生存建造遊戲中，遭遇海難",
       "content": "",
       "image_url": "",
-      "content_scope": "summary",
+      "content_scope": "metadata",
       "evidence": "community",
-      "summary_checked_at": "2026-12-07T11:47:45.838189+00:00",
-      "summary_origin": "publisher_description"
+      "summary_origin": "publisher_description",
+      "summary_checked_at": "2026-12-07T11:47:45.838189+00:00"
     },
     {
       "title": "《Sudden Attack 突襲風暴》韓版攜手女團 NMIXX 推出全員新角色 套用全新韓英語音與動作",
@@ -306,10 +345,10 @@
       "summary": "由獨立開發團隊 Actual indie game 打造的免費遊玩休閒小品《全部都是貓》於 Steam 平台開放試玩版下載，正式版預計於明年第一季正式推出。 官方表示，《全部都是貓》是一款本作主打讓貓咪不斷出現在玩家的桌面上，帶來「沒有目的、只有你與貓」另類體驗的休閒桌面遊戲。 《全部都是貓》的核心概念相當直白：貓咪會持續生成並佔據你",
       "content": "",
       "image_url": "",
-      "content_scope": "summary",
+      "content_scope": "metadata",
       "evidence": "community",
-      "summary_checked_at": "2026-12-07T11:47:46.451929+00:00",
-      "summary_origin": "publisher_description"
+      "summary_origin": "publisher_description",
+      "summary_checked_at": "2026-12-07T11:47:46.451929+00:00"
     },
     {
       "title": "《模擬建築：進化》2027 年 1 月中展開搶先體驗 揭開多人遊戲、新新美式風格地圖等計畫",
@@ -320,10 +359,10 @@
       "summary": "由 weltenbauer. 開發、astragon Entertainment 發行的《模擬建築：進化（暫譯，原名：Construction Simulator: Evolution）》搶先體驗確定 2027 年 1 月 19 日登場，官方今日公開未來更新路線圖，揭開搶先體驗期間計劃推出的內容與功能。 《模擬建築：進化》為《模擬建築》系列新作，玩家可以操作多種授權機具，進行手工作業，成為稱霸建造和拆除的蓋世",
       "content": "",
       "image_url": "",
-      "content_scope": "summary",
+      "content_scope": "metadata",
       "evidence": "community",
-      "summary_checked_at": "2026-12-07T11:47:47.082248+00:00",
-      "summary_origin": "publisher_description"
+      "summary_origin": "publisher_description",
+      "summary_checked_at": "2026-12-07T11:47:47.082248+00:00"
     },
     {
       "title": "未來古代樂團宣佈來台演出 預定 2027 年 4 月 16 日於 Legacy TERA 登場",
@@ -1279,46 +1318,6 @@
       "source_name": "巴哈姆特 GNN",
       "language": "zh-Hant",
       "summary": "由日本遊戲開發團隊 historia 開發、集英社遊戲（SHUEISHA GAMES）發行的敘事冒險遊戲《UN:Me 非我：擇誰》，於 2026 G-EIGHT 遊戲展首度公開繁體中文版並開放試玩，巴哈姆特電玩瘋也特別帶來本作的實機遊玩影片。 《UN:Me 非我....",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "evidence": "community",
-      "summary_origin": "publisher_feed_excerpt"
-    },
-    {
-      "title": "《快打旋風 6》亞運國手 UGANG 與職業選手 Scarlet 現身對決！熊讚電競列車前進北市八校交流",
-      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=316181",
-      "published_at": "2026-12-04T09:11:50Z",
-      "source_name": "巴哈姆特 GNN",
-      "language": "zh-Hant",
-      "summary": "為推動臺北市電競運動發展、深化校園人才培育，臺北市政府體育局今年再度攜手魔杰股份有限公司，啟動「熊讚電競列車」校園巡迴計畫。自今年 6 月於臺北育達高中啟動首站後，陸續駛入國立臺灣大學、國立政治大學等北市八所大專院校與高中職，並於 11 月 30 日在稻江商職完成最終場。 官方表示，本年度「熊讚電競列車」集結 1 名戰",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "evidence": "community",
-      "summary_checked_at": "2026-12-04T10:22:09.754798+00:00",
-      "summary_origin": "publisher_description"
-    },
-    {
-      "title": "黑暗亞瑟王傳說 ARPG《守護阿瓦隆》2027 年 2 月推出 全球願望清單突破 10 萬",
-      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=316180",
-      "published_at": "2026-12-04T09:11:24Z",
-      "source_name": "巴哈姆特 GNN",
-      "language": "zh-Hant",
-      "summary": "由 Runes Studio 開發、Dotemu 發行的 1～4 人俯視角動作角色扮演遊戲《守護阿瓦隆（Wardens of Avalon）》確定由日本松竹株式會社（松竹遊戲事業室）代理亞洲區域發行，預定於 2027 年 2 月 9 日發售，並同步公開中文名稱《守護阿瓦隆》及日文名稱《Wardens of Ava....",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "evidence": "community",
-      "summary_origin": "publisher_feed_excerpt"
-    },
-    {
-      "title": "「樂高聖誕工作坊」北中南歡樂開張 招募「聖誕小助手」一起樂聖誕",
-      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=316177",
-      "published_at": "2026-12-04T08:53:52Z",
-      "source_name": "巴哈姆特 GNN",
-      "language": "zh-Hant",
-      "summary": "樂高集團攜手金球獎得主導演 Michael Gracey 與電音天團 DAFT PUNKTM 推出 2026 年度聖誕形象影片，揭開神祕「樂高聖誕工作坊」的奇幻面紗。延續影片中充滿想像力與歡樂的節慶精神，台灣樂高也將於 2026 年 12 月 4 日至 12 月 27 日推出「樂高聖誕工作坊」分別於台北、台中、....",
       "content": "",
       "image_url": "",
       "content_scope": "summary",

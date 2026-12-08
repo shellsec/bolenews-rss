@@ -1,9 +1,57 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-07T11:47:51.103164+00:00",
+  "generated_at": "2026-12-08T02:21:11.355816+00:00",
   "source_url": "https://vip.gamers520.com/wp-json/wp/v2/posts?categories=2&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "极速融合赛车|官方中文|NS移植版|",
+      "original_url": "https://vip.gamers520.com/130456.html",
+      "published_at": "2026-12-07T22:00:38Z",
+      "summary": "未来是融合 Fast Fusion 是你可能经历过的最快的反重力赛车游戏。 将您的防重力车辆穿过壮丽的赛道,如美丽的红木森林、风暴星球坦佩斯塔,或穿过雅马峰的高处。 使用令人兴奋的“融合”功能!“Fu …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-08T02:13:10Z",
+      "platform": [
+        "switch1"
+      ]
+    },
+    {
+      "title": "超级马里奥网球狂热|官方中文|NS2移植版|",
+      "original_url": "https://vip.gamers520.com/130454.html",
+      "published_at": "2026-12-07T22:10:57Z",
+      "summary": "马力欧网球 狂热 Mario Tennis Fever 球拍選擇就是致勝關鍵。 全新的網球大戰！ 能夠打出精彩多樣的「擊球」，以及無論是誰都能體驗「連續對打」樂趣的「瑪利歐網球」系列。 本作有30種能 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-08T02:13:08Z",
+      "platform": [
+        "switch1"
+      ]
+    },
+    {
+      "title": "宝可梦 pokopia|官方中文|NS2移植版|",
+      "original_url": "https://vip.gamers520.com/130422.html",
+      "published_at": "2026-12-06T22:50:04Z",
+      "summary": "首次加载时间比较长，不是卡读取了 變身成人類的百變怪，將從零打造與寶可夢們的新生活 ◆從零打造的新生活 曾經有人類和寶可夢居住的城鎮，如今樹木和綠草都已經枯萎，也完全沒有了人類和寶可夢的 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-08T02:12:57Z",
+      "platform": [
+        "switch1"
+      ]
+    },
     {
       "title": "X战警前传 金刚狼|汉化中文|移植版|",
       "original_url": "https://vip.gamers520.com/130396.html",
@@ -1707,7 +1755,7 @@
         "game_update"
       ],
       "version": "1.26.62",
-      "summary_checked_at": "2026-12-06T01:47:29.629766+00:00"
+      "summary_checked_at": "2026-12-08T02:21:13.709836+00:00"
     },
     {
       "title": "哥斯拉 摧毁所有怪兽搏击 重制版|官方中文|本体+1.0.3升补|NSP|",
@@ -1824,66 +1872,6 @@
         "game_update"
       ],
       "version": "v1.0.3.0"
-    },
-    {
-      "title": "霓虹深渊2|官方中文|本体+1.0.2升补+2DLC|NSP|",
-      "original_url": "https://vip.gamers520.com/124280.html",
-      "published_at": "2026-11-08T19:10:43Z",
-      "summary": "酷炫、梦幻、燃爆全场——经典动作Roguelike续作闪亮归来！深入《霓虹深渊2》美丽且危险的赛博神话世界，体验更快节奏的战斗、更严峻的考验、更多样的战斗风格以及意想不到的道具协同效果。享受肾上腺素飙 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-08T23:48:11Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.0.2"
-    },
-    {
-      "title": "K-Pop新星 梦想闪耀|官方中文|本体+1.0.6962升补|NSP|",
-      "original_url": "https://vip.gamers520.com/125586.html",
-      "published_at": "2026-11-08T19:01:01Z",
-      "summary": "下面使用的介绍为PC版 和NS版是一模一样的 K-Pop Rising – Dream to Shine",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-08T23:42:47Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.0.6962"
-    },
-    {
-      "title": "狡猾的幸存者 Crafty Survivors|官方中文|本体+1.1.1升补|NSP|",
-      "original_url": "https://vip.gamers520.com/125584.html",
-      "published_at": "2026-11-08T19:00:31Z",
-      "summary": "Crafty Survivors 独特构筑层出不穷 在这款动作Roguelite游戏中，根据每次游戏的角色来选择千式百样的升级选项，打造独一无二的角色构筑。想成为大厨打一场“甜品大战”、焗烤敌人吗？还 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-08T23:42:47Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.1.1"
     }
   ]
 }

@@ -1,9 +1,55 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-07T11:48:11.638125+00:00",
+  "generated_at": "2026-12-08T02:21:30.690396+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
+    {
+      "id": "1fe715b240ea3089dac1308344cd546edd1ca89597c2374b1b52805674ac3ac8",
+      "title": "失落的龙约[单机版]|Dragalia Lost中文",
+      "original_url": "https://nsthwj.cn/game/switch/138684",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "“传说之龙啊，请赐予我力量！” 龙栖息其中的王国——阿尔贝里亚。 这里的王族，皆拥有特殊的能力。 “龙化”——与龙缔结契约后可化为其形，借用其强大的力量。 某日，王国发生了异变。 守护王都的“圣片”之力开始衰弱。 为了拯救民众，一直未与龙缔结契约的第七王子 踏上了“选龙试炼”的旅途。 在寻找契约龙的旅途中，展开了各式…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.1.4",
+      "updated_at": "2026-12-08T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-08T02:21:32.525890+00:00"
+    },
+    {
+      "id": "d1bf0d69876f276f6fe9ac22e54044c00653b48a2bb4d62f99985ed6c9ac4eb0",
+      "title": "悠之空|ハルカナソラ中文",
+      "original_url": "https://nsthwj.cn/game/switch/138692",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "《缘之空》中无法攻略的次要角色——“仓永梢”与“伊福部八寻”的角色路线，以及“春日野穹”的后续故事，都在 Fan disc《悠之空》中登场！体验过《缘之空》的精彩剧情后，请千万不要错过《悠之空》，在更加广阔的《缘之空》世界中尽情享受吧！ 登场角色 或许是因为梢有着班长这一身份，平日虽然会对男生唠叨或是有些班级事务上的…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：S-13.0",
+      "updated_at": "2026-12-08T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-08T02:21:33.534694+00:00"
+    },
     {
       "id": "57212d363470cff7721a95b438de7958d789420c4a751979e23a61d14c8a3fb3",
       "title": "战火兄弟连2：全球阵线|Brothers in Arms 2: Global Front中文",
@@ -49,6 +95,98 @@
       "updated_at": "2026-12-07T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-07T11:48:14.621040+00:00"
+    },
+    {
+      "id": "766acf6d30aca98a7ee6245bcb9ba68e9a7c23a170737c9658a7a66a8e3f070e",
+      "title": "健身吧：海滩训练|健身：海滩锻炼|Get Fit: Beach Workout",
+      "original_url": "https://nsthwj.cn/game/switch/138698",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "跟随火辣的海滩教练一起训练，突破极限，在每一次课程中不断变得更强！选择你的教练、难度等级和训练计划，开启 30 分钟高强度、充满成就感的全身锻炼。 让健身化身为充满乐趣、激励人心的夏日互动体验。 选择你的专属私人教练，设定适合自己的训练等级，开启量身打造的健身之旅。循序渐进的课程安排将持续带来挑战，让你始终保持动力。…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-07T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-08T02:21:34.546851+00:00"
+    },
+    {
+      "id": "a5759b7fa77f0153db600ac53fb03e11b944f8c5e4b5f3fd8b881785fef22d50",
+      "title": "钢铁先锋：阿瑞斯计划|STEEL VANGUARD:Project ARES中文",
+      "original_url": "https://nsthwj.cn/game/switch/138697",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "在人类首次进入太空一个多世纪之后…… 各种威胁着人类和平的因素——比如猖獗的空间海盗活动以及与外星人的遭遇——都成了严重的挑战。 然而，随着人类活动范围的不断扩大，军事力量尤其是人力资源却十分匮乏，目前看来还没有解决办法。 为了解决这些问题，地球联邦政府启动了“ARES计划”——该计划旨在培养出最优秀的战士，也就是所…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：2.0.0",
+      "updated_at": "2026-12-07T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-08T02:21:35.791154+00:00"
+    },
+    {
+      "id": "720f781bc4170e5637f5f2be5edd671ec2563df361641ca4bcc275ef18c52a62",
+      "title": "武林群侠传|Legend of Wulin Heroes中文",
+      "original_url": "https://nsthwj.cn/game/switch/138679",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "《武林群侠传》是一款养成型角色扮演武侠游戏，主角东方未明丝毫不懂武功，却一心想要成为天下第一的侠客。随着故事进程，玩家可以训练各式各样的技能和武功。游戏中可培养的要素包括外功、内功、软硬功以及刀、剑、拳、脚各类武术之外，还有钓鱼、医术、棋力、打猎、挖矿、茶艺等各种技能。 游戏内包含琴、棋、书、画等生活技能系统。游戏结…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-07T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-08T02:21:36.753642+00:00"
+    },
+    {
+      "id": "6264bd869d21947788ef9a70d03350769faba80a1b7a719e31fea535b6cf8ae7",
+      "title": "辐射：新维加斯|Fallout: New Vegas中文",
+      "original_url": "https://nsthwj.cn/game/switch/138669",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "《辐射：新维加斯》是以后启示录时代的内华达州为背景的而创作的。在辐射世界中，为了争夺地球上所剩无几的资源，世界各国自 21 世纪初期开始进行了一连串的战争，在中美之间的 Great War 之后，即一场开始于 2077 年 10 月 23 日，持续不到两个小时却造成了巨大毁灭的全球热核战争。在 Great War 之…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：3.17",
+      "updated_at": "2026-12-07T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-08T02:21:37.689646+00:00"
     },
     {
       "id": "c384332323b55e59ee769e739d3865606b40409b3f377a885f49111d9bcb8634",
@@ -2165,144 +2303,6 @@
       "updated_at": "2026-11-28T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-04T10:22:39.767272+00:00"
-    },
-    {
-      "id": "7aae8983b9fd9fd17fd8edf846c8e0b2add4bf2ea93de6c22d1fcd1f9e6985c4",
-      "title": "[绅士游戏]美少女万华镜6：异闻雪女|美少女万華鏡異聞 雪おんな汉化",
-      "original_url": "https://nsthwj.cn/game/switch/138458",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "本作是《美少女万华镜》系列的异闻外传，并非正传续作，以日本经典雪女传说为基底，构筑一段发生在飘雪深山之中的凄美物语。 大雪封山的冬日，主角误入与世隔绝的深山，邂逅了身为雪女的少女。她诞生于冰雪，拥有不老的容颜，长久独自徘徊在雪原，背负着属于雪之生灵的宿命。二人在寂静寒林里相伴相守，在纯白雪景中度过短暂温柔时光，同时也…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.3",
-      "updated_at": "2026-11-27T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-27T12:49:11.171296+00:00"
-    },
-    {
-      "id": "4f57a04c0dab1885ac3ad2b8f5ddcee76605f471995c2cc34060269dba7c1dc1",
-      "title": "[绅士游戏]美少女万华镜5：理与迷宫的少女|美少女万華鏡 - 理と迷宮の少女 -汉化",
-      "original_url": "https://nsthwj.cn/game/switch/138457",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "玩家将和故事中性格各异的角色一起，解开神秘超自然事件的真相。并逐步了解贯穿整部游戏的核心——万华镜，及其持有者莲华的秘密。 《美少女万华镜 -理与迷宫的少女-》是日本资深美少女游戏制作商ωstar 制作发行的 超自然神秘题材文字冒险作品。本作由实力派画师八宝备仁担任原画， 不仅仅在角色塑造的方面实力雄厚，游戏的背景及…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-11-27T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-27T12:49:12.648826+00:00"
-    },
-    {
-      "id": "265ccb76f52a911a2b6fbf92e50a4be0a1cd4d7989fa0176592e4a0bac722a24",
-      "title": "[绅士游戏]美少女万华镜4：罪与罚的少女|美少女万華鏡 - 罪と罰の少女 -中文",
-      "original_url": "https://nsthwj.cn/game/switch/138451",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "悠马因某件事住院后，正在休学。他一年来首次与美丽的双胞胎妹妹优里重逢，并开始和她一起生活，但他有一个无法告诉她的秘密：他深爱着她。当那个秘密曝光后，爱意化为疯狂，他遭到了袭击……",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.5",
-      "updated_at": "2026-11-27T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-27T12:49:14.220981+00:00"
-    },
-    {
-      "id": "b5daf6bf3812bbc5fee0e37744dc5be3e0bac3b6577057fa42777caec0786f03",
-      "title": "[绅士游戏]美少女万华镜3：神明所创造的少女们|美少女万華鏡 - 神が造りたもうた少女たち -中文",
-      "original_url": "https://nsthwj.cn/game/switch/138450",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "那是一个未知的时代。在曾经统治地球的人类文明繁荣衰落许久之后，时间又流逝了更多…… 在那令人联想到世界边缘的地方，有一个场所，而高塔便矗立在那里。高塔里住着一位科学家。他孤身一人。因为人类已经遗弃了这个地方，他渴望有人相伴。这个地方已被不复存在的文明抛下，而他手中握着的正是他们的科学知识。借助他们那宛如魔法般的技术，…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.6",
-      "updated_at": "2026-11-27T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-27T12:49:15.407550+00:00"
-    },
-    {
-      "id": "b09339c08a64b576d3a1b9677630bfe2cbb0e7495999468a125eef5c37beb4c6",
-      "title": "[绅士游戏]美少女万华镜2.5：致曾是少女的你|美少女万華鏡 - かつて少女だった君へ -汉化",
-      "original_url": "https://nsthwj.cn/game/switch/138449",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "在群山之中，有一家孤零零的乡村温泉旅馆。 那里有位美丽的服务员，名叫稻森春。 春的恋人上条翔为了给她一个惊喜，偷偷来到这家旅馆…… 当这对笨拙的成年人彼此亲密接触后，一个充满激情的夜晚便开始了……",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.3",
-      "updated_at": "2026-11-27T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-27T12:49:17.563414+00:00"
-    },
-    {
-      "id": "3ef68758ee1542b5e25a0d8328dcee0c684acf5842e57a9414ec6b2533200c4e",
-      "title": "[绅士游戏]美少女万华镜2：勿忘草与永远的少女游戏|美少女万華鏡 - 忘れな草と永遠の少女 -汉化",
-      "original_url": "https://nsthwj.cn/game/switch/138448",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "主人公神崎明人曾经是个开朗的男孩。 只是长大之后，他如今有了心脏问题；昔日的朋友也不再是朋友；而且大多数时候，都看不到他去上学。 他的心境主要被儿时好友兼初恋泽渡静子，以及她已经有一阵子无法联系上这件事所蒙蔽。 他觉得她仿佛背叛了自己。 灰暗的日子流逝，静子再次出现在明人面前…… 故事再次开始推进，而且朝着两人都未曾…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.7",
-      "updated_at": "2026-11-27T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-27T12:49:18.833664+00:00"
     }
   ]
 }
