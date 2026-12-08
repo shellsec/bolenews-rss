@@ -1,9 +1,29 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-08T02:21:11.355816+00:00",
+  "generated_at": "2026-12-08T13:29:47.311135+00:00",
   "source_url": "https://vip.gamers520.com/wp-json/wp/v2/posts?categories=2&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "马里奥赛车8 豪华版|美版中文|本体+4.01补丁+1DLC|NSZ|原版|",
+      "original_url": "https://vip.gamers520.com/100747.html",
+      "published_at": "2026-10-13T22:59:58Z",
+      "summary": "资源在底部 收錄了在Wii U的『瑪利歐賽車8』發售後發布的付費下載內容。 本作還增加了獨有的新角色、賽道、車輛等新元素，作為系列中內容最豐富的瑪利歐賽車重新登場。 還有，對戰模式也變得充實。除了賽道 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-08T03:27:09Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "4.01"
+    },
     {
       "title": "极速融合赛车|官方中文|NS移植版|",
       "original_url": "https://vip.gamers520.com/130456.html",
@@ -950,7 +970,7 @@
         "game_update"
       ],
       "version": "6.9.0",
-      "summary_checked_at": "2026-12-06T10:36:32.635973+00:00"
+      "summary_checked_at": "2026-12-08T13:29:50.308478+00:00"
     },
     {
       "title": "无人深空|官方中文|本体+7.15.0升补|NSZ|原版|",
@@ -1852,26 +1872,6 @@
         "game_update"
       ],
       "version": "v1.0.28494.20.12"
-    },
-    {
-      "title": "破石化 自然回响 Unpetrified: Echoes of Nature|官方中文|本体+v1.0.3.0升补|NSP|",
-      "original_url": "https://vip.gamers520.com/125738.html",
-      "published_at": "2026-11-10T21:02:23Z",
-      "summary": "做个石头戈莱姆,借助可爱的狐狸,努力拯救大自然! 踏上情感冒险 《无拘无束:自然之声》是一种宁静而富有反思性的体验,充满了有意义的收藏品、独特的情感互动以及环境谜题。管弦乐原声带强调一段关于友谊、失落 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-11T03:49:41Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "v1.0.3.0"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-08T02:21:38.370020+00:00",
+  "generated_at": "2026-12-08T13:30:16.967603+00:00",
   "source_url": "https://nsthwj.cn/pc",
   "items": [
     {
@@ -23,7 +23,161 @@
       "category": "discovery",
       "download_status": "not_verified",
       "version": "v1.0.2.1 抢先体验版（v11.29.05一键帧生成版｜实测60~110帧）",
-      "updated_at": "2026-12-07T00:00:00+08:00",
+      "updated_at": "2026-12-08T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "f3bb334d685c3b654b2536ed3608d87632bc7c3b07a944325e713f4f56532b2e",
+      "title": "地铁模拟2|SubwaySim 2",
+      "original_url": "https://nsthwj.cn/game/pc/138710",
+      "source_name": "NS头号玩家 PC",
+      "summary": "进入 Simuverse Interactive 的全新公共交通模拟游戏！ 探索德国风景如画的三条地铁线路！柏林 U1/U3 和汉堡 U3 正在等着您。 让自己沉浸在这两个德国大都市的日常生活中，探索汉堡港口或柏林奥伯鲍姆大桥等著名景点。 掌握各种场景，将乘客安全准时地送达目的地。不过要注意，干扰和红色信号可能会突然改变您的工作量！ 您准备好开始第一班工作了吗？",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.26894989",
+      "updated_at": "2026-12-08T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "14fdbfdf42ab80641cc1c3986cf7583db2d771d2b9cf2d421a0091eca5ff970c",
+      "title": "末日行尸|Walkers",
+      "original_url": "https://nsthwj.cn/game/pc/138709",
+      "source_name": "NS头号玩家 PC",
+      "summary": "Walkers 是一款开放世界僵尸生存游戏,拥有先进的基地建造和NPC系统。在末日废土上搜刮物资、制作装备、进行掠夺。从街头招募幸存者,将他们分配为工人、守卫或同伴。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27136669",
+      "updated_at": "2026-12-08T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "09b971e7ed314faa10d456a0729995227970a92087900b7d4faa2aa6e7a70aef",
+      "title": "绿意新生|The Regreening",
+      "original_url": "https://nsthwj.cn/game/pc/138708",
+      "source_name": "NS头号玩家 PC",
+      "summary": "绿意新生是一款温馨的模拟游戏，讲述如何治愈世界。您将恢复栖息地，与自然之灵成为朋友，让荒地重焕生机。重塑一切，打造属于您的天堂。您能否将这个被遗弃的世界再次变成一个温馨的家？",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27156333",
+      "updated_at": "2026-12-08T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "7e63bf13ee4e12cc31d237380e27d46786b87dabb578b45d4f8fa6489cdb2193",
+      "title": "差使：黄昏引魂人|CHASA : Twilight Reaper",
+      "original_url": "https://nsthwj.cn/game/pc/138707",
+      "source_name": "NS头号玩家 PC",
+      "summary": "化身阴间差使，横扫汹涌亡者大军的等距视角类幸存者动作游戏。选择武器，组合术法并使其大成，挑战强大的守门将。差使之路绝非坦途。但凭借装备与灵脉（被动技能树），差使的力量将随着一次次出征愈发庞大而强悍。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27143223",
+      "updated_at": "2026-12-08T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "918b05e54fd2402e561c3cda67c05d8f42962ffd6119f5bee8347f23a26403e9",
+      "title": "金字塔是怎样建成的|How They Built the Pyramids",
+      "original_url": "https://nsthwj.cn/game/pc/138706",
+      "source_name": "NS头号玩家 PC",
+      "summary": "一款支持 1–8 人联机合作的欢乐建造游戏。制作砖块，建造一座巨型金字塔，将小小的工地发展成庞大的自动化生产线。和朋友一起分工合作，招募帮手，用各种越来越离谱的方式把砖块运到金字塔顶端！",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27091805",
+      "updated_at": "2026-12-08T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "72ae55dc4c7ef787a7e88bdd351dbf7a15593671681084c54d13830fdfef5045",
+      "title": "深海钻探模拟器|Abyss Driller: An Incremental Mining Game",
+      "original_url": "https://nsthwj.cn/game/pc/138705",
+      "source_name": "NS头号玩家 PC",
+      "summary": "一款以海底采矿为主题的增量游戏。驾驶配备钻头的潜艇，开采矿石，将每次带回的收获投入永久升级。用探照灯迎战深海生物，躲避攻击，向更深处进发。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27078118",
+      "updated_at": "2026-12-08T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "5011f05fbffbd6271bfd2c3f5286a4bb0da0b947e3ac51eae1c08b34d4069ce4",
+      "title": "为胡须之地而战：矮人自走棋|The Fight for Beardlandia",
+      "original_url": "https://nsthwj.cn/game/pc/138704",
+      "source_name": "NS头号玩家 PC",
+      "summary": "矮人自走棋Roguelike抽卡游戏。招募八名矮人，任何职业都能拿任何武器，叠满职业羁绊，再从三张敌人卡牌中挑选你的对手。看着他们倒下，再抽取强力英雄、升级技能树，率领更强的队伍，为胡须之地而战！",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27159747",
+      "updated_at": "2026-12-08T00:00:00+08:00",
       "update_date_precision": "day"
     },
     {
@@ -2047,160 +2201,6 @@
       "category": "discovery",
       "download_status": "not_verified",
       "version": "Build.24302590",
-      "updated_at": "2026-11-22T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "f1f26d218dd254fe8c0da78d2be8863611a7693fbd73ded18b3ab714277f7b67",
-      "title": "Arise：一个平凡的故事|Arise: A Simple Story",
-      "original_url": "https://nsthwj.cn/game/pc/138380",
-      "source_name": "NS头号玩家 PC",
-      "summary": "踏上感伤的旅程，体验失去心中所爱的失落。你将操纵时间，重塑环境，亲历一段段苦乐参半的回忆。这是一个关于快乐与苦难、喜悦与悲哀的故事，终有一天也将在你我身上重演。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v8020160",
-      "updated_at": "2026-11-22T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "988ea1bb84e87e80a3662dc95bcdc1479378da885b35eee731214f33e92a642a",
-      "title": "橡木塔|Oaken Tower",
-      "original_url": "https://nsthwj.cn/game/pc/138379",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《橡木塔》是一款 PvP 自走棋游戏，玩家要在自己的高塔中布置物品，与对方玩家的高塔战斗，对战的重点在于搭配协同作用。构筑输出爆炸的卡组，感受指数级增长的战斗力，每一个决定都至关重要。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.24732949",
-      "updated_at": "2026-11-22T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "921e7408576feaf92b84266a7253cdd04f248ee10da2b36f941c8a66e9fff62f",
-      "title": "闰跃之年|Leap Year",
-      "original_url": "https://nsthwj.cn/game/pc/138378",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《Leap Year》是一款笨拙的平台游戏，它的要点在于知识与发现。在遍布隐藏道路的紧凑手绘画风世界中探索。通过领悟游戏中的各种秘密来到达新的区域，试图集齐日历上的每一页。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v1.1.0.1",
-      "updated_at": "2026-11-22T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "08ff62a88323a42a49370712292690d381e8be8d889531ac266602078104c9ba",
-      "title": "掘地求狗|Pratfall",
-      "original_url": "https://nsthwj.cn/game/pc/138377",
-      "source_name": "NS头号玩家 PC",
-      "summary": "这是一款步步为营的合作游戏，你要深入危险的地洞，一路挖，一路爆破，一路往下掉，才能救到你掉在洞底的狗狗。接住队友，留神脚下。洞里到处都是陷阱和危险，还有最要命的敌人——重力。你愿意跳进未知的世界，救出自己的狗子吗？",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v1.0.0.R2502联机版",
-      "updated_at": "2026-11-22T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "654bf07fe36c593f16ed3dbde0c7533ef0543bb7e9d56ca5b459aed93517f685",
-      "title": "火车山谷2|Train Valley 2",
-      "original_url": "https://nsthwj.cn/game/pc/138376",
-      "source_name": "NS头号玩家 PC",
-      "summary": "建设比以往更大、更复杂的铁路网络！在原作成功的基础上，这款续作将保留一切优秀元素并带来更多精彩体验。随着当地工业面临的挑战日趋困难和复杂，山谷似乎变得更加辽阔了！请所有旅客上车！",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.24956683",
-      "updated_at": "2026-11-22T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "94b957e1d1a63c1acde4a0ada33578ac9c3480b52a37464e675caa57cac613cf",
-      "title": "拉格纳克|Ragnarock",
-      "original_url": "https://nsthwj.cn/game/pc/138375",
-      "source_name": "NS头号玩家 PC",
-      "summary": "在这款节奏游戏中带领你的维京船走向胜利！敲响你的鼓，演奏凯尔特摇滚到维京力量金属等史诗般的音乐，与你的对手展开较量。 包括单人、分屏和在线 PVP。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.30062026",
-      "updated_at": "2026-11-22T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "c7bc01f4e575f12a0ad09a7a635d867512318fc20754f256abbe006f01be1c87",
-      "title": "剁手哥布林|Chop Goblins",
-      "original_url": "https://nsthwj.cn/game/pc/138374",
-      "source_name": "NS头号玩家 PC",
-      "summary": "A fast-paced micro FPS in which The Chop Goblins are loose, chopping their way through time itself in their ravenous quest for cheese. And THE CHOP WILL NOT STOP.",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v1.41a",
       "updated_at": "2026-11-22T00:00:00+08:00",
       "update_date_precision": "day"
     }

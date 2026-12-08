@@ -1,9 +1,95 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-08T02:21:07.535556+00:00",
+  "generated_at": "2026-12-08T13:29:40.004777+00:00",
   "source_url": "https://2468c.com/wp-json/wp/v2/posts?categories=53,65,111,112,141,146,147&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "小小梦魇3：豪华版.Little Nightmares III: Deluxe Edition",
+      "original_url": "https://2468c.com/103289.html",
+      "published_at": "2026-12-08T04:21:35Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-08T04:22:31Z",
+      "platform": [
+        "ps4"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5",
+      "summary_checked_at": "2026-12-08T13:29:41.851313+00:00"
+    },
+    {
+      "title": "新・全民高尔夫 Everybody’s Golf",
+      "original_url": "https://2468c.com/122592.html",
+      "published_at": "2026-12-08T04:19:57Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-08T04:19:57Z",
+      "platform": [
+        "ps4"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "碧蓝幻想Versus：崛起 – 豪华版.Granblue Fantasy Versus: Rising – Deluxe Edition",
+      "original_url": "https://2468c.com/102389.html",
+      "published_at": "2026-12-08T04:14:49Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-08T04:15:06Z",
+      "platform": [
+        "ps4"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "轨道双子星 Orbitals",
+      "original_url": "https://2468c.com/122577.html",
+      "published_at": "2026-12-07T23:20:09Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-08T04:04:31Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "染红小镇 VR Paint the Town Red VR",
+      "original_url": "https://2468c.com/122530.html",
+      "published_at": "2026-12-05T01:29:40Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-08T03:27:00Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
     {
       "title": "纪念碑谷 Monument Valley",
       "original_url": "https://2468c.com/122582.html",
@@ -50,23 +136,6 @@
       "language": "zh-Hans",
       "evidence": "community",
       "updated_at": "2026-12-07T23:33:28Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "轨道双子星 Orbitals",
-      "original_url": "https://2468c.com/122577.html",
-      "published_at": "2026-12-07T23:20:09Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-07T23:20:09Z",
       "platform": [
         "ps5"
       ],
@@ -432,23 +501,6 @@
       "language": "zh-Hans",
       "evidence": "community",
       "updated_at": "2026-12-05T01:29:52Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "染红小镇 VR Paint the Town Red VR",
-      "original_url": "https://2468c.com/122530.html",
-      "published_at": "2026-12-05T01:29:40Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-05T01:29:40Z",
       "platform": [
         "ps5"
       ],
@@ -1672,58 +1724,6 @@
       "category": "hot",
       "source_name": "奥德彪计划 PS4 / PS5",
       "summary_checked_at": "2026-11-28T13:17:19.223685+00:00"
-    },
-    {
-      "title": "蔑视.Scorn",
-      "original_url": "https://2468c.com/101032.html",
-      "published_at": "2026-11-27T16:04:34Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-28T04:15:29Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-11-28T21:05:39.566161+00:00"
-    },
-    {
-      "title": "迷瘴纪事 Miasma Chronicles",
-      "original_url": "https://2468c.com/101025.html",
-      "published_at": "2026-11-27T16:03:42Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-28T04:15:07Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "海参2.Trepang2",
-      "original_url": "https://2468c.com/100260.html",
-      "published_at": "2026-11-27T16:02:13Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-28T04:14:53Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
     }
   ]
 }

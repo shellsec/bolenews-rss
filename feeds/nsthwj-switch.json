@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-08T02:21:30.690396+00:00",
+  "generated_at": "2026-12-08T13:30:10.061639+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -49,6 +49,121 @@
       "updated_at": "2026-12-08T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-08T02:21:33.534694+00:00"
+    },
+    {
+      "id": "33bf6510a7efdb914668d265b05fb4c21bc11896e1a59d2cf0eec478c1101207",
+      "title": "又一个僵尸幸存者|Yet Another Zombie Survivors中文",
+      "original_url": "https://nsthwj.cn/game/switch/138712",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "你已经受够了躲在障碍后面。现在是时候让大群僵尸为他们邪恶的存在付出代价了。病毒已在全球蔓延，但人类远未放弃。 忘掉那些复杂的操作和超长的过场动画 - 直接加入战斗并观看最精彩的部分！这是一款每个人都会喜欢的游戏，无论游戏经验如何。只需躺在沙发上，在类生存玩法循环中享受游戏带来的快感！ 你的小队会在游戏过程中根据你做出…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-08T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-08T13:30:11.851438+00:00"
+    },
+    {
+      "id": "8863cdbb26847c8ef61923a3ef01f3e1be9e9edf3856634aa93005f2a5ad7483",
+      "title": "速度与激情5|Fast & Furious 5中文",
+      "original_url": "https://nsthwj.cn/game/switch/138711",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到桌面打开相册点击 [应用仓库]Sphaira 没有的话换系统包  3.选择需要安装前端的游戏 按X键 4.选择 安装前端应用 选项 5.地址空间选择39…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.0.1",
+      "updated_at": "2026-12-08T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-08T13:30:12.812338+00:00"
+    },
+    {
+      "id": "f12737adc28f4705ec30658e137f3525d235558c3fbe709c4b2e0ac8554fb90d",
+      "title": "宝可梦Pokopia[switch2移植]|Pokémon Pokopia中文",
+      "original_url": "https://nsthwj.cn/game/switch/138670",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.1.2",
+      "updated_at": "2026-12-08T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-08T13:30:14.008758+00:00"
+    },
+    {
+      "id": "66d8744a99a2e2bbba426f365fe2db8d20bc0157e8f25a2af79b3d2fb2f4fb45",
+      "title": "马里奥网球：狂热[switch2移植]|Mario Tennis Fever",
+      "original_url": "https://nsthwj.cn/game/switch/138701",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.1.2",
+      "updated_at": "2026-12-08T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-08T13:30:15.161370+00:00"
+    },
+    {
+      "id": "e94feecdfbb7a43db7e84dec257dc4f4883b6ac05c42829bf64a784a57377483",
+      "title": "极速融合[switch2移植]|Fast Fusion",
+      "original_url": "https://nsthwj.cn/game/switch/138700",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.1.2",
+      "updated_at": "2026-12-08T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-08T13:30:16.244135+00:00"
     },
     {
       "id": "57212d363470cff7721a95b438de7958d789420c4a751979e23a61d14c8a3fb3",
@@ -2188,121 +2303,6 @@
       "updated_at": "2026-11-29T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-01T02:42:28.805747+00:00"
-    },
-    {
-      "id": "2318991567b9afbc260a4929fcdbebb16df6cae3468c9f8ec79554a42420455d",
-      "title": "FIFA街头足球2|FIFA Street 2",
-      "original_url": "https://nsthwj.cn/game/switch/138467",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 FIFA Street 2 进入游戏 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.1.0",
-      "updated_at": "2026-11-28T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-01T02:42:29.798216+00:00"
-    },
-    {
-      "id": "f809cf4e6ac9c3ff29a9132143167b2129b76481526cf6bfaa88bd7c9fa8155e",
-      "title": "FIFA街头足球|FIFA Street",
-      "original_url": "https://nsthwj.cn/game/switch/138466",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 nsp前端拖入5盘安装 2.回到桌面打开游戏选择游戏按 A 键打开 3.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.1.0",
-      "updated_at": "2026-11-28T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-03T19:44:17.897102+00:00"
-    },
-    {
-      "id": "99b154eb98ceb09283c1ca2ca234332e7d1c8bee4e4b96b9bb8cb7124792fb14",
-      "title": "X战警前传：金刚狼|X-Men Origins: Wolverine中文",
-      "original_url": "https://nsthwj.cn/game/switch/138475",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.1.34",
-      "updated_at": "2026-11-28T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-04T10:22:37.730273+00:00"
-    },
-    {
-      "id": "723a396e6d65076eab9c9bb6ceba83ab183c9c73d818585c0a1bf9f9cd2c076d",
-      "title": "真人快打：少林武僧|Mortal Kombat: Shaolin Monks",
-      "original_url": "https://nsthwj.cn/game/switch/138476",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 真人快打：少林武僧人 进入游戏 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.5.0",
-      "updated_at": "2026-11-28T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-04T10:22:38.878541+00:00"
-    },
-    {
-      "id": "fd9c79e30c46c7acffcb0b7d7a9a60503a9507b86dc7d76824ac55b7b2554d59",
-      "title": "轩辕剑外传：汉之云|Xuan-Yuan Sword: The Han Clouds中文",
-      "original_url": "https://nsthwj.cn/game/switch/138479",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "《轩辕剑外传 汉之云》是一款单人回合制角色扮演游戏，游戏背景设定为英雄辈出的三国乱世。本作与《轩辕剑伍 一剑凌云山海情》、《轩辕剑外传 云之遥》合称「轩辕剑伍系列三部曲」。《轩辕剑外传 汉之云》故事发生在《轩辕剑外传 云之遥》之后、《轩辕剑伍 一剑凌云山海情》之前。 游戏故事 纪元二二○年，立国四百余年的大汉帝国，疆…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-11-28T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-04T10:22:39.767272+00:00"
     }
   ]
 }
