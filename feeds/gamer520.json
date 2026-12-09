@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-08T13:29:47.311135+00:00",
+  "generated_at": "2026-12-09T00:51:40.058475+00:00",
   "source_url": "https://vip.gamers520.com/wp-json/wp/v2/posts?categories=2&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
     {
@@ -1715,7 +1715,7 @@
         "game_update"
       ],
       "version": "v1.4.0",
-      "summary_checked_at": "2026-12-06T19:24:16.879909+00:00"
+      "summary_checked_at": "2026-12-09T00:51:42.158170+00:00"
     },
     {
       "title": "和平之怒|官方中文|本体+1.2.0升补|NSP|",

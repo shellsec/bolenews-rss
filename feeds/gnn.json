@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-08T13:29:42.001543+00:00",
+  "generated_at": "2026-12-09T00:51:38.114623+00:00",
   "source_url": "https://gnn.gamer.com.tw/rss.xml",
   "items": [
     {
@@ -217,10 +217,10 @@
       "summary": "遊戲公司 Pocketpair 旗下發行品牌 Pocketpair Publishing 宣布，由波蘭雙人獨立遊戲開發團隊 Karrot Games 打造的點擊式城市建造與資源管理遊戲《點點島（Clicky Islands）》在 Steam 平台上市後不到三週的時間內，累計銷售量已突破 20,000 份。 《點點島》是一款融合了放置點擊、城市建造與資源管理的策略模擬遊戲。受國王任命為總督的你，肩負著發",
       "content": "",
       "image_url": "",
-      "content_scope": "summary",
+      "content_scope": "metadata",
       "evidence": "community",
-      "summary_checked_at": "2026-12-08T13:29:42.429052+00:00",
-      "summary_origin": "publisher_description"
+      "summary_origin": "publisher_description",
+      "summary_checked_at": "2026-12-08T13:29:42.429052+00:00"
     },
     {
       "title": "RPG《冒險者集結》1.0 正式版 2027 年 1 月底在 Steam 平台推出",

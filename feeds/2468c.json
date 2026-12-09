@@ -1,9 +1,78 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-08T13:29:40.004777+00:00",
+  "generated_at": "2026-12-09T00:51:36.487695+00:00",
   "source_url": "https://2468c.com/wp-json/wp/v2/posts?categories=53,65,111,112,141,146,147&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "塞尔达传说：时之笛 重制版.The Legend of Zelda: Ocarina of Time",
+      "original_url": "https://2468c.com/122598.html",
+      "published_at": "2026-12-09T00:35:50Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-09T00:51:05Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5",
+      "summary_checked_at": "2026-12-09T00:51:38.028793+00:00"
+    },
+    {
+      "title": "猎天使魔女 3 Bayonetta 3",
+      "original_url": "https://2468c.com/122602.html",
+      "published_at": "2026-12-09T00:49:28Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-09T00:49:28Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "猎天使魔女 2 Bayonetta 2",
+      "original_url": "https://2468c.com/122600.html",
+      "published_at": "2026-12-09T00:45:12Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-09T00:45:12Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "咚奇刚：蕉力全开 Donkey Kong Bananza",
+      "original_url": "https://2468c.com/122596.html",
+      "published_at": "2026-12-09T00:28:38Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-09T00:28:38Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
     {
       "title": "小小梦魇3：豪华版.Little Nightmares III: Deluxe Edition",
       "original_url": "https://2468c.com/103289.html",
@@ -1654,76 +1723,6 @@
       ],
       "category": "hot",
       "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "践踏2：超级机甲联盟 – 终极版.Override 2: Super Mech League – Ultraman Edition",
-      "original_url": "https://2468c.com/83178.html",
-      "published_at": "2026-11-29T02:28:00Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-29T02:30:26Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "龙与地下城：黑暗联盟.Dungeons & Dragons: Dark Alliance",
-      "original_url": "https://2468c.com/82981.html",
-      "published_at": "2026-11-29T02:26:34Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-29T02:28:44Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "侠盗猎车手6.Grand Theft Auto Vl",
-      "original_url": "https://2468c.com/122376.html",
-      "published_at": "2026-11-28T02:40:32Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-29T00:54:52Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-11-29T02:20:04.358273+00:00"
-    },
-    {
-      "title": "被遗忘的我们.War Mongrels",
-      "original_url": "https://2468c.com/100764.html",
-      "published_at": "2026-11-27T16:00:54Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-28T04:15:44Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-11-28T13:17:19.223685+00:00"
     }
   ]
 }
