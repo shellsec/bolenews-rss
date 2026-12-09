@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "config_version": 19,
+  "config_version": 20,
   "min_app_version": "0.1.4",
-  "generated_at": "2026-12-08T07:14:51.052359+00:00",
+  "generated_at": "2026-12-09T06:02:13.562920+00:00",
   "sources": [
     {
       "id": "gh-homebrew-287271987",
@@ -825,6 +825,23 @@
       "name": "Chiral-FTP",
       "url": "https://github.com/Herbrax/Chiral-FTP/releases.atom",
       "repo": "Herbrax/Chiral-FTP",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "switch1"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1471035387",
+      "name": "Xfoil",
+      "url": "https://github.com/hadrianrab/Xfoil/releases.atom",
+      "repo": "hadrianrab/Xfoil",
       "category": "homebrew",
       "language": "en",
       "platforms": [
