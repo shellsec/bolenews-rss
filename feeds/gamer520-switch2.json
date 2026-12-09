@@ -1,9 +1,137 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-09T00:51:42.212389+00:00",
+  "generated_at": "2026-12-09T12:57:34.787330+00:00",
   "source_url": "https://vip.gamers520.com/wp-json/wp/v2/posts?categories=1493&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "祇 女神之路|官方中文|NUP|",
+      "original_url": "https://vip.gamers520.com/131214.html",
+      "published_at": "2026-12-08T22:00:48Z",
+      "summary": "這就是「神」的嶄新物語…… 擁有動作加戰略玩法的遊戲新體驗，並以獨到的和之世界觀廣受好評的《Kunitsu-Gami: Path of the Goddess》，將於Nintendo Switch™ …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-09T02:07:02Z",
+      "platform": [
+        "switch2"
+      ]
+    },
+    {
+      "title": "空洞骑士 丝之歌|官方中文|NUP|",
+      "original_url": "https://vip.gamers520.com/131216.html",
+      "published_at": "2026-12-08T22:01:17Z",
+      "summary": "空洞骑士 丝之歌 Hollow Knight Silksong 探索《空洞骑士：丝之歌》中庞大的诅咒王国！在这个由丝线与歌声统治的地下世界中，攀登顶峰的旅途，亦是探索、战斗与生存的考验。 化身公主骑士 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-09T02:07:00Z",
+      "platform": [
+        "switch2"
+      ]
+    },
+    {
+      "title": "霍格沃茨之遗|官方中文|NUP|",
+      "original_url": "https://vip.gamers520.com/131218.html",
+      "published_at": "2026-12-08T22:02:01Z",
+      "summary": "《霍格沃茨之遗》是一款沉浸式开放世界动作角色扮演游戏。这回，你将在魔法世界中扮演“你自己”，亲手书写属于自己的传奇。 《霍格沃茨之遗》数码豪华版内含： -夜骐坐骑 -黑魔法战斗竞技场 -黑魔法装饰品套 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-09T02:06:56Z",
+      "platform": [
+        "switch2"
+      ]
+    },
+    {
+      "title": "鬼泣5 恶魔猎人版|官方中文|NUP|",
+      "original_url": "https://vip.gamers520.com/131220.html",
+      "published_at": "2026-12-08T22:05:07Z",
+      "summary": "傳說中的Stylish Action遊戲《Devil May Cry 5》 將登陸Nintendo Switch™ 2，並收錄原版中的眾多追加內容！ 壓倒性的速度感、隨心所欲的動作。 操縱個性化的戰鬥 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-09T02:06:53Z",
+      "platform": [
+        "switch2"
+      ]
+    },
+    {
+      "title": "生化危机7|官方中文|NUP|",
+      "original_url": "https://vip.gamers520.com/131222.html",
+      "published_at": "2026-12-08T22:07:17Z",
+      "summary": "Resident Evil 7 Biohazard 于美国南部的一间被废置的农舍，腐烂的墙身渗透着一股恐怖及孤独的氛围。 「7」标志着全新的恐怖求生体验， 以及玩家视觉切换为更骇人的虚拟实境－「隔离视 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-09T02:06:51Z",
+      "platform": [
+        "switch2"
+      ]
+    },
+    {
+      "title": "辐射4周年纪念版|官方中文|NUP|",
+      "original_url": "https://vip.gamers520.com/131224.html",
+      "published_at": "2026-12-08T22:05:01Z",
+      "summary": "《辐射4:周年纪念版》将完整的核后史诗作品融合在一起。 十年来,《辐射4》一直是有史以来最著名的开放世界角色扮演游戏之一。现在,《辐射4:周年版》将完整的核后史诗作品整合在一起,最终实现。 荣获包括《 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-09T02:06:49Z",
+      "platform": [
+        "switch2"
+      ]
+    },
+    {
+      "title": "艾尔登法环|官方中文|NUP|",
+      "original_url": "https://vip.gamers520.com/131226.html",
+      "published_at": "2026-12-08T22:10:47Z",
+      "summary": "艾尔登法环 数字豪华版.Elden Ring Deluxe Edition 全新奇幻动作角色扮演游戏。 崛起，黯然失色，在恩典的指引下，挥舞 Elden Ring 的力量，成为 The Lands B …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-09T02:06:47Z",
+      "platform": [
+        "switch2"
+      ]
+    },
+    {
+      "title": "剑星|官方中文|NUP|",
+      "original_url": "https://vip.gamers520.com/131228.html",
+      "published_at": "2026-12-08T22:15:52Z",
+      "summary": "在后末日动作冒险游戏《剑星》中拯救濒临灭绝的人类。揭开地球衰败之谜，体验激烈战斗与曲折剧情。 关于此游戏 领略由韩国开发商SHIFT UP倾情制作、广受好评的PlayStation®5人气大作《剑星》 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-09T02:06:31Z",
+      "platform": [
+        "switch2"
+      ]
+    },
     {
       "title": "秘密展|官方中文|NUP|",
       "original_url": "https://vip.gamers520.com/127265.html",

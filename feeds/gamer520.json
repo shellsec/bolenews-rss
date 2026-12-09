@@ -1,9 +1,85 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-09T00:51:40.058475+00:00",
+  "generated_at": "2026-12-09T12:57:32.024628+00:00",
   "source_url": "https://vip.gamers520.com/wp-json/wp/v2/posts?categories=2&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "闪电十一人 英雄们的胜利之路 高级版|豪华中文|本体+7.3.3升补+2DLC|NSZ|",
+      "original_url": "https://vip.gamers520.com/102189.html",
+      "published_at": "2026-12-08T22:10:28Z",
+      "summary": "下载在底部 本作是集收集、育成于一体的超次元足球RPG《闪电十一人》系列的最新作。 玩家不仅可以体验围绕新主人公展开的全新剧情，还可以收集、培养超过5400名球员，并在线上比赛中与全世界的玩家们一决高 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-09T03:19:34Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "7.3.3"
+    },
+    {
+      "title": "小小梦魇3|官方中文|本体+1.2.2升补+3DLC|NSP|",
+      "original_url": "https://vip.gamers520.com/100569.html",
+      "published_at": "2026-12-08T22:11:44Z",
+      "summary": "下载在底部 一起面對童年陰影 兩位小小朋友，在一個嚇人的世界中迷失了──那是個對小孩不友善的世界。 他們必須設法逃離「虛無之地」，否則會面對比死亡更悲慘的命運。 ・一起面對童年陰影 你將化為小洛與小寂 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-09T03:19:26Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.2.2"
+    },
+    {
+      "title": "链兽角斗Chained Beasts|官方中文|本体+1.1.0升补|NSP|",
+      "original_url": "https://vip.gamers520.com/124138.html",
+      "published_at": "2026-12-08T22:13:08Z",
+      "summary": "链兽角斗 是一款支持 1–4 名玩家合作的角斗士类 Roguelike 游戏。 与你的伙伴相互锁链，在混乱的战斗中并肩作战。利用锁链或竞技场， 以创造性的方式击败敌人，赢得嗜血观众的欢呼。忍受身体与精 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-09T03:18:46Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.1.0"
+    },
+    {
+      "title": "龙之皇冠pro|国语配音|移植版|",
+      "original_url": "https://vip.gamers520.com/131231.html",
+      "published_at": "2026-12-08T22:00:32Z",
+      "summary": "龙之皇冠PRO 更新1.3.0（大更新） 更新新BOSS连战模式 提前开启迷宫 作弊模式全开(截图底部)！（全版本游戏适配） 游戏史上最美丽的动作角色扮演，再次重生。 曾于PlayStation®3& …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-09T02:34:27Z",
+      "platform": [
+        "switch1"
+      ]
+    },
     {
       "title": "马里奥赛车8 豪华版|美版中文|本体+4.01补丁+1DLC|NSZ|原版|",
       "original_url": "https://vip.gamers520.com/100747.html",
@@ -118,7 +194,7 @@
       "platform": [
         "switch1"
       ],
-      "summary_checked_at": "2026-12-07T11:47:53.860901+00:00"
+      "summary_checked_at": "2026-12-09T12:57:34.619205+00:00"
     },
     {
       "title": "星之侵略者 StarVaders|官方中文|本体+1.0.3升补|NSP|",
@@ -1796,82 +1872,6 @@
         "game_update"
       ],
       "version": "1.0.3"
-    },
-    {
-      "title": "EA SPORTS FC27|官方中文|本体+1.8d.f570升补+1DLC|NSZ|",
-      "original_url": "https://vip.gamers520.com/122727.html",
-      "published_at": "2026-11-12T19:10:43Z",
-      "summary": "EA SPORTS FC27 欢迎在《EA SPORTS FC™ 27》中体验全世界的游戏。 踏入 The Grounds， 体验这座连接街头与球场的足球乐园；随着灵感源自社区反馈的创新带来更真实的足 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-13T01:15:48Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.8d.f570"
-    },
-    {
-      "title": "怪物史莱克2 重制版 Shrek 2 Remastered|官方中文|本体+1.0.4升补|NSP|",
-      "original_url": "https://vip.gamers520.com/125815.html",
-      "published_at": "2026-11-11T22:05:31Z",
-      "summary": "梦工厂史莱克2重制版:经典的、扣人心弦的合作冒险,将重回您喜爱的所有角色和改进的画面。 穿越童话般的远城,从史莱克的沼泽到菲奥娜的城堡,再到介于两者之间的一切,体验梦工厂动画电影所启发的经典动作冒险体 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-12T08:15:34Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.0.4"
-    },
-    {
-      "title": "青夏轨迹|官方中文|移植版|",
-      "original_url": "https://vip.gamers520.com/125797.html",
-      "published_at": "2026-11-11T21:00:28Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-12T01:39:12Z",
-      "platform": [
-        "switch1"
-      ],
-      "summary_checked_at": "2026-12-07T01:56:38.800816+00:00"
-    },
-    {
-      "title": "狸狸 胖哒的夏日 TANUKI Pon’s Summer|官方中文|本体+v1.0.28494.20.12升补|NSP|",
-      "original_url": "https://vip.gamers520.com/125736.html",
-      "published_at": "2026-11-10T21:00:20Z",
-      "summary": "在一个炎热的夏天举行…… 塔努基节仅剩一个月,神社已年久失修。关注庞恩,这句好话,如果坦努基在邮局做兼职工作,在夏天结束前,他努力修复神龛,这话很有意思。送上套餐,交朋友,让神 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-11T03:49:42Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "v1.0.28494.20.12"
     }
   ]
 }

@@ -1,9 +1,78 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-09T00:51:36.487695+00:00",
+  "generated_at": "2026-12-09T12:57:25.451653+00:00",
   "source_url": "https://2468c.com/wp-json/wp/v2/posts?categories=53,65,111,112,141,146,147&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "派对之后 Afterparty",
+      "original_url": "https://2468c.com/122610.html",
+      "published_at": "2026-12-09T01:13:28Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-09T01:13:28Z",
+      "platform": [
+        "ps4"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5",
+      "summary_checked_at": "2026-12-09T12:57:27.515382+00:00"
+    },
+    {
+      "title": "天国：拯救 – 皇家版.Kingdom Come: Deliverance – Royal Edition",
+      "original_url": "https://2468c.com/84038.html",
+      "published_at": "2026-12-09T01:05:10Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-09T01:10:01Z",
+      "platform": [
+        "ps4"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "七龙珠 电光炸裂！ZERO .Dragon Ball: Sparking! Zero",
+      "original_url": "https://2468c.com/102985.html",
+      "published_at": "2026-12-08T23:58:57Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-09T00:59:32Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "神秘海域：盗贼传奇合集.Uncharted: Legacy of Thieves Collection",
+      "original_url": "https://2468c.com/103196.html",
+      "published_at": "2026-12-09T00:00:15Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-09T00:54:37Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
     {
       "title": "塞尔达传说：时之笛 重制版.The Legend of Zelda: Ocarina of Time",
       "original_url": "https://2468c.com/122598.html",
@@ -1650,74 +1719,6 @@
       "language": "zh-Hans",
       "evidence": "community",
       "updated_at": "2026-11-29T02:45:45Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "塔罗斯的法则 2 The Talos Principle II",
-      "original_url": "https://2468c.com/106685.html",
-      "published_at": "2026-11-29T02:42:30Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-29T02:43:32Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "海贼王：时光旅诗 One Piece Odyssey",
-      "original_url": "https://2468c.com/106090.html",
-      "published_at": "2026-11-29T02:39:33Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-29T02:42:01Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "暗影火炬城 F.I.S.T. Forged In Shadow Torch",
-      "original_url": "https://2468c.com/107379.html",
-      "published_at": "2026-11-29T02:32:11Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-29T02:34:53Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "皇家骑士团：重生.Tactics Ogre: Reborn",
-      "original_url": "https://2468c.com/106294.html",
-      "published_at": "2026-11-29T02:30:23Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-29T02:32:41Z",
       "platform": [
         "ps5"
       ],

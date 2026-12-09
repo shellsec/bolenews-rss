@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-09T00:52:09.124662+00:00",
+  "generated_at": "2026-12-09T12:58:16.390476+00:00",
   "source_url": "https://nsthwj.cn/pc",
   "items": [
     {
@@ -23,7 +23,139 @@
       "category": "discovery",
       "download_status": "not_verified",
       "version": "v1.0.2.1 抢先体验版（v11.29.05一键帧生成版｜实测60~110帧）",
-      "updated_at": "2026-12-08T00:00:00+08:00",
+      "updated_at": "2026-12-09T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "dfc4250c7d591487fa31a54a741d3787c652c472b93d4b84c85eb37406567fc5",
+      "title": "土方工程模拟器|Groundwork Simulator",
+      "original_url": "https://nsthwj.cn/game/pc/138737",
+      "source_name": "NS头号玩家 PC",
+      "summary": "Dig, haul and wash for gold in an open-world heavy machinery simulator. Operate excavators, wheel loaders and bulldozers, reshape the terrain and build your washing setup. Work solo or team up in online co-op to turn untouched ground into a…",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27121279",
+      "updated_at": "2026-12-09T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "c7072bb5d8622c4babe23f690c98d306e0bbec343d32a04ba9274ff065e41d5c",
+      "title": "通魂纸|Tonghun Paper",
+      "original_url": "https://nsthwj.cn/game/pc/138736",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《通魂纸》是一款第一人称恐怖探索游戏。寻找线索、阅读旧信，在躲避危险的过程中拼凑被掩藏的往事。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27174348",
+      "updated_at": "2026-12-09T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "31e700805bfde8b395c887bbdd9c7a8cefe0abc1319f304cc95dff8224b1dd90",
+      "title": "狼群|Wolfpack",
+      "original_url": "https://nsthwj.cn/game/pc/138735",
+      "source_name": "NS头号玩家 PC",
+      "summary": "A crew of players experience the tense atmosphere of a WW2 U-boat, manning the stations in this realistic co-op simulation game. Several crews may play together in a wolfpack, completing missions based on iconic events during the different…",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.24991795",
+      "updated_at": "2026-12-09T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "110c4247ae660ea41fb9419227160ca00744ca488b4899b5d3c2844908d6a0e3",
+      "title": "莫利：野木林|Muri: Wildwoods",
+      "original_url": "https://nsthwj.cn/game/pc/138734",
+      "source_name": "NS头号玩家 PC",
+      "summary": "化身为热心又好奇的莫利族小清洁工佩乐，踏上一场使岛屿重获新生的旅程！在这款温馨治愈的清洁模拟冒险游戏中，你将探索古老遗迹、清除腐化、和可爱的小动物们交朋友、收集各式画稿，并一步步拯救野木林中的森之精灵！",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27187373",
+      "updated_at": "2026-12-09T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "aa578d2ed378818708360ea3b3556018aaa035e183c02776a2118f29a78f08ba",
+      "title": "不送就烧：合作快递|Ship or Burn! Coop express",
+      "original_url": "https://nsthwj.cn/game/pc/138733",
+      "source_name": "NS头号玩家 PC",
+      "summary": "有人订的东西烧了？至少火车到站了！探索危险的开放世界，运送货物，保护它们免遭僵尸袭击。燃料用光了？把别人的包裹、僵尸，或者你那个烦人的朋友扔进炉膛吧！支持1至4人在线合作。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27150497",
+      "updated_at": "2026-12-09T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "069ed36ab334e80284b0923416b3624a127f9b01c6ec081626199ff6375cec5c",
+      "title": "出摊啦！我的寿司餐车|Sushi On Wheels",
+      "original_url": "https://nsthwj.cn/game/pc/138732",
+      "source_name": "NS头号玩家 PC",
+      "summary": "这是一款温馨惬意的模拟经营游戏。你将继承奶奶的寿司餐车，在一座唯美小岛经营你的梦想。准备食材、定制餐车，为当地居民制作手工寿司。不断积攒口碑，参与盛大庆典，开一家全伊豆最棒的寿司餐厅吧！",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27202907",
+      "updated_at": "2026-12-09T00:00:00+08:00",
       "update_date_precision": "day"
     },
     {
@@ -2069,138 +2201,6 @@
       "category": "discovery",
       "download_status": "not_verified",
       "version": "Build.17983596",
-      "updated_at": "2026-11-22T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "739166f16557b5fadb340b7c740e8358b69b3092ec438d7653deb11a736fa4ba",
-      "title": "点击按钮|Click the Button",
-      "original_url": "https://nsthwj.cn/game/pc/138386",
-      "source_name": "NS头号玩家 PC",
-      "summary": "Click the Button is an incremental game about clicking a button to receive chests that deliver incredible rewards. Improve your skills to become the strongest.",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.24946406",
-      "updated_at": "2026-11-22T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "70fb780c84a2edc3ead3f5b0f32bd6cfff54cd703d61d92b038e95ddbdf0d634",
-      "title": "恐龙乐园|Parkasaurus",
-      "original_url": "https://nsthwj.cn/game/pc/138385",
-      "source_name": "NS头号玩家 PC",
-      "summary": "Parkasaurus 挑战玩家来计划，设计和建造自己的恐龙主题公园。从一个梦想和一个被遗弃的公园开始，玩家将发现新的技术，新的景点，并与所有的恐龙特别结合！",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v2.21a",
-      "updated_at": "2026-11-22T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "40af00526e8d646dc5d0a0e981a4b533f916ce8c1c834bb8267cf6b6363c39ac",
-      "title": "过山车大亨 经典版|RollerCoaster Tycoon Classic",
-      "original_url": "https://nsthwj.cn/game/pc/138384",
-      "source_name": "NS头号玩家 PC",
-      "summary": "在Chris Sawyer打造的经典过山车模拟游戏中建造令人惊叹的游乐园。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.20471858",
-      "updated_at": "2026-11-22T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "6c1778c5b56414851ee2ec4b4f76d3be66d84eccd42225d7d09c57d75707b61c",
-      "title": "冥界清道夫|Crypt Custodian",
-      "original_url": "https://nsthwj.cn/game/pc/138383",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《Crypt Custodian》是一款以净化冥界为背景、引人入胜的类银河恶魔城游戏。玩家将扮演布鲁托——这只淘气的猫咪已经死去，并被判处担任冥界的清洁工...永远如此！与其他遭受诅咒的幽灵一起玩耍，与猛兽战斗，并探索广袤无垠的世界",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v1.0020",
-      "updated_at": "2026-11-22T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "3e46e50c8e52fd0d71c6632fd70738be9f5e329f64553ae03c18c77d41f18281",
-      "title": "乐高旅行者|LEGO Voyagers",
-      "original_url": "https://nsthwj.cn/game/pc/138382",
-      "source_name": "NS头号玩家 PC",
-      "summary": "由 LEGO® Builder's Journey 制作团队打造的全新双人合作冒险游戏，讲述关于友谊与玩乐的故事。两个好朋友下定决心前去营救一艘废弃的太空船，他们由此开启了一段超越疯狂梦想的旅程。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "",
-      "updated_at": "2026-11-22T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "c9a4965193660f6eaed5631c7f585bacb8253bf44912911dd218476f4eedc12e",
-      "title": "石川凛吾的伙伴们|The friends of Ringo Ishikawa",
-      "original_url": "https://nsthwj.cn/game/pc/138381",
-      "source_name": "NS头号玩家 PC",
-      "summary": "高中不良少年团伙头目石河倫吾，将和他最好的朋友们一起，试着度过毕业前最后的一个秋天。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.24302590",
       "updated_at": "2026-11-22T00:00:00+08:00",
       "update_date_precision": "day"
     }
