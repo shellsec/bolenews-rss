@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "config_version": 20,
+  "config_version": 21,
   "min_app_version": "0.1.4",
-  "generated_at": "2026-12-09T06:02:13.562920+00:00",
+  "generated_at": "2026-12-10T09:54:32.366775+00:00",
   "sources": [
     {
       "id": "gh-homebrew-287271987",
@@ -842,6 +842,40 @@
       "name": "Xfoil",
       "url": "https://github.com/hadrianrab/Xfoil/releases.atom",
       "repo": "hadrianrab/Xfoil",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "switch1"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1389540978",
+      "name": "ytb-player",
+      "url": "https://github.com/murat303/ytb-player/releases.atom",
+      "repo": "murat303/ytb-player",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "switch1"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1480416022",
+      "name": "Forbidden-Memories-Recompiled-Switch-Enhanced",
+      "url": "https://github.com/Hellsing/Forbidden-Memories-Recompiled-Switch-Enhanced/releases.atom",
+      "repo": "Hellsing/Forbidden-Memories-Recompiled-Switch-Enhanced",
       "category": "homebrew",
       "language": "en",
       "platforms": [
