@@ -1,9 +1,28 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-10T04:21:04.612810+00:00",
+  "generated_at": "2026-12-10T19:58:51.722634+00:00",
   "source_url": "https://g.ccplay.cc/",
   "items": [
+    {
+      "title": "碧蓝航线-9周年庆典",
+      "original_url": "https://g.ccplay.cc/package/119566.html",
+      "published_at": "",
+      "updated_at": "2026-12-10T00:00:00+08:00",
+      "update_date_precision": "day",
+      "version": "9.8.3",
+      "summary": "1. SDK系统升级 2. 部分已知问题修复 3. 部分系统及功能优化",
+      "image_url": "https://ws-resource.ccplay.cc/media/images/author/2025/01/03/1044-49-041/c4a54bbe1cc2901f913dbb4c894df5af.png-icon.xhuge",
+      "content": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "source_name": "虫虫助手 · Android",
+      "platform": [
+        "android"
+      ],
+      "category": "discovery"
+    },
     {
       "title": "光遇-时装节",
       "original_url": "https://g.ccplay.cc/package/224251.html",
@@ -412,25 +431,6 @@
       "version": "12.1.1.1",
       "summary": "【版本更新内容】 1.新英雄-王维：空山遗客，山水成诗，以雾御敌，支援八方。 2.新赛季-月照长安：S45新赛季现已开启，王维身在径山，心系天下，他如明月，照亮长安。 3.新赛季召唤师技能-雾行千山：乘云化雾，位移获得闪避效果，沿途可普攻或释放技能。 4.新体验： ①牛魔玩法升级，新增掷斧机制，远程拉扯开团； ②野区视野精灵升级，仅受普攻伤害，沿固定路线巡航并照亮沿途视野； ③新增友方协作提示，选择目标阶段，提前发出信号使队友感知。 5.新玩法：农场新增战令系统，昼夜变化、全…",
       "image_url": "https://ws-resource.ccplay.cc/media/images/author/2026/09/23/0933-01-309/647f93cd7cc65f6a939cb26ecbbb6638.png-icon.xhuge",
-      "content": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "source_name": "虫虫助手 · Android",
-      "platform": [
-        "android"
-      ],
-      "category": "discovery"
-    },
-    {
-      "title": "碧蓝航线-9周年庆典",
-      "original_url": "https://g.ccplay.cc/package/119566.html",
-      "published_at": "",
-      "updated_at": "2026-09-22T00:00:00+08:00",
-      "update_date_precision": "day",
-      "version": "9.7.25",
-      "summary": "1. SDK系统升级 2. 部分已知问题修复",
-      "image_url": "https://ws-resource.ccplay.cc/media/images/author/2025/01/03/1044-49-041/c4a54bbe1cc2901f913dbb4c894df5af.png-icon.xhuge",
       "content": "",
       "content_scope": "summary",
       "language": "zh-Hans",

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-10T04:19:48.027263+00:00",
+  "generated_at": "2026-12-10T19:56:07.904852+00:00",
   "source_url": "https://www.nintendo.com/tw/topics",
   "items": [
     {
@@ -717,8 +717,50 @@
       "published_at": "",
       "evidence": "community",
       "language": "zh-Hant",
+      "content_scope": "metadata",
+      "summary_origin": "publisher_description",
+      "summary_checked_at": "2026-12-10T04:19:48.920480+00:00"
+    },
+    {
+      "id": "881c9d09d0dc633a2a48aedabe67364ac6ddf5049d79ed26a346c41bfa94b86e",
+      "title": "《Pokémon Pokopia擴充票》第2彈「樂陶陶百變裝飾」發布中！相關主題頭像零件也同步登場。2026.12.10",
+      "original_url": "https://www.nintendo.com/tw/topics/article/3oEbc5HYuIOkFH7q234CFn",
+      "summary": "《Pokémon Pokopia擴充票》第2彈「樂陶陶百變裝飾」發布中！相關主題頭像零件也同步登場。",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "evidence": "community",
+      "language": "zh-Hant",
       "content_scope": "summary",
-      "summary_checked_at": "2026-12-10T04:19:48.920480+00:00",
+      "summary_checked_at": "2026-12-10T19:56:08.270507+00:00",
+      "summary_origin": "publisher_description"
+    },
+    {
+      "id": "5fe4b1a04960b2cc901e3d922c5d880305cee9f39b954637e265016635b5d411",
+      "title": "繪圖方塊S系列的集大成之作！《PICROSS S CLIMAX》本日正式發售。2026.12.10",
+      "original_url": "https://www.nintendo.com/tw/topics/article/40JaU4b4lGiiUt92vgDHSW",
+      "summary": "繪圖方塊S系列的集大成之作！《PICROSS S CLIMAX》本日正式發售。",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "evidence": "community",
+      "language": "zh-Hant",
+      "content_scope": "summary",
+      "summary_checked_at": "2026-12-10T19:56:08.770737+00:00",
+      "summary_origin": "publisher_description"
+    },
+    {
+      "id": "f838c527556d0f7949be807eb51f7584b12b34499b30df76e2029f05f3b1fb57",
+      "title": "「當多慮檢定」新增了檢定關卡！2026.12.10",
+      "original_url": "https://www.nintendo.com/tw/topics/article/3XMQqOSh7Tph4zGGIpLGUu",
+      "summary": "「當多慮檢定」新增了檢定關卡！",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "evidence": "community",
+      "language": "zh-Hant",
+      "content_scope": "summary",
+      "summary_checked_at": "2026-12-10T19:56:09.282556+00:00",
       "summary_origin": "publisher_description"
     }
   ]

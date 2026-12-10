@@ -1,9 +1,27 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-10T04:19:23.867934+00:00",
+  "generated_at": "2026-12-10T19:55:39.076676+00:00",
   "source_url": "https://2468c.com/wp-json/wp/v2/posts?categories=53,65,111,112,141,146,147&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "塞尔达传说：时之笛 重制版.The Legend of Zelda: Ocarina of Time",
+      "original_url": "https://2468c.com/122598.html",
+      "published_at": "2026-12-09T00:35:50Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-10T15:51:05Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5",
+      "summary_checked_at": "2026-12-10T19:55:40.613948+00:00"
+    },
     {
       "title": "斗鱼 2 The Rumble Fish 2",
       "original_url": "https://2468c.com/122614.html",
@@ -260,24 +278,6 @@
       ],
       "category": "hot",
       "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "塞尔达传说：时之笛 重制版.The Legend of Zelda: Ocarina of Time",
-      "original_url": "https://2468c.com/122598.html",
-      "published_at": "2026-12-09T00:35:50Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-09T00:51:05Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-12-09T00:51:38.028793+00:00"
     },
     {
       "title": "猎天使魔女 3 Bayonetta 3",

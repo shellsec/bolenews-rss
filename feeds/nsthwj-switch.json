@@ -1,9 +1,147 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-10T04:19:49.224710+00:00",
+  "generated_at": "2026-12-10T19:56:09.507013+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
+    {
+      "id": "57d514449172679442c2d0ad2b27968eae23017cad7784d218c68700771be107",
+      "title": "亚路塔：狐狸狐途的面包冒险|Aeruta中文",
+      "original_url": "https://nsthwj.cn/game/switch/138760",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "一场席卷全世界的面包革命现在开始！主人公查雅阴错阳差之下，开始了在荒废的岛屿上经营面包店的生活。出外冒险搜集食材、研发崭新面包配方、遇见性格各异的伙伴们，建造更丰富的设施，用面包香气使无人问津的广场再次热闹起来！ 关于游戏 回忆里的面包香气……此时此刻，卷土重来！ 这是一个面包逐渐被遗忘的世界。 直到有一天，在世界的…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-10T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-10T19:56:10.866758+00:00"
+    },
+    {
+      "id": "3ae1099152d4adb668686b363f30dd96a45fea80b79f5e63352e0496b2946ac2",
+      "title": "NXRadio[收音机工具带690个频道]",
+      "original_url": "https://nsthwj.cn/game/switch/138759",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 SWITCH 进入游戏 4.完美运行 [ 提示：大气层需要联网运行 ]",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：3.0.3",
+      "updated_at": "2026-12-10T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-10T19:56:11.832322+00:00"
+    },
+    {
+      "id": "b8ce435e09b4ae4b38276663272198459f22d3968ec162f12bea4e48ac07cfe8",
+      "title": "千里的棋谱：现代将棋之谜|The Cases of the Thousands Shogi Records中文",
+      "original_url": "https://nsthwj.cn/game/switch/138758",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "“最强的名人，究竟去了哪里？”这是一个深入探索棋手真相的推理悬疑冒险游戏。 ◆ 内心的热情碰撞，戏剧性的推理悬疑故事 自由记者步未和青梅竹马的长野卷入了名人失踪事件。 这是一场试图结束 50 年前宿命的大对决的序幕。 推理悬疑冒险游戏生动地描绘了棋士们的生活、痛苦以及对决的深刻意义。 在现代棋界为舞台，故事线纷至沓来…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-10T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-10T19:56:12.749822+00:00"
+    },
+    {
+      "id": "9eb1eaf510589f5b68e77b80268491422053b8d3cefc4fdfa3398fa5a59dc9f3",
+      "title": "终极象棋|Chess Ultra中文",
+      "original_url": "https://nsthwj.cn/game/switch/138757",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "史上最激动人心的国际象棋游戏。 Chess Ultra 采用现代风格呈现史上最出色的战略游戏；精美的 4K 视觉效果，获得国际象棋大师认可的人工智能等级，完全兼容虚拟现实，一切旨在带给你绝佳的象棋体验。 ◎ 绝佳的棋子，优美的环境 ◎ 10 个获得国际象棋大师认可的人工智能等级 ◎ 直观且完全重新设计的本地和在线多人…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.42",
+      "updated_at": "2026-12-10T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-10T19:56:13.963068+00:00"
+    },
+    {
+      "id": "50d4c8d91e3f5240dc537bc437246d032ae1839c0dcc87f5c2879e7aee02f011",
+      "title": "三角圆舞曲|Triple Pairing中文",
+      "original_url": "https://nsthwj.cn/game/switch/138756",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-10T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-10T19:56:15.177230+00:00"
+    },
+    {
+      "id": "64ca67487e92528403db96bd925166ac55f61e2c3fe3f992aa7d613cc137298a",
+      "title": "[SS土星移植]侧影幻象|Silhouette Mirage中文",
+      "original_url": "https://nsthwj.cn/game/switch/138755",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "《侧影幻像》是一款横板卷轴动作类游戏。游戏最初于世嘉土星平台上发行，后移植至 PlayStation。游戏中的角色有着两种不同的属性，“剪影”和“幻影”，当他们受到不同属性的攻击时则体力会下降，而当他们受到相同属性的攻击时则攻击力会下降。 除此以外，还有一些比如机械之类的“无属性”角色，它们不受两种属性的攻击影响。…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.4",
+      "updated_at": "2026-12-10T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-10T19:56:47.098175+00:00"
+    },
     {
       "id": "8b5f060c0abf57e55a1c936b86df44093fa237520f133859316f21c3787d2a3e",
       "title": "[绅士游戏]真宵的使命|Maya's Mission中文",
@@ -114,7 +252,7 @@
       ],
       "category": "discovery",
       "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
+      "version": "最新版本：1.04",
       "updated_at": "2026-12-09T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-09T12:58:09.853086+00:00"
@@ -374,7 +512,7 @@
     },
     {
       "id": "f12737adc28f4705ec30658e137f3525d235558c3fbe709c4b2e0ac8554fb90d",
-      "title": "宝可梦Pokopia[switch2移植]|Pokémon Pokopia中文",
+      "title": "宝可梦Pokopia|Pokémon Pokopia中文",
       "original_url": "https://nsthwj.cn/game/switch/138670",
       "source_name": "NS头号玩家 SWITCH",
       "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
@@ -393,11 +531,11 @@
       "version": "最新版本：0.1.2",
       "updated_at": "2026-12-08T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-08T13:30:14.008758+00:00"
+      "summary_checked_at": "2026-12-10T19:57:08.161866+00:00"
     },
     {
       "id": "66d8744a99a2e2bbba426f365fe2db8d20bc0157e8f25a2af79b3d2fb2f4fb45",
-      "title": "马里奥网球：狂热[switch2移植]|Mario Tennis Fever中文",
+      "title": "马里奥网球：狂热|Mario Tennis Fever中文",
       "original_url": "https://nsthwj.cn/game/switch/138701",
       "source_name": "NS头号玩家 SWITCH",
       "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
@@ -416,11 +554,11 @@
       "version": "最新版本：0.1.2",
       "updated_at": "2026-12-08T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-10T04:19:55.169810+00:00"
+      "summary_checked_at": "2026-12-10T19:57:09.127119+00:00"
     },
     {
       "id": "e94feecdfbb7a43db7e84dec257dc4f4883b6ac05c42829bf64a784a57377483",
-      "title": "极速融合[switch2移植]|Fast Fusion",
+      "title": "极速融合|Fast Fusion",
       "original_url": "https://nsthwj.cn/game/switch/138700",
       "source_name": "NS头号玩家 SWITCH",
       "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
@@ -439,7 +577,7 @@
       "version": "最新版本：0.1.2",
       "updated_at": "2026-12-08T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-08T13:30:16.244135+00:00"
+      "summary_checked_at": "2026-12-10T19:57:10.365329+00:00"
     },
     {
       "id": "c5a21350d641fcb1613aa666a9396817735118921b6e4fcc9af65b2c21f34a0b",
@@ -2165,144 +2303,6 @@
       "updated_at": "2026-12-01T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-01T21:37:30.564196+00:00"
-    },
-    {
-      "id": "b71b0e4209ccbd19808a8a7dd0627566379d4f467ebb37460045b0f1c6906832",
-      "title": "魂灵|魂灵契约|Soulkin",
-      "original_url": "https://nsthwj.cn/game/switch/138507",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "在《Soulkin》中，世界的命运握于你手。扮演由星球之魂召唤的女英雄 Nadia，拯救即将被腐化侵蚀的 Ankiril：运用她独特的能力收集并强化魂灵，在六边形网格地图上进行回合制策略战斗，展开一场 Roguelite 冒险。",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-01T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-01T21:37:31.937184+00:00"
-    },
-    {
-      "id": "74a6565924a847f2994af1d91c34c91344a352e93976aefc5b2f201358cd0e7d",
-      "title": "周末快乐|ハッピーウィークエンド",
-      "original_url": "https://nsthwj.cn/game/switch/138505",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "大学生活——那是可以用来学习、运动、谈恋爱以及打工的时光，也是唯一可以随心安排自己时间的时期。处于这样的过渡阶段的主角山吹凑人，也尽情享受着这份自由。他喝酒、娱乐、学习、烦恼，还谈了恋爱，但渐渐开始对这种混日子的生活方式产生疑问。 到了三年级的春天，他决定改变自己的态度，于是便有了许多新的邂逅：有那些曾经照顾过他的学…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-01T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-02T17:38:44.057230+00:00"
-    },
-    {
-      "id": "b326ce64c2db9b79160f01a46363aef728874ffc6f47cf5b36d63f74f62b7142",
-      "title": "吸血僵尸猎人布菲|Buffy the Vampire Slayer",
-      "original_url": "https://nsthwj.cn/game/switch/138504",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 Buffy the Vampire Slayer 进入游戏 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.1",
-      "updated_at": "2026-12-01T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-03T19:44:15.907652+00:00"
-    },
-    {
-      "id": "5e98bd223d42ed2f3c9005ba370584f0f69153ec78cd242b038d6b0573c4a5d9",
-      "title": "战争机器|Gears of War中文",
-      "original_url": "https://nsthwj.cn/game/switch/138512",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "在行星塞拉，地底的兽族大军破土而出，人类文明濒临覆灭。前 COG 士兵马库斯・菲尼克斯临危受命，与小队战友深入破碎的废墟战场，依靠掩体战术、标志性链锯步枪，执行一场孤注一掷的终极作战计划，尝试摧毁兽族，拯救残存人类。本作是经典第三人称掩体射击游戏，支持双人合作战役与多人对抗。",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-01T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-03T19:44:16.929337+00:00"
-    },
-    {
-      "id": "5a5b208925465c9cba03e4580d211e6a73aae6269ef50cc2b835c10c05e2025b",
-      "title": "塞尔达无双：灾厄启示录|Hyrule Warriors: Age of Calamity中文",
-      "original_url": "https://nsthwj.cn/game/switch/2",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "继承了由任天堂发售的《萨尔达传说 旷野之息》世界观的作品。 聚焦于《旷野之息》中所描述，发生在过去的大灾厄。 100 年前发生了什么事情，发生了怎么样的战斗呢？ 充满戏剧性的故事将随着“无双”系列独有的动作一一呈现。 ■ 继承了《旷野之息》的世界观，带来无与伦比的投入感 无论是角色形象还是花草树木摇动中散发出的空气感…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.4.1",
-      "updated_at": "2026-11-30T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-30T11:55:25.756617+00:00"
-    },
-    {
-      "id": "aaf7df2f8e98eb3c2cf258828cf4d45b6409fdaf21734712b2a102bb29fddd92",
-      "title": "小小麻烦：温馨侦探游戏|Little Problems: A Cozy Detective Game中文",
-      "original_url": "https://nsthwj.cn/game/switch/138486",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "你睡过头了，错过了今天的第一堂课！你该交作业了，但你应该什么时候去和学习小组见面来着？这些都是日常小问题，需要动动脑筋、略微调查，然后解决它们！ Little Problems（小小麻烦）与平时具有巨大冲突性和复杂邪恶的经典剧情截然不同，令人耳目一新。这款游戏带领玩家深入探索一个轻松有趣的侦探工作世界，比如与朋友联系…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-11-30T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-30T11:55:27.391675+00:00"
     }
   ]
 }

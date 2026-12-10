@@ -1,15 +1,153 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-10T04:19:58.074672+00:00",
+  "generated_at": "2026-12-10T19:57:52.744303+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
+      "id": "57d514449172679442c2d0ad2b27968eae23017cad7784d218c68700771be107",
+      "title": "亚路塔：狐狸狐途的面包冒险|Aeruta中文",
+      "original_url": "https://nsthwj.cn/game/switch/138760",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "一场席卷全世界的面包革命现在开始！主人公查雅阴错阳差之下，开始了在荒废的岛屿上经营面包店的生活。出外冒险搜集食材、研发崭新面包配方、遇见性格各异的伙伴们，建造更丰富的设施，用面包香气使无人问津的广场再次热闹起来！ 关于游戏 回忆里的面包香气……此时此刻，卷土重来！ 这是一个面包逐渐被遗忘的世界。 直到有一天，在世界的…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-10T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-10T19:56:10.866758+00:00"
+    },
+    {
+      "id": "3ae1099152d4adb668686b363f30dd96a45fea80b79f5e63352e0496b2946ac2",
+      "title": "NXRadio[收音机工具带690个频道]",
+      "original_url": "https://nsthwj.cn/game/switch/138759",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 SWITCH 进入游戏 4.完美运行 [ 提示：大气层需要联网运行 ]",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：3.0.3",
+      "updated_at": "2026-12-10T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-10T19:56:11.832322+00:00"
+    },
+    {
+      "id": "b8ce435e09b4ae4b38276663272198459f22d3968ec162f12bea4e48ac07cfe8",
+      "title": "千里的棋谱：现代将棋之谜|The Cases of the Thousands Shogi Records中文",
+      "original_url": "https://nsthwj.cn/game/switch/138758",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "“最强的名人，究竟去了哪里？”这是一个深入探索棋手真相的推理悬疑冒险游戏。 ◆ 内心的热情碰撞，戏剧性的推理悬疑故事 自由记者步未和青梅竹马的长野卷入了名人失踪事件。 这是一场试图结束 50 年前宿命的大对决的序幕。 推理悬疑冒险游戏生动地描绘了棋士们的生活、痛苦以及对决的深刻意义。 在现代棋界为舞台，故事线纷至沓来…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-10T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-10T19:56:12.749822+00:00"
+    },
+    {
+      "id": "9eb1eaf510589f5b68e77b80268491422053b8d3cefc4fdfa3398fa5a59dc9f3",
+      "title": "终极象棋|Chess Ultra中文",
+      "original_url": "https://nsthwj.cn/game/switch/138757",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "史上最激动人心的国际象棋游戏。 Chess Ultra 采用现代风格呈现史上最出色的战略游戏；精美的 4K 视觉效果，获得国际象棋大师认可的人工智能等级，完全兼容虚拟现实，一切旨在带给你绝佳的象棋体验。 ◎ 绝佳的棋子，优美的环境 ◎ 10 个获得国际象棋大师认可的人工智能等级 ◎ 直观且完全重新设计的本地和在线多人…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.42",
+      "updated_at": "2026-12-10T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-10T19:56:13.963068+00:00"
+    },
+    {
+      "id": "50d4c8d91e3f5240dc537bc437246d032ae1839c0dcc87f5c2879e7aee02f011",
+      "title": "三角圆舞曲|Triple Pairing中文",
+      "original_url": "https://nsthwj.cn/game/switch/138756",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-10T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-10T19:56:15.177230+00:00"
+    },
+    {
+      "id": "64ca67487e92528403db96bd925166ac55f61e2c3fe3f992aa7d613cc137298a",
+      "title": "[SS土星移植]侧影幻象|Silhouette Mirage中文",
+      "original_url": "https://nsthwj.cn/game/switch/138755",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "《侧影幻像》是一款横板卷轴动作类游戏。游戏最初于世嘉土星平台上发行，后移植至 PlayStation。游戏中的角色有着两种不同的属性，“剪影”和“幻影”，当他们受到不同属性的攻击时则体力会下降，而当他们受到相同属性的攻击时则攻击力会下降。 除此以外，还有一些比如机械之类的“无属性”角色，它们不受两种属性的攻击影响。…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.4",
+      "updated_at": "2026-12-10T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-10T19:56:47.098175+00:00"
+    },
+    {
       "id": "b970beb9de3e7dcc55c57bec75477bea7d12b250fce5b8622b83d662c912a9e8",
-      "title": "侠盗猎车手6（抢先体验版·已更新60~110帧一键帧生成）|Grand Theft Auto VI",
+      "title": "侠盗猎车手6（抢先体验版·12.10升级LarpCity v1.3.0中文稳帧版）|Grand Theft Auto VI",
       "original_url": "https://nsthwj.cn/game/pc/138446",
       "source_name": "NS头号玩家 PC",
-      "summary": "《侠盗猎车手6（抢先体验版）》（Grand Theft Auto VI）2026-12-03 重大提帧更新！Xbox Series X|S v1.0.2.1 本体（解压约208.6GB，官方简中）+ 全新升级 VIctory-NVIDIA v2026.11.29.05 最强帧生成一键版（保留 A 卡与 9 套社区核心）！预置离线 NVIDIA DLSS 帧生成（RTX 40 2x / RTX 50 4x~6x）、AMD FSR 3（RTX 20/30 2x）与微软 D3D12…",
+      "summary": "《侠盗猎车手6（抢先体验版）》（Grand Theft Auto VI）2026-12-10 重大稳定版升级！Xbox Series X|S v1.0.2.1 本体（官方简中）+ GitHub 官方正式稳定版 LarpCity v1.3.0（同包内置 N卡 + A卡双正式版）！实测原生真实帧率较旧版直接翻倍（RTX 5080 户外稳 52~58 FPS、0 丢帧）、显存占用砍半（约 7.5 GB），原厂内置简体中文 F10 设置菜单与 F9 性能面板，预置离线 DLSS /…",
       "summary_origin": "publisher_game_index",
       "content": "",
       "image_url": "",
@@ -22,7 +160,7 @@
       ],
       "category": "discovery",
       "download_status": "not_verified",
-      "version": "v1.0.2.1 抢先体验版（v11.29.05一键帧生成版｜实测60~110帧）",
+      "version": "v1.3.0",
       "updated_at": "2026-12-10T00:00:00+08:00",
       "update_date_precision": "day"
     },
@@ -268,7 +406,7 @@
       ],
       "category": "discovery",
       "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
+      "version": "最新版本：1.04",
       "updated_at": "2026-12-09T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-09T12:58:09.853086+00:00"
@@ -660,7 +798,7 @@
     },
     {
       "id": "f12737adc28f4705ec30658e137f3525d235558c3fbe709c4b2e0ac8554fb90d",
-      "title": "宝可梦Pokopia[switch2移植]|Pokémon Pokopia中文",
+      "title": "宝可梦Pokopia|Pokémon Pokopia中文",
       "original_url": "https://nsthwj.cn/game/switch/138670",
       "source_name": "NS头号玩家 SWITCH",
       "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
@@ -679,11 +817,11 @@
       "version": "最新版本：0.1.2",
       "updated_at": "2026-12-08T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-08T13:30:14.008758+00:00"
+      "summary_checked_at": "2026-12-10T19:57:08.161866+00:00"
     },
     {
       "id": "66d8744a99a2e2bbba426f365fe2db8d20bc0157e8f25a2af79b3d2fb2f4fb45",
-      "title": "马里奥网球：狂热[switch2移植]|Mario Tennis Fever中文",
+      "title": "马里奥网球：狂热|Mario Tennis Fever中文",
       "original_url": "https://nsthwj.cn/game/switch/138701",
       "source_name": "NS头号玩家 SWITCH",
       "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
@@ -702,11 +840,11 @@
       "version": "最新版本：0.1.2",
       "updated_at": "2026-12-08T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-10T04:19:55.169810+00:00"
+      "summary_checked_at": "2026-12-10T19:57:09.127119+00:00"
     },
     {
       "id": "e94feecdfbb7a43db7e84dec257dc4f4883b6ac05c42829bf64a784a57377483",
-      "title": "极速融合[switch2移植]|Fast Fusion",
+      "title": "极速融合|Fast Fusion",
       "original_url": "https://nsthwj.cn/game/switch/138700",
       "source_name": "NS头号玩家 SWITCH",
       "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
@@ -725,7 +863,7 @@
       "version": "最新版本：0.1.2",
       "updated_at": "2026-12-08T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-08T13:30:16.244135+00:00"
+      "summary_checked_at": "2026-12-10T19:57:10.365329+00:00"
     },
     {
       "id": "c5a21350d641fcb1613aa666a9396817735118921b6e4fcc9af65b2c21f34a0b",
@@ -1066,144 +1204,6 @@
       "update_date_precision": "day"
     },
     {
-      "id": "57212d363470cff7721a95b438de7958d789420c4a751979e23a61d14c8a3fb3",
-      "title": "战火兄弟连2：全球阵线|Brothers in Arms 2: Global Front中文",
-      "original_url": "https://nsthwj.cn/game/switch/138661",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到桌面打开相册点击 [应用仓库]Sphaira 没有的话换系统包  3.选择需要安装前端的游戏 按X键 4.选择 安装前端应用 选项 5.地址空间选择36…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-07T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-07T11:48:13.441993+00:00"
-    },
-    {
-      "id": "00abaa54340aa66255de0cbe5c3d17593f2548c23ba4b0df843798bf9aa23396",
-      "title": "失落的星球3|Lost Planet 3中文",
-      "original_url": "https://nsthwj.cn/game/switch/138658",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.1",
-      "updated_at": "2026-12-07T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-07T11:48:14.621040+00:00"
-    },
-    {
-      "id": "766acf6d30aca98a7ee6245bcb9ba68e9a7c23a170737c9658a7a66a8e3f070e",
-      "title": "健身吧：海滩训练|健身：海滩锻炼|Get Fit: Beach Workout",
-      "original_url": "https://nsthwj.cn/game/switch/138698",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "跟随火辣的海滩教练一起训练，突破极限，在每一次课程中不断变得更强！选择你的教练、难度等级和训练计划，开启 30 分钟高强度、充满成就感的全身锻炼。 让健身化身为充满乐趣、激励人心的夏日互动体验。 选择你的专属私人教练，设定适合自己的训练等级，开启量身打造的健身之旅。循序渐进的课程安排将持续带来挑战，让你始终保持动力。…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-07T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-08T02:21:34.546851+00:00"
-    },
-    {
-      "id": "a5759b7fa77f0153db600ac53fb03e11b944f8c5e4b5f3fd8b881785fef22d50",
-      "title": "钢铁先锋：阿瑞斯计划|STEEL VANGUARD:Project ARES中文",
-      "original_url": "https://nsthwj.cn/game/switch/138697",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "在人类首次进入太空一个多世纪之后…… 各种威胁着人类和平的因素——比如猖獗的空间海盗活动以及与外星人的遭遇——都成了严重的挑战。 然而，随着人类活动范围的不断扩大，军事力量尤其是人力资源却十分匮乏，目前看来还没有解决办法。 为了解决这些问题，地球联邦政府启动了“ARES计划”——该计划旨在培养出最优秀的战士，也就是所…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：2.0.0",
-      "updated_at": "2026-12-07T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-08T02:21:35.791154+00:00"
-    },
-    {
-      "id": "720f781bc4170e5637f5f2be5edd671ec2563df361641ca4bcc275ef18c52a62",
-      "title": "武林群侠传|Legend of Wulin Heroes中文",
-      "original_url": "https://nsthwj.cn/game/switch/138679",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "《武林群侠传》是一款养成型角色扮演武侠游戏，主角东方未明丝毫不懂武功，却一心想要成为天下第一的侠客。随着故事进程，玩家可以训练各式各样的技能和武功。游戏中可培养的要素包括外功、内功、软硬功以及刀、剑、拳、脚各类武术之外，还有钓鱼、医术、棋力、打猎、挖矿、茶艺等各种技能。 游戏内包含琴、棋、书、画等生活技能系统。游戏结…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-07T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-08T02:21:36.753642+00:00"
-    },
-    {
-      "id": "6264bd869d21947788ef9a70d03350769faba80a1b7a719e31fea535b6cf8ae7",
-      "title": "辐射：新维加斯|Fallout: New Vegas中文",
-      "original_url": "https://nsthwj.cn/game/switch/138669",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "《辐射：新维加斯》是以后启示录时代的内华达州为背景的而创作的。在辐射世界中，为了争夺地球上所剩无几的资源，世界各国自 21 世纪初期开始进行了一连串的战争，在中美之间的 Great War 之后，即一场开始于 2077 年 10 月 23 日，持续不到两个小时却造成了巨大毁灭的全球热核战争。在 Great War 之…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：3.17",
-      "updated_at": "2026-12-07T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-08T02:21:37.689646+00:00"
-    },
-    {
       "id": "65207634e7f446b0c511865ab09db306956499eaef687300943448aa718853b2",
       "title": "超级机器人大战Y|SUPER ROBOT WARS Y",
       "original_url": "https://nsthwj.cn/game/pc/138668",
@@ -1358,11 +1358,34 @@
       "update_date_precision": "day"
     },
     {
+      "id": "57212d363470cff7721a95b438de7958d789420c4a751979e23a61d14c8a3fb3",
+      "title": "战火兄弟连2：全球阵线|Brothers in Arms 2: Global Front中文",
+      "original_url": "https://nsthwj.cn/game/switch/138661",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到桌面打开相册点击 [应用仓库]Sphaira 没有的话换系统包  3.选择需要安装前端的游戏 按X键 4.选择 安装前端应用 选项 5.地址空间选择36…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-07T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-07T11:48:13.441993+00:00"
+    },
+    {
       "id": "71d2c481ac3fb86288a596b373ccf443b301ce80e2aafba59bf0887dd75eca49",
       "title": "约翰·卡朋特：毒液突击队|John Carpenter's Toxic Commando",
       "original_url": "https://nsthwj.cn/game/pc/138623",
       "source_name": "NS头号玩家 PC",
-      "summary": "《约翰·卡朋特：毒液突击队》（John Carpenter's Toxic Commando）2026 年 Saber Interactive 打造、恐怖电影大师约翰·卡朋特监制的激燃僵尸 FPS 动作射击大作官方简体中文成品版！驾驭武装越野载具冲入末日废土，用重火力横扫铺天盖地的恐怖丧尸潮，体验 80 年代硬核 B 级片风味的爽快枪战。已封装为本站官方 V2 签名一键安装包，解压即玩。",
+      "summary": "《约翰·卡朋特：毒液突击队》（John Carpenter's Toxic Commando）2026 年 Saber Interactive 打造、恐怖电影大师约翰·卡朋特监制的激燃僵尸 FPS 动作射击大作官方简体中文成品版！驾驭武装越野载具冲入末日废土，用重火力横扫铺天盖地的恐怖丧尸潮，体验 80 年代硬核 B 级片风味的爽快枪战。",
       "summary_origin": "publisher_game_index",
       "content": "",
       "image_url": "",
@@ -1488,29 +1511,6 @@
       "version": "Build.26857640",
       "updated_at": "2026-12-06T00:00:00+08:00",
       "update_date_precision": "day"
-    },
-    {
-      "id": "c384332323b55e59ee769e739d3865606b40409b3f377a885f49111d9bcb8634",
-      "title": "地球的黎明|地球战争|Earth Wars中文",
-      "original_url": "https://nsthwj.cn/game/switch/2039",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "《地球战争》叙述2020年地球被异星生物「EBE」侵略，因为既有的武器对「EBE」效果不彰，导致各国陷入灭亡状态，就连美国大部分的土地也成为异星生物「EBE」的巢穴。 最后各国靠着从「EBE」尸体中收集的身体组织与金属制作出了特殊强化兵器，并且透过改造手术与人类结合，「ANTI」特殊强化兵部队就此诞生，成为人类全新的…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-06T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-06T10:36:49.773004+00:00"
     },
     {
       "id": "b86a029aad9271b2c6aed85fa90f7094ba0f00715747e662c4859495c13c698a",
