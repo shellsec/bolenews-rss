@@ -1,9 +1,49 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-09T12:57:32.024628+00:00",
+  "generated_at": "2026-12-10T04:19:28.690123+00:00",
   "source_url": "https://vip.gamers520.com/wp-json/wp/v2/posts?categories=2&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "雷顿教授与蒸汽新世界|官方中文|本体+1.0.1升补+1DLC|NSP|",
+      "original_url": "https://vip.gamers520.com/135249.html",
+      "published_at": "2026-12-09T22:00:33Z",
+      "summary": "累计销量突破2000万套的奇幻解谜冒险游戏《雷顿》系列，迎来全新篇章！ 西部开拓时代落幕后，美国社会急速发展，蒸汽机的发明掀起了一场迅猛的科技革命。 以在发明小镇“真契拜森”发生的一起离奇事件为契机， …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-10T01:38:28Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.0.1"
+    },
+    {
+      "title": "塞尔达传说 王国之泪|官方中文|本体+1.5.0升补|NSZ|原版|",
+      "original_url": "https://vip.gamers520.com/103808.html",
+      "published_at": "2026-12-09T22:05:23Z",
+      "summary": "廣闊無垠的「大地」，接下來更擴張至浮雲之上的「天空」——在這個世界裡， 所往之處、所做之事，一切皆由自己作主。要在空中穿梭翱翔，或是在不可思議的空島進行探索？ 還是要運用林克手中的全新力量，迎戰海拉魯 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-10T01:38:22Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.5.0"
+    },
     {
       "title": "闪电十一人 英雄们的胜利之路 高级版|豪华中文|本体+7.3.3升补+2DLC|NSZ|",
       "original_url": "https://vip.gamers520.com/102189.html",
@@ -1046,7 +1086,7 @@
         "game_update"
       ],
       "version": "6.9.0",
-      "summary_checked_at": "2026-12-08T13:29:50.308478+00:00"
+      "summary_checked_at": "2026-12-10T04:19:31.318634+00:00"
     },
     {
       "title": "无人深空|官方中文|本体+7.15.0升补|NSZ|原版|",
@@ -1832,46 +1872,6 @@
         "game_update"
       ],
       "version": "1.0.35.0"
-    },
-    {
-      "title": "我的世界 基岩版|官方中文|本体+1.26.62升补|NSZ|原版|",
-      "original_url": "https://vip.gamers520.com/7500.html",
-      "published_at": "2026-11-12T19:01:25Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-13T01:15:55Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.26.62",
-      "summary_checked_at": "2026-12-08T02:21:13.709836+00:00"
-    },
-    {
-      "title": "哥斯拉 摧毁所有怪兽搏击 重制版|官方中文|本体+1.0.3升补|NSP|",
-      "original_url": "https://vip.gamers520.com/125888.html",
-      "published_at": "2026-11-12T19:05:51Z",
-      "summary": "終極怪獸競技場格鬥遊戲完全重製，強勢回歸。 終極怪獸競技場格鬥遊戲完全重製，強勢回歸。《Godzilla: Destroy All Monsters Melee Remastered》是由 Atari …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-13T01:15:53Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.0.3"
     }
   ]
 }

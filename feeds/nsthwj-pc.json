@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-09T12:58:16.390476+00:00",
+  "generated_at": "2026-12-10T04:19:56.094329+00:00",
   "source_url": "https://nsthwj.cn/pc",
   "items": [
     {
@@ -23,7 +23,139 @@
       "category": "discovery",
       "download_status": "not_verified",
       "version": "v1.0.2.1 抢先体验版（v11.29.05一键帧生成版｜实测60~110帧）",
-      "updated_at": "2026-12-09T00:00:00+08:00",
+      "updated_at": "2026-12-10T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "73c08534bdbf2a87c40bbbdaa996881481e5ad053bf7343e60f449195e398c5a",
+      "title": "大侠立志传：碧血丹心|Hero's Adventure: Road to Passion",
+      "original_url": "https://nsthwj.cn/game/pc/134246",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《大侠立志传：碧血丹心》是一款开放世界武侠RPG游戏，更是一款像素版江湖生存模拟器，站在一个初出茅庐的市井小人物视角，还原在江湖底层摸爬滚打最终脱颖而出的逆袭经历。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "V1.2.081875 清风遗痕（全DLC+Mod+存档）",
+      "updated_at": "2026-12-10T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "9824fd03590fb002f15ea718196507018de1f20c11e2694fb7ec237cae431910",
+      "title": "邪鬼|SAGWI",
+      "original_url": "https://nsthwj.cn/game/pc/138754",
+      "source_name": "NS头号玩家 PC",
+      "summary": "东方暗黑风的像素割草肉鸽，一局10分钟。裂隙已开，妖异倾巢而出——6大职业、5片区域，普攻自动释放，闪避、突进与技能全看你的操作。装备和技能换着搭，打不过就回城强化。每次归来，都更强一分。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27183293",
+      "updated_at": "2026-12-10T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "0e81c6cbeab8eb3fa37fe68fb0ed78c6b0120c2ced54cbae69503482a4229e0b",
+      "title": "殖民地2|COLONY 2",
+      "original_url": "https://nsthwj.cn/game/pc/138753",
+      "source_name": "NS头号玩家 PC",
+      "summary": "为了找回丢失的板球，吉里推开了一个恐怖的世界。那天他逃了出来，但有一部分永远留在了里面。八年后，调查这座击垮他的英殖民时期疯人院。可他为什么一次次回来？揭开那些本不该被揭开的真相。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27170826",
+      "updated_at": "2026-12-10T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "5227c11c51a93d38b049007560c5edc460fd94fa146c72878e261be9e8b888f5",
+      "title": "服装流水线|Garment Line",
+      "original_url": "https://nsthwj.cn/game/pc/138752",
+      "source_name": "NS头号玩家 PC",
+      "summary": "管理层要你在天亮前叠好 1,000,000 件衣物。先亲手叠，再用工作台上的小型台式机器叠，然后在黎明前搭起一整条工厂生产线。有人在办公室的玻璃后面看着。猫不是员工。员工门底下的纸条，与你无关。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27187237",
+      "updated_at": "2026-12-10T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "5a2d77f4ec69b9d82906f3f6d4619ea3b35fa68ffd0ab120e32262ded03e1146",
+      "title": "大学建筑师|University Architect",
+      "original_url": "https://nsthwj.cn/game/pc/138751",
+      "source_name": "NS头号玩家 PC",
+      "summary": "University Architect 是一款经营模拟游戏，你将亲手建立并运营属于自己的大学。建设校园、设计课程、管理教授，并决定是优先追求利润，还是优先打造声誉。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27201881",
+      "updated_at": "2026-12-10T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "7ed9df3cdb8f5f5ef80d8747b50e04689c8810f94d4f9d01c642b418414ad5e5",
+      "title": "哥布林大扫除|Goblin Must Clean",
+      "original_url": "https://nsthwj.cn/game/pc/138750",
+      "source_name": "NS头号玩家 PC",
+      "summary": "一款第一人称增量清洁游戏。你是一只哥布林，手里只有一个盘子，面前是五十万个盘子堆成的山。洗盘子赚金币，在炉灶花掉金币，直到魔法替你洗碗。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27184876",
+      "updated_at": "2026-12-10T00:00:00+08:00",
       "update_date_precision": "day"
     },
     {
@@ -2070,138 +2202,6 @@
       "download_status": "not_verified",
       "version": "Build.26352213",
       "updated_at": "2026-11-25T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "893ca014f08df8519a0cda1e8058426574d12baf75944a5f1a0f1197f207e30b",
-      "title": "孤星猎人|LONESTAR",
-      "original_url": "https://nsthwj.cn/game/pc/138419",
-      "source_name": "NS头号玩家 PC",
-      "summary": "孤星猎人是一款Roguelike强策略玩法的飞船对决游戏。作为一名宇宙赏金猎人，你将抓捕散布于星际间的在逃罪犯，通过“对波”这一独特的方式赢得战斗，收获悬赏奖励与假期时光。寻找宇宙宝物，自由搭配飞船部件，开启传说级天赋，面对最难搞的罪犯，成为星际传奇！",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.26005184",
-      "updated_at": "2026-11-25T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "6abe55d666393ae7be5ad51990636f8eb087da7024c255dc13012efb52e48d80",
-      "title": "最终幻想4像素复刻版|FINAL FANTASY IV",
-      "original_url": "https://nsthwj.cn/game/pc/138391",
-      "source_name": "NS头号玩家 PC",
-      "summary": "以崭新的画质与音质复活的《FINAL FANTASY IV》像素复刻版。著名角色扮演类游戏《FF》系列第四作现已通过精美鲜明的2D画面回归。原版的气氛与乐趣有了更大的提升，玩家可以更轻松地享受这一不朽篇章。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.17234765",
-      "updated_at": "2026-11-22T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "468b3a10c531d631596843e76e5c0edd377e2a8ff2e18551629be7526031bf07",
-      "title": "随动回旋镖|Boomerang Fu",
-      "original_url": "https://nsthwj.cn/game/pc/138390",
-      "source_name": "NS头号玩家 PC",
-      "summary": "在这款疯狂又好玩的多人物理游戏中，利用回旋镖将好友一个个“大卸八块”。加入喜爱的食物战队，用烧烤、冰冻、打漏等各种方式杀得敌人落花流水。获取各种荒唐怪诞的提升道具，将它们叠加使用，以致命威力问鼎终极《随动回旋镖》大师头衔。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v1.3.7",
-      "updated_at": "2026-11-22T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "f1efa538757a67d195cfbc97def7abda21f22fdbf293b7903b9ef9d84aa75ea8",
-      "title": "卡牌生存：热带岛屿|Card Survival: Tropical Island",
-      "original_url": "https://nsthwj.cn/game/pc/138389",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《卡牌生存》是一款通过卡牌交互沉浸式还原了野外求生体验的游戏。由于种种意外，你开局被困荒岛，只有依靠自己的智慧和掌握的各种技能才能在这片荒无人烟的区域生存下来。使用和组合各种卡牌来探索区域，收集资源和制造工具。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v1.05ae",
-      "updated_at": "2026-11-22T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "6e8808f396ad29bdfce47773f1345ec9868d2926c3f8a4c3c73181244fd9b119",
-      "title": "时代之下|Hidden Through Time",
-      "original_url": "https://nsthwj.cn/game/pc/138388",
-      "source_name": "NS头号玩家 PC",
-      "summary": "跨越多个时代，展开多姿多彩的手绘探险之旅！ 从石器时代丢失的恐龙蛋到中世纪失窃的王冠，你是否能将这些物品统统找齐？ 来《Hidden Through Time》，展开探索、动手创造，分享藏有你自己隐藏宝藏的世界吧！",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.11737079",
-      "updated_at": "2026-11-22T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "cd7221ce018a5e05e0207402efd9dd2d19a0ec4ef09e08de9fa520253afc2e4d",
-      "title": "咪子不要!|Mizi NO!",
-      "original_url": "https://nsthwj.cn/game/pc/138387",
-      "source_name": "NS头号玩家 PC",
-      "summary": "在这款免费的2D拼图游戏中，你要重新组装猫咪打翻的破碎的物品。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.17983596",
-      "updated_at": "2026-11-22T00:00:00+08:00",
       "update_date_precision": "day"
     }
   ]

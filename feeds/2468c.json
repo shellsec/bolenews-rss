@@ -1,9 +1,197 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-09T12:57:25.451653+00:00",
+  "generated_at": "2026-12-10T04:19:23.867934+00:00",
   "source_url": "https://2468c.com/wp-json/wp/v2/posts?categories=53,65,111,112,141,146,147&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "斗鱼 2 The Rumble Fish 2",
+      "original_url": "https://2468c.com/122614.html",
+      "published_at": "2026-12-10T01:23:46Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-10T01:23:46Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5",
+      "summary_checked_at": "2026-12-10T04:19:25.891813+00:00"
+    },
+    {
+      "title": "色彩枪 2：平行宇宙 ChromaGun 2 Dye Hard",
+      "original_url": "https://2468c.com/122616.html",
+      "published_at": "2026-12-10T01:23:46Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-10T01:23:46Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "护核纪元 Core Keeper",
+      "original_url": "https://2468c.com/122618.html",
+      "published_at": "2026-12-10T01:23:46Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-10T01:23:46Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "小猫咪大城市 Little Kitty Big City",
+      "original_url": "https://2468c.com/122620.html",
+      "published_at": "2026-12-10T01:23:46Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-10T01:23:46Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "戈德 Gord",
+      "original_url": "https://2468c.com/122622.html",
+      "published_at": "2026-12-10T01:23:46Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-10T01:23:46Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "ONI：鬼族武者立志传 ONI Road to be the Mightiest Oni",
+      "original_url": "https://2468c.com/122624.html",
+      "published_at": "2026-12-10T01:23:45Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-10T01:23:45Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "铲子骑士：深掘 Shovel Knight Dig",
+      "original_url": "https://2468c.com/122626.html",
+      "published_at": "2026-12-10T01:23:45Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-10T01:23:45Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "阿祖拉的水晶 Azura’s Crystals",
+      "original_url": "https://2468c.com/122628.html",
+      "published_at": "2026-12-10T01:23:45Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-10T01:23:45Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "汪汪队立大功：恐龙世界 PAW Patrol Dino World",
+      "original_url": "https://2468c.com/122630.html",
+      "published_at": "2026-12-10T01:23:45Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-10T01:23:45Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "最后的工人 The Last Worker",
+      "original_url": "https://2468c.com/122632.html",
+      "published_at": "2026-12-10T01:23:45Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-10T01:23:45Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "暴走甲虫 Thumper",
+      "original_url": "https://2468c.com/122634.html",
+      "published_at": "2026-12-10T01:23:23Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-10T01:23:23Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
     {
       "title": "派对之后 Afterparty",
       "original_url": "https://2468c.com/122610.html",
@@ -1529,196 +1717,6 @@
       "language": "zh-Hans",
       "evidence": "community",
       "updated_at": "2026-11-30T04:42:26Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "笠鬼 The Devil Within Satgat",
-      "original_url": "https://2468c.com/122447.html",
-      "published_at": "2026-11-30T04:42:26Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-30T04:42:26Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "少女魔役 Gal Guardians Servants of The Dark",
-      "original_url": "https://2468c.com/122449.html",
-      "published_at": "2026-11-30T04:42:25Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-30T04:42:25Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "布鲁伊的寻找金色画笔之旅 Blueys Quest for The Gold Pen",
-      "original_url": "https://2468c.com/122451.html",
-      "published_at": "2026-11-30T04:42:25Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-30T04:42:25Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "牧场物语：特拉底亚回响 Harvest Moon Echoes of Teradea",
-      "original_url": "https://2468c.com/122453.html",
-      "published_at": "2026-11-30T04:42:25Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-30T04:42:25Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "星砂岛 Starsand Island",
-      "original_url": "https://2468c.com/122455.html",
-      "published_at": "2026-11-30T04:42:25Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-30T04:42:25Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "恸哭幽光 CRYMELIGHT",
-      "original_url": "https://2468c.com/122457.html",
-      "published_at": "2026-11-30T04:42:25Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-30T04:42:25Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "展翅翱翔 Wingspan",
-      "original_url": "https://2468c.com/122459.html",
-      "published_at": "2026-11-30T04:41:57Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-30T04:41:57Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "魔药经济学：大师之作版.Potionomics: Masterwork Edition",
-      "original_url": "https://2468c.com/106288.html",
-      "published_at": "2026-11-29T02:25:04Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-29T02:51:02Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-11-29T10:43:12.044404+00:00"
-    },
-    {
-      "title": "无限神速斩：勇者斗恶龙 – 达伊的大冒险.Infinity Strash: Dragon Quest – The Adventure of Dai",
-      "original_url": "https://2468c.com/106284.html",
-      "published_at": "2026-11-29T02:48:54Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-29T02:49:25Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-11-29T19:26:05.825777+00:00"
-    },
-    {
-      "title": "失落迷城：群星的诅咒 Asterigos: Curse of the Stars",
-      "original_url": "https://2468c.com/107384.html",
-      "published_at": "2026-11-29T02:45:06Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-29T02:47:54Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-11-30T02:02:34.111327+00:00"
-    },
-    {
-      "title": "星之海洋6：神圣力量.Star Ocean: The Divine Force",
-      "original_url": "https://2468c.com/106296.html",
-      "published_at": "2026-11-29T02:43:35Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-29T02:45:45Z",
       "platform": [
         "ps5"
       ],

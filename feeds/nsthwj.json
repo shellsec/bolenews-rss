@@ -1,9 +1,163 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-09T12:58:18.030152+00:00",
+  "generated_at": "2026-12-10T04:19:58.074672+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
+    {
+      "id": "b970beb9de3e7dcc55c57bec75477bea7d12b250fce5b8622b83d662c912a9e8",
+      "title": "侠盗猎车手6（抢先体验版·已更新60~110帧一键帧生成）|Grand Theft Auto VI",
+      "original_url": "https://nsthwj.cn/game/pc/138446",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《侠盗猎车手6（抢先体验版）》（Grand Theft Auto VI）2026-12-03 重大提帧更新！Xbox Series X|S v1.0.2.1 本体（解压约208.6GB，官方简中）+ 全新升级 VIctory-NVIDIA v2026.11.29.05 最强帧生成一键版（保留 A 卡与 9 套社区核心）！预置离线 NVIDIA DLSS 帧生成（RTX 40 2x / RTX 50 4x~6x）、AMD FSR 3（RTX 20/30 2x）与微软 D3D12…",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "v1.0.2.1 抢先体验版（v11.29.05一键帧生成版｜实测60~110帧）",
+      "updated_at": "2026-12-10T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "73c08534bdbf2a87c40bbbdaa996881481e5ad053bf7343e60f449195e398c5a",
+      "title": "大侠立志传：碧血丹心|Hero's Adventure: Road to Passion",
+      "original_url": "https://nsthwj.cn/game/pc/134246",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《大侠立志传：碧血丹心》是一款开放世界武侠RPG游戏，更是一款像素版江湖生存模拟器，站在一个初出茅庐的市井小人物视角，还原在江湖底层摸爬滚打最终脱颖而出的逆袭经历。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "V1.2.081875 清风遗痕（全DLC+Mod+存档）",
+      "updated_at": "2026-12-10T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "9824fd03590fb002f15ea718196507018de1f20c11e2694fb7ec237cae431910",
+      "title": "邪鬼|SAGWI",
+      "original_url": "https://nsthwj.cn/game/pc/138754",
+      "source_name": "NS头号玩家 PC",
+      "summary": "东方暗黑风的像素割草肉鸽，一局10分钟。裂隙已开，妖异倾巢而出——6大职业、5片区域，普攻自动释放，闪避、突进与技能全看你的操作。装备和技能换着搭，打不过就回城强化。每次归来，都更强一分。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27183293",
+      "updated_at": "2026-12-10T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "0e81c6cbeab8eb3fa37fe68fb0ed78c6b0120c2ced54cbae69503482a4229e0b",
+      "title": "殖民地2|COLONY 2",
+      "original_url": "https://nsthwj.cn/game/pc/138753",
+      "source_name": "NS头号玩家 PC",
+      "summary": "为了找回丢失的板球，吉里推开了一个恐怖的世界。那天他逃了出来，但有一部分永远留在了里面。八年后，调查这座击垮他的英殖民时期疯人院。可他为什么一次次回来？揭开那些本不该被揭开的真相。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27170826",
+      "updated_at": "2026-12-10T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "5227c11c51a93d38b049007560c5edc460fd94fa146c72878e261be9e8b888f5",
+      "title": "服装流水线|Garment Line",
+      "original_url": "https://nsthwj.cn/game/pc/138752",
+      "source_name": "NS头号玩家 PC",
+      "summary": "管理层要你在天亮前叠好 1,000,000 件衣物。先亲手叠，再用工作台上的小型台式机器叠，然后在黎明前搭起一整条工厂生产线。有人在办公室的玻璃后面看着。猫不是员工。员工门底下的纸条，与你无关。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27187237",
+      "updated_at": "2026-12-10T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "5a2d77f4ec69b9d82906f3f6d4619ea3b35fa68ffd0ab120e32262ded03e1146",
+      "title": "大学建筑师|University Architect",
+      "original_url": "https://nsthwj.cn/game/pc/138751",
+      "source_name": "NS头号玩家 PC",
+      "summary": "University Architect 是一款经营模拟游戏，你将亲手建立并运营属于自己的大学。建设校园、设计课程、管理教授，并决定是优先追求利润，还是优先打造声誉。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27201881",
+      "updated_at": "2026-12-10T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "7ed9df3cdb8f5f5ef80d8747b50e04689c8810f94d4f9d01c642b418414ad5e5",
+      "title": "哥布林大扫除|Goblin Must Clean",
+      "original_url": "https://nsthwj.cn/game/pc/138750",
+      "source_name": "NS头号玩家 PC",
+      "summary": "一款第一人称增量清洁游戏。你是一只哥布林，手里只有一个盘子，面前是五十万个盘子堆成的山。洗盘子赚金币，在炉灶花掉金币，直到魔法替你洗碗。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27184876",
+      "updated_at": "2026-12-10T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
     {
       "id": "8b5f060c0abf57e55a1c936b86df44093fa237520f133859316f21c3787d2a3e",
       "title": "[绅士游戏]真宵的使命|Maya's Mission中文",
@@ -212,12 +366,12 @@
       "summary_checked_at": "2026-12-09T12:58:15.235839+00:00"
     },
     {
-      "id": "b970beb9de3e7dcc55c57bec75477bea7d12b250fce5b8622b83d662c912a9e8",
-      "title": "侠盗猎车手6（抢先体验版·已更新60~110帧一键帧生成）|Grand Theft Auto VI",
-      "original_url": "https://nsthwj.cn/game/pc/138446",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《侠盗猎车手6（抢先体验版）》（Grand Theft Auto VI）2026-12-03 重大提帧更新！Xbox Series X|S v1.0.2.1 本体（解压约208.6GB，官方简中）+ 全新升级 VIctory-NVIDIA v2026.11.29.05 最强帧生成一键版（保留 A 卡与 9 套社区核心）！预置离线 NVIDIA DLSS 帧生成（RTX 40 2x / RTX 50 4x~6x）、AMD FSR 3（RTX 20/30 2x）与微软 D3D12…",
-      "summary_origin": "publisher_game_index",
+      "id": "dd1e6d7c5c6d0723d12b5feebb41d4c931d801a65b5fcbb6970a42c57f9062c7",
+      "title": "雷顿教授与蒸气新世界|Professor Layton and the New World of Steam中文",
+      "original_url": "https://nsthwj.cn/game/switch/138749",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "这里是蒸汽机普及的地方，人们可以旅行到比伦敦更远的地方。这是一个经过巨大发展的令人惊奇的新世界。 以蒸气世界为舞台，雷顿与路克展开全新冒险 累积销量突破 2000 万套的奇幻解谜冒险游戏「雷顿」系列，迎来全新篇章！ 西部开拓时代落幕后，美国迎来了蓬勃发展的时期。随着蒸气技术日新月异，发明小镇「真契拜森」也充满了创新与…",
+      "summary_origin": "publisher_description",
       "content": "",
       "image_url": "",
       "published_at": "",
@@ -225,13 +379,60 @@
       "language": "zh-Hans",
       "evidence": "community",
       "platform": [
-        "pc"
+        "switch1"
       ],
       "category": "discovery",
       "download_status": "not_verified",
-      "version": "v1.0.2.1 抢先体验版（v11.29.05一键帧生成版｜实测60~110帧）",
+      "version": "最新版本：1.0.1",
       "updated_at": "2026-12-09T00:00:00+08:00",
-      "update_date_precision": "day"
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-10T04:19:51.000364+00:00"
+    },
+    {
+      "id": "f0d63ed7f9efe759851570687ca4a00dd26a6e7ad1476e3b7d613eac13b38501",
+      "title": "塞尔达传说：王国之泪|The Legend of Zelda: Tears of the Kingdom中文",
+      "original_url": "https://nsthwj.cn/game/switch/7959",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "无尽的冒险，扩张至无垠的天空。《萨尔达传说 旷野之息》续篇登场。 广阔无垠的“大地”，接下来更扩张至浮云之上的“天空”——在这个世界里，所往之处、所做之事，一切皆由自己作主。要在空中穿梭翱翔，或是在不可思议的空岛进行探索？还是要运用林克手中的全新力量，迎战海拉鲁的异变？专属于你的无尽冒险，再度启程。",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.5.0",
+      "updated_at": "2026-12-09T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-10T04:19:52.409110+00:00"
+    },
+    {
+      "id": "30201f91f9b6bd6b805d6dd4e1cd75c69f5ccdfc2a751fe0c6327d2506e4805f",
+      "title": "孤胆车神：西海岸行动|Gangstar: West Coast Hustle中文",
+      "original_url": "https://nsthwj.cn/game/switch/138747",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.进游戏后先设置一下中文选项 5.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.1.0",
+      "updated_at": "2026-12-09T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-10T04:19:53.839885+00:00"
     },
     {
       "id": "dfc4250c7d591487fa31a54a741d3787c652c472b93d4b84c85eb37406567fc5",
@@ -482,7 +683,7 @@
     },
     {
       "id": "66d8744a99a2e2bbba426f365fe2db8d20bc0157e8f25a2af79b3d2fb2f4fb45",
-      "title": "马里奥网球：狂热[switch2移植]|Mario Tennis Fever",
+      "title": "马里奥网球：狂热[switch2移植]|Mario Tennis Fever中文",
       "original_url": "https://nsthwj.cn/game/switch/138701",
       "source_name": "NS头号玩家 SWITCH",
       "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
@@ -501,7 +702,7 @@
       "version": "最新版本：0.1.2",
       "updated_at": "2026-12-08T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-08T13:30:15.161370+00:00"
+      "summary_checked_at": "2026-12-10T04:19:55.169810+00:00"
     },
     {
       "id": "e94feecdfbb7a43db7e84dec257dc4f4883b6ac05c42829bf64a784a57377483",
@@ -1157,75 +1358,6 @@
       "update_date_precision": "day"
     },
     {
-      "id": "c384332323b55e59ee769e739d3865606b40409b3f377a885f49111d9bcb8634",
-      "title": "地球的黎明|地球战争|Earth Wars中文",
-      "original_url": "https://nsthwj.cn/game/switch/2039",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "《地球战争》叙述2020年地球被异星生物「EBE」侵略，因为既有的武器对「EBE」效果不彰，导致各国陷入灭亡状态，就连美国大部分的土地也成为异星生物「EBE」的巢穴。 最后各国靠着从「EBE」尸体中收集的身体组织与金属制作出了特殊强化兵器，并且透过改造手术与人类结合，「ANTI」特殊强化兵部队就此诞生，成为人类全新的…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-06T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-06T10:36:49.773004+00:00"
-    },
-    {
-      "id": "2c570956ebd4473bfc1351a39e100531409843ca29c3d2ebdf33dfef6c0c6386",
-      "title": "詹姆斯・卡梅隆的阿凡达|James Cameron's Avatar中文",
-      "original_url": "https://nsthwj.cn/game/switch/138631",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.1.0",
-      "updated_at": "2026-12-06T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-06T10:36:51.029696+00:00"
-    },
-    {
-      "id": "6f39057fb6ede487a6ef560973d3c1137a0b89ec9055e37664812c7a965516e3",
-      "title": "斯巴达英雄|Hero of Sparta中文",
-      "original_url": "https://nsthwj.cn/game/switch/138630",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.1.0",
-      "updated_at": "2026-12-06T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-06T10:36:53.260972+00:00"
-    },
-    {
       "id": "71d2c481ac3fb86288a596b373ccf443b301ce80e2aafba59bf0887dd75eca49",
       "title": "约翰·卡朋特：毒液突击队|John Carpenter's Toxic Commando",
       "original_url": "https://nsthwj.cn/game/pc/138623",
@@ -1358,33 +1490,11 @@
       "update_date_precision": "day"
     },
     {
-      "id": "d2707941c579b7d23a971d3fd2c4486c22d2d590ee05e1e37a0fd61b314b70ea",
-      "title": "勇闯华强北",
-      "original_url": "https://nsthwj.cn/game/pc/138624",
-      "source_name": "NS头号玩家 PC",
-      "summary": "你今年22岁，大学刚毕业，但是马上就失业了。 你决定，带着大学4年积累下来的18000元， 冲进华强北，当一回背包客。 泪水打湿猪脚饭，发誓要赚一百万！",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.26866578",
-      "updated_at": "2026-12-06T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "da0223e38084dc131cc11ade4f289363966106e9191af1b0824662db02268c88",
-      "title": "我们身边的狼|与狼同行：重制版|The Wolf Among Us Remastered中文",
-      "original_url": "https://nsthwj.cn/game/switch/138506",
+      "id": "c384332323b55e59ee769e739d3865606b40409b3f377a885f49111d9bcb8634",
+      "title": "地球的黎明|地球战争|Earth Wars中文",
+      "original_url": "https://nsthwj.cn/game/switch/2039",
       "source_name": "NS头号玩家 SWITCH",
-      "summary": "重返寓言镇，进入《与狼同行》重制版——这是 Telltale 广受赞誉的黑色叙事惊悚作品的权威版本，灵感来自 DC 获奖漫画系列《寓言》。 《与狼同行》广受评论界赞誉，成为其世代最受称颂的故事驱动冒险之一，因其令人难忘的角色、犀利的写作和有意义的玩家选择而备受好评。 本权威版本经过完全重制，拥有增强画面和现代化呈现，…",
+      "summary": "《地球战争》叙述2020年地球被异星生物「EBE」侵略，因为既有的武器对「EBE」效果不彰，导致各国陷入灭亡状态，就连美国大部分的土地也成为异星生物「EBE」的巢穴。 最后各国靠着从「EBE」尸体中收集的身体组织与金属制作出了特殊强化兵器，并且透过改造手术与人类结合，「ANTI」特殊强化兵部队就此诞生，成为人类全新的…",
       "summary_origin": "publisher_description",
       "content": "",
       "image_url": "",
@@ -1397,120 +1507,10 @@
       ],
       "category": "discovery",
       "download_status": "not_verified",
-      "version": "最新版本：1.0.1",
+      "version": "最新版本：1.0.0",
       "updated_at": "2026-12-06T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-06T19:24:33.624167+00:00"
-    },
-    {
-      "id": "3516ecd8f67ff45c43f163365df18cad76189cdb6676292221340d499f46fd64",
-      "title": "星球大战：银河赛车手|STAR WARS: Galactic Racer",
-      "original_url": "https://nsthwj.cn/game/pc/138587",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《星球大战：银河赛车手》（STAR WARS: Galactic Racer，又名《星球大战：银河竞速》）2026 年 10 月发售重磅星战科幻竞速新作官方简体中文成品版！帝国覆灭后的法外之地外环星域，加入地下“银河联赛”，驾驭高速悬浮载具穿梭于各大星系赛道，在混乱与冲撞中角逐银河冠军！已封装为本站官方 V2 签名一键安装包，解压即玩。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "正式成品版（官方简体中文｜含一键安装）",
-      "updated_at": "2026-12-05T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "5b43bb9010d28cc46cdc26eb33b8c1c876441c74e441aa16aa962a172e5f8962",
-      "title": "使命召唤19：现代战争2|Call of Duty®: Modern Warfare® II",
-      "original_url": "https://nsthwj.cn/game/pc/138588",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《使命召唤19：现代战争2》（Call of Duty®: Modern Warfare® II 2022）32.89 GB 官方简体中文完整战役成品版！普莱斯上尉、幽灵、肥皂与盖兹领衔第 141 特遣队重返全球反恐一线，体验好莱坞级电影化单人剧情战役与精良战术枪械手感。已封装为本站官方 V2 签名一键安装包，解压即玩。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "完整战役成品版（官方简体中文｜含一键安装）",
-      "updated_at": "2026-12-05T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "e11946ab85c87b5633e6bb048b928954cffa5ed1d71be018b01a55f8c4e3a3d9",
-      "title": "T.S.K 战线指挥官|T.S.K Commander",
-      "original_url": "https://nsthwj.cn/game/pc/138592",
-      "source_name": "NS头号玩家 PC",
-      "summary": "以时间为唯一资源的即时战略：派步兵夺取旗帜、占领工厂，工厂便会为你生产所选的坦克、机甲和直升机。相连的领土让生产更快；摧毁敌方要塞即可获胜。3 大阵营、30 关全程配音任务、在线 1v1/2v2。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27087799",
-      "updated_at": "2026-12-05T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "a4d9fab3348359e567c87fc3043bfa99b6368d77ef29af98281f77965952ef61",
-      "title": "神话猎手|MYTHHUNT",
-      "original_url": "https://nsthwj.cn/game/pc/138591",
-      "source_name": "NS头号玩家 PC",
-      "summary": "独自行动，或与最多四名玩家合作，在危机四伏的开放森林中狩猎神秘生物。搜集补给、猎捕野生动物、制作装备并改装枪械。在每次遭遇中活下来，抵达撤离点，把来之不易的战利品带回猎人小屋。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.26984770",
-      "updated_at": "2026-12-05T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "54d64769831d08c5d427af861d147d5557f7473c88e57c4614387a9673dd4425",
-      "title": "烘焙人生：咖啡馆模拟器|The Roast - Coffee Shop Simulator",
-      "original_url": "https://nsthwj.cn/game/pc/138590",
-      "source_name": "NS头号玩家 PC",
-      "summary": "经营你自己的咖啡店，并与朋友一起游玩。将咖啡豆摆满柜台，创建菜单，自由设定价格，接待顾客订单，制作美味的咖啡。装饰并扩展你的咖啡店。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27029052",
-      "updated_at": "2026-12-05T00:00:00+08:00",
-      "update_date_precision": "day"
+      "summary_checked_at": "2026-12-06T10:36:49.773004+00:00"
     },
     {
       "id": "b86a029aad9271b2c6aed85fa90f7094ba0f00715747e662c4859495c13c698a",
