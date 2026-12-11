@@ -1,9 +1,209 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-10T19:57:52.744303+00:00",
+  "generated_at": "2026-12-11T10:26:42.321571+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
+    {
+      "id": "885cd901e733f352ccf2f6450bb5d6f9ed8a42ee4cad693e3607572516446ba0",
+      "title": "火焰纹章：万缕千丝|Fire Emblem: Fortune's Weave中文",
+      "original_url": "https://nsthwj.cn/game/switch/138761",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.1.4",
+      "updated_at": "2026-12-11T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-11T10:26:37.343163+00:00"
+    },
+    {
+      "id": "53154363299a3d866dc948fdf20d947ee897a91bf7e25d8f7dd1283a4c07fb91",
+      "title": "东方红辉心|Touhou: Scarlet Curiosity中文",
+      "original_url": "https://nsthwj.cn/game/switch/138762",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "东方 Project“东方红辉心” Nintendo Switch™ 全新登场！ 冒险幻想乡，揭开异变之谜。 吸血鬼大小姐蕾米莉亚·斯卡雷特 与她的侍从十六夜咲夜，为了追查巨大怪物的传闻，展开了在幻想乡的冒险旅程…… 轻快的动作感和丰富技能，让你爽快地扫荡敌人！爽快 3D 弹幕动作角色扮演游戏。 ● 关于本游戏 居住…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-11T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-11T10:26:38.658690+00:00"
+    },
+    {
+      "id": "b970beb9de3e7dcc55c57bec75477bea7d12b250fce5b8622b83d662c912a9e8",
+      "title": "侠盗猎车手6（抢先体验版·12.10升级LarpCity v1.3.0中文稳帧版）|Grand Theft Auto VI",
+      "original_url": "https://nsthwj.cn/game/pc/138446",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《侠盗猎车手6（抢先体验版）》（Grand Theft Auto VI）2026-12-10 重大稳定版升级！Xbox Series X|S v1.0.2.1 本体（官方简中）+ GitHub 官方正式稳定版 LarpCity v1.3.0（同包内置 N卡 + A卡双正式版）！实测原生真实帧率较旧版直接翻倍（RTX 5080 户外稳 52~58 FPS、0 丢帧）、显存占用砍半（约 7.5 GB），原厂内置简体中文 F10 设置菜单与 F9 性能面板，预置离线 DLSS /…",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "v1.3.0",
+      "updated_at": "2026-12-11T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "7ddec41786180ef054a8681ec6c1d607ce5957b9eddee9959a441529ba326624",
+      "title": "生化危机0：高清重制版|Resident Evil 0 HD Remaster",
+      "original_url": "https://nsthwj.cn/game/pc/138768",
+      "source_name": "NS头号玩家 PC",
+      "summary": "重制版之Resident Evil 0包括令人惊叹的HD画面、可选择之现代化控制及更多的新元素。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "v20250317",
+      "updated_at": "2026-12-11T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "de2565c32702bd19b45e58ba5c278454f205bf86cf9c33cff4373a309d8f276c",
+      "title": "真人快打：遗产合集|Mortal Kombat: Legacy Kollection",
+      "original_url": "https://nsthwj.cn/game/pc/138767",
+      "source_name": "NS头号玩家 PC",
+      "summary": "踏入竞技场，选择你的斗士！从开创《Mortal Kombat》这一传奇系列游戏的经典街机版本，到最受欢迎的精选家用机版本以及深受粉丝喜爱的罕见版本，你将在游戏中验传奇起源，共同见证这一突破性游戏一路以来的辉煌历程",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "v20260428",
+      "updated_at": "2026-12-11T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "a8afcd0d218eeddac0cff167e04e57738026c443084553acae6723f3952e2a1d",
+      "title": "直播别停：幽灵观众|Stay Live: Ghost Viewers",
+      "original_url": "https://nsthwj.cn/game/pc/138766",
+      "source_name": "NS头号玩家 PC",
+      "summary": "走进这座封闭病房的主播，直播都在上天台前断了。今晚轮到你开播。每上一层，走廊都一模一样。找出异常并拍下来，靠线索打开被锁住的路，从追来的东西手里活下来。一款被观众盯着看的第一人称生存恐怖游戏。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27194281",
+      "updated_at": "2026-12-11T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "323f095716964b5ec98f10605b59283c7aea7218cbd1f08913048016cb2d4570",
+      "title": "驾驶拉力赛|#DRIVE Rally",
+      "original_url": "https://nsthwj.cn/game/pc/138765",
+      "source_name": "NS头号玩家 PC",
+      "summary": "#DRIVE Rally 让你重温 90 年代，赛车运动史上最激动人心的时代，尘土、泥浆和雪是荣誉的象征。释放传奇拉力赛车的原始力量，欣赏每一秒令人惊叹的风景，记住：速度越快越好！",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.24837351",
+      "updated_at": "2026-12-11T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "73c2ef1443e783764ac12c52693a6332bcaa42bcb232f3b15858df506b24ddbf",
+      "title": "中医模拟器|Traditional Chinese medicine simulator",
+      "original_url": "https://nsthwj.cn/game/pc/138764",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《中医模拟器》是一款独特的个人制作游戏，风格和市面绝大多游戏不同，定位是帮助中医爱好者或学生更有兴趣和效率学习中医，并且帮助中医0基础玩家入门。 有中医基础可以加群 494811550（学习群），697138589（已满），302219333（第2群已满），欢迎参加讨论。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.20230926",
+      "updated_at": "2026-12-11T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "03d480a25ce2952ad4cd6f47106342c225dc8103a4b7535af66e497fa39d16d7",
+      "title": "哆啦A梦铜锣烧店物语|Doraemon Dorayaki Shop Story",
+      "original_url": "https://nsthwj.cn/game/pc/138763",
+      "source_name": "NS头号玩家 PC",
+      "summary": "与哆啦A梦一起打造梦幻甜品店的模拟经营游戏",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "v1.13",
+      "updated_at": "2026-12-11T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
     {
       "id": "57d514449172679442c2d0ad2b27968eae23017cad7784d218c68700771be107",
       "title": "亚路塔：狐狸狐途的面包冒险|Aeruta中文",
@@ -101,8 +301,8 @@
       "title": "三角圆舞曲|Triple Pairing中文",
       "original_url": "https://nsthwj.cn/game/switch/138756",
       "source_name": "NS头号玩家 SWITCH",
-      "summary": "",
-      "summary_origin": "publisher_game_index",
+      "summary": "享受三角恋情的三人行恋爱 ADV《三角圆舞曲 -Triple Pairing-》正式登陆！ 面对天降的大小姐、孽缘的青梅竹马，以及充满母性的看板娘，你会作出何种选择？ 玩家将化身为身陷情感漩涡的主角，于接踵而至的修罗场中，感受甜蜜与烦恼交织的青春物语。 通过本作特色的「三角关系」与「雷达图」系统，你将亲手拨动少女们的…",
+      "summary_origin": "publisher_description",
       "content": "",
       "image_url": "",
       "published_at": "",
@@ -117,7 +317,7 @@
       "version": "最新版本：1.0.0",
       "updated_at": "2026-12-10T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-10T19:56:15.177230+00:00"
+      "summary_checked_at": "2026-12-11T10:26:39.715268+00:00"
     },
     {
       "id": "64ca67487e92528403db96bd925166ac55f61e2c3fe3f992aa7d613cc137298a",
@@ -141,28 +341,6 @@
       "updated_at": "2026-12-10T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-10T19:56:47.098175+00:00"
-    },
-    {
-      "id": "b970beb9de3e7dcc55c57bec75477bea7d12b250fce5b8622b83d662c912a9e8",
-      "title": "侠盗猎车手6（抢先体验版·12.10升级LarpCity v1.3.0中文稳帧版）|Grand Theft Auto VI",
-      "original_url": "https://nsthwj.cn/game/pc/138446",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《侠盗猎车手6（抢先体验版）》（Grand Theft Auto VI）2026-12-10 重大稳定版升级！Xbox Series X|S v1.0.2.1 本体（官方简中）+ GitHub 官方正式稳定版 LarpCity v1.3.0（同包内置 N卡 + A卡双正式版）！实测原生真实帧率较旧版直接翻倍（RTX 5080 户外稳 52~58 FPS、0 丢帧）、显存占用砍半（约 7.5 GB），原厂内置简体中文 F10 设置菜单与 F9 性能面板，预置离线 DLSS /…",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v1.3.0",
-      "updated_at": "2026-12-10T00:00:00+08:00",
-      "update_date_precision": "day"
     },
     {
       "id": "73c08534bdbf2a87c40bbbdaa996881481e5ad053bf7343e60f449195e398c5a",
@@ -1004,52 +1182,6 @@
       "summary_checked_at": "2026-12-09T00:52:06.199021+00:00"
     },
     {
-      "id": "88adc057914f2113d598dd8bfec4b3a01569d7ea77dc90894f7495392417ce65",
-      "title": "Kemco角色扮演合集14|Kemco RPG Selection Vol. 14",
-      "original_url": "https://nsthwj.cn/game/switch/138715",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "四作简介： 1. Astrune Academy（ようこそアルカナアカデミーへ！／欢迎来到阿卡纳学园！） 魔法学园题材。普通少年被召唤到异世界，作为勇者踏上旅途；校园里有商店、庭院、自动贩卖机等日常场景，战斗中靠 “Almacation” 召唤魔物伙伴、利用属性克制推进，围绕学园背后的阴谋展开剧情。 2. Journ…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-08T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-09T00:52:07.348961+00:00"
-    },
-    {
-      "id": "14e4766437179405b250495355fc663fe038087f76a9c9c9d02976abcba70a7d",
-      "title": "Kemco角色扮演合集7|Kemco RPG Selection Vol. 7",
-      "original_url": "https://nsthwj.cn/game/switch/138714",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "现在你可以在一个合集中畅玩 4 款 RPG：Asdivine Cross、Alphadia Genesis 2、Ruinverse、Chroma Quaternion！ ◆ Asdivine Cross 光与暗之承载者的宿命之旅 从敌人身上学习超过 200 种技能！与女主角们会有心跳加速的个人结局吗？ ◆ Alpha…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-08T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-09T00:52:08.271405+00:00"
-    },
-    {
       "id": "f3bb334d685c3b654b2536ed3608d87632bc7c3b07a944325e713f4f56532b2e",
       "title": "地铁模拟2|SubwaySim 2",
       "original_url": "https://nsthwj.cn/game/pc/138710",
@@ -1204,6 +1336,29 @@
       "update_date_precision": "day"
     },
     {
+      "id": "88adc057914f2113d598dd8bfec4b3a01569d7ea77dc90894f7495392417ce65",
+      "title": "Kemco角色扮演合集14|Kemco RPG Selection Vol. 14",
+      "original_url": "https://nsthwj.cn/game/switch/138715",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "四作简介： 1. Astrune Academy（ようこそアルカナアカデミーへ！／欢迎来到阿卡纳学园！） 魔法学园题材。普通少年被召唤到异世界，作为勇者踏上旅途；校园里有商店、庭院、自动贩卖机等日常场景，战斗中靠 “Almacation” 召唤魔物伙伴、利用属性克制推进，围绕学园背后的阴谋展开剧情。 2. Journ…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-08T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-09T00:52:07.348961+00:00"
+    },
+    {
       "id": "65207634e7f446b0c511865ab09db306956499eaef687300943448aa718853b2",
       "title": "超级机器人大战Y|SUPER ROBOT WARS Y",
       "original_url": "https://nsthwj.cn/game/pc/138668",
@@ -1355,161 +1510,6 @@
       "download_status": "not_verified",
       "version": "Build.14462571",
       "updated_at": "2026-12-07T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "57212d363470cff7721a95b438de7958d789420c4a751979e23a61d14c8a3fb3",
-      "title": "战火兄弟连2：全球阵线|Brothers in Arms 2: Global Front中文",
-      "original_url": "https://nsthwj.cn/game/switch/138661",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到桌面打开相册点击 [应用仓库]Sphaira 没有的话换系统包  3.选择需要安装前端的游戏 按X键 4.选择 安装前端应用 选项 5.地址空间选择36…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-07T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-07T11:48:13.441993+00:00"
-    },
-    {
-      "id": "71d2c481ac3fb86288a596b373ccf443b301ce80e2aafba59bf0887dd75eca49",
-      "title": "约翰·卡朋特：毒液突击队|John Carpenter's Toxic Commando",
-      "original_url": "https://nsthwj.cn/game/pc/138623",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《约翰·卡朋特：毒液突击队》（John Carpenter's Toxic Commando）2026 年 Saber Interactive 打造、恐怖电影大师约翰·卡朋特监制的激燃僵尸 FPS 动作射击大作官方简体中文成品版！驾驭武装越野载具冲入末日废土，用重火力横扫铺天盖地的恐怖丧尸潮，体验 80 年代硬核 B 级片风味的爽快枪战。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "正式成品版（官方简体中文｜含一键安装）",
-      "updated_at": "2026-12-06T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "112a0bc2bbf952fa06a9127bbc16c01ac51b83a38bcba5f224a7804227831afe",
-      "title": "光之永恒|Aeterna Lucis",
-      "original_url": "https://nsthwj.cn/game/pc/138629",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《Aeterna Lucis》是我们最纯正的银河恶魔城，也是《Aeterna Noctis》的续作。化身光之女王，探索手绘的广袤互联世界，唤醒全新力量，迎战史诗级 Boss，阻止至高神混沌。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27111538",
-      "updated_at": "2026-12-06T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "d75492fdc827b49b597b45bf47b3477aac72bef14e94eeb480f731bee07a9be8",
-      "title": "神偷：暗黑计划 重制版|Thief: The Dark Project Remastered",
-      "original_url": "https://nsthwj.cn/game/pc/138628",
-      "source_name": "NS头号玩家 PC",
-      "summary": "阴影是你的盟友。化身神偷Garrett，重返城市，体验由Nightdive Studios重制的这部经典之作。在这里，信任如奢侈品，每个窃得的秘密都代价不菲，而你，将在此偷窃、潜行，以智取胜。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27108750",
-      "updated_at": "2026-12-06T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "7b9298a1464648d5f1265062e2a66288002f441a1643791c32e119b8d23fb2ad",
-      "title": "一起开电脑店|PC Store Together",
-      "original_url": "https://nsthwj.cn/game/pc/138627",
-      "source_name": "NS头号玩家 PC",
-      "summary": "和朋友一起经营电脑商店！组装和维修电脑，诊断故障，补充货架库存，制定价格，销售硬件和定制电脑，服务顾客，管理订单，升级店铺，解锁新配件，一起发展你们的生意。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v1.3.0",
-      "updated_at": "2026-12-06T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "1b37407d775e1847ab18054de13409416239764d2be71db878c3173f14abd79c",
-      "title": "幻想铁匠铺模拟器|Fantasy Blacksmith Simulator",
-      "original_url": "https://nsthwj.cn/game/pc/138626",
-      "source_name": "NS头号玩家 PC",
-      "summary": "在这款温馨的奇幻模拟器中成为锻造大师。修复并升级你的工坊，锻造魔法武器和盔甲，制作珠宝，并为强大的装备附魔。无论是单人还是与好友联机，都能享受轻松的制作体验。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27122542",
-      "updated_at": "2026-12-06T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "9292d985b31d1a4606823e7b63ccd42eff87d7e399fb1009f53f8aeba0f9b663",
-      "title": "强制加班|Mandatory Overtime",
-      "original_url": "https://nsthwj.cn/game/pc/138625",
-      "source_name": "NS头号玩家 PC",
-      "summary": "一款以日本黑心企业为舞台的心理恐怖游戏。入职第一天，你就被上司强迫加班，深夜独自留在办公室继续工作。然而，本应空无一人的办公室里，却开始接连发生诡异的事件……",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.26857640",
-      "updated_at": "2026-12-06T00:00:00+08:00",
       "update_date_precision": "day"
     },
     {

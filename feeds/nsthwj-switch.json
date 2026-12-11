@@ -1,9 +1,55 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-10T19:56:09.507013+00:00",
+  "generated_at": "2026-12-11T10:26:35.649303+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
+    {
+      "id": "885cd901e733f352ccf2f6450bb5d6f9ed8a42ee4cad693e3607572516446ba0",
+      "title": "火焰纹章：万缕千丝|Fire Emblem: Fortune's Weave中文",
+      "original_url": "https://nsthwj.cn/game/switch/138761",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.1.4",
+      "updated_at": "2026-12-11T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-11T10:26:37.343163+00:00"
+    },
+    {
+      "id": "53154363299a3d866dc948fdf20d947ee897a91bf7e25d8f7dd1283a4c07fb91",
+      "title": "东方红辉心|Touhou: Scarlet Curiosity中文",
+      "original_url": "https://nsthwj.cn/game/switch/138762",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "东方 Project“东方红辉心” Nintendo Switch™ 全新登场！ 冒险幻想乡，揭开异变之谜。 吸血鬼大小姐蕾米莉亚·斯卡雷特 与她的侍从十六夜咲夜，为了追查巨大怪物的传闻，展开了在幻想乡的冒险旅程…… 轻快的动作感和丰富技能，让你爽快地扫荡敌人！爽快 3D 弹幕动作角色扮演游戏。 ● 关于本游戏 居住…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-11T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-11T10:26:38.658690+00:00"
+    },
     {
       "id": "57d514449172679442c2d0ad2b27968eae23017cad7784d218c68700771be107",
       "title": "亚路塔：狐狸狐途的面包冒险|Aeruta中文",
@@ -101,8 +147,8 @@
       "title": "三角圆舞曲|Triple Pairing中文",
       "original_url": "https://nsthwj.cn/game/switch/138756",
       "source_name": "NS头号玩家 SWITCH",
-      "summary": "",
-      "summary_origin": "publisher_game_index",
+      "summary": "享受三角恋情的三人行恋爱 ADV《三角圆舞曲 -Triple Pairing-》正式登陆！ 面对天降的大小姐、孽缘的青梅竹马，以及充满母性的看板娘，你会作出何种选择？ 玩家将化身为身陷情感漩涡的主角，于接踵而至的修罗场中，感受甜蜜与烦恼交织的青春物语。 通过本作特色的「三角关系」与「雷达图」系统，你将亲手拨动少女们的…",
+      "summary_origin": "publisher_description",
       "content": "",
       "image_url": "",
       "published_at": "",
@@ -117,7 +163,7 @@
       "version": "最新版本：1.0.0",
       "updated_at": "2026-12-10T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-10T19:56:15.177230+00:00"
+      "summary_checked_at": "2026-12-11T10:26:39.715268+00:00"
     },
     {
       "id": "64ca67487e92528403db96bd925166ac55f61e2c3fe3f992aa7d613cc137298a",
@@ -2257,52 +2303,6 @@
       "updated_at": "2026-12-01T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-01T21:37:28.238136+00:00"
-    },
-    {
-      "id": "2758a3791197c60d1a0f7f284b373ecf8253e53068c0dbd99131da3709757775",
-      "title": "巧克甜恋2|巧可甜恋2|あまいろショコラータ 2中文",
-      "original_url": "https://nsthwj.cn/game/switch/138510",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "排列着西洋风格房屋的城镇，夕渚町。 少年遇见了长着兽耳的女孩子们，并在同一家咖啡店工作，那是前阵子秋天的事情。 快乐的圣诞节结束后的第二天，少年遇见了一个迷路的女孩子。女孩子寻找的是镇上罕见的日式甜品店。少年把女孩子送到后，受到了身为店主的她姐姐的迎接，但在那里少年注意到了一件事。 ——没错，这对姐妹长着漂亮的兔子耳…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-01T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-01T21:37:29.550657+00:00"
-    },
-    {
-      "id": "9e817f6e0fab82ce05fd4ac8daa4b68401a981dfef688e4d2dd584d5602a001a",
-      "title": "吸血鬼治疗师|Vampire Therapist",
-      "original_url": "https://nsthwj.cn/game/switch/138508",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "用真正的认知行为疗法，引导吸血鬼克服数百年的情感包袱、数十年的妄想症和偶尔的自暴自弃，成为一名吸血鬼治疗师！即使是吸血鬼，也需要一个可以依靠的肩膀。",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-01T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-01T21:37:30.564196+00:00"
     }
   ]
 }

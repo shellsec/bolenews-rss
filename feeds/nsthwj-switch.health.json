@@ -1,13 +1,11 @@
 {
   "source": "nsthwj-switch",
-  "attempted_at": "2026-12-10T19:56:09.507013+00:00",
+  "attempted_at": "2026-12-11T10:26:35.649303+00:00",
   "status": "ok",
-  "summary_count": 99,
-  "summary_attempts": 9,
-  "summary_missing": 1,
-  "summary_errors": [
-    "<urlopen error _ssl.c:1063: The handshake operation timed out>"
-  ],
+  "summary_count": 100,
+  "summary_attempts": 3,
+  "summary_missing": 0,
+  "summary_errors": [],
   "download_items": 0,
   "download_links": 0,
   "count": 100,
@@ -16,5 +14,5 @@
   "input_urls": [
     "https://nsthwj.cn/"
   ],
-  "dropped_by_limit": 6
+  "dropped_by_limit": 2
 }

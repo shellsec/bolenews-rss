@@ -1,9 +1,105 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-10T19:55:44.086499+00:00",
+  "generated_at": "2026-12-11T10:26:08.487459+00:00",
   "source_url": "https://vip.gamers520.com/wp-json/wp/v2/posts?categories=2&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "火焰纹章 万缕千丝|官方中文|移植版|",
+      "original_url": "https://vip.gamers520.com/142548.html",
+      "published_at": "2026-12-10T22:50:46Z",
+      "summary": "火焰纹章 万缕千丝 Fire Emblem: Fortune’s Weave 引導4種命運，拯救世界！ 在眾神的統治下，極其繁榮的韃古扎帝國。 如今，這段歷史將隨著魔神霸羅爾的復活而迎來終焉。 你身為 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-11T02:32:58Z",
+      "platform": [
+        "switch1"
+      ]
+    },
+    {
+      "title": "我的世界 基岩版|官方中文|本体+1.26.70升补|NSZ|原版|",
+      "original_url": "https://vip.gamers520.com/7500.html",
+      "published_at": "2026-12-10T22:00:25Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-11T02:15:39Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.26.70",
+      "summary_checked_at": "2026-12-11T10:26:10.714687+00:00"
+    },
+    {
+      "title": "泰拉瑞亚|官方中文|本体+4.6.1升补|NSZ|原版|",
+      "original_url": "https://vip.gamers520.com/27194.html",
+      "published_at": "2026-12-10T22:01:17Z",
+      "summary": "挖掘，战斗，探索，建造！在这个动感十足的冒险游戏里没有什么是不可能的。世界是你的画布，地面是你的油漆。 拿起你的工具出发！制造武器和各种各样的敌人作战。前往地下寻找配件，金钱，以及其他有用的东西。 收 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-11T02:15:36Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "4.6.1"
+    },
+    {
+      "title": "战锤幸存者 Warhammer Survivors|官方中文|本体+3.0.0升补|NSP|",
+      "original_url": "https://vip.gamers520.com/125740.html",
+      "published_at": "2026-12-10T22:03:19Z",
+      "summary": "Warhammer Survivors 《战锤幸存者》是由《Warhammer 40,000 Boltgun》开发者打造的暗黑风逆弹幕射击幸存者类游戏。游戏中有超过40位来自《战锤40,000》和《战 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-11T02:15:35Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "3.0.0"
+    },
+    {
+      "title": "冥狱战术 Hadean Tactics|官方中文|本体+v2.1.37升补NSP|",
+      "original_url": "https://vip.gamers520.com/126816.html",
+      "published_at": "2026-12-10T22:05:59Z",
+      "summary": "《冥狱战术》是一款roguelike卡组构筑游戏，融合了自走棋元素，创造了独一无二的战略体验。使用你的卡牌来影响单位的行动，并协助你的英雄击败地狱六翼！ 关于此游戏 《冥狱战术》是一款r …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-11T02:15:32Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "v2.1.37"
+    },
     {
       "title": "雷顿教授与蒸汽新世界|官方中文|本体+1.0.1升补+1DLC|NSP|",
       "original_url": "https://vip.gamers520.com/135249.html",
@@ -566,26 +662,6 @@
       "version": "1.0.6"
     },
     {
-      "title": "战锤幸存者 Warhammer Survivors|官方中文|本体+v2.1.7升补|NSP|",
-      "original_url": "https://vip.gamers520.com/125740.html",
-      "published_at": "2026-12-01T22:38:19Z",
-      "summary": "Warhammer Survivors 《战锤幸存者》是由《Warhammer 40,000 Boltgun》开发者打造的暗黑风逆弹幕射击幸存者类游戏。游戏中有超过40位来自《战锤40,000》和《战 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-12-02T03:15:07Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "v2.1.7"
-    },
-    {
       "title": "卢湖采风 Lou’s Lagoon|官方中文|本体+1.2.1升补+1DLC|NSP|",
       "original_url": "https://vip.gamers520.com/120972.html",
       "published_at": "2026-12-01T22:39:43Z",
@@ -1127,22 +1203,6 @@
         "game_update"
       ],
       "version": "1.0.6"
-    },
-    {
-      "title": "冥狱战术 Hadean Tactics|官方中文|NSP|",
-      "original_url": "https://vip.gamers520.com/126816.html",
-      "published_at": "2026-11-26T22:10:59Z",
-      "summary": "《冥狱战术》是一款roguelike卡组构筑游戏，融合了自走棋元素，创造了独一无二的战略体验。使用你的卡牌来影响单位的行动，并协助你的英雄击败地狱六翼！ 关于此游戏 《冥狱战术》是一款r …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-27T03:03:18Z",
-      "platform": [
-        "switch1"
-      ]
     },
     {
       "title": "农场营地 Farming Camp|官方中文|本体+1.0.4升补|NSZ|",
@@ -1812,66 +1872,6 @@
         "game_update"
       ],
       "version": "v2.1.0"
-    },
-    {
-      "title": "丰收之月 特拉迪亚回声 Harvest Moon Echoes of Teradea|官方中文|本体+v1.4.0升补|NSP|",
-      "original_url": "https://vip.gamers520.com/124897.html",
-      "published_at": "2026-11-14T22:03:00Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-15T01:21:30Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "v1.4.0",
-      "summary_checked_at": "2026-12-10T19:55:46.075050+00:00"
-    },
-    {
-      "title": "和平之怒|官方中文|本体+1.2.0升补|NSP|",
-      "original_url": "https://vip.gamers520.com/30562.html",
-      "published_at": "2026-11-14T22:00:59Z",
-      "summary": "如果你知道自己今天会死,你会怎么做? 《和平中的愤怒》是一款侧面滚动的冒险游戏,讲述了蒂米·马利努的故事。这位27岁的演员情绪低落,她只有一个梦想,使他与大多数人截然不同:穿着睡衣、在家的温暖中、平静 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-15T01:21:23Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.2.0"
-    },
-    {
-      "title": "暗黑破坏神2|官方中文|本体+1.0.35.0升补+1DLC+离线MOD|NSP|",
-      "original_url": "https://vip.gamers520.com/22636.html",
-      "published_at": "2026-11-13T19:00:40Z",
-      "summary": "下载在底部 名称: 《暗黑破坏神2》重制版 – 终极包 Diablo II: Resurrected – Infernal Edition 类型: 动作, 角色扮演, 策略 开发者: Blizzard …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-14T00:54:56Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.0.35.0"
     }
   ]
 }

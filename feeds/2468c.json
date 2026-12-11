@@ -1,9 +1,248 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-10T19:55:39.076676+00:00",
+  "generated_at": "2026-12-11T10:26:04.033509+00:00",
   "source_url": "https://2468c.com/wp-json/wp/v2/posts?categories=53,65,111,112,141,146,147&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "不可视之轴 The Axis Unseen",
+      "original_url": "https://2468c.com/122659.html",
+      "published_at": "2026-12-11T03:56:36Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-11T03:56:36Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5",
+      "summary_checked_at": "2026-12-11T10:26:05.746026+00:00"
+    },
+    {
+      "title": "魔法师世界 Re;Try WiZmans World ReTry",
+      "original_url": "https://2468c.com/122661.html",
+      "published_at": "2026-12-11T03:56:36Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-11T03:56:36Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "汪汪队立大功：救援轮 – 锦标赛 PAW Patrol Rescue Wheels Championship",
+      "original_url": "https://2468c.com/122663.html",
+      "published_at": "2026-12-11T03:56:36Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-11T03:56:36Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "四步杀 Scholar’s Mate",
+      "original_url": "https://2468c.com/122665.html",
+      "published_at": "2026-12-11T03:56:27Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-11T03:56:27Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "异界揭踪 ANOMALITH",
+      "original_url": "https://2468c.com/122639.html",
+      "published_at": "2026-12-10T23:46:27Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-10T23:46:27Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "魔导物语：菲娅与奇妙的学校 MADO MONOGATARI Fia and the Wondrous Academy",
+      "original_url": "https://2468c.com/122641.html",
+      "published_at": "2026-12-10T23:46:27Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-10T23:46:27Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "英雄传说：创之轨迹 The Legend of Heroes Trails into Reverie",
+      "original_url": "https://2468c.com/122643.html",
+      "published_at": "2026-12-10T23:46:27Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-10T23:46:27Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "英雄传说：零之轨迹 The Legend of Heroes Trails From Zero",
+      "original_url": "https://2468c.com/122645.html",
+      "published_at": "2026-12-10T23:46:27Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-10T23:46:27Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "英雄传说：碧之轨迹 The Legend of Heroes Trails to Azure",
+      "original_url": "https://2468c.com/122647.html",
+      "published_at": "2026-12-10T23:46:27Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-10T23:46:27Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "英雄传说：闪之轨迹 4 The Legend of Heroes Trails of Cold Steel 4",
+      "original_url": "https://2468c.com/122649.html",
+      "published_at": "2026-12-10T23:46:27Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-10T23:46:27Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "英雄传说：闪之轨迹 3 The Legend of Heroes Trails of Cold Steel 3",
+      "original_url": "https://2468c.com/122651.html",
+      "published_at": "2026-12-10T23:46:27Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-10T23:46:27Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "英雄传说：黎之轨迹 2 – 绯红之 The Legend of Heroes Trails through Daybreak 2",
+      "original_url": "https://2468c.com/122653.html",
+      "published_at": "2026-12-10T23:46:27Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-10T23:46:27Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "英雄传说：黎之轨迹 The Legend of Heroes Trails through Daybreak",
+      "original_url": "https://2468c.com/122655.html",
+      "published_at": "2026-12-10T23:46:27Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-10T23:46:27Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "英雄传说 界之轨迹 -告别塞姆利亚- The Legend of Heroes Trails beyond The Horizon",
+      "original_url": "https://2468c.com/122657.html",
+      "published_at": "2026-12-10T23:46:20Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-10T23:46:20Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
     {
       "title": "塞尔达传说：时之笛 重制版.The Legend of Zelda: Ocarina of Time",
       "original_url": "https://2468c.com/122598.html",
@@ -1478,245 +1717,6 @@
       "language": "zh-Hans",
       "evidence": "community",
       "updated_at": "2026-12-01T00:55:56Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "地狱清扫者 Hellsweeper VR",
-      "original_url": "https://2468c.com/122480.html",
-      "published_at": "2026-12-01T00:55:56Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-01T00:55:56Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "进入范围 Into The Radius",
-      "original_url": "https://2468c.com/122482.html",
-      "published_at": "2026-12-01T00:55:34Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-01T00:55:34Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "九张羊皮纸 Nine Parchments",
-      "original_url": "https://2468c.com/122468.html",
-      "published_at": "2026-11-30T05:22:13Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-30T05:22:13Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-11-30T11:54:49.859689+00:00"
-    },
-    {
-      "title": "模拟山羊3.Goat Simulator 3",
-      "original_url": "https://2468c.com/104526.html",
-      "published_at": "2026-11-30T05:06:56Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-30T05:07:37Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "离奇发现 Unusual Findings",
-      "original_url": "https://2468c.com/122464.html",
-      "published_at": "2026-11-30T05:04:10Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-30T05:04:10Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "海岸城堡 Castle on the Coast",
-      "original_url": "https://2468c.com/122462.html",
-      "published_at": "2026-11-30T05:01:20Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-30T05:01:20Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "潜行者 2：切尔诺贝利之心 S.T.A.L.K.E.R. 2 Heart of Chornobyl",
-      "original_url": "https://2468c.com/109250.html",
-      "published_at": "2026-11-30T04:46:00Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-30T04:48:00Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "九魂的久远 Umbraclaw",
-      "original_url": "https://2468c.com/122437.html",
-      "published_at": "2026-11-30T04:42:26Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-30T04:42:44Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "少女魔净 Gal Guardians Demon Purge",
-      "original_url": "https://2468c.com/122439.html",
-      "published_at": "2026-11-30T04:42:26Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-30T04:42:39Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "超古代兵器霍莉 Ancient Weapon Holly",
-      "original_url": "https://2468c.com/122433.html",
-      "published_at": "2026-11-30T04:42:27Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-30T04:42:27Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "纪元：变异 ANNO Mutationem",
-      "original_url": "https://2468c.com/122435.html",
-      "published_at": "2026-11-30T04:42:27Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-30T04:42:27Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "幻日夜羽：湛海耀光 Yohane The Parhelion BLAZE in The DEEPBLUE",
-      "original_url": "https://2468c.com/122441.html",
-      "published_at": "2026-11-30T04:42:26Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-30T04:42:26Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "神箱 KAMiBAKO Mythology of Cube",
-      "original_url": "https://2468c.com/122443.html",
-      "published_at": "2026-11-30T04:42:26Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-30T04:42:26Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "胖次派对 Panty Party Perfect",
-      "original_url": "https://2468c.com/122445.html",
-      "published_at": "2026-11-30T04:42:26Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-30T04:42:26Z",
       "platform": [
         "ps5"
       ],
