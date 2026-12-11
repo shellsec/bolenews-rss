@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "config_version": 21,
+  "config_version": 22,
   "min_app_version": "0.1.4",
-  "generated_at": "2026-12-10T09:54:32.366775+00:00",
+  "generated_at": "2026-12-11T11:04:46.580496+00:00",
   "sources": [
     {
       "id": "gh-homebrew-287271987",
@@ -876,6 +876,23 @@
       "name": "Forbidden-Memories-Recompiled-Switch-Enhanced",
       "url": "https://github.com/Hellsing/Forbidden-Memories-Recompiled-Switch-Enhanced/releases.atom",
       "repo": "Hellsing/Forbidden-Memories-Recompiled-Switch-Enhanced",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "switch1"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1490046194",
+      "name": "spelunkr-switch",
+      "url": "https://github.com/Weigh13/spelunkr-switch/releases.atom",
+      "repo": "Weigh13/spelunkr-switch",
       "category": "homebrew",
       "language": "en",
       "platforms": [
