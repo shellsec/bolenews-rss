@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "config_version": 20,
+  "config_version": 21,
   "min_app_version": "0.1.4",
-  "generated_at": "2026-12-08T07:14:51.052359+00:00",
+  "generated_at": "2026-12-12T11:24:49.380448+00:00",
   "sources": [
     {
       "id": "gh-homebrew-395383178",
@@ -859,6 +859,227 @@
       "name": "PS5-Cafe-Timer",
       "url": "https://github.com/BBrnen/PS5-Cafe-Timer/releases.atom",
       "repo": "BBrnen/PS5-Cafe-Timer",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "ps5"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1493420361",
+      "name": "Ghost-Stream",
+      "url": "https://github.com/theghostonline1/Ghost-Stream/releases.atom",
+      "repo": "theghostonline1/Ghost-Stream",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "ps5"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1493406198",
+      "name": "Ghost-Play",
+      "url": "https://github.com/theghostonline1/Ghost-Play/releases.atom",
+      "repo": "theghostonline1/Ghost-Play",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "ps5"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1493399404",
+      "name": "HLA-PSVR2",
+      "url": "https://github.com/theghostonline1/HLA-PSVR2/releases.atom",
+      "repo": "theghostonline1/HLA-PSVR2",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "ps5"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1493392263",
+      "name": "RE7-PSVR2",
+      "url": "https://github.com/theghostonline1/RE7-PSVR2/releases.atom",
+      "repo": "theghostonline1/RE7-PSVR2",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "ps5"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1493322324",
+      "name": "PS5VR",
+      "url": "https://github.com/theghostonline1/PS5VR/releases.atom",
+      "repo": "theghostonline1/PS5VR",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "ps5"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1493381669",
+      "name": "Ghost-VR",
+      "url": "https://github.com/theghostonline1/Ghost-VR/releases.atom",
+      "repo": "theghostonline1/Ghost-VR",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "ps5"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1493324258",
+      "name": "GT7-PS5",
+      "url": "https://github.com/theghostonline1/GT7-PS5/releases.atom",
+      "repo": "theghostonline1/GT7-PS5",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "ps5"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1493323943",
+      "name": "PS5-Game-Updater",
+      "url": "https://github.com/theghostonline1/PS5-Game-Updater/releases.atom",
+      "repo": "theghostonline1/PS5-Game-Updater",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "ps5"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1493323344",
+      "name": "007-First-Light-PS5",
+      "url": "https://github.com/theghostonline1/007-First-Light-PS5/releases.atom",
+      "repo": "theghostonline1/007-First-Light-PS5",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "ps5"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1493323033",
+      "name": "Hitman-PS5",
+      "url": "https://github.com/theghostonline1/Hitman-PS5/releases.atom",
+      "repo": "theghostonline1/Hitman-PS5",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "ps5"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1493322716",
+      "name": "PS5-LZ4-Compression",
+      "url": "https://github.com/theghostonline1/PS5-LZ4-Compression/releases.atom",
+      "repo": "theghostonline1/PS5-LZ4-Compression",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "ps5"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1493321953",
+      "name": "Nuvio-PS5",
+      "url": "https://github.com/theghostonline1/Nuvio-PS5/releases.atom",
+      "repo": "theghostonline1/Nuvio-PS5",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "ps5"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1493321522",
+      "name": "Ghost-Launcher",
+      "url": "https://github.com/theghostonline1/Ghost-Launcher/releases.atom",
+      "repo": "theghostonline1/Ghost-Launcher",
       "category": "homebrew",
       "language": "en",
       "platforms": [
