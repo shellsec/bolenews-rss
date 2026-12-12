@@ -1,9 +1,141 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-11T10:26:42.321571+00:00",
+  "generated_at": "2026-12-12T04:22:19.394985+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
+    {
+      "id": "b970beb9de3e7dcc55c57bec75477bea7d12b250fce5b8622b83d662c912a9e8",
+      "title": "侠盗猎车手6（12.10更新·LarpCity v1.3.0）|Grand Theft Auto VI",
+      "original_url": "https://nsthwj.cn/game/pc/138446",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《侠盗猎车手6（抢先体验版）》（Grand Theft Auto VI）2026-12-10 重大稳定版升级！Xbox Series X|S v1.0.2.1 本体（官方简中）+ GitHub 官方正式稳定版 LarpCity v1.3.0（同包内置 N卡 + A卡双正式版）！实测原生真实帧率较旧版直接翻倍（RTX 5080 户外稳 52~58 FPS、0 丢帧）、显存占用砍半（约 7.5 GB），原厂内置简体中文 F10 设置菜单与 F9 性能面板，预置离线 DLSS /…",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "v1.3.0",
+      "updated_at": "2026-12-12T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "356fa7be0f52f84a7c9f6939c51ed71951b899572e84447fe3fc2eac3e222baf",
+      "title": "最终幻想：共鸣（PC 原生正式版）|FINAL FANTASY RESONANCE",
+      "original_url": "https://nsthwj.cn/game/pc/137894",
+      "source_name": "NS头号玩家 PC",
+      "summary": "【2026-12-12 重大升级：由旧版 Switch 模拟器整合版全面升级为真正的 PC 原生正式版！】如果“FINAL FANTASY”一直以像素风格持续进化…… 本作是以此为概念，并以崭新像素风格描绘的“FINAL FANTASY”系列最新作品。 除了围绕“水晶”展开的故事，以及回合制指令战斗与能力更换等系列经典要素外，亦收录了丰富多样的反复游玩内容。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.24250053（PC原生正式版｜官方简体中文）",
+      "updated_at": "2026-12-12T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "9ddb16b532a264e4bb1c0a15c45865dd93f038c1db9f2a031ff07bafb1460834",
+      "title": "血统|The Bloodline",
+      "original_url": "https://nsthwj.cn/game/pc/138776",
+      "source_name": "NS头号玩家 PC",
+      "summary": "一款高自由度的开放世界冒险RPG，你想怎么玩，就可以怎么玩。在几大王国之间进行斡旋，探索危机四伏的荒野，制作和使用各种装备与魔法，规划自己的冒险策略，为即将到来的灾厄做好准备……",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.26927441",
+      "updated_at": "2026-12-12T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "307344c737702423b30b241b21764e56fecedd2cb224f08dca62785573ae8046",
+      "title": "漫威vs卡普空格斗合集：经典街机|MARVEL vs. CAPCOM Fighting Collection",
+      "original_url": "https://nsthwj.cn/game/pc/138775",
+      "source_name": "NS头号玩家 PC",
+      "summary": "传奇的英雄对战，再度揭幕！畅玩席卷游戏中心的7款MARVEL与CAPCOM合作作品！除了《X-MEN CHILDREN OF THE ATOM》、《MARVEL vs. CAPCOM CLASH OF SUPER HEROES》等对战格斗游戏外，还收录横向动作名作《THE PUNISHER》！集合了一系列能够令您回味当时的狂热之作品！",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "v1.0.0.4",
+      "updated_at": "2026-12-12T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "2b31bdc58e4bf8a12088bcb3b7048cf88771f96ad235cbfa089241405d697c96",
+      "title": "最终幻想8：重制版|Final Fantasy VIII Remastered",
+      "original_url": "https://nsthwj.cn/game/pc/138774",
+      "source_name": "NS头号玩家 PC",
+      "summary": "超级热门角色扮演游戏《最终幻想8》回来了！这款Steam®版本拥有全新的图形增强和一系列可定制游戏体验的选项。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "",
+      "updated_at": "2026-12-12T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "23250bee7b158d24e96afa0dfb9ead577ef3a2150bf99d00b5d7b3c4d4e77cd9",
+      "title": "ONE PIECE 海洋盛宴|ONE PIECE: Grand Gourmet",
+      "original_url": "https://nsthwj.cn/game/pc/138773",
+      "source_name": "NS头号玩家 PC",
+      "summary": "跟草帽一伙一起经营芭拉蒂2号店！ 从小船上揭幕的是专属于您的海上餐厅。 收集食材开发新菜单、用室内装饰随心所欲装潢店内…… 随着提升餐厅的水平，这间店会成长得越来越充满朝气与活力，就连“那个角色”也有机会变成这里的常客。 每当伙伴或常客增加，您的餐厅便会离大海上人人赞不绝口的店更迈进一步！ “ONE PIECE”角色们大排长龙的海上餐厅，今日开业！",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.26565595",
+      "updated_at": "2026-12-12T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
     {
       "id": "885cd901e733f352ccf2f6450bb5d6f9ed8a42ee4cad693e3607572516446ba0",
       "title": "火焰纹章：万缕千丝|Fire Emblem: Fortune's Weave中文",
@@ -51,12 +183,12 @@
       "summary_checked_at": "2026-12-11T10:26:38.658690+00:00"
     },
     {
-      "id": "b970beb9de3e7dcc55c57bec75477bea7d12b250fce5b8622b83d662c912a9e8",
-      "title": "侠盗猎车手6（抢先体验版·12.10升级LarpCity v1.3.0中文稳帧版）|Grand Theft Auto VI",
-      "original_url": "https://nsthwj.cn/game/pc/138446",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《侠盗猎车手6（抢先体验版）》（Grand Theft Auto VI）2026-12-10 重大稳定版升级！Xbox Series X|S v1.0.2.1 本体（官方简中）+ GitHub 官方正式稳定版 LarpCity v1.3.0（同包内置 N卡 + A卡双正式版）！实测原生真实帧率较旧版直接翻倍（RTX 5080 户外稳 52~58 FPS、0 丢帧）、显存占用砍半（约 7.5 GB），原厂内置简体中文 F10 设置菜单与 F9 性能面板，预置离线 DLSS /…",
-      "summary_origin": "publisher_game_index",
+      "id": "544676236b9560159e3a67d3c4beff49b3970a572ef5de515b2b8e818cc0e2f1",
+      "title": "绘图方块S：巅峰|Picross S Climax中文",
+      "original_url": "https://nsthwj.cn/game/switch/138772",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "Nintendo Switch™ 绘图方块 S 系列的集大成之作！ 精选收录来自 9 部绘图方块 S 系列作品的 1,020 道谜题！ 为了让首次接触本系列的玩家也能轻松享受乐趣，所有谜题依照难度分为简单、普通、困难三个等级，玩家可依照自己的实力轻松挑战。 除了绘图方块 S 系列广受欢迎的四种模式「绘图方块」、「超级…",
+      "summary_origin": "publisher_description",
       "content": "",
       "image_url": "",
       "published_at": "",
@@ -64,13 +196,60 @@
       "language": "zh-Hans",
       "evidence": "community",
       "platform": [
-        "pc"
+        "switch1"
       ],
       "category": "discovery",
       "download_status": "not_verified",
-      "version": "v1.3.0",
+      "version": "最新版本：1.0.1",
       "updated_at": "2026-12-11T00:00:00+08:00",
-      "update_date_precision": "day"
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-12T04:22:14.210174+00:00"
+    },
+    {
+      "id": "248ded6c1e90e3bcb3d63207d3ed7f70591880db64447f5474b2b237d7b6d713",
+      "title": "极地煎蛋|Arctic Eggs",
+      "original_url": "https://nsthwj.cn/game/switch/138770",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "要两面都煎熟 和以前一样 奔赴一场现代的史诗之旅，探索《极地煎蛋》隐藏的真相。你将扮演一位最卑微的禽类制备师，因为无法忆起的罪行，被打落到最底层。手持平底锅，穿行在苦寒之地，为饥肠辘辘的人们准备餐食。抬腕，翻锅，小动作有大门道。 专家级烹饪效果 我们的专业烹饪团队夙兴夜寐，只为确保《极地煎蛋》能模拟出全世界最逼真的烹…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-11T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-12T04:22:15.095365+00:00"
+    },
+    {
+      "id": "3b9b46b590e9c534fb8d1098f437ea4b425bedc8121fd6a86f76fedad636a7ad",
+      "title": "落日山丘|Sunset Hills中文",
+      "original_url": "https://nsthwj.cn/game/switch/138769",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "《落日山丘》是一款绘本风格的叙事解谜游戏，讲述了小说家“Nico”在退伍后的一段旅行故事。 玩家扮演主角 Nico 乘坐火车前往每一个城市探望昔日的战友，旅途中遇到各式各样的人和事，通过解决途中的各种谜题，逐渐体会到生活的百态。 当年的战友们过着各自不一样的人生，重逢后回忆起过去的战争经历，解开当初的战争和 Nico…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-11T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-12T04:22:16.834222+00:00"
     },
     {
       "id": "7ddec41786180ef054a8681ec6c1d607ce5957b9eddee9959a441529ba326624",
@@ -1113,75 +1292,6 @@
       "summary_checked_at": "2026-12-09T00:52:02.835248+00:00"
     },
     {
-      "id": "b5be40e45eae79dc62514442bf9969687b6e3286a2a7dcd67e045eac23ec23fc",
-      "title": "Kemco角色扮演合集8|Kemco RPG Selection Vol. 8",
-      "original_url": "https://nsthwj.cn/game/switch/138718",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "四作分别是： 1. Monster Viator（魔想のウィアートル／魔物旅人） 失忆少年 Culter 突然能听懂怪物说话，他遇到用竖琴操控魔物的牧羊女 Aira，结伴踏上寻找记忆的旅途；故事里有传说中的千魔英雄、真理之泉和魔女。可骑龙飞天、乘筏漂流，招募 20 多种各有性格与能力的魔物同行，像素画风偏童话幻想。…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-08T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-09T00:52:03.763913+00:00"
-    },
-    {
-      "id": "09c71db88c7cd2d6517979beef7c061732e4d9e4b27d519278d51627f0179cbd",
-      "title": "Kemco角色扮演合集12|Kemco RPG Selection Vol. 12",
-      "original_url": "https://nsthwj.cn/game/switch/138717",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "四作分别是： 1. Alphadia I & II（阿尔法迪亚 1&2） 系列前两作的重制版合集，围绕生命能量 “energi” 展开的史诗幻想；沿用经典日式回合制战斗，画面翻新，并追加了大量养成要素和真结局[ケムコ]。 2. Jinshin（神） 神与人曾经共存的和风神话幻想。剑术与智谋兼备的主角 Mikazuch…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.2",
-      "updated_at": "2026-12-08T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-09T00:52:05.050832+00:00"
-    },
-    {
-      "id": "a7e60e23def789b6336c87c62b7e8b9bb54406262603f4c5b0b2598942f119ff",
-      "title": "Kemco角色扮演合集13|Kemco RPG Selection Vol. 13",
-      "original_url": "https://nsthwj.cn/game/switch/138716",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "四作分别是： 1. Chrome Wolf（鋼鉄幻想記クロムウルフ／钢铁幻想记铬狼） 主打**战车战斗**的军事幻想 RPG。各国与种族的立场、信念和尊严相互交织，主角乘坦克上阵讨敌，偏群像与战争剧路线。 2. Grace of Letoile（グレイス オブ リトアール／莉托艾尔的恩典） 少年 Vedley 在一场…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.2",
-      "updated_at": "2026-12-08T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-09T00:52:06.199021+00:00"
-    },
-    {
       "id": "f3bb334d685c3b654b2536ed3608d87632bc7c3b07a944325e713f4f56532b2e",
       "title": "地铁模拟2|SubwaySim 2",
       "original_url": "https://nsthwj.cn/game/pc/138710",
@@ -1336,11 +1446,11 @@
       "update_date_precision": "day"
     },
     {
-      "id": "88adc057914f2113d598dd8bfec4b3a01569d7ea77dc90894f7495392417ce65",
-      "title": "Kemco角色扮演合集14|Kemco RPG Selection Vol. 14",
-      "original_url": "https://nsthwj.cn/game/switch/138715",
+      "id": "b5be40e45eae79dc62514442bf9969687b6e3286a2a7dcd67e045eac23ec23fc",
+      "title": "Kemco角色扮演合集8|Kemco RPG Selection Vol. 8",
+      "original_url": "https://nsthwj.cn/game/switch/138718",
       "source_name": "NS头号玩家 SWITCH",
-      "summary": "四作简介： 1. Astrune Academy（ようこそアルカナアカデミーへ！／欢迎来到阿卡纳学园！） 魔法学园题材。普通少年被召唤到异世界，作为勇者踏上旅途；校园里有商店、庭院、自动贩卖机等日常场景，战斗中靠 “Almacation” 召唤魔物伙伴、利用属性克制推进，围绕学园背后的阴谋展开剧情。 2. Journ…",
+      "summary": "四作分别是： 1. Monster Viator（魔想のウィアートル／魔物旅人） 失忆少年 Culter 突然能听懂怪物说话，他遇到用竖琴操控魔物的牧羊女 Aira，结伴踏上寻找记忆的旅途；故事里有传说中的千魔英雄、真理之泉和魔女。可骑龙飞天、乘筏漂流，招募 20 多种各有性格与能力的魔物同行，像素画风偏童话幻想。…",
       "summary_origin": "publisher_description",
       "content": "",
       "image_url": "",
@@ -1356,7 +1466,7 @@
       "version": "最新版本：1.0.0",
       "updated_at": "2026-12-08T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-09T00:52:07.348961+00:00"
+      "summary_checked_at": "2026-12-09T00:52:03.763913+00:00"
     },
     {
       "id": "65207634e7f446b0c511865ab09db306956499eaef687300943448aa718853b2",
@@ -1399,116 +1509,6 @@
       "category": "discovery",
       "download_status": "not_verified",
       "version": "Build.26061710",
-      "updated_at": "2026-12-07T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "973d6e4b301a47974c660dab8f5c9a808f5fb1133ddbfea2e9724a6b84fd3331",
-      "title": "一砖一瓦：重建小镇|Brick by Brick: Tidy Up the Small Town!",
-      "original_url": "https://nsthwj.cn/game/pc/138666",
-      "source_name": "NS头号玩家 PC",
-      "summary": "Brick By Brick是一款轻松的整理游戏，可单人游玩，也可最多5人合作。收集、分类并摆放18,490块砖，重建一座迷人的小镇。解锁实用技能，看着散落的砖堆变成完整的建筑。一砖一瓦，慢慢搭建！",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v1.7.1",
-      "updated_at": "2026-12-07T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "26c4d9d0e0aff2baea7442416793726eb61cc29ffc349f01417cfca205f077eb",
-      "title": "丧尸日协议|Zombie Day Protocol",
-      "original_url": "https://nsthwj.cn/game/pc/138665",
-      "source_name": "NS头号玩家 PC",
-      "summary": "激活信标，亲手招来尸潮，再杀出一条活路！在这款第一人称丧尸射击游戏中，你将踏上为期25天的列车旅途，在战斗之间回车整备、强化自己的战斗方式。履行神秘公司的协议，争取活着抵达幸存者营地——那里承诺有你的一席之地。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27009999",
-      "updated_at": "2026-12-07T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "a775631a85b59e06af7356531f1c726816d0b348665f83321632151c4aa34443",
-      "title": "电子设备大亨|Devices Tycoon",
-      "original_url": "https://nsthwj.cn/game/pc/138664",
-      "source_name": "NS头号玩家 PC",
-      "summary": "Devices Tycoon is a unique business simulator that will make you feel like the owner of a company that creates your own devices! In the game you can create your own smartphones, tablets, laptops, smart watches, headphones, operating systems…",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.26696631",
-      "updated_at": "2026-12-07T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "e5d56be8101f5af93642cef10b70284c9dce8ddabe6d0e019103992fb5248ddb",
-      "title": "钻探之城|CitaDrill",
-      "original_url": "https://nsthwj.cn/game/pc/138663",
-      "source_name": "NS头号玩家 PC",
-      "summary": "在这款融合roguelite元素的城市建造游戏中，指挥一座巨型钻探城市。深入挖掘被感染的星球，采集资源，在穹顶之下扩张你的城市，与你那勇敢又厉害的猫咪队友们共同抵御一波波恐怖生物的侵袭。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27062277",
-      "updated_at": "2026-12-07T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "40591a6469cbe8d2f9d907ce02f5f34b9cdaec8a6894283f7ce325041464a7b5",
-      "title": "温泉物语2|Hot Springs Story 2",
-      "original_url": "https://nsthwj.cn/game/pc/138662",
-      "source_name": "NS头号玩家 PC",
-      "summary": "撩开门帘，进入梦幻天国。暖雾缭绕的温泉旅馆游戏。 新增瓦缸温泉、露天温泉的豪华升级版本。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.14462571",
       "updated_at": "2026-12-07T00:00:00+08:00",
       "update_date_precision": "day"
     },

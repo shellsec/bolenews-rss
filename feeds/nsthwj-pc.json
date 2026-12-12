@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-11T10:26:40.373237+00:00",
+  "generated_at": "2026-12-12T04:22:17.774714+00:00",
   "source_url": "https://nsthwj.cn/pc",
   "items": [
     {
       "id": "b970beb9de3e7dcc55c57bec75477bea7d12b250fce5b8622b83d662c912a9e8",
-      "title": "侠盗猎车手6（抢先体验版·12.10升级LarpCity v1.3.0中文稳帧版）|Grand Theft Auto VI",
+      "title": "侠盗猎车手6（12.10更新·LarpCity v1.3.0）|Grand Theft Auto VI",
       "original_url": "https://nsthwj.cn/game/pc/138446",
       "source_name": "NS头号玩家 PC",
       "summary": "《侠盗猎车手6（抢先体验版）》（Grand Theft Auto VI）2026-12-10 重大稳定版升级！Xbox Series X|S v1.0.2.1 本体（官方简中）+ GitHub 官方正式稳定版 LarpCity v1.3.0（同包内置 N卡 + A卡双正式版）！实测原生真实帧率较旧版直接翻倍（RTX 5080 户外稳 52~58 FPS、0 丢帧）、显存占用砍半（约 7.5 GB），原厂内置简体中文 F10 设置菜单与 F9 性能面板，预置离线 DLSS /…",
@@ -23,7 +23,117 @@
       "category": "discovery",
       "download_status": "not_verified",
       "version": "v1.3.0",
-      "updated_at": "2026-12-11T00:00:00+08:00",
+      "updated_at": "2026-12-12T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "356fa7be0f52f84a7c9f6939c51ed71951b899572e84447fe3fc2eac3e222baf",
+      "title": "最终幻想：共鸣（PC 原生正式版）|FINAL FANTASY RESONANCE",
+      "original_url": "https://nsthwj.cn/game/pc/137894",
+      "source_name": "NS头号玩家 PC",
+      "summary": "【2026-12-12 重大升级：由旧版 Switch 模拟器整合版全面升级为真正的 PC 原生正式版！】如果“FINAL FANTASY”一直以像素风格持续进化…… 本作是以此为概念，并以崭新像素风格描绘的“FINAL FANTASY”系列最新作品。 除了围绕“水晶”展开的故事，以及回合制指令战斗与能力更换等系列经典要素外，亦收录了丰富多样的反复游玩内容。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.24250053（PC原生正式版｜官方简体中文）",
+      "updated_at": "2026-12-12T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "9ddb16b532a264e4bb1c0a15c45865dd93f038c1db9f2a031ff07bafb1460834",
+      "title": "血统|The Bloodline",
+      "original_url": "https://nsthwj.cn/game/pc/138776",
+      "source_name": "NS头号玩家 PC",
+      "summary": "一款高自由度的开放世界冒险RPG，你想怎么玩，就可以怎么玩。在几大王国之间进行斡旋，探索危机四伏的荒野，制作和使用各种装备与魔法，规划自己的冒险策略，为即将到来的灾厄做好准备……",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.26927441",
+      "updated_at": "2026-12-12T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "307344c737702423b30b241b21764e56fecedd2cb224f08dca62785573ae8046",
+      "title": "漫威vs卡普空格斗合集：经典街机|MARVEL vs. CAPCOM Fighting Collection",
+      "original_url": "https://nsthwj.cn/game/pc/138775",
+      "source_name": "NS头号玩家 PC",
+      "summary": "传奇的英雄对战，再度揭幕！畅玩席卷游戏中心的7款MARVEL与CAPCOM合作作品！除了《X-MEN CHILDREN OF THE ATOM》、《MARVEL vs. CAPCOM CLASH OF SUPER HEROES》等对战格斗游戏外，还收录横向动作名作《THE PUNISHER》！集合了一系列能够令您回味当时的狂热之作品！",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "v1.0.0.4",
+      "updated_at": "2026-12-12T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "2b31bdc58e4bf8a12088bcb3b7048cf88771f96ad235cbfa089241405d697c96",
+      "title": "最终幻想8：重制版|Final Fantasy VIII Remastered",
+      "original_url": "https://nsthwj.cn/game/pc/138774",
+      "source_name": "NS头号玩家 PC",
+      "summary": "超级热门角色扮演游戏《最终幻想8》回来了！这款Steam®版本拥有全新的图形增强和一系列可定制游戏体验的选项。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "",
+      "updated_at": "2026-12-12T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "23250bee7b158d24e96afa0dfb9ead577ef3a2150bf99d00b5d7b3c4d4e77cd9",
+      "title": "ONE PIECE 海洋盛宴|ONE PIECE: Grand Gourmet",
+      "original_url": "https://nsthwj.cn/game/pc/138773",
+      "source_name": "NS头号玩家 PC",
+      "summary": "跟草帽一伙一起经营芭拉蒂2号店！ 从小船上揭幕的是专属于您的海上餐厅。 收集食材开发新菜单、用室内装饰随心所欲装潢店内…… 随着提升餐厅的水平，这间店会成长得越来越充满朝气与活力，就连“那个角色”也有机会变成这里的常客。 每当伙伴或常客增加，您的餐厅便会离大海上人人赞不绝口的店更迈进一步！ “ONE PIECE”角色们大排长龙的海上餐厅，今日开业！",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.26565595",
+      "updated_at": "2026-12-12T00:00:00+08:00",
       "update_date_precision": "day"
     },
     {
@@ -2092,116 +2202,6 @@
       "download_status": "not_verified",
       "version": "PC 原生移植 v0.1.35（4K 120 帧）",
       "updated_at": "2026-11-26T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "175b4cc931c77b6665cfd8c7cef7375a180c59ac63c8b785edf6d0b46e6ba95a",
-      "title": "马力欧赛车8 豪华版（PC 原生移植版）|Mario Kart 8 Deluxe",
-      "original_url": "https://nsthwj.cn/game/pc/138415",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《马力欧赛车8 豪华版》PC 原生移植成品版：基于 MK8-online v0.3.0 对 Switch 版 v4.0.1（含新增赛道通行证全部 48 条 DLC 赛道，共 96 条赛道）静态重编译构建，Windows 原生运行，非模拟器，已修复并默认官方简体中文，免启动器解压即玩，支持键盘与手柄自定义改键。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "MK8-online v0.3.0 成品版（游戏 v4.0.1 全 DLC）",
-      "updated_at": "2026-11-25T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "fd926dce0a49a9a52b411730683e7f780018c81503170c6ffe9cf41e0e12d21f",
-      "title": "浣熊垃圾大冒险|Trash Day",
-      "original_url": "https://nsthwj.cn/game/pc/138429",
-      "source_name": "NS头号玩家 PC",
-      "summary": "在这款基于物理的合作冒险游戏中，与你的浣熊小队通力合作，最多支持6名玩家。搜刮垃圾，装满偷来的手推车，再把它拖到浣熊天堂。体验最棒的浣熊生活。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v2026.0.1.15110",
-      "updated_at": "2026-11-25T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "c4bcaf6a7667be744d05110d0bd55493de835eed32c9d3f32e0621de85d21229",
-      "title": "木木屋|Woodo",
-      "original_url": "https://nsthwj.cn/game/pc/138428",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《木木屋》就像一本可以触摸的3D填色书，通过精心打造的木制立体模型，讲述放松舒缓的故事。这里没有压力，只有一方惬意小天地，让人回忆起做回小孩的感觉。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.25780165",
-      "updated_at": "2026-11-25T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "8e3511299ebcf1197155d4a82b892ac5145d93b050eb9ee118c2828ec3c5f823",
-      "title": "停车场大亨|Car Park Capital",
-      "original_url": "https://nsthwj.cn/game/pc/138427",
-      "source_name": "NS头号玩家 PC",
-      "summary": "汽车行业需要你设计并建造平静小镇生活从未见过的顶级停车场。激发人们对汽车通勤的需求，把街区变成停车场！用宣传攻势说服人们为此掏钱，并与那些看穿你这门油水生意的人斗到底。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.25985572",
-      "updated_at": "2026-11-25T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "48be963b6ab297b9d4cd939e2b4c67d7f166bbff639a16a9f5f38ebdc58a26cc",
-      "title": "魔女庭院|Garden of Witches",
-      "original_url": "https://nsthwj.cn/game/pc/138426",
-      "source_name": "NS头号玩家 PC",
-      "summary": "『魔女庭院』是一款充满了美妙感情和刺激冒险的roguelike动作游戏。主人公“茜尔”正因为那些随心所欲的魔女们头疼不已，快帮助她，一起拯救“庭院”吧！",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.26316003",
-      "updated_at": "2026-11-25T00:00:00+08:00",
       "update_date_precision": "day"
     }
   ]

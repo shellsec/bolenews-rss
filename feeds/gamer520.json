@@ -1,9 +1,61 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-11T10:26:08.487459+00:00",
+  "generated_at": "2026-12-12T04:21:41.436434+00:00",
   "source_url": "https://vip.gamers520.com/wp-json/wp/v2/posts?categories=2&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "空洞骑士 丝之歌|豪华中文|本体+1.1.33182升补|NSP|原版|",
+      "original_url": "https://vip.gamers520.com/98894.html",
+      "published_at": "2026-12-11T22:10:22Z",
+      "summary": "空洞骑士 丝之歌 Hollow Knight Silksong 探索《空洞骑士：丝之歌》中庞大的诅咒王国！在这个由丝线与歌声统治的地下世界中，攀登顶峰的旅途，亦是探索、战斗与生存的考验。 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-12T02:31:15Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.1.33182"
+    },
+    {
+      "title": "武林群侠传|官方中文|移植版|",
+      "original_url": "https://vip.gamers520.com/147536.html",
+      "published_at": "2026-12-11T22:00:14Z",
+      "summary": "玩家将扮演初入江湖的少年谷月轩，在机缘巧合之下进入逍遥谷，跟随师父学习武艺， 结识各路江湖豪杰。在成长过程中，玩家可以自由安排修炼、读书、打猎、钓鱼、采药等活动，不断提升自身能力，逐步掌握各种武功绝学 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-12T02:31:14Z",
+      "platform": [
+        "switch1"
+      ]
+    },
+    {
+      "title": "世界终焉的物语|豪华中文|NSP|",
+      "original_url": "https://vip.gamers520.com/147538.html",
+      "published_at": "2026-12-11T22:02:34Z",
+      "summary": "游戏已是中文 图片使用了英文版的 奎因·布雷弗斯福德和她的团队被派去追寻大国——拯救人类的关键。沙漠里还有希望吗?还是仅仅是海市蜃楼? 全新抛光——在西方版本中,玩家现在可以从7个可玩角 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-12T02:31:02Z",
+      "platform": [
+        "switch1"
+      ]
+    },
     {
       "title": "火焰纹章 万缕千丝|官方中文|移植版|",
       "original_url": "https://vip.gamers520.com/142548.html",
@@ -330,7 +382,7 @@
       "platform": [
         "switch1"
       ],
-      "summary_checked_at": "2026-12-09T12:57:34.619205+00:00"
+      "summary_checked_at": "2026-12-12T04:21:43.911288+00:00"
     },
     {
       "title": "星之侵略者 StarVaders|官方中文|本体+1.0.3升补|NSP|",
@@ -1071,26 +1123,6 @@
         "switch1"
       ],
       "version": "v1.0f8"
-    },
-    {
-      "title": "空洞骑士 丝之歌|豪华中文|本体+1.0.30000B升补|NSP|原版|",
-      "original_url": "https://vip.gamers520.com/98894.html",
-      "published_at": "2026-11-30T22:10:22Z",
-      "summary": "空洞骑士 丝之歌 Hollow Knight Silksong 探索《空洞骑士：丝之歌》中庞大的诅咒王国！在这个由丝线与歌声统治的地下世界中，攀登顶峰的旅途，亦是探索、战斗与生存的考验。 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-12-01T01:22:57Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.0.30000b"
     },
     {
       "title": "轩辕剑5|官方中文|移植版|",
@@ -1836,42 +1868,6 @@
         "switch1"
       ],
       "version": "v1.0.2"
-    },
-    {
-      "title": "水浒演武 风云再起|移植版|",
-      "original_url": "https://vip.gamers520.com/125997.html",
-      "published_at": "2026-11-14T22:00:49Z",
-      "summary": "《水浒演武：风云再起》（日版原名：水滸演武 風雲再起，英文版为 Outlaws of the Lost Dynasty 的加强版）是 Data East在世嘉土星（Sega Saturn）平台上推出的 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-15T01:21:32Z",
-      "platform": [
-        "switch1"
-      ]
-    },
-    {
-      "title": "永恒传说 重制版 Tales of Eternia|官方中文|本体+v2.1.0升补|NSP|",
-      "original_url": "https://vip.gamers520.com/124020.html",
-      "published_at": "2026-11-14T22:02:17Z",
-      "summary": "永遠和羈絆的RPG，《永恆傳奇》以Remastered 復出！ ◆賭上兩世界命運的壯闊旅行 伊菲利亞與塞雷斯迪亞，兩世界隔著天空對望的對面世界艾達尼亞。 主角「里德」和青梅竹馬「法拉」，居住在伊菲利亞 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-15T01:21:31Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "v2.1.0"
     }
   ]
 }

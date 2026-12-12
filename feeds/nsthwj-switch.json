@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-11T10:26:35.649303+00:00",
+  "generated_at": "2026-12-12T04:22:12.620421+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -49,6 +49,75 @@
       "updated_at": "2026-12-11T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-11T10:26:38.658690+00:00"
+    },
+    {
+      "id": "544676236b9560159e3a67d3c4beff49b3970a572ef5de515b2b8e818cc0e2f1",
+      "title": "绘图方块S：巅峰|Picross S Climax中文",
+      "original_url": "https://nsthwj.cn/game/switch/138772",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "Nintendo Switch™ 绘图方块 S 系列的集大成之作！ 精选收录来自 9 部绘图方块 S 系列作品的 1,020 道谜题！ 为了让首次接触本系列的玩家也能轻松享受乐趣，所有谜题依照难度分为简单、普通、困难三个等级，玩家可依照自己的实力轻松挑战。 除了绘图方块 S 系列广受欢迎的四种模式「绘图方块」、「超级…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.1",
+      "updated_at": "2026-12-11T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-12T04:22:14.210174+00:00"
+    },
+    {
+      "id": "248ded6c1e90e3bcb3d63207d3ed7f70591880db64447f5474b2b237d7b6d713",
+      "title": "极地煎蛋|Arctic Eggs",
+      "original_url": "https://nsthwj.cn/game/switch/138770",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "要两面都煎熟 和以前一样 奔赴一场现代的史诗之旅，探索《极地煎蛋》隐藏的真相。你将扮演一位最卑微的禽类制备师，因为无法忆起的罪行，被打落到最底层。手持平底锅，穿行在苦寒之地，为饥肠辘辘的人们准备餐食。抬腕，翻锅，小动作有大门道。 专家级烹饪效果 我们的专业烹饪团队夙兴夜寐，只为确保《极地煎蛋》能模拟出全世界最逼真的烹…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-11T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-12T04:22:15.095365+00:00"
+    },
+    {
+      "id": "3b9b46b590e9c534fb8d1098f437ea4b425bedc8121fd6a86f76fedad636a7ad",
+      "title": "落日山丘|Sunset Hills中文",
+      "original_url": "https://nsthwj.cn/game/switch/138769",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "《落日山丘》是一款绘本风格的叙事解谜游戏，讲述了小说家“Nico”在退伍后的一段旅行故事。 玩家扮演主角 Nico 乘坐火车前往每一个城市探望昔日的战友，旅途中遇到各式各样的人和事，通过解决途中的各种谜题，逐渐体会到生活的百态。 当年的战友们过着各自不一样的人生，重逢后回忆起过去的战争经历，解开当初的战争和 Nico…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-11T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-12T04:22:16.834222+00:00"
     },
     {
       "id": "57d514449172679442c2d0ad2b27968eae23017cad7784d218c68700771be107",
@@ -2234,75 +2303,6 @@
       "updated_at": "2026-12-01T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-01T21:37:24.767566+00:00"
-    },
-    {
-      "id": "10e237800c837872e24f0c6e9c3124823548a1fadc42f295cd2d342cbd7fded4",
-      "title": "尘埃异变2|Grime II中文",
-      "original_url": "https://nsthwj.cn/game/switch/138513",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "在超现实动作冒险银河恶魔城游戏 尘埃异变 2 中，扮演形态窃取者，探索痴迷艺术的怪诞世界，使用双手幻化成的卷须吞噬敌人，并召唤与其形态相同的幻体共同战斗。 故事 在 2021 年广受好评的动作冒险银河恶魔城游戏的续作 GRIME II 中，扮演形态窃取者吧。你是一个无形体，是一种艺术拟态，能够吞噬生物，并召唤与其形态…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-01T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-01T21:37:25.829109+00:00"
-    },
-    {
-      "id": "9791f5a7f9a3398e4894aaf66b88027722383494b19e92317f551070a6cc22ce",
-      "title": "怪物列车2|怪物火车2|Monster Train 2中文",
-      "original_url": "https://nsthwj.cn/game/switch/11425",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "《怪物火车》续作归来，准备好迎接全新氏族、敌对派系、挑战、模式以及更多！感受享誉盛名的 roguelike 牌组构建机制，在经典的三层式纵向战场中保护自己的薪火。 名为”泰坦“的强大存在已经攻占天堂。落魄的天使与恶魔们被逼无奈只能选择联手抗敌，这一次，曾经的死对头将需要齐心协力对抗共同的敌人。 现在你必须肩负起指挥这…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：2.3.0",
-      "updated_at": "2026-12-01T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-01T21:37:27.161290+00:00"
-    },
-    {
-      "id": "59734c7234a07b140f1fd1d9c945f22c73c900762e8162e78cd42be6505249f1",
-      "title": "[绅士游戏]废村少女2：诱惑阴郁的秘姬之匣～|廃村少女[弐] ～陰り誘う秘姫の匣～中文",
-      "original_url": "https://nsthwj.cn/game/switch/138511",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "一场风暴重创海边村落心珠町，灾难过后这里沦为死寂废村。七年之后，大学生川仓黎一遵照祖父遗愿回到此地，在这片废墟之中邂逅自称真珠的少女，被迫卷入秘姬与匣子的传说。他与四名少女一同被困在与世隔绝的废村，面对镜像般的少女、残缺的记忆、尘封的神明秘密，在愿望与罪孽交织的真相里寻找逃离的出路。",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-01T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-01T21:37:28.238136+00:00"
     }
   ]
 }
