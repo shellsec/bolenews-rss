@@ -1,9 +1,64 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-12T04:21:39.161741+00:00",
+  "generated_at": "2026-12-12T19:55:44.449115+00:00",
   "source_url": "https://gnn.gamer.com.tw/rss.xml",
   "items": [
+    {
+      "title": "《數碼寶貝物語 時空異客》大型 DLC「英雄之遺願」公開劇情宣傳影片 揭曉登場角色及聲優陣容",
+      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=316728",
+      "published_at": "2026-12-12T19:45:14Z",
+      "source_name": "巴哈姆特 GNN",
+      "language": "zh-Hant",
+      "summary": "萬代南夢宮娛樂於 12 月 12 日播出的數碼寶貝情報節目「DIGIMON TIMES」Vol.04 中，公開了育成角色扮演遊戲《數碼寶貝物語 時空異客（Digimon Story Time Stranger）》預定於 2027 年推出的大型 DLC「英雄之遺願」最新劇情宣傳影片，一舉揭曉本作登場的人類角色、數....",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "evidence": "community",
+      "summary_origin": "publisher_feed_excerpt",
+      "tags": [
+        "game_update"
+      ]
+    },
+    {
+      "title": "老牌歷史模擬遊戲最新作《三國志 15》確定展開製作",
+      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=316727",
+      "published_at": "2026-12-12T15:20:51Z",
+      "source_name": "巴哈姆特 GNN",
+      "language": "zh-Hant",
+      "summary": "KOEI TECMO Games 今日（12/12）公開了歷史模擬遊戲《三國志 15》的製作告知影片，確定問世超過 40 年之老牌歷史模擬遊戲《三國志》系列最新作正全力開發中，但目前尚未公開製作平台與上市時程。 《三國志》系列於今年 9 月推出了《三國志 14》的決定....",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "evidence": "community",
+      "summary_origin": "publisher_feed_excerpt"
+    },
+    {
+      "title": "CAPCOM 於 TGA 公開最多遊戲情報 《FFVII》成「跨界參戰王」",
+      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=316726",
+      "published_at": "2026-12-12T13:18:22Z",
+      "source_name": "巴哈姆特 GNN",
+      "language": "zh-Hant",
+      "summary": "年度遊戲盛事 The Game Awards 2026（TGA 2026）已於台灣時間 12 月 11 日落幕，除了 Rockstar Games 旗下《俠盜獵車手 6》囊括年度最佳遊戲等 8 項大獎之外，典禮中接連公開的遊戲新作及最新情報也是玩家們關注的焦點。 綜觀本屆 TGA 的發表內....",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "evidence": "community",
+      "summary_origin": "publisher_feed_excerpt"
+    },
+    {
+      "title": "【電玩瘋】手機週報《星布谷地》、《忍者連結 -閃亂神樂-》與《我的英雄學院 終極亂鬥 Mobile》等遊戲",
+      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=316725",
+      "published_at": "2026-12-12T12:00:01Z",
+      "source_name": "巴哈姆特 GNN",
+      "language": "zh-Hant",
+      "summary": "巴哈姆特電玩瘋本週介紹共 10 款手機遊戲，包含HoYoverse 首款溫馨星球生活模擬遊戲《星布谷地》、戰術策略遊戲《破門而入（Door Kickers）》系列最新續作《破門而入 2：北方特遣隊（暫譯，Door Kickers 2: Task Force North）》、自由規劃路線的策略塔防遊戲《PLOTW....",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "evidence": "community",
+      "summary_origin": "publisher_feed_excerpt"
+    },
     {
       "title": "以日本兒童遊戲為主題線上對戰遊戲《踢罐子》公開 目標是在時間內多踢幾次罐子",
       "original_url": "https://gnn.gamer.com.tw/detail.php?sn=316724",
@@ -312,10 +367,10 @@
       "summary": "騰訊旗下國際遊戲業務品牌 Level Infinite 以「全球市場行銷合作夥伴」的身分、於 The Game Awards 2026 頒獎典禮帶來《先祖靈鎧（Soulframe）》、《戰甲神兵（Warframe）》以及《原子之心：The CUBE》三款合作遊戲新情報。 《戰甲神兵》大型更新「世外桃源」揭開全新星系面紗 《先祖靈鎧》新實機影片 加拿大遊戲開發商 Digital Extremes 旗下大型科幻多",
       "content": "",
       "image_url": "",
-      "content_scope": "summary",
+      "content_scope": "metadata",
       "evidence": "community",
-      "summary_checked_at": "2026-12-12T04:21:39.637150+00:00",
-      "summary_origin": "publisher_description"
+      "summary_origin": "publisher_description",
+      "summary_checked_at": "2026-12-12T04:21:39.637150+00:00"
     },
     {
       "title": "台灣原創團隊首款作品《我的異能學院 : 對決》明年將於 iOS / Android 雙平台推出",
@@ -1255,58 +1310,6 @@
       "source_name": "巴哈姆特 GNN",
       "language": "zh-Hant",
       "summary": "Plot Twist 與 Atari 旗下發行品牌 Infogrames 公開新作《廢土重生》（暫譯，原名：Reboop）。遊戲故事描述人類已經消失卻留下了失控的爛攤子，玩家是一台剛剛甦醒的機器人，整片廢墟都是你的遊樂場，還有滿坑滿谷、遍布整顆星球的廢棄垃圾等著你和好友一起回收再利用。 ....",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "evidence": "community",
-      "summary_origin": "publisher_feed_excerpt"
-    },
-    {
-      "title": "敘事恐怖驚悚遊戲《深海屏息》公開宣傳影片 珍惜每一口氣、回到家人身邊",
-      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=316473",
-      "published_at": "2026-12-09T11:27:11Z",
-      "source_name": "巴哈姆特 GNN",
-      "language": "zh-Hant",
-      "summary": "獨立遊戲團隊 SHHHH Studio 公開自製新作《深海屏息（暫譯，原名：Breathless）》宣傳影片，玩家要在深海中掌握最珍貴的空氣資源，努力存活下去。 《深海屏息》是款第一人稱敘事恐怖驚悚遊戲，玩家必須為每一口呼吸而戰，找到回到摯愛之人身邊的路。探索這艘仍在下沉並不斷解體的巨型拖....",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "evidence": "community",
-      "summary_origin": "publisher_feed_excerpt"
-    },
-    {
-      "title": "扮演蕾普利深入 LV-426 血戰異形！《異形三部曲：決定版》2027 年問世",
-      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=316472",
-      "published_at": "2026-12-09T10:54:05Z",
-      "source_name": "巴哈姆特 GNN",
-      "language": "zh-Hant",
-      "summary": "Nightdive Studios 與 Atari 攜手 20th Century Games 共同宣布將推出《異形三部曲：決定版》（暫譯，原名：Alien Trilogy: Definitive Edition），將這款忠實重現《異形》系列電影恐懼感、1996 年經典第一人稱射擊遊戲帶向現代平台，預定 202....",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "evidence": "community",
-      "summary_origin": "publisher_feed_excerpt"
-    },
-    {
-      "title": "G-EIGHT 2026 入場人數再破紀錄 揭開 2027 四大新願景、計畫推出周邊快閃店等",
-      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=316471",
-      "published_at": "2026-12-09T10:42:00Z",
-      "source_name": "巴哈姆特 GNN",
-      "language": "zh-Hant",
-      "summary": "第五屆 G-EIGHT 獨立遊戲展於 12 月 6 日在台北花博爭艷館落幕，主辦單位今日宣布入場人數再破紀錄，展期三日共計吸引破 4 萬人次入場，更於 12 月 5 日下午首度實施入場人數管制。此外，官方透露 2027 年四大新願景，計畫推出周邊快閃店、啟動「G88 玩家票選計畫」等。 ....",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "evidence": "community",
-      "summary_origin": "publisher_feed_excerpt"
-    },
-    {
-      "title": "【TpGS 27】亞太地區拿下全球遊戲市場最大份額 台北電玩展商務區首度推出 AI、歐美遊戲專區",
-      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=316470",
-      "published_at": "2026-12-09T10:33:42Z",
-      "source_name": "巴哈姆特 GNN",
-      "language": "zh-Hant",
-      "summary": "2027 年活動將於 1 月 21 日至 24 日於南港展覽館 1 館登場，主辦單位今日宣布活動首兩日舉辦的 B2B 商務區將延續年初氣勢，再次放大規模於 1 樓 I 區展出，除了本土的上市櫃公司參與外，更首度推出「AI FOR GAMES」及「Europe & Americas Game Hub by....",
       "content": "",
       "image_url": "",
       "content_scope": "summary",

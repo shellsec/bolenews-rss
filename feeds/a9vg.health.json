@@ -1,6 +1,6 @@
 {
   "source": "a9vg",
-  "attempted_at": "2026-12-12T04:21:46.366279+00:00",
+  "attempted_at": "2026-12-12T19:55:52.539259+00:00",
   "status": "ok",
   "summary_count": 74,
   "summary_attempts": 12,
@@ -14,9 +14,9 @@
   ],
   "count": 100,
   "fetched_count": 39,
-  "retained_count": 77,
+  "retained_count": 79,
   "input_urls": [
     "https://www.a9vg.com/"
   ],
-  "dropped_by_limit": 16
+  "dropped_by_limit": 18
 }

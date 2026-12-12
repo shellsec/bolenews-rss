@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-12T04:21:41.436434+00:00",
+  "generated_at": "2026-12-12T19:55:47.336557+00:00",
   "source_url": "https://vip.gamers520.com/wp-json/wp/v2/posts?categories=2&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
     {
@@ -1194,7 +1194,7 @@
         "game_update"
       ],
       "version": "6.9.0",
-      "summary_checked_at": "2026-12-10T04:19:31.318634+00:00"
+      "summary_checked_at": "2026-12-12T19:55:50.020775+00:00"
     },
     {
       "title": "无人深空|官方中文|本体+7.15.0升补|NSZ|原版|",
