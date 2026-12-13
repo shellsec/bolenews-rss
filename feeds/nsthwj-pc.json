@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-12T19:56:25.850537+00:00",
+  "generated_at": "2026-12-13T08:46:03.001932+00:00",
   "source_url": "https://nsthwj.cn/pc",
   "items": [
     {
@@ -23,7 +23,161 @@
       "category": "discovery",
       "download_status": "not_verified",
       "version": "v1.3.0",
-      "updated_at": "2026-12-12T00:00:00+08:00",
+      "updated_at": "2026-12-13T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "4c2edc2370fb9a24be689a29b047f52eef00b9b54954a1c659660519229ba4df",
+      "title": "曼岛TT：边缘竞速3|TT Isle Of Man: Ride on the Edge 3",
+      "original_url": "https://nsthwj.cn/game/pc/138788",
+      "source_name": "NS头号玩家 PC",
+      "summary": "摩托车爱好者的标志性赛道。200公里的开放公路可供练习。充满挑战性的物理效果。一款为最佳车手而生的模拟游戏。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "v20250122",
+      "updated_at": "2026-12-13T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "b437b11673471d0e09bbe8f7a71b3870203fead542416ee1db04639b9bb722ef",
+      "title": "街霸30周年收藏版|Street Fighter 30th Anniversary Collection",
+      "original_url": "https://nsthwj.cn/game/pc/138787",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《SF 30th Anniversary Collection》旨在纪念《Street Fighter》的历史发展。这是首次在主机和 PC 上发布街机版 12 人《Street Fighter》纪念合集，包括四款开创性作品：《SFII Hyper Fighting》、《Super SFII Turbo》、《SF Alpha 3》和《SFIII: Third Strike》，玩家可通过在线街机模式与好友对战！",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.11627219",
+      "updated_at": "2026-12-13T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "aace0cb6f188d5042b5855407ef5484e031d75b3233dfc37ec1e4b0cb241c5b8",
+      "title": "凌晨4点|4:AM",
+      "original_url": "https://nsthwj.cn/game/pc/138786",
+      "source_name": "NS头号玩家 PC",
+      "summary": "躲藏。解谜。奔逃。求生。 在被“黄灾”摧毁的近未来反乌托邦世界中，光线足以致命，艾拉必须依靠观察力与聪明才智逃离这片险境。你可以复制环境中的各类物品，在重压之下灵活应变，在这款充满电影感的黑暗潜行冒险游戏中开辟属于自己的求生之路。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27302547",
+      "updated_at": "2026-12-13T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "b39fe863e9517ddbefe56104694c63fe897e485fd0adb5fb8c9559015714b74f",
+      "title": "城市国度：大都会|Citystate Metropolis",
+      "original_url": "https://nsthwj.cn/game/pc/138785",
+      "source_name": "NS头号玩家 PC",
+      "summary": "一款充满创意、脚踏实地、无拘无束的城市建造游戏。精心打造一座城市设计的杰作，一个可持续发展的小镇，或是一座未来主义的大都市。借助程序化生成的建筑、无网格的自由分区和强大的编辑器工具，游戏中的一切皆可定制：这座城市，由你做主。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27292646",
+      "updated_at": "2026-12-13T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "8d9533f2a3565fe6301c25091611308253e5eaeeea4ec51f5b7046747563ff63",
+      "title": "魔王城物语|Demon Castle Story",
+      "original_url": "https://nsthwj.cn/game/pc/138783",
+      "source_name": "NS头号玩家 PC",
+      "summary": "建造魔王城的迷宫模拟经营游戏",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.21810923",
+      "updated_at": "2026-12-13T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "969d6898bb6197695d2624741fddcf995c6c3b42ff1dc4dfa70fa889f8d66af3",
+      "title": "元素命运|Elements Destiny",
+      "original_url": "https://nsthwj.cn/game/pc/138784",
+      "source_name": "NS头号玩家 PC",
+      "summary": "Unleash the power of the elements and face your destiny. Elements Destiny is a 2D fantasy RPG with pixelated retro visuals. Embark on an emotional journey and experience a deep story, challenging turn-based combat, handcrafted artwork, and…",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27258478",
+      "updated_at": "2026-12-13T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "9bd7908bfc1b4ad347dbe12846dc755339018b15c664834e7a482aa795bc33a6",
+      "title": "余烬列车|Ember Express",
+      "original_url": "https://nsthwj.cn/game/pc/138782",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《余烬列车》是一款科幻主题的轻百合叙事冒险游戏。在人类即将走向寰宇的新世纪，你作为新晋的研究员进入巨型企业COSMIC，在挖掘「ember」事件真相的过程中，与那位看似陌生的上司，共同重启一段被尘封的记忆。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27284980",
+      "updated_at": "2026-12-13T00:00:00+08:00",
       "update_date_precision": "day"
     },
     {
@@ -2048,160 +2202,6 @@
       "download_status": "not_verified",
       "version": "v1.5.0特别版",
       "updated_at": "2026-11-27T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "9fc73b843601637d5a4857a25ccc4c52de7928371fe25ffc1f936b1816a2cd3e",
-      "title": "来打高尔夫吧！|Golf It!",
-      "original_url": "https://nsthwj.cn/game/pc/138453",
-      "source_name": "NS头号玩家 PC",
-      "summary": "Embark on an exciting journey with Golf It! Seize your putter, rally your friends, and immerse yourself in an epic minigolf adventure. Conquer countless courses, create lasting memories, and refine your skills to emerge as the ultimate mini…",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v1.0.1.1953联机版",
-      "updated_at": "2026-11-27T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "276973275bce8166e798aaf80410d7fe37d9201f1eb6170350182ba78ae70466",
-      "title": "咔嚓伐木公司|Chop Chop Inc.",
-      "original_url": "https://nsthwj.cn/game/pc/138452",
-      "source_name": "NS头号玩家 PC",
-      "summary": "在被Furnox Corp解雇后，建立自己的家具帝国 🖕。砍树、加工木材、自动化生产并出售精巧的家具套装来赚取额外奖金。探索一个充满怪人、秘密和那些极其渴望被砍伐的树木的手工世界。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.26565495",
-      "updated_at": "2026-11-27T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "6a592f75fe8426e20ccbe46a1e3ed8f3dece5f6ac7e7d447274e3ce11e1dd106",
-      "title": "骗子酒吧|Liar's Bar",
-      "original_url": "https://nsthwj.cn/game/pc/138440",
-      "source_name": "NS头号玩家 PC",
-      "summary": "沉浸在这个设定在阴暗酒吧的多人在线体验中，游戏的危险程度与酒客们一样。加入四人桌，测试你在《骗子骰子》和《骗子牌》中的技巧，在这些游戏中，撒谎和诈唬是胜利的关键。准备好在《骗子酒吧》度过一个夜晚了吗？",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v0.99",
-      "updated_at": "2026-11-26T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "a10895e784ae8acf5afe3b59ab67c64c8656aa7c7fff74b7d59e46c463f358d8",
-      "title": "模拟农场19|Farming Simulator 19",
-      "original_url": "https://nsthwj.cn/game/pc/138439",
-      "source_name": "NS头号玩家 PC",
-      "summary": "百万销量的品牌以全新的图形引擎、让人着迷的游戏玩法以及身临其境的视效又向前迈出重要一步，诚邀您体验有史以来最大型的农耕模拟游戏。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v1.7.1.0",
-      "updated_at": "2026-11-26T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "930cb96231cb9b28e14370b76cf258341e840565269bfb99c5d87c596fcd23cb",
-      "title": "超级肉肉男孩3D|Super Meat Boy 3D",
-      "original_url": "https://nsthwj.cn/game/pc/138438",
-      "source_name": "NS头号玩家 PC",
-      "summary": "那款大名鼎鼎、硬核到炸裂的平台跳跃游戏推出 3D 版了！",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.23341285",
-      "updated_at": "2026-11-26T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "3fbb2df4fe234dd18f46f4e32db5dddd119e84e234291b9fdce5aa3fd2a022fc",
-      "title": "勇敢者之试炼|Invokyr",
-      "original_url": "https://nsthwj.cn/game/pc/138437",
-      "source_name": "NS头号玩家 PC",
-      "summary": "一款以诅咒桌游为主题的多人合作生存恐怖游戏。一盒尘封的棋盘，一栋闹鬼的老宅。支持最多6人联机。掷出骰子，在接踵而至的恐怖中拼死求生，击败游戏主宰，赢回你的自由。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.26485130",
-      "updated_at": "2026-11-26T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "e757d72b12dbbf4330fe986d6bc55a49c80127ed77118fab536905187be587bc",
-      "title": "战神：弑神自封（升天 PC 原生移植版）|God of War: Ascension",
-      "original_url": "https://nsthwj.cn/game/pc/138434",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《战神：弑神自封（战神：升天）》PC 原生移植成品版 v0.1.35：基于静态重编译（AscensionRecomp）打造的 Windows 原生运行版本，非通用 PS3 模拟器，解压即玩，游戏内支持中文，支持 4K 高分辨率与 120 帧帧生成，畅玩奎托斯打破阿瑞斯血誓的希腊神话前传大作。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "PC 原生移植 v0.1.35（4K 120 帧）",
-      "updated_at": "2026-11-26T00:00:00+08:00",
       "update_date_precision": "day"
     }
   ]

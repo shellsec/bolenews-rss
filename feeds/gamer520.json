@@ -1,9 +1,125 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-12T19:55:47.336557+00:00",
+  "generated_at": "2026-12-13T08:45:14.611571+00:00",
   "source_url": "https://vip.gamers520.com/wp-json/wp/v2/posts?categories=2&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "战神3|官方中文|移植版|",
+      "original_url": "https://vip.gamers520.com/148606.html",
+      "published_at": "2026-12-12T22:30:11Z",
+      "summary": "God of War III Remastered 《战神3重制版》是SCEA硬派动作游戏代表作，《战神》系列三部曲终结之作《战神3》的高清重制版，游戏将以全新的面貌将奎托斯伟大冒险旅程的最终章呈现给 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-13T02:13:38Z",
+      "platform": [
+        "switch1"
+      ]
+    },
+    {
+      "title": "帕夏时代|官方中文|本体+1.3.2升补|NSZ|原版|",
+      "original_url": "https://vip.gamers520.com/68540.html",
+      "published_at": "2026-12-12T22:00:25Z",
+      "summary": "帕查之根 Roots of Pacha 你在荒野中游荡得够久了。现在，是时候建造一座能够屹立世代的村庄了。 和你的好友们一起，共同建设繁荣的社区。选育庄稼，驯化动物，解锁科技， 开垦农田，参与各种节日 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-13T02:02:51Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.3.2"
+    },
+    {
+      "title": "恋人之吻 无尽回忆 LoveR Kiss Endless Memories|官方中文|本体+1.10.2升补|NSZ|",
+      "original_url": "https://vip.gamers520.com/102934.html",
+      "published_at": "2026-12-12T22:01:47Z",
+      "summary": "下载在底部 青春×恋爱×摄影！ 与六位性格各异的女孩子，共度那只属于你们的“一个夏天的恋爱”… 崭新的恋情，永恒不灭…。 《LoveR Kiss Endless Memories》是一款以摄影与恋爱为 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-13T02:02:49Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.10.2"
+    },
+    {
+      "title": "丰收之月 特拉迪亚回声 Harvest Moon|官方中文|本体+1.4.0升补|NSP|",
+      "original_url": "https://vip.gamers520.com/124097.html",
+      "published_at": "2026-12-12T22:03:14Z",
+      "summary": "经营农场，探索世界，发现未知奇迹！ 踏上前往奇幻世界特拉底亚的难忘旅程，在这里，宁静的农场生活与惊心动魄的冒险交织在一起！ 你在宁静祥和的花绽村中成长，而如今，你的生活即将迎来巨大的改变。神秘的迷雾从 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-13T02:02:48Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.4.0"
+    },
+    {
+      "title": "暗黑地牢2|官方中文|本体+1.1.1升补+3DLC|NSZ|原版|",
+      "original_url": "https://vip.gamers520.com/79347.html",
+      "published_at": "2026-12-12T22:10:06Z",
+      "summary": "《暗黑地牢2》是一场有去无回的类Rogue公路旅行。组建一支队伍，武装你的驿站马车，然后驱车横穿日益腐朽的大地，在末日浩劫中追寻最后一线希望。但是务必当心：最大的威胁，或许正是你的心魔…… 鼓起勇气， …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-13T02:02:46Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.1.1"
+    },
+    {
+      "title": "另一个伊甸 起源 Another Eden Begins|官方中文|本体+1.1.5升补|NSZ|",
+      "original_url": "https://vip.gamers520.com/122078.html",
+      "published_at": "2026-12-12T22:20:53Z",
+      "summary": "超越浩瀚时空 踏上探险之旅 众多经典RPG的制作者加藤正人，带来跨越古代、现代和未来的宏大探险故事！ 庞大有深度的剧情架构，带来跌宕起伏的探险之旅。光田康典大师谱写的开场旋律引人入胜，Procyon …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-13T02:02:36Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.1.5"
+    },
     {
       "title": "空洞骑士 丝之歌|豪华中文|本体+1.1.33182升补|NSP|原版|",
       "original_url": "https://vip.gamers520.com/98894.html",
@@ -90,7 +206,7 @@
         "game_update"
       ],
       "version": "1.26.70",
-      "summary_checked_at": "2026-12-11T10:26:10.714687+00:00"
+      "summary_checked_at": "2026-12-13T08:45:22.100748+00:00"
     },
     {
       "title": "泰拉瑞亚|官方中文|本体+4.6.1升补|NSZ|原版|",
@@ -1762,112 +1878,6 @@
       "platform": [
         "switch1"
       ]
-    },
-    {
-      "title": "仙剑奇侠传5|官方中文|移植版|",
-      "original_url": "https://vip.gamers520.com/126221.html",
-      "published_at": "2026-11-17T21:11:39Z",
-      "summary": "故事的时间线设定在《仙剑奇侠传一代》发生的数十年后及《仙剑奇侠传三》之后。由于魔界魔尊姜世离（原名姜承）被蜀山锁妖塔封印，人间与魔界隔阂加深。 主角团登场： 狂风寨少主姜云凡性格开朗、富有正义感，因缘 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-18T02:37:02Z",
-      "platform": [
-        "switch1"
-      ]
-    },
-    {
-      "title": "战神1|汉化配音|移植版|",
-      "original_url": "https://vip.gamers520.com/126132.html",
-      "published_at": "2026-11-16T21:00:24Z",
-      "summary": "《战神》系列由圣莫尼卡工作室开发，是索尼旗下最具代表性的动作冒险游戏大作之一。 游戏以希腊神话和北欧神话为宏大背景，讲述了战神奎托斯（Kratos）历经背叛、复仇、救赎与父子情感纠葛的史诗传奇。 该系 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-17T01:50:26Z",
-      "platform": [
-        "switch1"
-      ]
-    },
-    {
-      "title": "球比伦战记 BALL x PIT|官方中文|本体+1.308升补|NSP|",
-      "original_url": "https://vip.gamers520.com/100917.html",
-      "published_at": "2026-11-16T21:01:54Z",
-      "summary": "在《BALL x PIT》这款生存类roguelite游戏中击碎砖石、融合圆球并搭建基地。使用弹性十足的圆球对抗源源不断的敌人，想方设法搜刮深坑中的宝藏以扩建家园、生产资源并招募独特英雄。 《BALL …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-17T01:50:24Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.308"
-    },
-    {
-      "title": "二之国 白色圣灰的女王|V2.0汉化配音整合版|NSP|",
-      "original_url": "https://vip.gamers520.com/126136.html",
-      "published_at": "2026-11-16T21:10:18Z",
-      "summary": "转载 XXGAME汉化组  XXGAME隐退视频:[点我] 有些热爱,值得被看见 有些付出,值得被铭记。 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-17T01:50:05Z",
-      "platform": [
-        "switch1"
-      ],
-      "version": "v2.0"
-    },
-    {
-      "title": "守墓人2 Graveyard Keeper 2|官方中文|本体+1.0.5升补+1DLC|NSP|",
-      "original_url": "https://vip.gamers520.com/122551.html",
-      "published_at": "2026-11-15T22:00:44Z",
-      "summary": "墓园还得经营，尸体还得处理，钱当然也还是要赚 只不过这一次，你要操心的已经不止一块墓地 重建小镇、搭建自动化生产线、让僵尸替你干活，再亲自率领亡灵大军走上战场。 《守墓人2》在前作经营、制作的基础上， …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-16T01:14:50Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.0.5"
-    },
-    {
-      "title": "恶魔城X 月下夜想曲|豪华中文|V1.0.2|移植版|",
-      "original_url": "https://vip.gamers520.com/126049.html",
-      "published_at": "2026-11-15T21:00:53Z",
-      "summary": "《恶魔城 X：月下夜想曲》（Castlevania: Symphony of the Night）是科乐美（Konami）于1997年推出的一款经典动作角色扮演游戏。 本作被誉为“银河恶魔城”（Met …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-16T01:14:39Z",
-      "platform": [
-        "switch1"
-      ],
-      "version": "v1.0.2"
     }
   ]
 }

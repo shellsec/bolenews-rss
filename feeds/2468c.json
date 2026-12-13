@@ -1,9 +1,112 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-12T19:55:42.038349+00:00",
+  "generated_at": "2026-12-13T08:45:09.553636+00:00",
   "source_url": "https://2468c.com/wp-json/wp/v2/posts?categories=53,65,111,112,141,146,147&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "猫咪斗恶龙3.Cat Quest III",
+      "original_url": "https://2468c.com/103200.html",
+      "published_at": "2026-12-13T00:05:48Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-13T01:51:33Z",
+      "platform": [
+        "ps4"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5",
+      "summary_checked_at": "2026-12-13T08:45:11.442711+00:00"
+    },
+    {
+      "title": "鬼泣5：豪华版 – 维吉尔.Devil May Cry 5: Deluxe Edition Vergil",
+      "original_url": "https://2468c.com/98440.html",
+      "published_at": "2026-12-12T23:50:46Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-13T00:31:35Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "化妆镜 黄金之梦 Pocket Mirror: GoldenerTraum",
+      "original_url": "https://2468c.com/122681.html",
+      "published_at": "2026-12-13T00:29:07Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-13T00:29:07Z",
+      "platform": [
+        "ps4"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "空洞骑士：丝之歌.Hollow Knight: Silksong",
+      "original_url": "https://2468c.com/103088.html",
+      "published_at": "2026-12-13T00:23:28Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-13T00:24:45Z",
+      "platform": [
+        "ps4"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "侠盗猎车手6.Grand Theft Auto Vl",
+      "original_url": "https://2468c.com/122376.html",
+      "published_at": "2026-12-13T00:00:32Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-13T00:01:31Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "最终幻想7：重生 – 数字豪华版.Final Fantasy VII Rebirth: Digital Deluxe Edition",
+      "original_url": "https://2468c.com/112324.html",
+      "published_at": "2026-12-12T23:54:37Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-12T23:56:00Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
     {
       "title": "鬼武者 Onimusha Way of The Sword",
       "original_url": "https://2468c.com/120803.html",
@@ -1620,110 +1723,6 @@
       ],
       "category": "hot",
       "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "直到黎明.Until Dawn",
-      "original_url": "https://2468c.com/103464.html",
-      "published_at": "2026-12-02T01:58:00Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-02T02:01:04Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "艾诺提亚：失落之歌.Enotria: The Last Song",
-      "original_url": "https://2468c.com/103470.html",
-      "published_at": "2026-12-02T01:56:58Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-02T01:58:37Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "上古卷轴 4：湮没 – 重制版 The Elder Scrolls IV Oblivion Remastered",
-      "original_url": "https://2468c.com/108506.html",
-      "published_at": "2026-12-02T01:50:41Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-02T01:52:46Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "侏罗纪世界：进化 3 Jurassic World Evolution 3",
-      "original_url": "https://2468c.com/112890.html",
-      "published_at": "2026-12-02T01:48:14Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-02T01:51:28Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "漫威蜘蛛侠 复刻版 Marvels Spider Man Remastered",
-      "original_url": "https://2468c.com/112440.html",
-      "published_at": "2026-12-01T01:05:20Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-01T01:26:04Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-12-01T02:41:56.478020+00:00"
-    },
-    {
-      "title": "生化危机7：黄金版.Resident Evil 7 biohazard Gold Edition",
-      "original_url": "https://2468c.com/99135.html",
-      "published_at": "2026-12-01T01:10:42Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-01T01:11:46Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-12-01T21:36:55.775301+00:00"
     }
   ]
 }
