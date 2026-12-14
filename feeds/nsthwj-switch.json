@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-13T08:45:51.550179+00:00",
+  "generated_at": "2026-12-14T01:09:31.304911+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -23,16 +23,131 @@
       "category": "discovery",
       "download_status": "not_verified",
       "version": "最新版本：1.1.33182",
-      "updated_at": "2026-12-13T00:00:00+08:00",
+      "updated_at": "2026-12-14T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-12T19:56:15.643791+00:00"
+      "summary_checked_at": "2026-12-14T01:09:32.932139+00:00"
+    },
+    {
+      "id": "ed489841f82df7f90d95e250169630dddd2f8c19afcbbe346192342e1302f98a",
+      "title": "极品飞车17：最高通缉|Need for Speed: Most Wanted中文",
+      "original_url": "https://nsthwj.cn/game/switch/138789",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.1.0",
+      "updated_at": "2026-12-14T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-14T01:09:34.122999+00:00"
+    },
+    {
+      "id": "3f2166bdc3c91c95396b6d24e522b4c9666caa19143b42238594030ddc32db93",
+      "title": "帕夏时代|柏查的根源|Roots of Pacha中文",
+      "original_url": "https://nsthwj.cn/game/switch/9031",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "你在荒野中游荡得够久了。现在，是时候安顿下来并建造一座能够屹立世代的村庄了。和你的好友们一起，共同建设繁荣的社区，一起发展出能够改变古代世界的科学技术。选育庄稼，驯化动物，成为最初的农民，参与各种节日，找到你的伴侣并将这一切传承下去。 发现、采集并培育蔬菜和药草。探索附近的荒野，找到动物来进行驯化和饲养；去各种深浅的…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.3.2.0",
+      "updated_at": "2026-12-14T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-14T01:09:35.300265+00:00"
+    },
+    {
+      "id": "3c8453cd5601d52d2ebbb51256e9da609262162c207f6fade468a42f1bbab039",
+      "title": "无尽幻樱阁|Eternal Palace Sakura中文",
+      "original_url": "https://nsthwj.cn/game/switch/137872",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "磨利刀锋，踏入樱花飞舞的永恒迷宫——“无尽幻樱阁”吧！这里是无法安息的怪物四处徘徊的梦幻迷宫。在不断变化的领域中杀出重围，用奖励道具强化自己！以华丽的战斗与机智策略挑战“高难度内容”的 Roguelite 3D 动作游戏！ 《无尽幻樱阁》是一款 3D 动作 Roguelite 游戏。玩家可以探索樱花飞舞的迷宫、强化角…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.1",
+      "updated_at": "2026-12-14T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-14T01:09:36.462816+00:00"
+    },
+    {
+      "id": "b1df9b8e5424d60b6d8f5c18c9cfaa34a86ce7f94eb2926c12cb6e3501e32a14",
+      "title": "99条命|99Vidas",
+      "original_url": "https://nsthwj.cn/game/switch/4616",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "《快打旋风》，《双截龙》，《忍者蛙》，《怒之铁拳》……这些游戏的共同点是什么？它们都是格斗游戏的代表，80 到 90 年代的典型风格。开发商 QUByte Interactive 从这些经典的游戏风格中吸取灵感，创造了这款《99 条命》。 《99 条命》中背景架设在现代世界中，是对于经典与新兴游戏产业的致敬。带你回到…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.4",
+      "updated_at": "2026-12-14T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-14T01:09:37.635814+00:00"
+    },
+    {
+      "id": "2ad7640bcb9ecddcc1dd9d64e21a1dcfd071c9857dc86cd3baa030efa0a3dd25",
+      "title": "双人成行|It Takes Two中文国语版",
+      "original_url": "https://nsthwj.cn/game/switch/7054",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "加入“双人成行”，踏入生命中最疯狂的旅程，这是一款别开生面的平台冒险游戏，纯粹为合作而设计。通过“远程同乐”邀请好友免费畅玩，共同体验各种搞笑又颠覆想象的游戏挑战。 扮演相互看不顺眼的 Cody 和 May 夫妇，这两个人被魔咒变成了玩偶。他们一起被困在一个奇幻世界里，每个角落都隐藏着意想不到的东西，他们不得不一起克…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.5",
+      "updated_at": "2026-12-14T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-14T01:09:38.793582+00:00"
     },
     {
       "id": "32ec2b42f2be74e42a3e2a8900b644cf5ae06396831e634f69a0faa3442d4322",
-      "title": "战神3|God of War III",
+      "title": "战神3|God of War III中文",
       "original_url": "https://nsthwj.cn/game/switch/138780",
       "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.成功运行",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.进游戏后先设置中文 5.成功运行",
       "summary_origin": "publisher_description",
       "content": "",
       "image_url": "",
@@ -48,7 +163,7 @@
       "version": "最新版本：0.1.0",
       "updated_at": "2026-12-13T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-12T19:56:17.065210+00:00"
+      "summary_checked_at": "2026-12-14T01:09:39.980615+00:00"
     },
     {
       "id": "6480ab9f747f58e8e03905ec6564e3559e6b54c52acfc6d81ccafd21c7d48699",
@@ -212,11 +327,11 @@
       "summary_checked_at": "2026-12-13T08:46:00.861264+00:00"
     },
     {
-      "id": "ed489841f82df7f90d95e250169630dddd2f8c19afcbbe346192342e1302f98a",
-      "title": "极品飞车17：最高通缉|Need for Speed: Most Wanted中文",
-      "original_url": "https://nsthwj.cn/game/switch/138789",
+      "id": "6cce6240fd43edc0aea59a577dbf243de9694558964e4979f5654534339984c3",
+      "title": "洗碗机：死亡武士|The Dishwasher: Dead Samurai",
+      "original_url": "https://nsthwj.cn/game/switch/138791",
       "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 nsp前端拖入5盘安装 2.回到桌面打开游戏选择游戏按 A 键打开 3.完美运行",
       "summary_origin": "publisher_description",
       "content": "",
       "image_url": "",
@@ -232,7 +347,76 @@
       "version": "最新版本：0.1.0",
       "updated_at": "2026-12-13T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-13T08:46:01.920197+00:00"
+      "summary_checked_at": "2026-12-14T01:09:41.173494+00:00"
+    },
+    {
+      "id": "239a77bccf166ef4975610253c6f8ce071c4f549d740714c2d356c72bba6f94c",
+      "title": "岩仓咏叹调|岩仓亚里亚|Iwakura Aria中文",
+      "original_url": "https://nsthwj.cn/game/switch/10268",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "岩仓大宅隐藏着不为人知的秘密。刚刚入宅工作的年轻女仆市子一心寻求安全和保障，可她很快就发现自己与岩仓家族的美丽千金产生了纠葛。在这部扣人心弦的悬疑视觉小说中揭露秘密。 日本在战后经历了一段经济快速增长期。有一个女孩恰好在这个时代的社会夹缝中生活。她对前路茫然若迷，只能紧紧抓住最后一丝希望，抓住以岩仓家族女仆身份开启新…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.4",
+      "updated_at": "2026-12-13T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-14T01:09:42.337872+00:00"
+    },
+    {
+      "id": "1ebccf86f13683477a0739be688a9dfad8902c0eaf5f7212175fe662b291b107",
+      "title": "将棋玩得更强：银星将棋DX2|遊んで将棋が強くなる！ 銀星将棋DX2中文",
+      "original_url": "https://nsthwj.cn/game/switch/5685",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "《将棋玩得更强：银星将棋DX2》包括可以学习基本规则的“将棋教室”在内，初学者也能享受的全功能将棋软件升级！ 300万手，从“4段”到“入门”的各种难度设置，各种初学者支持功能等，保留了以前作品的元素，并添加了新功能以进一步提升内容！ [充满新元素] ・ 易于练习的15年级和13年级已添加到计算机的力量。 ・ 显示游…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.1.1",
+      "updated_at": "2026-12-13T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-14T01:09:43.529918+00:00"
+    },
+    {
+      "id": "b3aebf307458d494b8c1f63bd2ba8dc324d38f6440d340c8153ecd5c94fc40c3",
+      "title": "指尖连结|ゆびさきコネクション中文",
+      "original_url": "https://nsthwj.cn/game/switch/138790",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "主角原以为成为社会人就能自然拥有女友和快乐学生生活，现实却相反。直到被后辈夏歩点醒，开始主动行动，才迎来与过去不同的风——被美人前辈夸奖、迎来新的相遇。",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-13T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-14T01:09:44.707329+00:00"
     },
     {
       "id": "150287878b0432c18dc88a96c828aa540838118bbdfbe914e4a71d7d025079cf",
@@ -2119,190 +2303,6 @@
       "updated_at": "2026-12-03T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-03T19:44:06.753712+00:00"
-    },
-    {
-      "id": "2cfa7943f00d95744b7ebbe02b768320b12a8e9b614efba29b7e669359aec242",
-      "title": "帝国时代2：帝王世纪|Age of Empires II: The Age of Kings中文",
-      "original_url": "https://nsthwj.cn/game/switch/137655",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 OpenAoe2HD 进入游戏 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.2.0",
-      "updated_at": "2026-12-03T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-03T19:44:07.973501+00:00"
-    },
-    {
-      "id": "4f32fcc42ccefcdb6f4a3844e4c61a60b685be79b20da909e8448f36a71f8888",
-      "title": "决意：绊地狱|ケツイ ～絆地獄たち～",
-      "original_url": "https://nsthwj.cn/game/switch/138542",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 Ketsui: Kizuna Jigoku Tachi 进入游戏 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-03T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-03T19:44:09.127138+00:00"
-    },
-    {
-      "id": "9de61bc41931672bc24aa0b74007c64d692c2ff659247130b63c8b350b0b523c",
-      "title": "重力异想世界|重力眩晕|Gravity Rush",
-      "original_url": "https://nsthwj.cn/game/switch/138538",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.4.1",
-      "updated_at": "2026-12-03T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-03T19:44:10.268191+00:00"
-    },
-    {
-      "id": "0577a7cb029cbd759ceb6780f08278f44e818679151789da34074f498a6bbc91",
-      "title": "勇者斗恶龙：怪物仙境4枯木国的碧安卡与芙萝拉|Dragon Quest Monsters: The Withered World中文正式版",
-      "original_url": "https://nsthwj.cn/game/switch/136887",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "本作是一款 RPG，玩家可将「勇者斗恶龙」系列中登场的各种怪物纳为伙伴，并进行培育与配种，体验怪物之间魄力十足的对战。 本作中，两位少女──碧安卡与芙萝拉将成为能与怪物心灵相通的「怪物大师」，并展开全新的冒险旅程。 本作特色 ◆ 邂逅无限多！个性十足的丰富怪物 「勇者斗恶龙」系列的经典怪物将会大量登场。 每种怪物的能…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.1",
-      "updated_at": "2026-12-03T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-03T19:44:11.309374+00:00"
-    },
-    {
-      "id": "c924f5b37f6b7b868cad47a51af0855a5df0839aa34bb2055a6dd87df8108d4e",
-      "title": "GTA5|侠盗猎车手5[360移植版]|Grand Theft Auto V中文",
-      "original_url": "https://nsthwj.cn/game/switch/138536",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到主机后用DBI工具连接电脑把两个nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.1.0",
-      "updated_at": "2026-12-03T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-03T19:44:12.536369+00:00"
-    },
-    {
-      "id": "9e9d6380bc0953e322542ca4c2776bb287e0b12deef65441b19eb4c2e02707af",
-      "title": "近地联盟先遣队|Near Orbit Vanguard Alliance中文",
-      "original_url": "https://nsthwj.cn/game/switch/138537",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到桌面打开相册点击 [应用仓库]Sphaira 没有的话换系统包  3.选择需要安装前端的游戏 按X键 4.选择 安装前端应用 选项 5.地址空间选择36…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-03T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-04T19:19:14.045490+00:00"
-    },
-    {
-      "id": "6fb52c68b8790c5a5d402eafe40e4adfd7d670d52cc3a17298ae983eaa40e9d8",
-      "title": "[绅士游戏]日不落帝国奇欲记|Interactive story中文",
-      "original_url": "https://nsthwj.cn/game/switch/138525",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "主角因欠债跑伦敦参加珠宝比赛，差点露宿街头时被大学班长南伊收留，同住还有妹妹优娜、金发御姐 Bonnie，三人线与主角在”日不落帝国”展开同居式冒险，玩家选项决定攻略对象与走向（单线/后宫/多结局）。",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.9.0",
-      "updated_at": "2026-12-03T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-03T19:44:15.028668+00:00"
-    },
-    {
-      "id": "493f1d1658b48f469de1042cd5521979cbe392ecef46c3a3ac17a8bc59b7cb5e",
-      "title": "漫威宇宙入侵|Marvel Cosmic Invasion中文",
-      "original_url": "https://nsthwj.cn/game/switch/12018",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "一场宇宙大战即将打响！在这款紧张刺激的清版过关动作游戏中，从 15 位漫威英雄中选择你的角色，对抗威胁银河系的致命湮灭波。从纽约市到负空间的深处，关乎漫威宇宙未来的激战将在星际间展开！ Tribute Games 与 Dotemu 再度联手，携手 Marvel Games 共同打造了这款原创且新颖的清版过关动作游戏。…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.10",
-      "updated_at": "2026-12-02T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-02T17:38:28.684357+00:00"
     }
   ]
 }
