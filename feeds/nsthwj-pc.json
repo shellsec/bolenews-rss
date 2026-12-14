@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-14T01:09:45.587725+00:00",
+  "generated_at": "2026-12-14T15:53:05.631116+00:00",
   "source_url": "https://nsthwj.cn/pc",
   "items": [
     {
@@ -23,7 +23,161 @@
       "category": "discovery",
       "download_status": "not_verified",
       "version": "v1.3.0",
-      "updated_at": "2026-12-13T00:00:00+08:00",
+      "updated_at": "2026-12-14T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "27d8fc0d9a67554e07926aa0746153acf7f1620d542c0b454169f2b5c8ec007e",
+      "title": "单板滑雪|Shredders",
+      "original_url": "https://nsthwj.cn/game/pc/138798",
+      "source_name": "NS头号玩家 PC",
+      "summary": "闯入今年的单板滑雪活动，朝着通过外卡获得独家邀请赛的资格而努力。为了证明你有能力接受挑战，掌握公园滑雪、平花动作、轨道滑行以及跳台滑雪等技术，在单板滑雪的世界中为自己赢得一席之地。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "v20251201",
+      "updated_at": "2026-12-14T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "88f2c0914f352f386cc6211d9a55e05ba15e2164301a1be6acc5ab8be40776e8",
+      "title": "机动战队VS|Iron Saga VS",
+      "original_url": "https://nsthwj.cn/game/pc/138797",
+      "source_name": "NS头号玩家 PC",
+      "summary": "由Game Duchy出品、机动战队系列新作《机动战队VS》现已全球上线！ 游戏中，玩家将操控各类炫酷机体进行作战，与其他爱好者同台竞技。 除原创机体外，更有《魔神Z》等知名IP参战！",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "v1.6.0",
+      "updated_at": "2026-12-14T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "f0922fef532045382a2d8281d8820336296b5a76a4df99743fba67aebbb1b9dc",
+      "title": "雪球大乱斗|SNOWBALLZ",
+      "original_url": "https://nsthwj.cn/game/pc/138796",
+      "source_name": "NS头号玩家 PC",
+      "summary": "叫上朋友在线打雪仗，满场嚷嚷，越玩越离谱！团好雪球，扔出去，闪开飞来的那颗，再把好友从屋顶砸到积雪的街上。死亡竞赛、团队死斗、Hold the Fort随你挑。朋友都没上线？先跟机器人热热身。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27314768",
+      "updated_at": "2026-12-14T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "fce783a327f93c6dabbdfd4bdfa6a2ab31018c03a68463b4c4abffee19b4b33b",
+      "title": "复古浪潮2|Retrowave 2",
+      "original_url": "https://nsthwj.cn/game/pc/138795",
+      "source_name": "NS头号玩家 PC",
+      "summary": "霓虹灯、棕榈树、合成波、80 年代的超级跑车在无尽的高速公路上飞驰……欢迎来到 Retrowave 的世界！",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.24802567",
+      "updated_at": "2026-12-14T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "861776b8dfe5c4d3a37e94c4cf2e3e6aaecde4f52d25227554b306a70f59734f",
+      "title": "废土寻猫记|A Wasteland Full of Cats",
+      "original_url": "https://nsthwj.cn/game/pc/138794",
+      "source_name": "NS头号玩家 PC",
+      "summary": "踏上温馨的开放世界寻物之旅，在受《Fallout》启发的世界中进行探险。你可以解救佛菲欧失踪的朋友们、寻访废土经典地点、和同伴组队同行，还能通过哔哔猫咪解开谜团——逐个击破，一次专注一只猫咪。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27330039",
+      "updated_at": "2026-12-14T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "7455f4bbe0b7fcd9212d57eac8fc5d5abea446114331fa5726bd2a459dfd62fc",
+      "title": "数据中心大亨|Data Center Tycoon",
+      "original_url": "https://nsthwj.cn/game/pc/138793",
+      "source_name": "NS头号玩家 PC",
+      "summary": "打造属于你自己的数据中心，从车库里的一个机柜，到摆满尖端硬件的大厅。亲手布置电力、冷却和网络，保持机器运转，开发产品、挖掘加密货币、推出自己的 AI 平台，或出租算力。可单人游玩，也可与最多三位好友在线合作。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27299738",
+      "updated_at": "2026-12-14T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "b966687a95298edf4ee506ab1ff868b2d258631db0db94284bf11e88a0d56860",
+      "title": "电影院大亨|Cinema Tycoon",
+      "original_url": "https://nsthwj.cn/game/pc/138792",
+      "source_name": "NS头号玩家 PC",
+      "summary": "Build and manage your own cinema empire in Cinema Tycoon. License movies, plan screenings, hire and train staff, run the food court, launch marketing campaigns, compete with rival cinemas, expand to new locations, and grow your reputation o…",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27283951",
+      "updated_at": "2026-12-14T00:00:00+08:00",
       "update_date_precision": "day"
     },
     {
@@ -2048,160 +2202,6 @@
       "download_status": "not_verified",
       "version": "Build.24062191",
       "updated_at": "2026-11-28T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "1e16f9dc5c230ec15e3bf1c3c5f766918ad1c5d46b19e4c2221eea3e97f3e9e9",
-      "title": "农场与盛宴|Farm & Feast",
-      "original_url": "https://nsthwj.cn/game/pc/138469",
-      "source_name": "NS头号玩家 PC",
-      "summary": "经营一片农场和一家属于自己的餐厅！种植作物、钓鱼采集，为餐厅准备新鲜食材；雇佣员工和厨师、布置店铺和后厨，忙碌充实的度过每一天，打造属于你的田园生活。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.26591860",
-      "updated_at": "2026-11-28T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "0d062a781538d8dd732fbe086401050f6806bb46587196353cb81b2166efb7ac",
-      "title": "转运军团|Slotbound",
-      "original_url": "https://nsthwj.cn/game/pc/138468",
-      "source_name": "NS头号玩家 PC",
-      "summary": "这是一款让运气与策略交织的 Roguelike 自动战斗防守游戏。转动 3x3老虎机来召唤单位，通过吸收其他单位来壮大你的军队。利用道具与核心改变概率、扭转局势，并在危险的审判波次与 Boss 战中生存下来。每一次转动，每一个选择，都至关重要。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.26849533",
-      "updated_at": "2026-11-28T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "8721259c8847f74a6eedffe71bd600d73a8d3b09c85cf314c2777afcff5fca39",
-      "title": "赛博朋克 2077|Cyberpunk 2077",
-      "original_url": "https://nsthwj.cn/game/pc/134152",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《赛博朋克 2077》是一款开放世界动作冒险 RPG 游戏。故事发生在暗黑未来的夜之城，一座五光十色、危机四伏的超级大都会，权力更迭和无尽的身体改造是这里不变的主题。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v2.5HF",
-      "updated_at": "2026-11-27T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "7beee65697053b8c5ef173f6de0bd92b62fcc13c49a0fc98415a3c954d605dd6",
-      "title": "地平线 西之绝境 完整版|Horizon Forbidden West™ Complete Edition",
-      "original_url": "https://nsthwj.cn/game/pc/134869",
-      "source_name": "NS头号玩家 PC",
-      "summary": "体验磅礴巨作《地平线 西之绝境™》完整版，包含额外内容和《炙炎海岸》资料片。 《炙炎海岸》追加内容包含了埃洛伊的冒险之旅的额外内容，包括在一个美丽却危险的新地区展开的全新剧情、角色与游戏体验。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v1.5.80.0",
-      "updated_at": "2026-11-27T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "c23b711feecea3ef17050202ad1228857dd0d3050e52d05f5d3663ffb604df2d",
-      "title": "奇异人生1|Life is Strange - Episode 1",
-      "original_url": "https://nsthwj.cn/game/pc/138456",
-      "source_name": "NS头号玩家 PC",
-      "summary": "Episode 1 now FREE! Life is Strange is an award-winning and critically acclaimed episodic adventure game that allows the player to rewind time and affect the past, present and future.",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v1.0.0.397609",
-      "updated_at": "2026-11-27T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "4a31b8fa75eca15476d4b0c2e6029821e157097278a830c5cd23482e91d4dad1",
-      "title": "影子武士2|Shadow Warrior 2",
-      "original_url": "https://nsthwj.cn/game/pc/138455",
-      "source_name": "NS头号玩家 PC",
-      "summary": "影子武士2是Flying wild Hog不落俗套的第一人称射击游戏的惊人进化，故事承接前将军Lo Wang的不幸遭遇。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v1.1.14豪华版",
-      "updated_at": "2026-11-27T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "8566570ca8bc8538cf3f8eb1dcfc19f6de17f69c32ab6eac3bb0be204de79060",
-      "title": "影子武士|Shadow Warrior",
-      "original_url": "https://nsthwj.cn/game/pc/138454",
-      "source_name": "NS头号玩家 PC",
-      "summary": "Shadow Warrior is a bold reimagining of the classic 3D Realms’ shooter from independent developer Flying Wild Hog (Hard Reset) starring the legendary and quick-witted warrior Lo Wang.",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v1.5.0特别版",
-      "updated_at": "2026-11-27T00:00:00+08:00",
       "update_date_precision": "day"
     }
   ]

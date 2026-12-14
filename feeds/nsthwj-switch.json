@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-14T01:09:31.304911+00:00",
+  "generated_at": "2026-12-14T15:53:00.311363+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -141,6 +141,98 @@
       "updated_at": "2026-12-14T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-14T01:09:38.793582+00:00"
+    },
+    {
+      "id": "f12737adc28f4705ec30658e137f3525d235558c3fbe709c4b2e0ac8554fb90d",
+      "title": "宝可梦Pokopia|Pokémon Pokopia中文",
+      "original_url": "https://nsthwj.cn/game/switch/138670",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：3.00",
+      "updated_at": "2026-12-14T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-14T15:53:01.773711+00:00"
+    },
+    {
+      "id": "5ac311b5f9fc6676b1cebaa1f1136008a002c383cce7ad6391d8d02f455c0e1a",
+      "title": "Wii运动合集|Sports Collection Launcher",
+      "original_url": "https://nsthwj.cn/game/switch/138801",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 Sports Collection Launcher 进入游戏 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-14T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-14T15:53:03.045791+00:00"
+    },
+    {
+      "id": "5c2a40c4b599b0c30b18d14cfc8b4f88881c3c091dd008ab9b2f37ac1c932805",
+      "title": "铁拳TT2：Wii U版|Tekken Tag Tournament 2: Wii U Edition",
+      "original_url": "https://nsthwj.cn/game/switch/138800",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.0.1",
+      "updated_at": "2026-12-14T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-14T15:53:04.093011+00:00"
+    },
+    {
+      "id": "d72ac12d076bd5c954cd03ac0c5cf6e0963822cf1369d41c6d10b07d0dca336a",
+      "title": "喵喵的结合|Mewgenics中文",
+      "original_url": "https://nsthwj.cn/game/switch/138799",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.1.4.1",
+      "updated_at": "2026-12-14T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-14T15:53:04.980200+00:00"
     },
     {
       "id": "32ec2b42f2be74e42a3e2a8900b644cf5ae06396831e634f69a0faa3442d4322",
@@ -1153,29 +1245,6 @@
       "updated_at": "2026-12-08T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-08T13:30:12.812338+00:00"
-    },
-    {
-      "id": "f12737adc28f4705ec30658e137f3525d235558c3fbe709c4b2e0ac8554fb90d",
-      "title": "宝可梦Pokopia|Pokémon Pokopia中文",
-      "original_url": "https://nsthwj.cn/game/switch/138670",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.1.2",
-      "updated_at": "2026-12-08T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-10T19:57:08.161866+00:00"
     },
     {
       "id": "66d8744a99a2e2bbba426f365fe2db8d20bc0157e8f25a2af79b3d2fb2f4fb45",
@@ -2234,75 +2303,6 @@
       "updated_at": "2026-12-04T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-04T19:19:11.281786+00:00"
-    },
-    {
-      "id": "c3c26330be5720337b1ce20ae7f321ef0eeb411a74a1c21593e854642ab78716",
-      "title": "神偷：暗黑计划重制版|Thief: The Dark Project Remastered",
-      "original_url": "https://nsthwj.cn/game/switch/138558",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "在《Thief: The Dark Project》重制版中，Nightdive Studios 带回了 Looking Glass Studios 首创的 3D 潜行游戏。这款开发团队将其称为「第一人称潜行游戏」的 1998 年作品在主流第一人称游戏着重战斗的时代以非对抗玩法颠覆传统。《Thief》是第一款将光线与…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-04T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-04T19:19:12.797966+00:00"
-    },
-    {
-      "id": "0b1e99949e174352fd1a5d893a5e5ca9e824ded54f4a1375622bdc560734d63b",
-      "title": "星之侵略者|StarVaders中文",
-      "original_url": "https://nsthwj.cn/game/switch/138547",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "《星之侵略者》的灵感来源于《杀戮尖塔》、《陷阵之志》等超棒肉鸽卡牌游戏。运用机甲、驾驶员、卡组、神器、地形、怪物属性等不同元素相结合，带来深度有趣的卡牌游戏体验。如果您喜欢《杀戮尖塔》、《陷阵之志》等卡牌游戏，相信您不会失望。 超多选择，超多机制，藏在手绘风格下的超深度肉鸽卡牌游戏！ 目前阶段，游戏中已经有 3 种机…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.3",
-      "updated_at": "2026-12-03T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-03T19:44:05.741875+00:00"
-    },
-    {
-      "id": "1e787e037834c2275f7d5fc1bfc29dd15bfee22b5028e06c676e9de044079d73",
-      "title": "寂静岭5：归乡|Silent Hill: Homecoming中文",
-      "original_url": "https://nsthwj.cn/game/switch/137900",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.1",
-      "updated_at": "2026-12-03T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-03T19:44:06.753712+00:00"
     }
   ]
 }
