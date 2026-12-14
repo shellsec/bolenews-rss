@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "config_version": 22,
+  "config_version": 23,
   "min_app_version": "0.1.4",
-  "generated_at": "2026-12-11T11:04:46.580496+00:00",
+  "generated_at": "2026-12-14T09:39:29.356242+00:00",
   "sources": [
     {
       "id": "gh-homebrew-287271987",
@@ -893,6 +893,57 @@
       "name": "spelunkr-switch",
       "url": "https://github.com/Weigh13/spelunkr-switch/releases.atom",
       "repo": "Weigh13/spelunkr-switch",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "switch1"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1494636070",
+      "name": "GDLoader-NX-Public",
+      "url": "https://github.com/MinecraftMyGamr/GDLoader-NX-Public/releases.atom",
+      "repo": "MinecraftMyGamr/GDLoader-NX-Public",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "switch1"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1286443534",
+      "name": "pipensx",
+      "url": "https://github.com/i3sey/pipensx/releases.atom",
+      "repo": "i3sey/pipensx",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "switch1"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1483830167",
+      "name": "YOUlauncher",
+      "url": "https://github.com/B-loom/YOUlauncher/releases.atom",
+      "repo": "B-loom/YOUlauncher",
       "category": "homebrew",
       "language": "en",
       "platforms": [
