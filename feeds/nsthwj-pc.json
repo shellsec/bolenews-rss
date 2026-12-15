@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-14T15:53:05.631116+00:00",
+  "generated_at": "2026-12-15T12:52:57.135909+00:00",
   "source_url": "https://nsthwj.cn/pc",
   "items": [
     {
@@ -23,7 +23,183 @@
       "category": "discovery",
       "download_status": "not_verified",
       "version": "v1.3.0",
-      "updated_at": "2026-12-14T00:00:00+08:00",
+      "updated_at": "2026-12-15T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "8ca8de904e7416cb0b7678537d5769d5f12214f624b57856b3b702188ed37acd",
+      "title": "怪物能量超级越野赛车25|Monster Energy Supercross 25",
+      "original_url": "https://nsthwj.cn/game/pc/138813",
+      "source_name": "NS头号玩家 PC",
+      "summary": "准备迎接即将展开的2025赛季带来的全新开始，体验官方车手和赛道，感受基于虚幻引擎5的全新游戏玩法，还有更多精彩内容等你来探索！",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "v1585442",
+      "updated_at": "2026-12-15T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "e5abe7aba15fcb80f02ce9c6bdddcaa2b8fcf2535c9dc8433c21d44f960353cc",
+      "title": "阅后即焚: 碎纸机公司|PAPERWORKS",
+      "original_url": "https://nsthwj.cn/game/pc/138812",
+      "source_name": "NS头号玩家 PC",
+      "summary": "扫描书籍、粉碎原稿，将人类的知识付之一炬，换取金钱。在这款第一人称增量游戏中，升级机器，让工作自动运转——但办公室为何空无一人？终端另一头，又是谁在下达指令？在人类文明化为灰烬之前，揭开这场阴谋。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27296029",
+      "updated_at": "2026-12-15T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "efc1598680ec0fe3f7ce87c782ea910043ecce6964392fff3d8b306764cc8b3e",
+      "title": "狂飙浪客|Driving Rogue",
+      "original_url": "https://nsthwj.cn/game/pc/138811",
+      "source_name": "NS头号玩家 PC",
+      "summary": "Own the streets, one reckless run at a time. Drift through traffic, chase impossible gaps, and push your luck to keep the combo alive. Turn your ride into a high-speed monster, tear up the road solo or with friends in co-op, and make your n…",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.25906579",
+      "updated_at": "2026-12-15T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "d06347b68cfd0fdffbb4a5e5f2cedbd860250ff836f2a95c370f6764b903fe5c",
+      "title": "美丽旧世界：纸牌塔|Brave Old World: Tower of Cards",
+      "original_url": "https://nsthwj.cn/game/pc/138810",
+      "source_name": "NS头号玩家 PC",
+      "summary": "一款角色扮演的文字冒险类游戏。玩家通过鼠标与键盘操控数位主角，在人类登陆200年后的新世界中，发掘一段阴暗，高亢，记录了腐朽与新生的宏大故事。 本作有沉浸式的叙事、丰富的玩法与多变的美术风格，只为给您带来一段难忘的时光！",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27311578",
+      "updated_at": "2026-12-15T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "d9ce33cd75f156b5cb33d64fb00cc9cf1f52d60529c3d99332e37a82740cae6c",
+      "title": "飞空艇探险物语|Skyship Quest Story",
+      "original_url": "https://nsthwj.cn/game/pc/138809",
+      "source_name": "NS头号玩家 PC",
+      "summary": "驾驶在空中飞行的船来一场大冒险！充满浪漫色彩的模拟角色扮演游戏",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.23142667",
+      "updated_at": "2026-12-15T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "cb604075c4e6b529271895469bbcb3a92b3cf06ab38485e342afaadd26b75734",
+      "title": "任务栏僵尸|Task Bar Deads",
+      "original_url": "https://nsthwj.cn/game/pc/138808",
+      "source_name": "NS头号玩家 PC",
+      "summary": "一款住在 Windows 任务栏里的迷你丧尸生存游戏。你工作时，像素幸存者会持续与丧尸战斗、收集战利品并不断变强。锻造装备、搭配技能，挑战巨型首领！",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27333938",
+      "updated_at": "2026-12-15T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "ce27dfb707370e651dfd2e68235123df46e2ace181dbd2ec239f273e88dccd92",
+      "title": "龙与咖啡厅|Dragon's Brew",
+      "original_url": "https://nsthwj.cn/game/pc/138807",
+      "source_name": "NS头号玩家 PC",
+      "summary": "开始经营你梦想中的桌游咖啡厅吧！烹饪食物、调制饮品、配送订单、收集桌游，打造你的专属小店！",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27286866",
+      "updated_at": "2026-12-15T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "9d3c4e8f59948276985639754825f503910f17a0872fab1aec6453693b2a2d30",
+      "title": "工厂时代|Factory Time",
+      "original_url": "https://nsthwj.cn/game/pc/138806",
+      "source_name": "NS头号玩家 PC",
+      "summary": "一款设定在宇宙尽头的工厂自动化增量游戏。从手工制作开始，自动化生产，并建造 Chronoforge 逃离终局。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27316784",
+      "updated_at": "2026-12-15T00:00:00+08:00",
       "update_date_precision": "day"
     },
     {
@@ -2026,182 +2202,6 @@
       "download_status": "not_verified",
       "version": "",
       "updated_at": "2026-11-30T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "6269a40141dab097fa8cef7f98fc659b7a65cfa2b3baa0cb576621e2d144c03c",
-      "title": "纸嫁衣3鸳鸯债|Paper Bride 3 Unresolved Love",
-      "original_url": "https://nsthwj.cn/game/pc/138490",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《纸嫁衣3》是一款中式恐怖剧情解谜游戏，是纸嫁衣系列第三部作品。这次的故事发生在临近奘铃村的末水村，以及附近的小城浮路市。有玩家说不要娶奘铃村的女人，也不要回奘铃村。但这样真的就能避开奘铃村的阴影吗？",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "",
-      "updated_at": "2026-11-30T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "f1cd4950c85613f83bfa810efc8991f27a3dbc7546fcf1d4bf3862354a6300d2",
-      "title": "纸嫁衣2奘铃村|Paper Bride 2 Zangling Village",
-      "original_url": "https://nsthwj.cn/game/pc/138489",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《纸嫁衣2奘铃村》是一款中式恐怖悬疑剧情解谜游戏，是《纸嫁衣》的续作。没错，依旧是中式民俗题材，欢迎大家重返纸嫁衣的世界！ 这次的故事发生在奘铃村中，将近一步探寻这个村子诡异的风俗和历史渊源。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "",
-      "updated_at": "2026-11-30T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "9e72712e02d11b22687d831c2569cfcf34fb0e72ce8f27f2196cfc15dd3587b4",
-      "title": "纸嫁衣|Paper Bride",
-      "original_url": "https://nsthwj.cn/game/pc/138488",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《纸嫁衣》是一款中式恐怖悬疑剧情解谜游戏。婚礼拜堂之时，新郎转向新娘，发现她原本身穿的红色嫁衣变成了白色的纸嫁衣，随后莫名消失。玩家扮演的新郎在寻找真相的过程中不断遇到诡异之事，逐渐了解到关于新娘家村子的黑暗风俗，以及一段尘封已久的恩怨……",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "",
-      "updated_at": "2026-11-30T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "f0d35dd333531cbff7b97bf23370d1c66cac3f540d33b748ab9f18b2ab74c5e0",
-      "title": "暗黑血统：战神版|Darksiders Warmastered Edition",
-      "original_url": "https://nsthwj.cn/game/pc/138474",
-      "source_name": "NS头号玩家 PC",
-      "summary": "被邪恶势力所欺骗而过早带来世界末日，战争——天启四骑士之首——被指控煽动天堂与地狱的战争而违背了神圣的律法。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.23475386",
-      "updated_at": "2026-11-28T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "96a820aabcacab20a3f1c1bd2e90f0e2b8f745b729ed6f2ca02651eeb7974ac1",
-      "title": "我们永远在这里|We Were Here Forever",
-      "original_url": "https://nsthwj.cn/game/pc/138473",
-      "source_name": "NS头号玩家 PC",
-      "summary": "你们都被囚禁在险恶的城堡岩石里——是被人背叛了，还是你们根本就没那么聪明？请在《We Were Here》系列的最新合作解谜冒险中找到答案！你和你的同伴有能力面对这个世界里的黑暗力量吗？还是你们会被永远……困在这里？",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v1.2.3联机版",
-      "updated_at": "2026-11-28T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "4dcbe455b7f1fb676267bc5ed1c5968bce32e0de4b4da7e8e2d5e36693a17af9",
-      "title": "真菌朋克|Mycopunk",
-      "original_url": "https://nsthwj.cn/game/pc/138472",
-      "source_name": "NS头号玩家 PC",
-      "summary": "在这款拥有超高自定义自由度的、任务制的刷宝射击游戏中，杀穿真菌异形吧！数以百计精心设计的升级项，支持四人合作游玩，甚至还有一个小蟑螂人呢。如何能不爱呢？",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v2.0.5",
-      "updated_at": "2026-11-28T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "2dfdfb3376b10a728e26dcb0589e11150954b5c5488fbbc999ec5e93445934c5",
-      "title": "卡包英雄|Booster Pack Heroes",
-      "original_url": "https://nsthwj.cn/game/pc/138471",
-      "source_name": "NS头号玩家 PC",
-      "summary": "游玩增量游戏《卡包英雄》，撕开卡包，抽取新的闪卡英雄，每个卡包都有可能开出新的强力角色。抵御无尽的怪物攻势，保卫高塔，在各个国度中奋力前行。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.26580360",
-      "updated_at": "2026-11-28T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "1336de090b359037578025790fe3572d95901434667015f835d6436f69591187",
-      "title": "咖啡馆经营模拟|Cafe Business Manager",
-      "original_url": "https://nsthwj.cn/game/pc/138470",
-      "source_name": "NS头号玩家 PC",
-      "summary": "在这款咖啡馆经营模拟游戏中打造、设计并管理你的咖啡店。雇佣员工、制定菜单、服务顾客，并在充满活力的岛屿城市中发展你的咖啡馆生意。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.24062191",
-      "updated_at": "2026-11-28T00:00:00+08:00",
       "update_date_precision": "day"
     }
   ]

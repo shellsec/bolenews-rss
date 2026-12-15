@@ -1,13 +1,13 @@
 {
   "source": "gamesradar-calendar",
-  "attempted_at": "2026-12-14T15:52:40.370474+00:00",
+  "attempted_at": "2026-12-15T12:51:12.458233+00:00",
   "status": "ok",
-  "summary_count": 18,
+  "summary_count": 10,
   "summary_attempts": 0,
   "summary_missing": 0,
   "summary_errors": [],
-  "count": 18,
-  "fetched_count": 18,
+  "count": 10,
+  "fetched_count": 10,
   "retained_count": 0,
   "input_urls": [
     "https://www.gamesradar.com/video-game-release-dates/"

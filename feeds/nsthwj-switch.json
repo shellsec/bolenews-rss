@@ -1,9 +1,78 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-14T15:53:00.311363+00:00",
+  "generated_at": "2026-12-15T12:52:50.353713+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
+    {
+      "id": "3b0f4528b646e7e3d72fa390c2b2ca8d62bbe90407e81f247f3eef1fa614c3a3",
+      "title": "蜘蛛侠：时空边缘|Spider-Man: Edge of Time",
+      "original_url": "https://nsthwj.cn/game/switch/138805",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-15T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-15T12:52:52.096738+00:00"
+    },
+    {
+      "id": "996f8ce11e045ac60e369ecc3bc7d3863f3a53a3990d3ba64e7ac21beb94d913",
+      "title": "看门狗|Watch Dogs中文",
+      "original_url": "https://nsthwj.cn/game/switch/138804",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.进游戏后同时按 +－ 调出工具面板。按照图片配置调好后重进一下游戏 5.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-15T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-15T12:52:53.244313+00:00"
+    },
+    {
+      "id": "ce7aaee25402ecaab13c417d51850ce0ad4cd4ebf93f7d2b9951d958505ce224",
+      "title": "恶魔城：德古拉传说|Castlevania: The Adventure ReBirth",
+      "original_url": "https://nsthwj.cn/game/switch/138803",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击CastlevaniaNX进入游戏 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.2.0",
+      "updated_at": "2026-12-15T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-15T12:52:54.595606+00:00"
+    },
     {
       "id": "b2748a25bc37e16db6c15c5b7f2e2cba35b958ae8b35734064ac5136781c8e77",
       "title": "空洞骑士：丝之歌|Hollow Knight: Silksong中文",
@@ -235,6 +304,29 @@
       "summary_checked_at": "2026-12-14T15:53:04.980200+00:00"
     },
     {
+      "id": "b55e9603b9baa59ada50c5a5424ca028892550934ab05e55a656c4aa1af0ce8d",
+      "title": "跑车浪漫旅4|GT4 Revisited",
+      "original_url": "https://nsthwj.cn/game/switch/138802",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 nsp前端拖入5盘安装 2.回到桌面打开游戏选择游戏按 A 键打开 3.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.1.5",
+      "updated_at": "2026-12-14T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-15T12:52:56.351327+00:00"
+    },
+    {
       "id": "32ec2b42f2be74e42a3e2a8900b644cf5ae06396831e634f69a0faa3442d4322",
       "title": "战神3|God of War III中文",
       "original_url": "https://nsthwj.cn/game/switch/138780",
@@ -459,7 +551,7 @@
       ],
       "category": "discovery",
       "download_status": "not_verified",
-      "version": "最新版本：1.0.4",
+      "version": "最新版本：1.0.2",
       "updated_at": "2026-12-13T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-14T01:09:42.337872+00:00"
@@ -2211,98 +2303,6 @@
       "updated_at": "2026-12-04T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-04T19:19:05.942797+00:00"
-    },
-    {
-      "id": "d73379cfbb23081f52d74a9bbdf2f4472434db235a4bd5706c5fa68e339f68d1",
-      "title": "宗主国|Suzerain中文",
-      "original_url": "https://nsthwj.cn/game/switch/4783",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "《宗主国》是一款休闲的管理经营游戏，在游戏中，玩家扮演游戏中出任雷恩总统，并在第一个任期中决定索德国是陷入萧条，或是迈向复兴。通过与内阁成员以及其他权要的对话，上演一出精彩的政治大剧。是警惕还是接纳腐败；是逃避还是坚持理想。",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：3.1.0.5.153",
-      "updated_at": "2026-12-04T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-04T19:19:07.167596+00:00"
-    },
-    {
-      "id": "ec12bd02b41d052d6bba2238512cab64bec8c06e99192e7dfa97365a9475a824",
-      "title": "毛线小精灵2|Unravel Two中文",
-      "original_url": "https://nsthwj.cn/game/switch/723",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "切断过去的枷锁，形成新的羁绊。在《毛线小精灵2》中，建立只属于你的亚尼 (Yarny)。透过本机合作模式与其他亚尼建立关系，或进行单人模式，在结伴旅程中加深友谊，互相扶持。 历险从寒冷壮阔的土地上开始，在你追寻刺激的冒险故事时，欣赏周围绽放出的新生命。沉浸于充满能量、活力、灵感和怪物的动人故事。以积极无畏的态度迎向每…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.1",
-      "updated_at": "2026-12-04T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-04T19:19:08.626705+00:00"
-    },
-    {
-      "id": "b0393e4e7438bec73f089cfe054e1f075b7bc1ab9f54c4951781ccfe8454bba8",
-      "title": "桃太郎电铁2：你的城市一定也在其中|桃太郎電鉄２ ～あなたの町も きっとある～中文",
-      "original_url": "https://nsthwj.cn/game/switch/14800",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "成为铁路公司的社长，一边收集全国各地的物件一边以总资产第一为目标，派对游戏的经典系列“桃太郎电铁”。 “桃太郎电铁2 ~一定也有你的城市~东日本篇+西日本篇”可以玩“东日本篇”和“西日本篇”两个游戏。 光是“东日本篇”，物件车站数和物件数都比前作大幅增加！ 宇都宫和滨松的饺子消费量竞赛活动、不顾暴雪进行的新卡“罗素车…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.6",
-      "updated_at": "2026-12-04T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-04T19:19:09.786984+00:00"
-    },
-    {
-      "id": "64a466c834291623de28eac6e0ef3f82e08fbf10b1930d751172eb6aac2f1146",
-      "title": "红警2|红色警戒2：尤里的复仇|Command & Conquer: Red Alert 2 and Yuris Revenge中文",
-      "original_url": "https://nsthwj.cn/game/switch/137404",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "在《命令与征服：红色警戒 2》中，苏联部队入侵美国领土，全球陷入冲突之中。你是最高指挥官。使用绝密技术武装自己，带领苏联或盟军部队走向胜利。 此外，在《命令与征服：尤里的复仇》资料片中，击败一支由思想控制的苏联部队。 游戏特色： 玩法多样——在扣人心弦的单人游戏或小冲突模式中，指挥苏联或盟军部队，没有特定目标，只需摧…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.1.0",
-      "updated_at": "2026-12-04T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-04T19:19:11.281786+00:00"
     }
   ]
 }

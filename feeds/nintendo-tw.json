@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-14T15:52:59.655937+00:00",
+  "generated_at": "2026-12-15T12:52:49.532520+00:00",
   "source_url": "https://www.nintendo.com/tw/topics",
   "items": [
     {
@@ -801,8 +801,22 @@
       "published_at": "",
       "evidence": "community",
       "language": "zh-Hant",
+      "content_scope": "metadata",
+      "summary_origin": "publisher_description",
+      "summary_checked_at": "2026-12-14T15:53:00.068160+00:00"
+    },
+    {
+      "id": "6eb63dcfdd825954296bfa3fad156ec1ebcdf83bf5155951fe561c8b8b4412bd",
+      "title": "【12月15日新增】「Family Computer & Super Famicom & Game Boy Nintendo Classics」新增遊戲作品。2026.12.15",
+      "original_url": "https://www.nintendo.com/tw/topics/article/7glavgihVCydBbUuJqW3xg",
+      "summary": "【12月15日新增】「Family Computer & Super Famicom & Game Boy Nintendo Classics」新增遊戲作品。",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "evidence": "community",
+      "language": "zh-Hant",
       "content_scope": "summary",
-      "summary_checked_at": "2026-12-14T15:53:00.068160+00:00",
+      "summary_checked_at": "2026-12-15T12:52:50.101759+00:00",
       "summary_origin": "publisher_description"
     }
   ]

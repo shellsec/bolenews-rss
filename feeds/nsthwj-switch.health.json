@@ -1,6 +1,6 @@
 {
   "source": "nsthwj-switch",
-  "attempted_at": "2026-12-14T15:53:00.311363+00:00",
+  "attempted_at": "2026-12-15T12:52:50.353713+00:00",
   "status": "ok",
   "summary_count": 100,
   "summary_attempts": 4,
@@ -14,5 +14,5 @@
   "input_urls": [
     "https://nsthwj.cn/"
   ],
-  "dropped_by_limit": 3
+  "dropped_by_limit": 4
 }
