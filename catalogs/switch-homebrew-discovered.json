@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "config_version": 23,
+  "config_version": 24,
   "min_app_version": "0.1.4",
-  "generated_at": "2026-12-14T09:39:29.356242+00:00",
+  "generated_at": "2026-12-15T15:37:25.796768+00:00",
   "sources": [
     {
       "id": "gh-homebrew-287271987",
@@ -944,6 +944,40 @@
       "name": "YOUlauncher",
       "url": "https://github.com/B-loom/YOUlauncher/releases.atom",
       "repo": "B-loom/YOUlauncher",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "switch1"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1492056527",
+      "name": "sm3dl-switch",
+      "url": "https://github.com/starboard-nx/sm3dl-switch/releases.atom",
+      "repo": "starboard-nx/sm3dl-switch",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "switch1"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1485353160",
+      "name": "twinlead",
+      "url": "https://github.com/rickz0rz/twinlead/releases.atom",
+      "repo": "rickz0rz/twinlead",
       "category": "homebrew",
       "language": "en",
       "platforms": [
