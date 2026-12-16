@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-16T06:41:10.930179+00:00",
+  "generated_at": "2026-12-16T18:08:52.450382+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -26,6 +26,98 @@
       "updated_at": "2026-12-16T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-16T06:41:12.693865+00:00"
+    },
+    {
+      "id": "a5e09ddb9f0d3f2ef84021d2eba9de7c238f71ef253a68ebfbcf457a83cb326e",
+      "title": "湾岸午夜俱乐部3：DUB版|Midnight Club 3: DUB Edition中文",
+      "original_url": "https://nsthwj.cn/game/switch/138814",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到桌面打开相册点击 [应用仓库]Sphaira 没有的话换系统包  3.选择需要安装前端的游戏 按X键 4.选择 安装前端应用 选项 5.地址空间选择39…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.1.0",
+      "updated_at": "2026-12-16T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-16T18:08:53.899395+00:00"
+    },
+    {
+      "id": "7ca6577018b820954e8a1f98a1c64a4f39278fbf04bb50aab6d2dc35bfa30eaa",
+      "title": "龙珠Z：无尽世界|Dragon Ball Z: Infinite World",
+      "original_url": "https://nsthwj.cn/game/switch/138827",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 nsp前端拖入5盘安装 2.回到桌面打开游戏选择游戏按 A 键打开 3.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.1",
+      "updated_at": "2026-12-16T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-16T18:08:54.830516+00:00"
+    },
+    {
+      "id": "a94802361468ed538ea61376e1e828f801dbcbfae8a5793e49fbd9a46b191b9e",
+      "title": "[绅士游戏]王之出路|King Exit中文",
+      "original_url": "https://nsthwj.cn/game/switch/138826",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "▼故事▼ 因為英雄格奧伊斯的存在，魔族被剿滅 對於初出茅廬的少女就能成為救世主，被人們津津樂道的同時 幸福快樂生活，整個世界彷彿都被那耀眼的光芒所包圍著 在那之後的3年中 英雄格奧伊斯不僅失去了住的地方，連朋友和家人都遭遇不幸 背負著巨大罪名的她被帶到了“地下監獄” ▼角色▼ 淪為囚犯的格奧伊斯 被永久性的封印了魔法…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：3.13",
+      "updated_at": "2026-12-16T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-16T18:08:55.978761+00:00"
+    },
+    {
+      "id": "ef7b0562ba467dc1673b6eb623664b937f32e40186e9fdbdeeabc702a53ea950",
+      "title": "塞尔达传说：时之笛重制版|The Legend of Zelda: Ocarina of Time中文",
+      "original_url": "https://nsthwj.cn/game/switch/138818",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.成功运行 [有待优化]",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.1.139",
+      "updated_at": "2026-12-16T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-16T18:08:57.048272+00:00"
     },
     {
       "id": "3b0f4528b646e7e3d72fa390c2b2ca8d62bbe90407e81f247f3eef1fa614c3a3",
@@ -68,7 +160,7 @@
       ],
       "category": "discovery",
       "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
+      "version": "最新版本：1.0.1",
       "updated_at": "2026-12-15T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-15T12:52:53.244313+00:00"
@@ -120,11 +212,11 @@
       "summary_checked_at": "2026-12-16T06:41:13.976248+00:00"
     },
     {
-      "id": "a5e09ddb9f0d3f2ef84021d2eba9de7c238f71ef253a68ebfbcf457a83cb326e",
-      "title": "湾岸午夜俱乐部3：DUB版|Midnight Club 3: DUB Edition中文",
-      "original_url": "https://nsthwj.cn/game/switch/138814",
+      "id": "ffc54e047869ee434332168b718e2db70f22d53c349a47d9787208bce0373e37",
+      "title": "月之彼方再会之时|在月之彼岸邂逅|月の彼方で逢いましょう中文",
+      "original_url": "https://nsthwj.cn/game/switch/138816",
       "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到桌面打开相册点击 [应用仓库]Sphaira 没有的话换系统包  3.选择需要安装前端的游戏 按X键 4.选择 安装前端应用 选项 5.地址空间选择39…",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
       "summary_origin": "publisher_description",
       "content": "",
       "image_url": "",
@@ -137,10 +229,10 @@
       ],
       "category": "discovery",
       "download_status": "not_verified",
-      "version": "最新版本：1.1.0",
+      "version": "最新版本：0.1.0",
       "updated_at": "2026-12-15T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-16T06:41:15.201091+00:00"
+      "summary_checked_at": "2026-12-16T18:08:57.968068+00:00"
     },
     {
       "id": "b2748a25bc37e16db6c15c5b7f2e2cba35b958ae8b35734064ac5136781c8e77",
@@ -2211,98 +2303,6 @@
       "updated_at": "2026-12-04T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-04T10:22:34.770496+00:00"
-    },
-    {
-      "id": "6abc64d6d9f62b59ea65778e55317fb36aea85966f9b127784de4a96a7a2d074",
-      "title": "缄默祸运|Mouthwashing中文",
-      "original_url": "https://nsthwj.cn/game/switch/138554",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "图尔帕号飞船的五名船员被困在空旷的太空中，情况一直在走下坡路。老天对他们弃之不顾。 《Mouthwashing》是一款第一人称恐怖游戏，讲述一艘失事太空货船上，濒临死亡的船员的故事。 谁会知道老船长丘利能做到什么？他大概以为，让船员为他陪葬是天经地义的事。但有些人连自杀都做不好。丘利现在成了残废，肢体残缺、无法说话，…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-04T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-04T10:22:35.734281+00:00"
-    },
-    {
-      "id": "b21634020ae28a6c733a6cf6351076fd281e6189d1365ca03816ee307dfe96e2",
-      "title": "网易云Switch版[听音乐工具]",
-      "original_url": "https://nsthwj.cn/game/switch/138546",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后将两个文件夹覆盖到1盘根目录 [必须用读卡器传输] 2.回到桌面打开相册点击 [应用仓库]Sphaira 没有的话换系统包  3.选择需要安装前端的工具 按X键 4.选择 安装前端应用 选项 5.点击创建前端启动器…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：6.0",
-      "updated_at": "2026-12-04T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-04T10:22:36.764683+00:00"
-    },
-    {
-      "id": "010f36409bd2580fed44488a80fd6c23c013ba05aefddbf2d736d8c98155c0ae",
-      "title": "妖怪手表|Yo-kai Watch中文",
-      "original_url": "https://nsthwj.cn/game/switch/6127",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "◆”妖怪手表”系列的原点已经发展成了精美的高清图像，并登陆到Nintendo Switch上！ 通过获得神奇的手表”妖怪手表”，来体验一段有点奇怪的日常吧！ ◆与个性鲜明的妖怪成为”朋友”吧！ 困扰着日常生活的问题，全都是妖怪的错!? 使用妖怪手表，去找出潜藏在城市中的妖怪。 在战斗中获胜，就能与妖怪成为朋友！还要注…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.4.0",
-      "updated_at": "2026-12-04T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-04T19:19:00.547187+00:00"
-    },
-    {
-      "id": "80e5f82f2db2335d8d7928966d1851214ecc889417c86e38140187d39375102c",
-      "title": "街头赛车：火力全开|Blur中文",
-      "original_url": "https://nsthwj.cn/game/switch/138324",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 nsp前端拖入5盘安装 2.回到桌面打开游戏选择游戏按 A 键打开 3.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-04T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-04T19:19:01.754004+00:00"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-16T06:41:10.326055+00:00",
+  "generated_at": "2026-12-16T18:08:51.401203+00:00",
   "source_url": "https://www.nintendo.com/tw/topics",
   "items": [
     {
@@ -818,6 +818,20 @@
       "content_scope": "metadata",
       "summary_origin": "publisher_description",
       "summary_checked_at": "2026-12-15T12:52:50.101759+00:00"
+    },
+    {
+      "id": "b79686ef33212716f5eb6afe9684c38c40d357e6631de03873a9b8f15e772d1e",
+      "title": "《寶可夢傳說 Z-A》中，將贈送異色的哲爾尼亞斯與伊裴爾塔爾。此外，也介紹級別對戰「Z-A Battle Club」以及「Nintendo Music」等最新資訊。2026.12.16",
+      "original_url": "https://www.nintendo.com/tw/topics/article/1t4zSvNH1irFjucyr5qGrK",
+      "summary": "《寶可夢傳說 Z-A》中，將贈送異色的哲爾尼亞斯與伊裴爾塔爾。此外，也介紹級別對戰「Z-A Battle Club」以及「Nintendo Music」等最新資訊。",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "evidence": "community",
+      "language": "zh-Hant",
+      "content_scope": "summary",
+      "summary_checked_at": "2026-12-16T18:08:52.085255+00:00",
+      "summary_origin": "publisher_description"
     }
   ]
 }
