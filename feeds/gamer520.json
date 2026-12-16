@@ -1,9 +1,213 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-15T12:51:07.667831+00:00",
+  "generated_at": "2026-12-16T06:40:38.208975+00:00",
   "source_url": "https://vip.gamers520.com/wp-json/wp/v2/posts?categories=2&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "超级马里奥赛车世界|官方中文|移植版|",
+      "original_url": "https://vip.gamers520.com/152442.html",
+      "published_at": "2026-12-15T22:00:53Z",
+      "summary": "马里奥赛车世界 马力欧卡丁车世界 马力欧赛车世界 Mario Kart World 游戏突破了传统赛道竞速的限制，将广阔的开放世界与刺激的卡丁车比赛相结合，让玩家驾驶各式各样的赛车，在城市、草原、沙漠 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-16T05:04:12Z",
+      "platform": [
+        "switch1"
+      ]
+    },
+    {
+      "title": "塞尔达 时之笛 重制版|官方中文|移植版|",
+      "original_url": "https://vip.gamers520.com/152440.html",
+      "published_at": "2026-12-16T05:02:19Z",
+      "summary": "跨越時空，少年將成為勇者 居住在科奇里森林的少年林克，某天被森之守護神「德庫樹長老」告知，自己原來身負拯救海拉魯的命運。為了對抗心懷強大野望的加儂多夫，少年林克和搭檔妖精「娜薇」一同離開 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-16T05:02:19Z",
+      "platform": [
+        "switch1"
+      ]
+    },
+    {
+      "title": "赫利克斯 下坠与攀升 Helix Descent N Ascent|官方中文|本体+1.1.0.2升补|NSZ|",
+      "original_url": "https://vip.gamers520.com/118715.html",
+      "published_at": "2026-12-14T22:31:10Z",
+      "summary": "沉入一个挑战你心灵和灵魂的故事,在你迎接新一天的光明时,解开复杂的谜题。 踏上通往被遗忘的海利克斯世界之旅:下降的N·阿斯金。 追寻真相 你在一个沉闷、黑暗、无人世的世界里觉醒。虽然你通常独自一人,但 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-15T16:47:54Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.1.0.2"
+    },
+    {
+      "title": "无敌号 The Invincible|官方中文|NSP|",
+      "original_url": "https://vip.gamers520.com/152390.html",
+      "published_at": "2026-12-14T22:32:32Z",
+      "summary": "无敌号 THE INVINCIBLE 玩家将扮演才华过人而且心灵手巧的天体生物学家明思娜。因为深陷太空竞赛之中，你和你的船员们降落在了瑞吉斯3号这颗神秘星球的表面。 原本的科研探索之旅迅速沦为了寻找失 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-15T16:47:51Z",
+      "platform": [
+        "switch1"
+      ]
+    },
+    {
+      "title": "穹顶守护者 Dome Keeper|官方中文|本体+1.0.1升补|NSP|",
+      "original_url": "https://vip.gamers520.com/152392.html",
+      "published_at": "2026-12-14T22:33:21Z",
+      "summary": "roguelike 采矿动作游戏中抵御一波又一波外星怪物的攻击。利用攻击的间隔时间朝地下深挖，寻找珍贵的资源和遗物，将它们运回穹顶来解锁强力的升级和有用的新配件。 不过源源不断的怪物大军很快就会卷土重 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-15T16:47:49Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.0.1"
+    },
+    {
+      "title": "射戮骑士 KILL KNIGHT|官方中文|本体+1.3.0升补|NSZ|原版|",
+      "original_url": "https://vip.gamers520.com/82706.html",
+      "published_at": "2026-12-14T22:35:37Z",
+      "summary": "昔日忠诚骑士，却遭受背叛、被放逐深渊，沦落为一具寄身于复生铠甲的凄惨尸骸，永远死不瞑目。被烙上“射戮骑士”名号的你，只有一个目的： 剿灭世上最后一名天使。 五层的诡异惊悚 杀，或是被杀 征服内心的恶魔 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-15T16:47:48Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.3.0"
+    },
+    {
+      "title": "太阳港 Sun Haven|官方中文|本体+3.1.3b升补|NSZ|原版|",
+      "original_url": "https://vip.gamers520.com/85718.html",
+      "published_at": "2026-12-14T22:36:12Z",
+      "summary": "太阳港 Sun Haven 搭乘火车开启新生活！ 你刚刚到达 Sun Haven……却发现它被黑魔法袭击了！手里只有少量的钱和一些生锈的工具，就靠你来建造你梦想中的农场了。 种植庄稼、饲养牲畜、制作物 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-15T16:47:46Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "3.1.3b"
+    },
+    {
+      "title": "拾光旅人卡带版 Outbound|官方中文|本体+10.0.1升补+1DLC|XCZ|",
+      "original_url": "https://vip.gamers520.com/116933.html",
+      "published_at": "2026-12-14T22:36:46Z",
+      "summary": "下载在底部 Outbound / 拾光旅人 探索这个绚丽多彩的世界，建造属于你的温馨移动之家。制作工作台，利用太阳能、风能或水能，升级并定制车辆，种植庄稼，实现自给自足的可持续生活，支持4名玩家组队冒 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-15T16:47:44Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "10.0.1"
+    },
+    {
+      "title": "湖 Lake|官方中文|本体+2.0.4升补|NSZ|",
+      "original_url": "https://vip.gamers520.com/105172.html",
+      "published_at": "2026-12-14T22:37:05Z",
+      "summary": "1986年9月1日。你将扮演四十多岁的梅雷迪思·韦斯，她从大城市回到宁静的家乡。她放弃了在软件公司繁忙的工作，接替父亲成为当地的邮递员。 在俄勒冈州美丽的普罗维登斯奥克斯小镇度过的两周时间里，她遇到了 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-15T16:47:43Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "2.0.4"
+    },
+    {
+      "title": "冥狱战术 Hadean Tactics|官方中文|本体+v3.1.02升补NSP|",
+      "original_url": "https://vip.gamers520.com/126816.html",
+      "published_at": "2026-12-14T22:50:59Z",
+      "summary": "《冥狱战术》是一款roguelike卡组构筑游戏，融合了自走棋元素，创造了独一无二的战略体验。使用你的卡牌来影响单位的行动，并协助你的英雄击败地狱六翼！ 关于此游戏 《冥狱战术》是一款r …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-15T16:47:32Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "v3.1.02"
+    },
+    {
+      "title": "咚奇刚 蕉力全开|官方中文|移植版|",
+      "original_url": "https://vip.gamers520.com/152401.html",
+      "published_at": "2026-12-15T16:37:48Z",
+      "summary": "破壞所有障礙！ 在廣闊地下世界中運用「破壞」之力邁步前進，咚奇剛的全新3D動作遊戲登場！ 阻擋去路的敵人也好，一望無際的絕景也好，全都可以運用獨一無二的力量盡情破壞。 ▼為了尋找黃金香蕉，前往廣闊的地 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-15T16:37:48Z",
+      "platform": [
+        "switch1"
+      ]
+    },
     {
       "title": "看门狗1|汉化中文|移植版|",
       "original_url": "https://vip.gamers520.com/152371.html",
@@ -102,7 +306,7 @@
         "game_update"
       ],
       "version": "1.0.3",
-      "summary_checked_at": "2026-12-14T01:08:55.864779+00:00"
+      "summary_checked_at": "2026-12-16T06:40:42.438936+00:00"
     },
     {
       "title": "生化奇兵2 重制版|官方中文|本体+1.0.3升补|NSP|",
@@ -122,7 +326,7 @@
         "game_update"
       ],
       "version": "1.0.3",
-      "summary_checked_at": "2026-12-14T15:52:38.381199+00:00"
+      "summary_checked_at": "2026-12-16T06:40:43.136367+00:00"
     },
     {
       "title": "生化奇兵 重制版 BioShock Remastered|官方中文|本体+1.0.3升补+1DLC|NSP|",
@@ -386,7 +590,7 @@
         "game_update"
       ],
       "version": "1.26.70",
-      "summary_checked_at": "2026-12-13T08:45:22.100748+00:00"
+      "summary_checked_at": "2026-12-16T06:40:41.750590+00:00"
     },
     {
       "title": "泰拉瑞亚|官方中文|本体+4.6.1升补|NSZ|原版|",
@@ -427,26 +631,6 @@
         "game_update"
       ],
       "version": "3.0.0"
-    },
-    {
-      "title": "冥狱战术 Hadean Tactics|官方中文|本体+v2.1.37升补NSP|",
-      "original_url": "https://vip.gamers520.com/126816.html",
-      "published_at": "2026-12-10T22:05:59Z",
-      "summary": "《冥狱战术》是一款roguelike卡组构筑游戏，融合了自走棋元素，创造了独一无二的战略体验。使用你的卡牌来影响单位的行动，并协助你的英雄击败地狱六翼！ 关于此游戏 《冥狱战术》是一款r …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-12-11T02:15:32Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "v2.1.37"
     },
     {
       "title": "雷顿教授与蒸汽新世界|官方中文|本体+1.0.1升补+1DLC|NSP|",
@@ -678,7 +862,7 @@
       "platform": [
         "switch1"
       ],
-      "summary_checked_at": "2026-12-15T12:51:10.197087+00:00"
+      "summary_checked_at": "2026-12-16T06:40:43.774774+00:00"
     },
     {
       "title": "星之侵略者 StarVaders|官方中文|本体+1.0.3升补|NSP|",
@@ -1490,7 +1674,7 @@
         "game_update"
       ],
       "version": "6.9.0",
-      "summary_checked_at": "2026-12-12T19:55:50.020775+00:00"
+      "summary_checked_at": "2026-12-16T06:40:41.092938+00:00"
     },
     {
       "title": "无人深空|官方中文|本体+7.15.0升补|NSZ|原版|",
@@ -1683,201 +1867,6 @@
         "game_update"
       ],
       "version": "1.0.5"
-    },
-    {
-      "title": "未来骑士团 Future Knight|官方中文|本体+1.5.0升补|NSP|",
-      "original_url": "https://vip.gamers520.com/126572.html",
-      "published_at": "2026-11-23T22:01:16Z",
-      "summary": "下面是PC介绍 和NS版本一样的",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-24T02:12:14Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.5.0"
-    },
-    {
-      "title": "阿修罗之怒|官方中文|移植版|",
-      "original_url": "https://vip.gamers520.com/126575.html",
-      "published_at": "2026-11-23T22:10:33Z",
-      "summary": "《阿修罗之怒》（日语：アスラズラース） 背景与剧情 • 世界观：融合印度教神话色彩与科幻、宗教元素的世界，存在半机械神明与宏大的神国设定。 • 核心故事：主角阿修罗原是神国“八神将”之一，却遭其余七神 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-24T02:12:13Z",
-      "platform": [
-        "switch1"
-      ]
-    },
-    {
-      "title": "恶魔城 贝尔蒙特的诅咒|官方中文|本体+1.1.4升补+2DLC|NSP|",
-      "original_url": "https://vip.gamers520.com/123961.html",
-      "published_at": "2026-11-16T21:10:01Z",
-      "summary": "Castlevania: Belmont’s Curse 发行日期：2026 年 10 月 14 日 游戏类型：动作 / 角色扮演 语言支持：简体中文 / 多国语言 游戏简介鲜红的诅咒，会 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-23T02:40:02Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.1.4"
-    },
-    {
-      "title": "恶魔城 绝望的和声|豪华中文+全人物DLC|移植版|",
-      "original_url": "https://vip.gamers520.com/126517.html",
-      "published_at": "2026-11-22T22:00:05Z",
-      "summary": "Castlevania: Harmony of Despair 《恶魔城：绝望的和声》是由 Konami 推出的一款经典横版动作冒险游戏，融合了《恶魔城》系列标志性的哥特式美术风格、探索战斗与角色成长 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-23T02:10:46Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ]
-    },
-    {
-      "title": "奥兹国安魂曲|官方中文|本体+1.0.1升补|NSP|",
-      "original_url": "https://vip.gamers520.com/122797.html",
-      "published_at": "2026-11-22T16:00:04Z",
-      "summary": "无论前方等待著怎样的痛楚，我都不会后悔自己的选择。 在国王与四位魔女共同统治的国度，『奥兹国』。那裡四处散佈著被称為『废墟』的神秘建筑。 破败的高楼，爬满藤蔓的电车。 你曾经熟悉的建筑物，却成為了这个 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-22T17:06:44Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.0.1"
-    },
-    {
-      "title": "异度之刃3|官方中文|本体+3.0.0升补+4DLC|NSP|",
-      "original_url": "https://vip.gamers520.com/48547.html",
-      "published_at": "2026-11-20T21:00:39Z",
-      "summary": "异度神剑3|异度之刃3 為了生存而戰，為了戰鬥而生。 連繫過去與未來，生命的故事。 壯闊的自然環境連綿不斷的世界「艾歐尼翁」。 由兩個敵對國家「科維斯」和「安格努斯」引起的激烈爭鬥中，分別隸屬於兩國的 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-21T01:24:39Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "3.0.0"
-    },
-    {
-      "title": "星之海|官方中文|本体+3.0.60151a升补+1DLC|NSP|原版|",
-      "original_url": "https://vip.gamers520.com/63797.html",
-      "published_at": "2026-11-20T21:03:02Z",
-      "summary": "下载在底部 《星之海 Sea of Stars》承载着Sabotage工作室的目标——用现代的方式重现经典角色扮演游戏： 从回合制战斗到跌宕起伏的故事，从世界探索到细腻的环境交互，让大家重回独属怀旧游 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-21T01:24:37Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "3.0.60151a"
-    },
-    {
-      "title": "希尔维娅 败北传承 Cielvia-Inherited By Defeat|官方中文|本体+1.01升补|NSP|",
-      "original_url": "https://vip.gamers520.com/126365.html",
-      "published_at": "2026-11-19T22:10:13Z",
-      "summary": "使用PC介绍 SWITCH版一模一样的",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-20T02:35:18Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.01"
-    },
-    {
-      "title": "迪士尼梦幻星谷|官方中文|本体+1.26.1升补+3DLC|NSZ|原版|",
-      "original_url": "https://vip.gamers520.com/41011.html",
-      "published_at": "2026-11-19T22:00:09Z",
-      "summary": "下载在底部 迪士尼梦幻星谷 Disney Dreamlight Valley 在这款生活模拟冒险游戏中探索充满迪士尼魔法的世界， 体验丰富的剧情，同迪士尼和皮克斯的英雄与反派一起打造完美的社区。 &n …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-20T02:35:13Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.26.1"
-    },
-    {
-      "title": "打骨折超市日记 Discounty|官方中文|本体+1.2.2升补|NSZ|原版|",
-      "original_url": "https://vip.gamers520.com/98322.html",
-      "published_at": "2026-11-19T22:01:18Z",
-      "summary": "Discounty 打骨折超市日记 经营你自己的折扣超市吧！卷入小镇风云，规划并设计你的店铺布局，还要达成利润丰厚的贸易协议，拓展你神秘的姨妈的商业帝国。卖出更多冷冻薯条肯定能治愈这个支离破碎的社区… …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-20T02:35:10Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.2.2"
     }
   ]
 }

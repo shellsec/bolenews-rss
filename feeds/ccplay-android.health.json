@@ -1,14 +1,14 @@
 {
   "source": "ccplay-android",
-  "attempted_at": "2026-12-15T12:54:08.312714+00:00",
+  "attempted_at": "2026-12-16T06:42:25.420232+00:00",
   "status": "partial",
   "robots_status": 404,
   "count": 24,
-  "fetched_count": 13,
-  "retained_count": 11,
+  "fetched_count": 11,
+  "retained_count": 13,
   "input_urls": [
     "https://g.ccplay.cc/"
   ],
   "dropped_by_limit": 0,
-  "error": "https://g.ccplay.cc/package/173298.html: Missing game detail field"
+  "error": "https://g.ccplay.cc/package/215707.html: Missing game detail field"
 }

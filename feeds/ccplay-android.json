@@ -1,9 +1,28 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-15T12:54:08.312714+00:00",
+  "generated_at": "2026-12-16T06:42:25.420232+00:00",
   "source_url": "https://g.ccplay.cc/",
   "items": [
+    {
+      "title": "植物大战僵尸2-微恐版",
+      "original_url": "https://g.ccplay.cc/package/224264.html",
+      "published_at": "",
+      "updated_at": "2026-12-16T00:00:00+08:00",
+      "update_date_precision": "day",
+      "version": "4.3.2",
+      "summary": "雪花飘落，冰雪节如约而至，为了庆祝新朋友们加入大家庭，草坪上将举办一场盛大的“新手狂欢季”庆典！与此同时，众植物期待已久的禅境花园完成了扩建翻新，在节日的氛围里，开启园艺之旅，迎接新的一年吧！",
+      "image_url": "https://ws-resource.ccplay.cc/media/images/author/2026/12/16/1051-52-330/19381820713.png-icon.xhuge",
+      "content": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "source_name": "虫虫助手 · Android",
+      "platform": [
+        "android"
+      ],
+      "category": "discovery"
+    },
     {
       "title": "碧蓝航线-9周年庆典",
       "original_url": "https://g.ccplay.cc/package/119566.html",
@@ -89,25 +108,6 @@
       "version": "1.26.0",
       "summary": "11月26日更新「新频共振」版本，主要更新内容如下： 新英雄「迷核」登场，新武器「悍狼」上线，「噬影者」、「笔械工坊」主题套装皮肤、全新赛季通行证上线",
       "image_url": "https://ws-resource.ccplay.cc/media/packages/2025/12/09/1220-34-094/0.png-icon.xhuge",
-      "content": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "source_name": "虫虫助手 · Android",
-      "platform": [
-        "android"
-      ],
-      "category": "discovery"
-    },
-    {
-      "title": "植物大战僵尸2-双人对决新赛季",
-      "original_url": "https://g.ccplay.cc/package/224264.html",
-      "published_at": "",
-      "updated_at": "2026-11-25T00:00:00+08:00",
-      "update_date_precision": "day",
-      "version": "4.3.0",
-      "summary": "1、优化了包体大小，画质不变，加载更流畅！ 2、双人对决新赛季开启，同步大幅优化，体验全面升级！",
-      "image_url": "https://ws-resource.ccplay.cc/media/images/author/2026/10/29/1415-49-588/10265247529.png-icon.xhuge",
       "content": "",
       "content_scope": "summary",
       "language": "zh-Hans",

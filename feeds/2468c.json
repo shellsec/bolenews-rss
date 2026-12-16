@@ -1,9 +1,95 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-15T12:50:58.862489+00:00",
+  "generated_at": "2026-12-16T06:40:33.304219+00:00",
   "source_url": "https://2468c.com/wp-json/wp/v2/posts?categories=53,65,111,112,141,146,147&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "咚奇刚：蕉力全开 Donkey Kong Bananza",
+      "original_url": "https://2468c.com/122596.html",
+      "published_at": "2026-12-16T00:00:38Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-16T00:44:23Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5",
+      "summary_checked_at": "2026-12-16T06:40:35.495527+00:00"
+    },
+    {
+      "title": "塞尔达传说：王国之泪 The Legend of Zelda: Tears of the Kingdom",
+      "original_url": "https://2468c.com/122719.html",
+      "published_at": "2026-12-16T00:39:43Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-16T00:39:43Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "塞尔达传说：旷野之息 The Legend of Zelda: Breath of the Wild",
+      "original_url": "https://2468c.com/122721.html",
+      "published_at": "2026-12-16T00:39:43Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-16T00:39:43Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "火焰纹章：万缕千丝 Fire Emblem: Fortune’s Weave",
+      "original_url": "https://2468c.com/122723.html",
+      "published_at": "2026-12-16T00:39:43Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-16T00:39:43Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "异度神剑 3 Xenoblade Chronicles 3",
+      "original_url": "https://2468c.com/122725.html",
+      "published_at": "2026-12-16T00:39:25Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-16T00:39:25Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
     {
       "title": "暴走大鹅 Mighty Goose",
       "original_url": "https://2468c.com/122713.html",
@@ -1052,23 +1138,6 @@
       "source_name": "奥德彪计划 PS4 / PS5"
     },
     {
-      "title": "咚奇刚：蕉力全开 Donkey Kong Bananza",
-      "original_url": "https://2468c.com/122596.html",
-      "published_at": "2026-12-09T00:28:38Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-09T00:28:38Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
       "title": "小小梦魇3：豪华版.Little Nightmares III: Deluxe Edition",
       "original_url": "https://2468c.com/103289.html",
       "published_at": "2026-12-08T04:21:35Z",
@@ -1653,74 +1722,6 @@
       "updated_at": "2026-12-04T01:56:24Z",
       "platform": [
         "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "不要害怕 Dont Be Afraid",
-      "original_url": "https://2468c.com/122522.html",
-      "published_at": "2026-12-04T01:52:38Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-04T01:52:38Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "南极 88 Antarctica 88",
-      "original_url": "https://2468c.com/122520.html",
-      "published_at": "2026-12-04T01:46:58Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-04T01:46:58Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "寂静岭2 – 豪华版.SILENT HILL 2 – Digital Deluxe",
-      "original_url": "https://2468c.com/103674.html",
-      "published_at": "2026-12-04T01:23:16Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-04T01:25:51Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "心灵杀手2.Alan Wake II",
-      "original_url": "https://2468c.com/112375.html",
-      "published_at": "2026-12-04T01:20:31Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-04T01:22:46Z",
-      "platform": [
-        "ps5"
       ],
       "category": "hot",
       "source_name": "奥德彪计划 PS4 / PS5"

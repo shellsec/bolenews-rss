@@ -1,14 +1,11 @@
 {
   "source": "gamer520",
-  "attempted_at": "2026-12-15T12:51:07.667831+00:00",
+  "attempted_at": "2026-12-16T06:40:38.208975+00:00",
   "status": "ok",
-  "robots_status": 403,
   "summary_count": 95,
-  "summary_attempts": 1,
+  "summary_attempts": 5,
   "summary_missing": 5,
-  "summary_errors": [
-    "HTTP Error 403: Forbidden"
-  ],
+  "summary_errors": [],
   "count": 100,
   "fetched_count": 102,
   "retained_count": 0,
@@ -16,5 +13,5 @@
     "https://vip.gamers520.com/wp-json/wp/v2/posts?categories=2&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
     "https://vip.gamers520.com/wp-json/wp/v2/posts?categories=2&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt&orderby=modified&order=desc"
   ],
-  "dropped_by_limit": 4
+  "dropped_by_limit": 10
 }

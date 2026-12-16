@@ -1,9 +1,32 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-15T12:52:50.353713+00:00",
+  "generated_at": "2026-12-16T06:41:10.930179+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
+    {
+      "id": "b1f3c7516161cce87edf950f44520ddff41471ee153ffd2bd5bd9138696d1947",
+      "title": "马里奥赛车世界|Mario Kart World中文",
+      "original_url": "https://nsthwj.cn/game/switch/138817",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.成功运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.1.4.1",
+      "updated_at": "2026-12-16T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-16T06:41:12.693865+00:00"
+    },
     {
       "id": "3b0f4528b646e7e3d72fa390c2b2ca8d62bbe90407e81f247f3eef1fa614c3a3",
       "title": "蜘蛛侠：时空边缘|Spider-Man: Edge of Time",
@@ -72,6 +95,52 @@
       "updated_at": "2026-12-15T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-15T12:52:54.595606+00:00"
+    },
+    {
+      "id": "c72273eb5bc9965f6f1d145937df048496098fba9db6cfaf4de2dc3b659ce4c6",
+      "title": "咚奇刚：蕉力全开|Donkey Kong Bananza中文",
+      "original_url": "https://nsthwj.cn/game/switch/138815",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.1.5",
+      "updated_at": "2026-12-15T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-16T06:41:13.976248+00:00"
+    },
+    {
+      "id": "a5e09ddb9f0d3f2ef84021d2eba9de7c238f71ef253a68ebfbcf457a83cb326e",
+      "title": "湾岸午夜俱乐部3：DUB版|Midnight Club 3: DUB Edition中文",
+      "original_url": "https://nsthwj.cn/game/switch/138814",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到桌面打开相册点击 [应用仓库]Sphaira 没有的话换系统包  3.选择需要安装前端的游戏 按X键 4.选择 安装前端应用 选项 5.地址空间选择39…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.1.0",
+      "updated_at": "2026-12-15T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-16T06:41:15.201091+00:00"
     },
     {
       "id": "b2748a25bc37e16db6c15c5b7f2e2cba35b958ae8b35734064ac5136781c8e77",
@@ -2234,75 +2303,6 @@
       "updated_at": "2026-12-04T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-04T19:19:01.754004+00:00"
-    },
-    {
-      "id": "d7f43149eb946e44c6a216347a47a36717dfee546f9a863f0a8124fb364e2472",
-      "title": "真实赛车3|Real Racing 3中文",
-      "original_url": "https://nsthwj.cn/game/switch/138573",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.23.1",
-      "updated_at": "2026-12-04T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-04T19:19:03.271874+00:00"
-    },
-    {
-      "id": "3cb2d78d9cb7911b68d58e95d8192ccaaf53ea45c6a8d576ac2be9ee3c93015f",
-      "title": "荒野老城DX|Retro City Rampage DX中文",
-      "original_url": "https://nsthwj.cn/game/switch/1862",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "像素沙盒《荒野老城 DX》并非新游戏，在移动平台之前，它几乎已经登陆了所有你能想到的平台。8-bit 像素怀旧的怀旧画面与音乐完美搭配，配合 GTA 式的沙盒玩法，集载具、武器、打斗、射击、飙车等元素于一体，加上无厘头的穿越剧情和幽默滑稽的人物表现，强烈推荐！ 游戏中提供了故事、街机挑战和自由三种游戏模式，你可以按部…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：2.0.0",
-      "updated_at": "2026-12-04T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-04T19:19:04.782651+00:00"
-    },
-    {
-      "id": "48f47da0147d01c855a98104e3c98a89f744dbba72105ecdd5ec0884860b92b5",
-      "title": "废土之王|Nuclear Throne中文",
-      "original_url": "https://nsthwj.cn/game/switch/2610",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "《废土之王》是 Vlambeer 最新的动作 Roguelike-like，描述一场发生在末世之后的变种怪物的战争，受到 60 和 80 年代科幻小说启发。游戏角色将在满是辐射的大地上收集废物，并且靠此进化，得到新的能力，允许玩家通过独特的方式解决各种危险状况。",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.11",
-      "updated_at": "2026-12-04T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-04T19:19:05.942797+00:00"
     }
   ]
 }
