@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-17T13:32:10.313818+00:00",
+  "generated_at": "2026-12-17T19:08:46.856819+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -72,6 +72,29 @@
       "updated_at": "2026-12-17T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-17T13:32:07.783415+00:00"
+    },
+    {
+      "id": "461773bcec16819909b1a460c7b261a7add788317326eb92665c89db63def075",
+      "title": "薄樱鬼异闻：贝列金斯基的魔女|薄桜鬼異聞 ベレジンスキーの魔女",
+      "original_url": "https://nsthwj.cn/game/switch/138837",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "那是19世纪初的旧东欧地区。当时，有传言称拿破仑领导的法国军队即将发动远征。出于对侵略的恐惧，人们决定遵循古老的习俗，向统治贝雷津斯基领地的神秘领主献上“祭品”，以此来保护城市免受灾难的侵袭。被选中的人，是一名没有亲人、住在修道院里的少女——萨拉·杜多内。为了保护城市和民众，她决心牺牲自己。然而，等待她的却是与那个神…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.1",
+      "updated_at": "2026-12-17T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-17T19:08:43.916095+00:00"
     },
     {
       "id": "b970beb9de3e7dcc55c57bec75477bea7d12b250fce5b8622b83d662c912a9e8",
@@ -1423,29 +1446,6 @@
       "summary_checked_at": "2026-12-13T08:46:00.861264+00:00"
     },
     {
-      "id": "6cce6240fd43edc0aea59a577dbf243de9694558964e4979f5654534339984c3",
-      "title": "洗碗机：死亡武士|The Dishwasher: Dead Samurai",
-      "original_url": "https://nsthwj.cn/game/switch/138791",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 nsp前端拖入5盘安装 2.回到桌面打开游戏选择游戏按 A 键打开 3.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.1.0",
-      "updated_at": "2026-12-13T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-14T01:09:41.173494+00:00"
-    },
-    {
       "id": "4c2edc2370fb9a24be689a29b047f52eef00b9b54954a1c659660519229ba4df",
       "title": "曼岛TT：边缘竞速3|TT Isle Of Man: Ride on the Edge 3",
       "original_url": "https://nsthwj.cn/game/pc/138788",
@@ -1490,11 +1490,11 @@
       "update_date_precision": "day"
     },
     {
-      "id": "239a77bccf166ef4975610253c6f8ce071c4f549d740714c2d356c72bba6f94c",
-      "title": "岩仓咏叹调|岩仓亚里亚|Iwakura Aria中文",
-      "original_url": "https://nsthwj.cn/game/switch/10268",
+      "id": "6cce6240fd43edc0aea59a577dbf243de9694558964e4979f5654534339984c3",
+      "title": "洗碗机：死亡武士|The Dishwasher: Dead Samurai",
+      "original_url": "https://nsthwj.cn/game/switch/138791",
       "source_name": "NS头号玩家 SWITCH",
-      "summary": "岩仓大宅隐藏着不为人知的秘密。刚刚入宅工作的年轻女仆市子一心寻求安全和保障，可她很快就发现自己与岩仓家族的美丽千金产生了纠葛。在这部扣人心弦的悬疑视觉小说中揭露秘密。 日本在战后经历了一段经济快速增长期。有一个女孩恰好在这个时代的社会夹缝中生活。她对前路茫然若迷，只能紧紧抓住最后一丝希望，抓住以岩仓家族女仆身份开启新…",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 nsp前端拖入5盘安装 2.回到桌面打开游戏选择游戏按 A 键打开 3.完美运行",
       "summary_origin": "publisher_description",
       "content": "",
       "image_url": "",
@@ -1507,10 +1507,10 @@
       ],
       "category": "discovery",
       "download_status": "not_verified",
-      "version": "最新版本：1.0.2",
+      "version": "最新版本：0.1.0",
       "updated_at": "2026-12-13T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-14T01:09:42.337872+00:00"
+      "summary_checked_at": "2026-12-14T01:09:41.173494+00:00"
     },
     {
       "id": "b86a029aad9271b2c6aed85fa90f7094ba0f00715747e662c4859495c13c698a",

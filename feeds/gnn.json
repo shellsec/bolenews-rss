@@ -1,9 +1,22 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-17T13:31:33.839993+00:00",
+  "generated_at": "2026-12-17T19:08:18.051954+00:00",
   "source_url": "https://gnn.gamer.com.tw/rss.xml",
   "items": [
+    {
+      "title": "月面聖杯戰爭再次開打！ 《Fate/EXTRA Record》體驗版試玩報導",
+      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=317042",
+      "published_at": "2026-12-17T16:00:01Z",
+      "source_name": "巴哈姆特 GNN",
+      "language": "zh-Hant",
+      "summary": "距離 PSP 原作推出整整 16 年，期間經歷了更換開發商等諸多風波的《Fate/EXTRA》重製版《Fate/EXTRA Record》，終於也在最近釋出了媒體試玩版了。 這部完全重製版不只是繼承了原作的故事，從畫面表現、玩法、系統等方面也都迎來了全面的強化。這次我們也幸運的獲得搶先遊玩體....",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "evidence": "community",
+      "summary_origin": "publisher_feed_excerpt"
+    },
     {
       "title": "《ROBLOX》熱門射擊遊戲《RIVALS》入選 2027 電競國家盃",
       "original_url": "https://gnn.gamer.com.tw/detail.php?sn=317041",
@@ -1301,19 +1314,6 @@
       "source_name": "巴哈姆特 GNN",
       "language": "zh-Hant",
       "summary": "由韓國研發商珍艾碧絲製作與發行的《黑色沙漠 MOBILE》於今（15）日推出全新職業「探員」，來自另一個世界的探員將以黑色子彈與寄宿靈魂的鐮刀橫掃戰場。冬季盛典「2026 卡爾佩恩宴會」已圓滿落幕，官方公開包含高速成長支援「HYPERBOOST World」、新星等級「太初裝備／君王武器」、全新地區「烏魯基塔」....",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "evidence": "community",
-      "summary_origin": "publisher_feed_excerpt"
-    },
-    {
-      "title": "微星推出 STRIKE 700 WIRELESS 8K HE 磁軸電競鍵盤 專為競技型玩家設計",
-      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=316850",
-      "published_at": "2026-12-15T10:08:51Z",
-      "source_name": "巴哈姆特 GNN",
-      "language": "zh-Hant",
-      "summary": "微星科技推出 STRIKE 700 WIRELESS 8K HE 無線磁軸電競鍵盤，是一款主打極速反應與極致精準度而生的高階電競鍵盤。STRIKE 700 WIRELESS 8K HE 專為競技型玩家與電競愛好者設計，結合超低延遲、頂級做工品質與高度彈性的自訂功能。 ....",
       "content": "",
       "image_url": "",
       "content_scope": "summary",

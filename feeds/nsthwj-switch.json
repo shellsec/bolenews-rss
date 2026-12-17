@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-17T13:32:04.870195+00:00",
+  "generated_at": "2026-12-17T19:08:42.191084+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -72,6 +72,29 @@
       "updated_at": "2026-12-17T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-17T13:32:07.783415+00:00"
+    },
+    {
+      "id": "461773bcec16819909b1a460c7b261a7add788317326eb92665c89db63def075",
+      "title": "薄樱鬼异闻：贝列金斯基的魔女|薄桜鬼異聞 ベレジンスキーの魔女",
+      "original_url": "https://nsthwj.cn/game/switch/138837",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "那是19世纪初的旧东欧地区。当时，有传言称拿破仑领导的法国军队即将发动远征。出于对侵略的恐惧，人们决定遵循古老的习俗，向统治贝雷津斯基领地的神秘领主献上“祭品”，以此来保护城市免受灾难的侵袭。被选中的人，是一名没有亲人、住在修道院里的少女——萨拉·杜多内。为了保护城市和民众，她决心牺牲自己。然而，等待她的却是与那个神…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.1",
+      "updated_at": "2026-12-17T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-17T19:08:43.916095+00:00"
     },
     {
       "id": "b1f3c7516161cce87edf950f44520ddff41471ee153ffd2bd5bd9138696d1947",
@@ -2280,29 +2303,6 @@
       "updated_at": "2026-12-05T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-06T10:36:54.373015+00:00"
-    },
-    {
-      "id": "e4b76355d5e7eb0106ea394579c8606038a5ffae3850c110c4037ae10192089f",
-      "title": "新绝代双骄之天下无缺|Xin Juedai Shuangjiao: Tian Xia Wu Que中文",
-      "original_url": "https://nsthwj.cn/game/switch/138612",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "武德九年，南周建孝帝突然率领大军攻入了北齐的都城，一夕之间，皇城内尸横遍野，血流成河……终于，北齐国亡，长江南北自此统一。然而建孝帝野心勃勃，一心只想统一天下，丝毫不懂体恤民情，战乱不止，令百姓深受其苦。 而武林之中，正邪大战亦无停休。以少林、武当与峨嵋三大派为首的正道人士，一直与日渐强大起来的奸邪之辈苦苦抗衡。而行…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-05T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-06T10:36:55.284986+00:00"
     }
   ]
 }
