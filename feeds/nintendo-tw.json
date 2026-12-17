@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-17T00:23:07.452806+00:00",
+  "generated_at": "2026-12-17T06:19:49.963071+00:00",
   "source_url": "https://www.nintendo.com/tw/topics",
   "items": [
     {
@@ -832,6 +832,34 @@
       "content_scope": "metadata",
       "summary_origin": "publisher_description",
       "summary_checked_at": "2026-12-16T18:08:52.085255+00:00"
+    },
+    {
+      "id": "77292b54c51599e7c950782770b0748f0d3976aae81ca4bf82cfd123487c2e5c",
+      "title": "年末年初來做當多慮檢定！《皮克敏4 Nintendo Switch 2 Edition + 大家來挑戰! 當多慮檢定》在12月18日至1月11日期間，特别舉辦當多慮檢定。2026.12.17",
+      "original_url": "https://www.nintendo.com/tw/topics/article/2IqabbCr1pTMMJqnxGmmW0",
+      "summary": "年末年初來做當多慮檢定！《皮克敏4 Nintendo Switch 2 Edition + 大家來挑戰! 當多慮檢定》在12月18日至1月11日期間，特别舉辦當多慮檢定。",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "evidence": "community",
+      "language": "zh-Hant",
+      "content_scope": "summary",
+      "summary_checked_at": "2026-12-17T06:19:50.433313+00:00",
+      "summary_origin": "publisher_description"
+    },
+    {
+      "id": "efc04d23408983ba09cc12d4177855973391ee6b53ab28f6ed7aad5c4f4dcd81",
+      "title": "「Nintendo Today!」現已更新。2026.12.17",
+      "original_url": "https://www.nintendo.com/tw/topics/article/4qgIZ08HwbdbHNEUpwCTbO",
+      "summary": "「Nintendo Today!」現已更新。",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "evidence": "community",
+      "language": "zh-Hant",
+      "content_scope": "summary",
+      "summary_checked_at": "2026-12-17T06:19:51.108419+00:00",
+      "summary_origin": "publisher_description"
     }
   ]
 }

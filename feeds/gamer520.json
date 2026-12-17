@@ -1,9 +1,25 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-17T00:22:44.268999+00:00",
+  "generated_at": "2026-12-17T06:19:23.709003+00:00",
   "source_url": "https://vip.gamers520.com/wp-json/wp/v2/posts?categories=2&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "勇气默示录HD 高清重制|官方中文|移植版|",
+      "original_url": "https://vip.gamers520.com/152525.html",
+      "published_at": "2026-12-16T22:50:44Z",
+      "summary": "你有勇氣對抗使命嗎？ 全世界銷量突破三百萬套的RPG「BRAVELY」系列原點在Nintendo Switch™ 2 推出HD Remaster版！ 本作除了描寫光之戰士因水晶引發的一連串精彩劇情，還 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-17T04:21:43Z",
+      "platform": [
+        "switch1"
+      ]
+    },
     {
       "title": "超级马里奥赛车世界|官方中文|移植版|",
       "original_url": "https://vip.gamers520.com/152442.html",
@@ -306,7 +322,7 @@
         "game_update"
       ],
       "version": "1.0.3",
-      "summary_checked_at": "2026-12-16T06:40:42.438936+00:00"
+      "summary_checked_at": "2026-12-17T06:19:25.937039+00:00"
     },
     {
       "title": "生化奇兵2 重制版|官方中文|本体+1.0.3升补|NSP|",
@@ -1847,26 +1863,6 @@
       "platform": [
         "switch1"
       ]
-    },
-    {
-      "title": "东方少女绮想谭|官方中文|本体+1.0.5升补|NSZ|原版|",
-      "original_url": "https://vip.gamers520.com/42246.html",
-      "published_at": "2026-11-23T22:00:42Z",
-      "summary": "东方少女绮想谭 Touhou Shoujo Tale of Beautiful Memories 俯视着像素风的幻想乡并在里面尽情冒险的模拟3D动作RPG! 通过冲刺、跳跃、射击绕过或击倒碍事的敌人! …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-24T02:12:17Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.0.5"
     }
   ]
 }

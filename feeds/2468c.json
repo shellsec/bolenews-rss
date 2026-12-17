@@ -1,9 +1,129 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-17T00:22:39.057508+00:00",
+  "generated_at": "2026-12-17T06:19:15.915639+00:00",
   "source_url": "https://2468c.com/wp-json/wp/v2/posts?categories=53,65,111,112,141,146,147&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "Legacy of Kain Defiance Remastered Deluxe Edition 凯恩的遗产：挑战 – 重制豪华版",
+      "original_url": "https://2468c.com/122731.html",
+      "published_at": "2026-12-17T02:05:33Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-17T02:05:33Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5",
+      "summary_checked_at": "2026-12-17T06:19:17.518918+00:00"
+    },
+    {
+      "title": "生化奇兵：传承版 Bioshock Legacy Edition",
+      "original_url": "https://2468c.com/122741.html",
+      "published_at": "2026-12-17T02:05:32Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-17T02:05:32Z",
+      "platform": [
+        "ps4"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "梦工厂 驯龙高手：九界龙族传说 DreamWorks Dragons Legends of The Nine Realms",
+      "original_url": "https://2468c.com/122733.html",
+      "published_at": "2026-12-17T02:05:32Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-17T02:05:32Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "虚时异境：迷离时空 DYSCHRONIA Chronos Alternate",
+      "original_url": "https://2468c.com/122735.html",
+      "published_at": "2026-12-17T02:05:32Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-17T02:05:32Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "恶神 Lempo",
+      "original_url": "https://2468c.com/122737.html",
+      "published_at": "2026-12-17T02:05:32Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-17T02:05:32Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "精灵机弗烈利特 Divine Dynamo Flamefrit",
+      "original_url": "https://2468c.com/122739.html",
+      "published_at": "2026-12-17T02:05:32Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-17T02:05:32Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "生化奇兵 2：传承版 Bioshock 2 Legacy Edition",
+      "original_url": "https://2468c.com/122743.html",
+      "published_at": "2026-12-17T02:05:11Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-17T02:05:11Z",
+      "platform": [
+        "ps4"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
     {
       "title": "咚奇刚：蕉力全开 Donkey Kong Bananza",
       "original_url": "https://2468c.com/122596.html",
@@ -1607,126 +1727,6 @@
       "category": "hot",
       "source_name": "奥德彪计划 PS4 / PS5",
       "summary_checked_at": "2026-12-06T19:24:11.832036+00:00"
-    },
-    {
-      "title": "深黑探索 Into Black",
-      "original_url": "https://2468c.com/122540.html",
-      "published_at": "2026-12-05T01:29:52Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-05T01:29:52Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "渔夫的故事 A Fisherman’s Tale",
-      "original_url": "https://2468c.com/122532.html",
-      "published_at": "2026-12-05T01:29:40Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-05T01:29:40Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "又一个渔夫的故事 Another Fisherman’s Tale",
-      "original_url": "https://2468c.com/122534.html",
-      "published_at": "2026-12-05T01:29:40Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-05T01:29:40Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "钢铁卫士：救赎 IRON GUARD Salvation",
-      "original_url": "https://2468c.com/122538.html",
-      "published_at": "2026-12-05T01:29:39Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-05T01:29:39Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "流浪汉：艰难的生活 Hobo Tough Life",
-      "original_url": "https://2468c.com/122544.html",
-      "published_at": "2026-12-05T01:28:54Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-05T01:28:54Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "马力欧赛车世界.Mario Kart World",
-      "original_url": "https://2468c.com/122526.html",
-      "published_at": "2026-12-04T02:07:17Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-04T10:51:06Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-12-04T19:18:34.222086+00:00"
-    },
-    {
-      "title": "吉米克！2 Gimmick 2",
-      "original_url": "https://2468c.com/122524.html",
-      "published_at": "2026-12-04T01:56:24Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-04T01:56:24Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
     }
   ]
 }

@@ -1,9 +1,32 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-17T00:23:07.984951+00:00",
+  "generated_at": "2026-12-17T06:19:51.481852+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
+    {
+      "id": "e19e751d85bbbdb5c0214e43ecea8f6b0177f484a24bbf51ff2631a12623fee4",
+      "title": "穹顶守护者|Dome Keeper中文",
+      "original_url": "https://nsthwj.cn/game/switch/138828",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "《Dome Romantik》现已升级为《Dome Keeper》，为玩家们带来焕然一新的像素美术、磅礴大气的氛围音乐和音效，乃至更多精彩内容。在这款 roguelike 生存采矿游戏中，迎战一波又一波的敌对攻击，保卫你的穹顶；利用每波攻击之间的空隙，挖入地下寻找宝贵的资源；将资源谨慎使用在强大的升级上，助你保住小命…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.1",
+      "updated_at": "2026-12-17T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-17T06:19:52.785238+00:00"
+    },
     {
       "id": "b1f3c7516161cce87edf950f44520ddff41471ee153ffd2bd5bd9138696d1947",
       "title": "马里奥赛车世界|Mario Kart World中文",
@@ -75,7 +98,7 @@
     },
     {
       "id": "a94802361468ed538ea61376e1e828f801dbcbfae8a5793e49fbd9a46b191b9e",
-      "title": "[绅士游戏]王之出路|King Exit中文",
+      "title": "王之出路|King Exit中文",
       "original_url": "https://nsthwj.cn/game/switch/138826",
       "source_name": "NS头号玩家 SWITCH",
       "summary": "▼故事▼ 因為英雄格奧伊斯的存在，魔族被剿滅 對於初出茅廬的少女就能成為救世主，被人們津津樂道的同時 幸福快樂生活，整個世界彷彿都被那耀眼的光芒所包圍著 在那之後的3年中 英雄格奧伊斯不僅失去了住的地方，連朋友和家人都遭遇不幸 背負著巨大罪名的她被帶到了“地下監獄” ▼角色▼ 淪為囚犯的格奧伊斯 被永久性的封印了魔法…",
@@ -94,7 +117,7 @@
       "version": "最新版本：3.13",
       "updated_at": "2026-12-16T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-16T18:08:55.978761+00:00"
+      "summary_checked_at": "2026-12-17T06:19:53.825093+00:00"
     },
     {
       "id": "ef7b0562ba467dc1673b6eb623664b937f32e40186e9fdbdeeabc702a53ea950",
@@ -2280,29 +2303,6 @@
       "updated_at": "2026-12-04T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-04T10:22:33.798914+00:00"
-    },
-    {
-      "id": "d63063284505f62d944707643d48704d929174a5741f2ec6622632d925e0d2d8",
-      "title": "艾瑞：四季幻境|Aery - Four Season",
-      "original_url": "https://nsthwj.cn/game/switch/138555",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "《Aery – 四季》是一款充满休闲氛围、以故事为驱动的飞行探险游戏。它带领玩家穿梭于一个不断变换季节的生动世界之中。玩家扮演一只微小的鸟形精灵，随着脚下土地从开花到成熟、再到凋零、最终结冰，缓缓向前飞行——一整个年度的景象就这样在每一次羽翼拍动中逐渐展现出来。 游戏从春天的伊始开始：玩家在开满粉色和白色花朵的果园上…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-04T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-04T10:22:34.770496+00:00"
     }
   ]
 }
