@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-16T18:08:29.311945+00:00",
+  "generated_at": "2026-12-17T00:22:44.268999+00:00",
   "source_url": "https://vip.gamers520.com/wp-json/wp/v2/posts?categories=2&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
     {
@@ -590,7 +590,7 @@
         "game_update"
       ],
       "version": "1.26.70",
-      "summary_checked_at": "2026-12-16T06:40:41.750590+00:00"
+      "summary_checked_at": "2026-12-17T00:22:46.678904+00:00"
     },
     {
       "title": "泰拉瑞亚|官方中文|本体+4.6.1升补|NSZ|原版|",

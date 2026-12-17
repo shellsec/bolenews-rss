@@ -1,9 +1,22 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-16T18:08:25.073459+00:00",
+  "generated_at": "2026-12-17T00:22:41.161337+00:00",
   "source_url": "https://gnn.gamer.com.tw/rss.xml",
   "items": [
+    {
+      "title": "《洛克人》系列 40 週年最新作《雙重超載》公布 3rd 宣傳影片 確定 2027 年 4 月推出",
+      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=316964",
+      "published_at": "2026-12-16T23:22:36Z",
+      "source_name": "巴哈姆特 GNN",
+      "language": "zh-Hant",
+      "summary": "CAPCOM 在今日（12/17）清晨播出的《洛克人（ROCKMAN）》系列誕生 39 週年特別節目「Rockman Anniversary Special」中，正式宣布系列最新作《洛克人：雙重超載（ROCKMAN: Dual Override）》將於 2027 年 4 月 23 日推出，同時公開第 3 支宣傳影....",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "evidence": "community",
+      "summary_origin": "publisher_feed_excerpt"
+    },
     {
       "title": "《魔素英雄：勇者刀刀爆》公開代言人 洋蔥首度個人代言化身「勇者天命人」、花絮影片先行釋出",
       "original_url": "https://gnn.gamer.com.tw/detail.php?sn=316963",
@@ -130,10 +143,10 @@
       "summary": "SEGA 世雅宣布，發售中的競速遊戲《索尼克賽車 交叉世界（Sonic Racing: CrossWorlds）》將於台灣時間 12 月 18 日（五）上午 8 時起，舉辦紀念《蓓優妮塔》合作的期間限定特別賽事「蓓優妮塔祭典」，玩家於賽事期間收集祭典點數，即可獲得特別遊戲道具。 來自《蓓優妮塔》系列的暗影魔女「蓓優妮塔」已於今年 11 月 4 日開幕的「賽季 2」中",
       "content": "",
       "image_url": "",
-      "content_scope": "summary",
+      "content_scope": "metadata",
       "evidence": "community",
-      "summary_checked_at": "2026-12-16T18:08:25.414834+00:00",
-      "summary_origin": "publisher_description"
+      "summary_origin": "publisher_description",
+      "summary_checked_at": "2026-12-16T18:08:25.414834+00:00"
     },
     {
       "title": "《怪獸公主》系列同世界觀番外作《怪獸公主：集結！超超超生存大戰略》12/17 上市",
@@ -170,10 +183,10 @@
       "summary": "SEGA 世雅預定於 2027 年 1 月 15 日（五）推出、由人中之龍工作室（RGG Studio）開發的動作冒險遊戲《異於天堂（STRANGER THAN HEAVEN）》今（16）日公開了第二波演員訪談影片，並同步釋出由日本歌手 Ado 演唱的劇中歌曲「Love of our life」音樂影片。 《異於天堂》是由《人中之龍》系列開發團隊打造的原創動作冒險遊戲，以 1915 年、1929 年、1943 年",
       "content": "",
       "image_url": "",
-      "content_scope": "summary",
+      "content_scope": "metadata",
       "evidence": "community",
-      "summary_checked_at": "2026-12-16T18:08:25.940518+00:00",
-      "summary_origin": "publisher_description"
+      "summary_origin": "publisher_description",
+      "summary_checked_at": "2026-12-16T18:08:25.940518+00:00"
     },
     {
       "title": "《沙丘 3》搶先場吸 2.5 萬影迷進場 辛蒂亞「沙蟲舞」嚇翻導演、摩莫亞自爆偷道具做紀念",
@@ -314,10 +327,10 @@
       "summary": "遊戲開發與發行商的網石集團 (Netmarble Corporation) 宣布，旗下大規模吸血鬼風格 MMORPG《VAMPIR：血之繼承者》推出全新更新，加入家族合作內容「召喚儀式」及多項遊戲體驗改善。 族合作內容「召喚儀式」 【以下內容為廠商提供資料原文】 全新「召喚儀式」玩法鼓勵家族成員攜手合作，在禁忌的莊園內召喚並擊敗強大的首領。玩家可透過家",
       "content": "",
       "image_url": "",
-      "content_scope": "summary",
+      "content_scope": "metadata",
       "evidence": "community",
-      "summary_checked_at": "2026-12-16T18:08:26.562631+00:00",
-      "summary_origin": "publisher_description"
+      "summary_origin": "publisher_description",
+      "summary_checked_at": "2026-12-16T18:08:26.562631+00:00"
     },
     {
       "title": "尋找異常恐怖遊戲《Suzuchina 水族館》公布發售日 從無限循環的水族館逃脫",
@@ -834,7 +847,7 @@
       "image_url": "",
       "content_scope": "metadata",
       "evidence": "community",
-      "summary_checked_at": "2026-12-16T18:08:27.094992+00:00"
+      "summary_checked_at": "2026-12-17T00:22:41.735875+00:00"
     },
     {
       "title": "搖滾女王土屋安娜 2027 世界巡迴演唱會台北站 12/19 正式開放售票",
@@ -1305,22 +1318,6 @@
       "content_scope": "summary",
       "evidence": "community",
       "summary_origin": "publisher_feed_excerpt"
-    },
-    {
-      "title": "《數碼寶貝物語 時空異客》大型 DLC「英雄之遺願」公開劇情宣傳影片 揭曉登場角色及聲優陣容",
-      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=316728",
-      "published_at": "2026-12-12T19:45:14Z",
-      "source_name": "巴哈姆特 GNN",
-      "language": "zh-Hant",
-      "summary": "萬代南夢宮娛樂於 12 月 12 日播出的數碼寶貝情報節目「DIGIMON TIMES」Vol.04 中，公開了育成角色扮演遊戲《數碼寶貝物語 時空異客（Digimon Story Time Stranger）》預定於 2027 年推出的大型 DLC「英雄之遺願」最新劇情宣傳影片，一舉揭曉本作登場的人類角色、數....",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "evidence": "community",
-      "summary_origin": "publisher_feed_excerpt",
-      "tags": [
-        "game_update"
-      ]
     }
   ]
 }
