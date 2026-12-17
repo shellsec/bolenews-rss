@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-17T06:19:49.963071+00:00",
+  "generated_at": "2026-12-17T13:32:04.110462+00:00",
   "source_url": "https://www.nintendo.com/tw/topics",
   "items": [
     {
@@ -843,9 +843,9 @@
       "published_at": "",
       "evidence": "community",
       "language": "zh-Hant",
-      "content_scope": "summary",
-      "summary_checked_at": "2026-12-17T06:19:50.433313+00:00",
-      "summary_origin": "publisher_description"
+      "content_scope": "metadata",
+      "summary_origin": "publisher_description",
+      "summary_checked_at": "2026-12-17T06:19:50.433313+00:00"
     },
     {
       "id": "efc04d23408983ba09cc12d4177855973391ee6b53ab28f6ed7aad5c4f4dcd81",
@@ -857,8 +857,22 @@
       "published_at": "",
       "evidence": "community",
       "language": "zh-Hant",
+      "content_scope": "metadata",
+      "summary_origin": "publisher_description",
+      "summary_checked_at": "2026-12-17T06:19:51.108419+00:00"
+    },
+    {
+      "id": "2334d9445778dc0201a33b28a2674f841eb59c6a43796a080b951c56f160400c",
+      "title": "透過體驗版，發現更多遊戲的樂趣！2026.12.17",
+      "original_url": "https://www.nintendo.com/tw/topics/article/7mqYfrM82pQV0cRPfb7sRL",
+      "summary": "透過體驗版，發現更多遊戲的樂趣！",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "evidence": "community",
+      "language": "zh-Hant",
       "content_scope": "summary",
-      "summary_checked_at": "2026-12-17T06:19:51.108419+00:00",
+      "summary_checked_at": "2026-12-17T13:32:04.471995+00:00",
       "summary_origin": "publisher_description"
     }
   ]

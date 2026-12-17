@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-17T06:19:56.333694+00:00",
+  "generated_at": "2026-12-17T13:32:10.313818+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -28,11 +28,57 @@
       "summary_checked_at": "2026-12-17T06:19:52.785238+00:00"
     },
     {
+      "id": "721655b72b2c543329835b694ffed23a9c90df090a2cf892b3f63af0a9dd04ce",
+      "title": "超级马里奥3D大陆|Super Mario 3D Land",
+      "original_url": "https://nsthwj.cn/game/switch/138836",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 Super Mario 3D Land NX 进入游戏 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.1",
+      "updated_at": "2026-12-17T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-17T13:32:06.608791+00:00"
+    },
+    {
+      "id": "2ca163d5d5a4f3d741cf743bccdf271494709ff4ccd6f709ef7a345591648c22",
+      "title": "勇气默示录HD：重制版|Bravely Default: Flying Fairy - HD Remaster中文",
+      "original_url": "https://nsthwj.cn/game/switch/138835",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.2",
+      "updated_at": "2026-12-17T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-17T13:32:07.783415+00:00"
+    },
+    {
       "id": "b970beb9de3e7dcc55c57bec75477bea7d12b250fce5b8622b83d662c912a9e8",
-      "title": "侠盗猎车手6（12.10更新·LarpCity v1.3.0）|Grand Theft Auto VI",
+      "title": "侠盗猎车手6（12.17更新·VODKA v0.7.6+LarpCity双引擎）|Grand Theft Auto VI",
       "original_url": "https://nsthwj.cn/game/pc/138446",
       "source_name": "NS头号玩家 PC",
-      "summary": "《侠盗猎车手6（抢先体验版）》（Grand Theft Auto VI）2026-12-10 重大稳定版升级！Xbox Series X|S v1.0.2.1 本体（官方简中）+ GitHub 官方正式稳定版 LarpCity v1.3.0（同包内置 N卡 + A卡双正式版）！实测原生真实帧率较旧版直接翻倍（RTX 5080 户外稳 52~60 FPS、0 丢帧）、显存占用砍半（约 7.5 GB），原厂内置简体中文 F10 设置菜单与 F9 性能面板，预置离线 DLSS /…",
+      "summary": "《侠盗猎车手6（抢先体验版）》（Grand Theft Auto VI）2026-12-17 双引擎重磅升级！Xbox Series X|S v1.0.2.1 本体（官方简中）+ 官方 VODKA v0.7.6 中文可视化图形启动器（N卡主力，预置全套 8 个 SHA-256 离线运行库）+ 官方 LarpCity v1.3.0 正式稳定版（A卡主力/N卡备选）！同台 RTX 5080 实测 VODKA v0.7.6 户外稳锁 60 FPS、1% Low 飙至 48 FPS、…",
       "summary_origin": "publisher_game_index",
       "content": "",
       "image_url": "",
@@ -45,7 +91,7 @@
       ],
       "category": "discovery",
       "download_status": "not_verified",
-      "version": "v1.3.0",
+      "version": "v0.7.6",
       "updated_at": "2026-12-17T00:00:00+08:00",
       "update_date_precision": "day"
     },
@@ -1400,52 +1446,6 @@
       "summary_checked_at": "2026-12-14T01:09:41.173494+00:00"
     },
     {
-      "id": "239a77bccf166ef4975610253c6f8ce071c4f549d740714c2d356c72bba6f94c",
-      "title": "岩仓咏叹调|岩仓亚里亚|Iwakura Aria中文",
-      "original_url": "https://nsthwj.cn/game/switch/10268",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "岩仓大宅隐藏着不为人知的秘密。刚刚入宅工作的年轻女仆市子一心寻求安全和保障，可她很快就发现自己与岩仓家族的美丽千金产生了纠葛。在这部扣人心弦的悬疑视觉小说中揭露秘密。 日本在战后经历了一段经济快速增长期。有一个女孩恰好在这个时代的社会夹缝中生活。她对前路茫然若迷，只能紧紧抓住最后一丝希望，抓住以岩仓家族女仆身份开启新…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.2",
-      "updated_at": "2026-12-13T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-14T01:09:42.337872+00:00"
-    },
-    {
-      "id": "1ebccf86f13683477a0739be688a9dfad8902c0eaf5f7212175fe662b291b107",
-      "title": "将棋玩得更强：银星将棋DX2|遊んで将棋が強くなる！ 銀星将棋DX2中文",
-      "original_url": "https://nsthwj.cn/game/switch/5685",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "《将棋玩得更强：银星将棋DX2》包括可以学习基本规则的“将棋教室”在内，初学者也能享受的全功能将棋软件升级！ 300万手，从“4段”到“入门”的各种难度设置，各种初学者支持功能等，保留了以前作品的元素，并添加了新功能以进一步提升内容！ [充满新元素] ・ 易于练习的15年级和13年级已添加到计算机的力量。 ・ 显示游…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.1.1",
-      "updated_at": "2026-12-13T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-14T01:09:43.529918+00:00"
-    },
-    {
       "id": "4c2edc2370fb9a24be689a29b047f52eef00b9b54954a1c659660519229ba4df",
       "title": "曼岛TT：边缘竞速3|TT Isle Of Man: Ride on the Edge 3",
       "original_url": "https://nsthwj.cn/game/pc/138788",
@@ -1490,11 +1490,11 @@
       "update_date_precision": "day"
     },
     {
-      "id": "b3aebf307458d494b8c1f63bd2ba8dc324d38f6440d340c8153ecd5c94fc40c3",
-      "title": "指尖连结|ゆびさきコネクション中文",
-      "original_url": "https://nsthwj.cn/game/switch/138790",
+      "id": "239a77bccf166ef4975610253c6f8ce071c4f549d740714c2d356c72bba6f94c",
+      "title": "岩仓咏叹调|岩仓亚里亚|Iwakura Aria中文",
+      "original_url": "https://nsthwj.cn/game/switch/10268",
       "source_name": "NS头号玩家 SWITCH",
-      "summary": "主角原以为成为社会人就能自然拥有女友和快乐学生生活，现实却相反。直到被后辈夏歩点醒，开始主动行动，才迎来与过去不同的风——被美人前辈夸奖、迎来新的相遇。",
+      "summary": "岩仓大宅隐藏着不为人知的秘密。刚刚入宅工作的年轻女仆市子一心寻求安全和保障，可她很快就发现自己与岩仓家族的美丽千金产生了纠葛。在这部扣人心弦的悬疑视觉小说中揭露秘密。 日本在战后经历了一段经济快速增长期。有一个女孩恰好在这个时代的社会夹缝中生活。她对前路茫然若迷，只能紧紧抓住最后一丝希望，抓住以岩仓家族女仆身份开启新…",
       "summary_origin": "publisher_description",
       "content": "",
       "image_url": "",
@@ -1507,10 +1507,10 @@
       ],
       "category": "discovery",
       "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
+      "version": "最新版本：1.0.2",
       "updated_at": "2026-12-13T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-14T01:09:44.707329+00:00"
+      "summary_checked_at": "2026-12-14T01:09:42.337872+00:00"
     },
     {
       "id": "b86a029aad9271b2c6aed85fa90f7094ba0f00715747e662c4859495c13c698a",

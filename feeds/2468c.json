@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-17T06:19:15.915639+00:00",
+  "generated_at": "2026-12-17T13:31:32.231895+00:00",
   "source_url": "https://2468c.com/wp-json/wp/v2/posts?categories=53,65,111,112,141,146,147&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
     {
@@ -37,7 +37,8 @@
         "ps4"
       ],
       "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
+      "source_name": "奥德彪计划 PS4 / PS5",
+      "summary_checked_at": "2026-12-17T13:31:33.786431+00:00"
     },
     {
       "title": "梦工厂 驯龙高手：九界龙族传说 DreamWorks Dragons Legends of The Nine Realms",

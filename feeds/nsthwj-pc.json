@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-17T06:19:54.625696+00:00",
+  "generated_at": "2026-12-17T13:32:08.420441+00:00",
   "source_url": "https://nsthwj.cn/pc",
   "items": [
     {
       "id": "b970beb9de3e7dcc55c57bec75477bea7d12b250fce5b8622b83d662c912a9e8",
-      "title": "侠盗猎车手6（12.10更新·LarpCity v1.3.0）|Grand Theft Auto VI",
+      "title": "侠盗猎车手6（12.17更新·VODKA v0.7.6+LarpCity双引擎）|Grand Theft Auto VI",
       "original_url": "https://nsthwj.cn/game/pc/138446",
       "source_name": "NS头号玩家 PC",
-      "summary": "《侠盗猎车手6（抢先体验版）》（Grand Theft Auto VI）2026-12-10 重大稳定版升级！Xbox Series X|S v1.0.2.1 本体（官方简中）+ GitHub 官方正式稳定版 LarpCity v1.3.0（同包内置 N卡 + A卡双正式版）！实测原生真实帧率较旧版直接翻倍（RTX 5080 户外稳 52~60 FPS、0 丢帧）、显存占用砍半（约 7.5 GB），原厂内置简体中文 F10 设置菜单与 F9 性能面板，预置离线 DLSS /…",
+      "summary": "《侠盗猎车手6（抢先体验版）》（Grand Theft Auto VI）2026-12-17 双引擎重磅升级！Xbox Series X|S v1.0.2.1 本体（官方简中）+ 官方 VODKA v0.7.6 中文可视化图形启动器（N卡主力，预置全套 8 个 SHA-256 离线运行库）+ 官方 LarpCity v1.3.0 正式稳定版（A卡主力/N卡备选）！同台 RTX 5080 实测 VODKA v0.7.6 户外稳锁 60 FPS、1% Low 飙至 48 FPS、…",
       "summary_origin": "publisher_game_index",
       "content": "",
       "image_url": "",
@@ -22,7 +22,7 @@
       ],
       "category": "discovery",
       "download_status": "not_verified",
-      "version": "v1.3.0",
+      "version": "v0.7.6",
       "updated_at": "2026-12-17T00:00:00+08:00",
       "update_date_precision": "day"
     },

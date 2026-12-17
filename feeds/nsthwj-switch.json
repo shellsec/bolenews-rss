@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-17T06:19:51.481852+00:00",
+  "generated_at": "2026-12-17T13:32:04.870195+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -26,6 +26,52 @@
       "updated_at": "2026-12-17T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-17T06:19:52.785238+00:00"
+    },
+    {
+      "id": "721655b72b2c543329835b694ffed23a9c90df090a2cf892b3f63af0a9dd04ce",
+      "title": "超级马里奥3D大陆|Super Mario 3D Land",
+      "original_url": "https://nsthwj.cn/game/switch/138836",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 Super Mario 3D Land NX 进入游戏 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.1",
+      "updated_at": "2026-12-17T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-17T13:32:06.608791+00:00"
+    },
+    {
+      "id": "2ca163d5d5a4f3d741cf743bccdf271494709ff4ccd6f709ef7a345591648c22",
+      "title": "勇气默示录HD：重制版|Bravely Default: Flying Fairy - HD Remaster中文",
+      "original_url": "https://nsthwj.cn/game/switch/138835",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.2",
+      "updated_at": "2026-12-17T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-17T13:32:07.783415+00:00"
     },
     {
       "id": "b1f3c7516161cce87edf950f44520ddff41471ee153ffd2bd5bd9138696d1947",
@@ -2257,52 +2303,6 @@
       "updated_at": "2026-12-05T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-06T10:36:55.284986+00:00"
-    },
-    {
-      "id": "28a6430ba4ef20ce7f6eeee940575fce20f501b4f8614d31cb214559f6776d40",
-      "title": "新绝代双骄：前传|Xin Juedai Shuangjiao: Qianzhuan中文",
-      "original_url": "https://nsthwj.cn/game/switch/138610",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "《新绝代双骄前传》的故事背景发生在系列第一代《新绝代双骄》的十八年前。之所以叫做前传，是因为那时候我们熟悉的小鱼儿，花无缺等人都还没有出生，故事讲述的是他们的两位父辈：天下第一神剑燕南天，天下第一美男子玉郎江枫两人由相逢相知而结成生死莫逆的故事。透过丰富的剧情与游戏性，玩家们将感受更多来自新绝代双骄世界的感动。 乱世…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-05T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-06T10:36:56.212657+00:00"
-    },
-    {
-      "id": "95778d464bf1068579a3aced47ebf5699b93acc73114a6efb78245aefc85d8b9",
-      "title": "直到那时|Until Then中文",
-      "original_url": "https://nsthwj.cn/game/switch/11537",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "《直到那时》在一个仍在从灾难中恢复的世界里，马克·博尔哈和他的朋友们在高中新学年的欢乐和痛苦中穿行。在典型的青少年卧室里醒来，练习钢琴，争分夺秒地完成作业，建立（和燃烧）关系，回忆高中生活的日常不安全感。 也就是说，直到一场决定性的会议引发连锁反应，颠覆了马克的生活。人们消失了，记忆变得不可靠。在这场叙事冒险中，马克…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.9",
-      "updated_at": "2026-12-04T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-04T10:22:33.798914+00:00"
     }
   ]
 }
