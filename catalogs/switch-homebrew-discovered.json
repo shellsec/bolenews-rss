@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "config_version": 24,
+  "config_version": 25,
   "min_app_version": "0.1.4",
-  "generated_at": "2026-12-15T15:37:25.796768+00:00",
+  "generated_at": "2026-12-17T01:53:16.784622+00:00",
   "sources": [
     {
       "id": "gh-homebrew-287271987",
@@ -978,6 +978,23 @@
       "name": "twinlead",
       "url": "https://github.com/rickz0rz/twinlead/releases.atom",
       "repo": "rickz0rz/twinlead",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "switch1"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1406253696",
+      "name": "switchflix",
+      "url": "https://github.com/zhtipu/switchflix/releases.atom",
+      "repo": "zhtipu/switchflix",
       "category": "homebrew",
       "language": "en",
       "platforms": [
