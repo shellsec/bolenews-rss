@@ -1,9 +1,193 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-17T19:08:20.568451+00:00",
+  "generated_at": "2026-12-18T02:31:22.225160+00:00",
   "source_url": "https://vip.gamers520.com/wp-json/wp/v2/posts?categories=2&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "恶魔城 贝尔蒙特的诅咒|官方中文|本体+1.1.5升补+2DLC|NSP|",
+      "original_url": "https://vip.gamers520.com/123961.html",
+      "published_at": "2026-12-17T21:10:01Z",
+      "summary": "Castlevania: Belmont’s Curse 发行日期：2026 年 10 月 14 日 游戏类型：动作 / 角色扮演 语言支持：简体中文 / 多国语言 游戏简介鲜红的诅咒，会 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-18T02:03:04Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.1.5"
+    },
+    {
+      "title": "卡片召唤师 起源 Culdcept Begins|官方中文|NSP|",
+      "original_url": "https://vip.gamers520.com/152591.html",
+      "published_at": "2026-12-17T21:01:01Z",
+      "summary": "融合了桌游与卡牌游戏的传奇作品 《Culdcept》。 新颖且独一无二的游戏系统，自发售之初便让众多玩家为之狂热。 玩家将化身为能够自由操控卡牌的 <召唤师>，倾尽运气与策略， 凭借运气与 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-18T02:03:01Z",
+      "platform": [
+        "switch1"
+      ]
+    },
+    {
+      "title": "战锤幸存者 Warhammer Survivors|官方中文|本体+3.0.3升补|NSP|",
+      "original_url": "https://vip.gamers520.com/125740.html",
+      "published_at": "2026-12-17T21:01:19Z",
+      "summary": "Warhammer Survivors 《战锤幸存者》是由《Warhammer 40,000 Boltgun》开发者打造的暗黑风逆弹幕射击幸存者类游戏。游戏中有超过40位来自《战锤40,000》和《战 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-18T02:02:57Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "3.0.3"
+    },
+    {
+      "title": "潜水员戴夫|官方中文|本体+1.0.6.1285升补+6DLC|NSP|",
+      "original_url": "https://vip.gamers520.com/64677.html",
+      "published_at": "2026-12-17T21:03:43Z",
+      "summary": "欢迎访问以神秘蓝洞为背景的海洋冒险游戏【潜水员戴夫 DAVE THE DIVER】。 白天在美丽的大海里打鱼，晚上经营寿司店赚钱。 伴随着个性强的同事们的故事展开的海底谜团。神秘又崭新的乐趣正在等着您 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-18T02:02:51Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.0.6.1285"
+    },
+    {
+      "title": "VTuber的Q.Q with VTubers|官方中文|NSP|",
+      "original_url": "https://vip.gamers520.com/152595.html",
+      "published_at": "2026-12-17T21:00:04Z",
+      "summary": "全新“Q:重置”物理谜题系列! 挑战由20多名精通Q的VTUB用户创作的奇异而复杂的谜题! 最新一期的基于物理的谜题惊艳游戏《Q REMASTERED》,主要在日本流媒体中迅速崛起,现已登陆Ninte …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-18T02:02:48Z",
+      "platform": [
+        "switch1"
+      ]
+    },
+    {
+      "title": "乐高派对 LEGO Party!|官方中文|本体+1.7.17升补+1DLC|NSP|",
+      "original_url": "https://vip.gamers520.com/100214.html",
+      "published_at": "2026-12-17T21:05:46Z",
+      "summary": "《LEGO® Party！》是一款天马行空的4人派对游戏！在各种主题的搞怪挑战区域与60种爆笑小游戏中与好友们同台竞技，在来自Pirates、Space、NINJAGO®等备受喜爱的LEGO系列场景中 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-18T02:02:45Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.7.17"
+    },
+    {
+      "title": "戴帽子的猫 雨天大乱斗|官方中文|NSP|",
+      "original_url": "https://vip.gamers520.com/152598.html",
+      "published_at": "2026-12-17T21:06:25Z",
+      "summary": "The Cat in the Hat: Rainy Day Mayhem 加入你最喜欢的医生。在18个精彩小游戏和挑战中出演苏斯角色。你的家即将充满笑声、呻吟和壮丽的混乱。 戴帽子的猫曾说:“玩得开心 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-18T02:02:42Z",
+      "platform": [
+        "switch1"
+      ]
+    },
+    {
+      "title": "我的世界 基岩版|官方中文|本体+1.26.71升补|NSZ|原版|",
+      "original_url": "https://vip.gamers520.com/7500.html",
+      "published_at": "2026-12-17T21:08:25Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-18T02:02:39Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.26.71",
+      "summary_checked_at": "2026-12-18T02:31:24.619066+00:00"
+    },
+    {
+      "title": "凯蒂猫 派对乐园 Hello Kitty: Party Land|官方中文|NSP|",
+      "original_url": "https://vip.gamers520.com/152601.html",
+      "published_at": "2026-12-17T21:02:15Z",
+      "summary": "与心在一起。 参加派对,与深受喜爱的桑里奥角色携手,共同参与各种精彩迷你游戏。 • 沉浸于桑里奥宇宙 认识145位深受喜爱的人物,并收藏他们的贴纸!与16个可玩的Sanrio角色之一合作,扮演你自己的 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-18T02:02:34Z",
+      "platform": [
+        "switch1"
+      ]
+    },
+    {
+      "title": "空洞骑士 丝之歌|豪华中文|本体+1.1.33404升补|NSP|原版|",
+      "original_url": "https://vip.gamers520.com/98894.html",
+      "published_at": "2026-12-17T22:50:22Z",
+      "summary": "空洞骑士 丝之歌 Hollow Knight Silksong 探索《空洞骑士：丝之歌》中庞大的诅咒王国！在这个由丝线与歌声统治的地下世界中，攀登顶峰的旅途，亦是探索、战斗与生存的考验。 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-18T02:02:00Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.1.33404"
+    },
     {
       "title": "苍蓝雷霆 GUNVOLT 三棱合极版 Azure Striker|官方中文|本体+2.1.3升补|NSZ|原版|",
       "original_url": "https://vip.gamers520.com/96643.html",
@@ -637,26 +821,6 @@
       "version": "1.1.5"
     },
     {
-      "title": "空洞骑士 丝之歌|豪华中文|本体+1.1.33182升补|NSP|原版|",
-      "original_url": "https://vip.gamers520.com/98894.html",
-      "published_at": "2026-12-11T22:10:22Z",
-      "summary": "空洞骑士 丝之歌 Hollow Knight Silksong 探索《空洞骑士：丝之歌》中庞大的诅咒王国！在这个由丝线与歌声统治的地下世界中，攀登顶峰的旅途，亦是探索、战斗与生存的考验。 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-12-12T02:31:15Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.1.33182"
-    },
-    {
       "title": "武林群侠传|官方中文|移植版|",
       "original_url": "https://vip.gamers520.com/147536.html",
       "published_at": "2026-12-11T22:00:14Z",
@@ -705,26 +869,6 @@
       ]
     },
     {
-      "title": "我的世界 基岩版|官方中文|本体+1.26.70升补|NSZ|原版|",
-      "original_url": "https://vip.gamers520.com/7500.html",
-      "published_at": "2026-12-10T22:00:25Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-11T02:15:39Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.26.70",
-      "summary_checked_at": "2026-12-17T00:22:46.678904+00:00"
-    },
-    {
       "title": "泰拉瑞亚|官方中文|本体+4.6.1升补|NSZ|原版|",
       "original_url": "https://vip.gamers520.com/27194.html",
       "published_at": "2026-12-10T22:01:17Z",
@@ -743,26 +887,6 @@
         "game_update"
       ],
       "version": "4.6.1"
-    },
-    {
-      "title": "战锤幸存者 Warhammer Survivors|官方中文|本体+3.0.0升补|NSP|",
-      "original_url": "https://vip.gamers520.com/125740.html",
-      "published_at": "2026-12-10T22:03:19Z",
-      "summary": "Warhammer Survivors 《战锤幸存者》是由《Warhammer 40,000 Boltgun》开发者打造的暗黑风逆弹幕射击幸存者类游戏。游戏中有超过40位来自《战锤40,000》和《战 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-12-11T02:15:35Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "3.0.0"
     },
     {
       "title": "雷顿教授与蒸汽新世界|官方中文|本体+1.0.1升补+1DLC|NSP|",
@@ -1728,138 +1852,6 @@
       "evidence": "community",
       "summary_origin": "publisher_excerpt",
       "updated_at": "2026-11-30T03:42:21Z",
-      "platform": [
-        "switch1"
-      ]
-    },
-    {
-      "title": "刀剑封魔录|官方中文|移植版|",
-      "original_url": "https://vip.gamers520.com/127007.html",
-      "published_at": "2026-11-29T22:02:16Z",
-      "summary": "速度快，拥有灵巧的身法让敌人不易击中同时能准确攻击敌人； 能形成高连击数的攻击，并拥有华丽的腿技； 所使用的刀法不求一刀致命旦求破坏敌人的肢体使其丧失攻击能力； 是唯一会辅助技能的角色。缺点是攻击力较 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-30T03:42:19Z",
-      "platform": [
-        "switch1"
-      ]
-    },
-    {
-      "title": "电锯甜心 重制(RePOP)|豪华中文|本体+1.22升补|NSZ|原版|",
-      "original_url": "https://vip.gamers520.com/82001.html",
-      "published_at": "2026-11-27T22:00:22Z",
-      "summary": "下载在底部 传说中的僵尸猎人朱丽叶以4K分辨率回归！ 名称: LOLLIPOP CHAINSAW RePOP（电锯甜心 重制） 关于这款游戏 無需說明！直觀享受殭屍狩獵的樂趣！！那位傳說中的殭屍獵人茱 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-28T03:19:55Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.22"
-    },
-    {
-      "title": "喵斯快跑|官方中文|本体+6.9.0升补+2DLC|NSZ|原版|",
-      "original_url": "https://vip.gamers520.com/6990.html",
-      "published_at": "2026-11-27T22:00:42Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-11-28T03:19:52Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "6.9.0",
-      "summary_checked_at": "2026-12-16T18:08:31.230958+00:00"
-    },
-    {
-      "title": "无人深空|官方中文|本体+7.15.0升补|NSZ|原版|",
-      "original_url": "https://vip.gamers520.com/42700.html",
-      "published_at": "2026-11-27T22:00:00Z",
-      "summary": "无人深空 No Man’s Sky ‘无人之地’从经典科幻小说中汲取灵感，囊括了大众喜爱的冒险和天马行空等元素。呈现给玩家一个充满独特行星和生命形式的星系。游戏中危机重重，无尽的探索等着你 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-28T03:19:50Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "7.15.0"
-    },
-    {
-      "title": "秋叶原迷踪 AKIBA LOST|官方中文|本体+1.0.6升补|NSP|",
-      "original_url": "https://vip.gamers520.com/122232.html",
-      "published_at": "2026-11-27T22:00:14Z",
-      "summary": "十三年前，秋叶原发生了六名少女失踪的未解之谜——“秋叶原神隐事件”。新城大辉宣布以此为题材制作一款真人实拍游戏。 被召集出演的六位女性，正是象征日本亚文化圣地“秋叶原”的多彩人物。然而，她们本应演绎的 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-28T03:19:48Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.0.6"
-    },
-    {
-      "title": "农场营地 Farming Camp|官方中文|本体+1.0.4升补|NSZ|",
-      "original_url": "https://vip.gamers520.com/123054.html",
-      "published_at": "2026-11-26T22:00:54Z",
-      "summary": "每年夏天，恒树农业营都会寻找下一任最优秀的恒树农夫，此人会把农业拉高到新的水平。 年轻的亚历山德拉怀揣着对美好未来的憧憬而参赛，力争夺得冠军。但她必须面对同龄人的较量，并探索成为恒树农夫的意义",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-27T03:03:16Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.0.4"
-    },
-    {
-      "title": "轩辕剑外传 汉之云|官方中文|移植版|",
-      "original_url": "https://vip.gamers520.com/126747.html",
-      "published_at": "2026-11-25T22:00:10Z",
-      "summary": "《轩辕剑外传 汉之云》是一款单人回合制角色扮演游戏，游戏背景设定为英雄辈出的三国乱世。本作与《轩辕剑伍 一剑凌云山海情》、《轩辕剑外传 云之遥》合称「轩辕剑伍系列三部曲」。《轩辕剑外传 汉之云》故事发 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-26T00:05:18Z",
       "platform": [
         "switch1"
       ]

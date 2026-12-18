@@ -1,9 +1,112 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-17T22:55:00.318639+00:00",
+  "generated_at": "2026-12-18T02:31:18.338699+00:00",
   "source_url": "https://2468c.com/wp-json/wp/v2/posts?categories=53,65,111,112,141,146,147&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "超级疯狂节奏城堡.Super Crazy Rhythm Castle",
+      "original_url": "https://2468c.com/107551.html",
+      "published_at": "2026-12-18T01:25:29Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-18T01:58:01Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5",
+      "summary_checked_at": "2026-12-18T02:31:20.095004+00:00"
+    },
+    {
+      "title": "法外枭雄：滚石城. Crime Boss Rockay City",
+      "original_url": "https://2468c.com/100619.html",
+      "published_at": "2026-12-18T01:50:57Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-18T01:51:49Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "系统之魂 System of Souls",
+      "original_url": "https://2468c.com/105999.html",
+      "published_at": "2026-12-18T01:35:53Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-18T01:47:58Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "铁血联盟3.Jagged Alliance 3",
+      "original_url": "https://2468c.com/113413.html",
+      "published_at": "2026-12-18T01:42:51Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-18T01:43:32Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "八方旅人2.Octopath Traveler II",
+      "original_url": "https://2468c.com/100256.html",
+      "published_at": "2026-12-18T01:32:28Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-18T01:34:15Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "失落天堂 Paradise Lost",
+      "original_url": "https://2468c.com/122745.html",
+      "published_at": "2026-12-18T01:29:51Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-18T01:29:51Z",
+      "platform": [
+        "ps4"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
     {
       "title": "Legacy of Kain Defiance Remastered Deluxe Edition 凯恩的遗产：挑战 – 重制豪华版",
       "original_url": "https://2468c.com/122731.html",
@@ -1622,114 +1725,6 @@
       ],
       "category": "hot",
       "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "地狱男爵：怀尔德之网 Hellboy: Web of Wyrd",
-      "original_url": "https://2468c.com/107479.html",
-      "published_at": "2026-12-05T01:50:47Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-05T01:51:50Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-12-05T01:56:12.105070+00:00"
-    },
-    {
-      "title": "寂静岭：短讯.Silent Hill: The Short Message",
-      "original_url": "https://2468c.com/105964.html",
-      "published_at": "2026-12-05T01:48:49Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-05T01:49:30Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-12-05T10:56:02.996977+00:00"
-    },
-    {
-      "title": "蓝精灵卡丁车.Smurfs Karting",
-      "original_url": "https://2468c.com/107483.html",
-      "published_at": "2026-12-05T01:46:24Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-05T01:47:23Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-12-05T19:25:00.701815+00:00"
-    },
-    {
-      "title": "蓝精灵2：绿石之囚.The Smurfs 2: The Prisoner of the Green Stone",
-      "original_url": "https://2468c.com/107467.html",
-      "published_at": "2026-12-05T01:44:09Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-05T01:45:45Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-12-06T01:47:23.005437+00:00"
-    },
-    {
-      "title": "蟹蟹寻宝奇遇 Another Crab’s Treasure",
-      "original_url": "https://2468c.com/108508.html",
-      "published_at": "2026-12-05T01:41:24Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-05T01:42:59Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-12-06T10:36:27.212614+00:00"
-    },
-    {
-      "title": "德米欧 x 龙与地下城：战痕 Demeo x Dungeons and Dragons Battlemarked",
-      "original_url": "https://2468c.com/122542.html",
-      "published_at": "2026-12-05T01:29:57Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-05T01:29:57Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-12-06T19:24:11.832036+00:00"
     }
   ]
 }
