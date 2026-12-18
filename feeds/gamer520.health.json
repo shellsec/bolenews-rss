@@ -1,6 +1,17 @@
 {
   "source": "gamer520",
-  "attempted_at": "2026-12-18T09:52:19.306532+00:00",
-  "status": "unavailable",
-  "error": "Remote end closed connection without response"
+  "attempted_at": "2026-12-18T16:23:03.676515+00:00",
+  "status": "ok",
+  "summary_count": 95,
+  "summary_attempts": 5,
+  "summary_missing": 5,
+  "summary_errors": [],
+  "count": 100,
+  "fetched_count": 101,
+  "retained_count": 1,
+  "input_urls": [
+    "https://vip.gamers520.com/wp-json/wp/v2/posts?categories=2&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
+    "https://vip.gamers520.com/wp-json/wp/v2/posts?categories=2&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt&orderby=modified&order=desc"
+  ],
+  "dropped_by_limit": 2
 }

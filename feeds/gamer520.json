@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-18T02:31:22.225160+00:00",
+  "generated_at": "2026-12-18T16:23:03.676515+00:00",
   "source_url": "https://vip.gamers520.com/wp-json/wp/v2/posts?categories=2&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
     {
@@ -150,7 +150,7 @@
         "game_update"
       ],
       "version": "1.26.71",
-      "summary_checked_at": "2026-12-18T02:31:24.619066+00:00"
+      "summary_checked_at": "2026-12-18T16:23:09.274555+00:00"
     },
     {
       "title": "凯蒂猫 派对乐园 Hello Kitty: Party Land|官方中文|NSP|",
@@ -226,7 +226,7 @@
         "game_update"
       ],
       "version": "1.0.5",
-      "summary_checked_at": "2026-12-17T13:31:37.615083+00:00"
+      "summary_checked_at": "2026-12-18T16:23:07.921477+00:00"
     },
     {
       "title": "又一个僵尸幸存者|官方中文|NSP|",
@@ -622,7 +622,7 @@
         "game_update"
       ],
       "version": "1.0.3",
-      "summary_checked_at": "2026-12-17T06:19:25.937039+00:00"
+      "summary_checked_at": "2026-12-18T16:23:07.269835+00:00"
     },
     {
       "title": "生化奇兵2 重制版|官方中文|本体+1.0.3升补|NSP|",
@@ -642,7 +642,7 @@
         "game_update"
       ],
       "version": "1.0.3",
-      "summary_checked_at": "2026-12-17T19:08:23.162916+00:00"
+      "summary_checked_at": "2026-12-18T16:23:08.580115+00:00"
     },
     {
       "title": "生化奇兵 重制版 BioShock Remastered|官方中文|本体+1.0.3升补+1DLC|NSP|",
@@ -1118,7 +1118,7 @@
       "platform": [
         "switch1"
       ],
-      "summary_checked_at": "2026-12-16T06:40:43.774774+00:00"
+      "summary_checked_at": "2026-12-18T16:23:06.591009+00:00"
     },
     {
       "title": "星之侵略者 StarVaders|官方中文|本体+1.0.3升补|NSP|",

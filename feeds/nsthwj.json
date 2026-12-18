@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-18T09:52:47.728462+00:00",
+  "generated_at": "2026-12-18T16:23:43.461605+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -49,6 +49,75 @@
       "updated_at": "2026-12-18T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-18T09:52:41.938643+00:00"
+    },
+    {
+      "id": "f861431a713091b5217641ae895f90148619da433486ed2d639ca84e776a70cf",
+      "title": "银河战队|Salamander HD中文",
+      "original_url": "https://nsthwj.cn/game/switch/138855",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 nsp前端拖入5盘安装 2.回到桌面打开游戏选择游戏按 A 键打开 3.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.0.1",
+      "updated_at": "2026-12-18T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-18T16:23:36.547499+00:00"
+    },
+    {
+      "id": "a0e43b4656bf78ef731750ae4eca94557c5765d65ed04b8c6e3770ffeccd0d69",
+      "title": "生化危机：雇佣兵3D|Resident Evil: The Mercenaries 3D",
+      "original_url": "https://nsthwj.cn/game/switch/138853",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后将两个文件夹覆盖到1盘根目录 nsp前端拖入5盘安装 2.回到桌面打开游戏选择游戏按 A 键打开 3.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-18T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-18T16:23:37.741438+00:00"
+    },
+    {
+      "id": "2a94f773a58d6e3230b225fabdc4e9ebf26c082e579917c8eec2aabb63d74a2b",
+      "title": "流景之海的艾佩莉娅|流景の海のアペイリア中文",
+      "original_url": "https://nsthwj.cn/game/switch/138850",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "2045 年冬，双叶学园萌 AI 研究会所属的桐岛零一，在一次偶然下成功开发出拥有自我意识的人工智能艾佩莉雅（アペイリア）。因为「想触碰你」，零一和研究会成员们开始寻找能接触数据化她的方法，最终利用艾佩莉雅的机能，做出了完全潜入型 VRMMO 『Second（セカンド）』—— 一个融合剑、魔法与科学的假想世界，成为他…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-18T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-18T16:23:38.954404+00:00"
     },
     {
       "id": "b970beb9de3e7dcc55c57bec75477bea7d12b250fce5b8622b83d662c912a9e8",
@@ -205,7 +274,7 @@
       "version": "Build.23856004",
       "updated_at": "2026-12-18T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-18T09:52:46.850199+00:00"
+      "summary_checked_at": "2026-12-18T16:23:42.265565+00:00"
     },
     {
       "id": "e19e751d85bbbdb5c0214e43ecea8f6b0177f484a24bbf51ff2631a12623fee4",
@@ -1444,75 +1513,6 @@
       "updated_at": "2026-12-13T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-13T08:45:55.022491+00:00"
-    },
-    {
-      "id": "2fcf5900091376c2db1d014aed13012e5e0aa8fb8dc9fecb8ee5e0dcbcee4f30",
-      "title": "安吉洛和德蒙：一个地狱般的任务|Angelo and Deemon: One Hell of a Quest中文",
-      "original_url": "https://nsthwj.cn/game/switch/5514",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "《安吉洛和德蒙：一个地狱般的任务》一次雷击引发了一系列令人惊叹的事件，一位博主跟随死神来到地狱。 Angelo 的频道深受点赞和观看量不足的困扰。他需要他们。不惜一切代价。决定用死神来记录他的另一个世界的旅程，他希望他能创造出有史以来最流行、最喜欢、最炒作的视频。 对安杰洛来说不幸的是，那个世界就是地狱。而且这里住着…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-13T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-13T08:45:56.402818+00:00"
-    },
-    {
-      "id": "8e17720f1fa130085c84767671d45e4cefbf1138e86846e5a896be4f08d81b09",
-      "title": "霰弹枪国王：终局将死|Shotgun King: The Final Checkmate中文",
-      "original_url": "https://nsthwj.cn/game/switch/8483",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "《霰弹枪国王：终局将死》独特的回合制策略roguelike 国际象棋，但你用皇家猎枪取代了你的整个军队。一个独特的策略roguelike基于永恒的经典支票簿。 你是黑国王，但你所有的军队都向白人靠拢了，只剩下你的皇家猎枪和受伤的骄傲。 是时候教那些白人害怕霰弹枪王了。 主要功能： -明智地选择：每回合，你可以移动你的…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.5",
-      "updated_at": "2026-12-13T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-13T08:45:57.427126+00:00"
-    },
-    {
-      "id": "3d73400e89189b80fe143e2f80a9152305b8b331f9ea085ab5a9a9ce43160b12",
-      "title": "雨袭|大雨滂沱|Rainswept中文",
-      "original_url": "https://nsthwj.cn/game/switch/3868",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "一款别具艺术风格的第三人称冒险解谜游戏。它有关于爱情、亲情和一些没有解开的创伤，玩家需要帮助侦探了解小镇上一对看似自杀的夫妇身后留下的疑点。 优秀的文本和独到的艺术手法将为我们带来一段暗藏玄机的冒险故事。",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.5",
-      "updated_at": "2026-12-13T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-13T08:45:58.445797+00:00"
     },
     {
       "id": "b86a029aad9271b2c6aed85fa90f7094ba0f00715747e662c4859495c13c698a",

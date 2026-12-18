@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-18T09:52:38.925390+00:00",
+  "generated_at": "2026-12-18T16:23:34.610494+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -49,6 +49,75 @@
       "updated_at": "2026-12-18T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-18T09:52:41.938643+00:00"
+    },
+    {
+      "id": "f861431a713091b5217641ae895f90148619da433486ed2d639ca84e776a70cf",
+      "title": "银河战队|Salamander HD中文",
+      "original_url": "https://nsthwj.cn/game/switch/138855",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 nsp前端拖入5盘安装 2.回到桌面打开游戏选择游戏按 A 键打开 3.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.0.1",
+      "updated_at": "2026-12-18T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-18T16:23:36.547499+00:00"
+    },
+    {
+      "id": "a0e43b4656bf78ef731750ae4eca94557c5765d65ed04b8c6e3770ffeccd0d69",
+      "title": "生化危机：雇佣兵3D|Resident Evil: The Mercenaries 3D",
+      "original_url": "https://nsthwj.cn/game/switch/138853",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后将两个文件夹覆盖到1盘根目录 nsp前端拖入5盘安装 2.回到桌面打开游戏选择游戏按 A 键打开 3.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-18T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-18T16:23:37.741438+00:00"
+    },
+    {
+      "id": "2a94f773a58d6e3230b225fabdc4e9ebf26c082e579917c8eec2aabb63d74a2b",
+      "title": "流景之海的艾佩莉娅|流景の海のアペイリア中文",
+      "original_url": "https://nsthwj.cn/game/switch/138850",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "2045 年冬，双叶学园萌 AI 研究会所属的桐岛零一，在一次偶然下成功开发出拥有自我意识的人工智能艾佩莉雅（アペイリア）。因为「想触碰你」，零一和研究会成员们开始寻找能接触数据化她的方法，最终利用艾佩莉雅的机能，做出了完全潜入型 VRMMO 『Second（セカンド）』—— 一个融合剑、魔法与科学的假想世界，成为他…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-18T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-18T16:23:38.954404+00:00"
     },
     {
       "id": "e19e751d85bbbdb5c0214e43ecea8f6b0177f484a24bbf51ff2631a12623fee4",
@@ -2234,75 +2303,6 @@
       "updated_at": "2026-12-05T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-05T19:25:27.959146+00:00"
-    },
-    {
-      "id": "38715b954cd7f1edba9b0d8f757210177502e6a842aed8ee2e4b74b9ffb4107b",
-      "title": "新绝代双骄2|Xin Juedai Shuangjiao 2中文",
-      "original_url": "https://nsthwj.cn/game/switch/138601",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "小鱼儿的痞，花无缺的柔，你一定要亲身体验… “男的不坏，女的不爱”，若是把这句话套用到被三四个女生追的小鱼儿身上，那只对了一半而已。为什么呢？小鱼儿真的是坏到骨子里了吗？不尽然喔！尽管他经常表现得像个无情无义的坏蛋，有时他只是不愿在别人面前表现得像个好人而已，在自己喜欢的女孩面前，更是把自己装成像是一个大坏蛋… 反观…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-05T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-05T19:25:29.039948+00:00"
-    },
-    {
-      "id": "392245edd77ecaf61094a1fc24003890b09d3350674b5501a70a5c4b5d665e89",
-      "title": "新绝代双骄|Xin Juedai Shuangjiao中文",
-      "original_url": "https://nsthwj.cn/game/switch/138598",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "花无缺，移花宫“明玉诀”传人，在“邀月”、“怜星”两位宫主的调教之下，尽得移花宫中绝世武学精髓；温文儒雅、玉树临风，是集人间美好于一身的翩翩贵公子。 江小鱼，自诩“天下第一聪明人”，在恶人谷“十大恶人”调教之下，自幼即看尽天下险恶奸狡，养就他机伶滑溜、吊儿啷当的性格；智计无双、骗术一流，经常表现得自己像个无情无义的坏…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-05T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-05T19:25:30.185471+00:00"
-    },
-    {
-      "id": "cfc2f6a7270ba674af809fec0a371e92783ab2e3de48db77aa30be2556e332b8",
-      "title": "使命召唤：现代战争3|Call of Duty: Modern Warfare 3中文",
-      "original_url": "https://nsthwj.cn/game/switch/138606",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "Modern Warfare®回来了。史上最畅销的第一人称动作系列游戏，带来了\"Call of Duty®: Modern Warfare® 2\"的史诗般续篇，多人游玩的\"Game of the Year\"。 在世界最黑暗的时刻，你是否愿意尽自己所能完成必须的使命？准备好投入只有 Call of Duty 才能为您带…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0",
-      "updated_at": "2026-12-05T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-05T19:25:31.524619+00:00"
     }
   ]
 }
