@@ -1,9 +1,32 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-18T16:23:43.461605+00:00",
+  "generated_at": "2026-12-18T20:42:31.822177+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
+    {
+      "id": "329917fc83f8629d90931e0012c4f5ea5836d096ba288167d99f7083d375ccd5",
+      "title": "生化危机：代号维罗妮卡X|Resident Evil Code: Veronica X中文国语版",
+      "original_url": "https://nsthwj.cn/game/switch/138857",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "在《生化危机 2》的事件发生三个月后，克莱尔·雷德菲尔德依然在寻找她的兄弟克里斯。 她潜入安布雷拉公司位于巴黎的总部，却被捕并击昏。当她醒来时，发现自己身处一座偏远岛屿的监狱中。幸运的是，她被一名友好的守卫救出，但随之而来的问题接踵而至。岛上不仅遭到未知袭击者的攻击，还发生了 T 病毒的再次爆发，整个岛屿布满了僵尸和…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-19T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-18T20:42:27.181008+00:00"
+    },
     {
       "id": "7390b67e6a691b293cd390f075a0f9dc4e7048c946acde230e4654d8e94539e8",
       "title": "天河传说|Legend of Skyriver中文",
@@ -274,7 +297,7 @@
       "version": "Build.23856004",
       "updated_at": "2026-12-18T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-18T16:23:42.265565+00:00"
+      "summary_checked_at": "2026-12-18T20:42:30.655673+00:00"
     },
     {
       "id": "e19e751d85bbbdb5c0214e43ecea8f6b0177f484a24bbf51ff2631a12623fee4",
@@ -1490,29 +1513,6 @@
       "updated_at": "2026-12-13T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-13T08:45:53.645941+00:00"
-    },
-    {
-      "id": "9be8eb3b22c1e0968afb3025cba61c18a8ff351eaf762c57b02cc22b99e20595",
-      "title": "地牢战争|Dungeon Warfare中文",
-      "original_url": "https://nsthwj.cn/game/switch/10085",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "地牢战争（Dungeon Warfare）是一款极具挑战性的塔防游戏，你将成为一个地牢城主，打倒贪婪的冒险者从而保卫地牢。 当你成功地从讨厌的侵略者手中净化世界各地的地牢后，你将获得强大的陷阱和宏伟的事业。 杀死侵略者，获得经验并永久提升你的陷阱强度。",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.01",
-      "updated_at": "2026-12-13T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-13T08:45:55.022491+00:00"
     },
     {
       "id": "b86a029aad9271b2c6aed85fa90f7094ba0f00715747e662c4859495c13c698a",

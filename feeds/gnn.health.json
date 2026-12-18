@@ -1,9 +1,9 @@
 {
   "source": "gnn",
-  "attempted_at": "2026-12-18T16:23:01.205273+00:00",
+  "attempted_at": "2026-12-18T20:41:54.610295+00:00",
   "status": "ok",
   "summary_count": 100,
-  "summary_attempts": 1,
+  "summary_attempts": 0,
   "summary_missing": 0,
   "summary_errors": [],
   "count": 100,
@@ -12,5 +12,5 @@
   "input_urls": [
     "https://gnn.gamer.com.tw/rss.xml"
   ],
-  "dropped_by_limit": 29
+  "dropped_by_limit": 0
 }

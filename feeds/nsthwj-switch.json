@@ -1,9 +1,32 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-18T16:23:34.610494+00:00",
+  "generated_at": "2026-12-18T20:42:25.228481+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
+    {
+      "id": "329917fc83f8629d90931e0012c4f5ea5836d096ba288167d99f7083d375ccd5",
+      "title": "生化危机：代号维罗妮卡X|Resident Evil Code: Veronica X中文国语版",
+      "original_url": "https://nsthwj.cn/game/switch/138857",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "在《生化危机 2》的事件发生三个月后，克莱尔·雷德菲尔德依然在寻找她的兄弟克里斯。 她潜入安布雷拉公司位于巴黎的总部，却被捕并击昏。当她醒来时，发现自己身处一座偏远岛屿的监狱中。幸运的是，她被一名友好的守卫救出，但随之而来的问题接踵而至。岛上不仅遭到未知袭击者的攻击，还发生了 T 病毒的再次爆发，整个岛屿布满了僵尸和…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-19T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-18T20:42:27.181008+00:00"
+    },
     {
       "id": "7390b67e6a691b293cd390f075a0f9dc4e7048c946acde230e4654d8e94539e8",
       "title": "天河传说|Legend of Skyriver中文",
@@ -2280,29 +2303,6 @@
       "updated_at": "2026-12-05T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-05T19:25:26.568491+00:00"
-    },
-    {
-      "id": "5e8463f2ce233e74bf48c720702343892328999154dd2b9ba18c6271c2aebd41",
-      "title": "新绝代双骄3：明月孤星|Xin Juedai Shuangjiao 3中文",
-      "original_url": "https://nsthwj.cn/game/switch/138603",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "江小鱼与江无缺这对命运乖舛的兄弟，识破了邀月、怜星深亙的毒计后，终於手足相认；彼此也有了幸福的婚姻与家庭，安和的退隐於山林溪涧之间，怎奈命运总嫉妒著幸福的人们，炙烈的仇火正无情的向他们灼烧，看不见的力量，逼使著这对兄弟的后人，重覆著上一代所犯下的错误… 该怎么解开这段纠缠复杂的死结呢？小鱼儿与江无缺究竟与谁成家呢？大…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-05T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-05T19:25:27.959146+00:00"
     }
   ]
 }

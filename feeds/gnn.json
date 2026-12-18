@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-18T16:23:01.205273+00:00",
+  "generated_at": "2026-12-18T20:41:54.610295+00:00",
   "source_url": "https://gnn.gamer.com.tw/rss.xml",
   "items": [
     {
@@ -78,10 +78,10 @@
       "summary": "遊戲週邊品牌 Brook Gaming 蘊榮科技宣布，賽車方向盤轉接器系列最新產品「Ras1ution 3」現已推出。Ras1ution 3 在 PS5 上模擬 Thrustmaster T598 直驅方向盤、Logitech G29 方向盤，支援 PS5、PS4 以及Nintendo Switch 1|2 主機，並相容 MOZA、Logitech、Thrustmaster 等市售熱門方向盤，搭配專屬 App 即可調整力回饋、轉向設定與重新映射按鍵，讓玩家用自己習慣的方向",
       "content": "",
       "image_url": "",
-      "content_scope": "summary",
+      "content_scope": "metadata",
       "evidence": "community",
-      "summary_checked_at": "2026-12-18T16:23:01.784966+00:00",
-      "summary_origin": "publisher_description"
+      "summary_origin": "publisher_description",
+      "summary_checked_at": "2026-12-18T16:23:01.784966+00:00"
     },
     {
       "title": "《仁王 3》DLC 第二彈「天草大亂」正式發布 全新場景「島原」＆終局挑戰登場",
