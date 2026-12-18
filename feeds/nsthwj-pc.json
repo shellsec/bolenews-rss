@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-18T02:31:43.218946+00:00",
+  "generated_at": "2026-12-18T09:52:42.816381+00:00",
   "source_url": "https://nsthwj.cn/pc",
   "items": [
     {
@@ -23,8 +23,143 @@
       "category": "discovery",
       "download_status": "not_verified",
       "version": "v0.7.6",
-      "updated_at": "2026-12-17T00:00:00+08:00",
+      "updated_at": "2026-12-18T00:00:00+08:00",
       "update_date_precision": "day"
+    },
+    {
+      "id": "2b7d8ce65f2f5511d99deab1a55c32294e60047661ab18ef12cb8382c20f0bfb",
+      "title": "塞尔达传说：时之笛重制版|The Legend of Zelda: Ocarina of Time",
+      "original_url": "https://nsthwj.cn/game/pc/138843",
+      "source_name": "NS头号玩家 PC",
+      "summary": "塞尔达传说：时之笛重制版|The Legend of Zelda: Ocarina of Time游戏资料",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Longshot v4.1.0 稳定版（PC 原生重编译）",
+      "updated_at": "2026-12-18T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-18T09:52:44.529506+00:00"
+    },
+    {
+      "id": "e5847a04f25bb734cf25ee92fb412b23a1cfcad9a6fd779ee1cc41fc9982ffbd",
+      "title": "咚奇刚：蕉力全开|Donkey Kong Bananza",
+      "original_url": "https://nsthwj.cn/game/pc/138842",
+      "source_name": "NS头号玩家 PC",
+      "summary": "咚奇刚：蕉力全开|Donkey Kong Bananza游戏资料",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "dkb-pc-recomp v0.5.1（游戏 v3.2.0 + DLC）",
+      "updated_at": "2026-12-18T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-18T09:52:45.686397+00:00"
+    },
+    {
+      "id": "dc253c0175c085848725ff6fe6cebfee6c9bc42db975f9c6a7bfc0722405dcf8",
+      "title": "战争机器：事变日|Gears of War: E-Day",
+      "original_url": "https://nsthwj.cn/game/pc/138841",
+      "source_name": "NS头号玩家 PC",
+      "summary": "沉浸式重温事变日——游戏史上最受赞誉的第三人称射击系列之一，其残酷的起源故事就此展开。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "v20261210",
+      "updated_at": "2026-12-18T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "4d2d1b364d22aea9fd3f86cb3f4cd1485bc3cbfb91e8c38aea9c42549ce9ee27",
+      "title": "控制: 共振数字豪华版|CONTROL Resonant Digital Deluxe Edition",
+      "original_url": "https://nsthwj.cn/game/pc/138840",
+      "source_name": "NS头号玩家 PC",
+      "summary": "畅玩这款惊险刺激的动作冒险角色扮演游戏，探索濒临超自然毁灭、遭扭曲的曼哈顿。释放迪伦·法登的非凡力量，对抗扭曲现实的宇宙威胁，努力守护其人性，并为全人类的存续而战。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "v20261210",
+      "updated_at": "2026-12-18T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "7526214995f62433c15bc86aaebd6fbead4add666926dbd31da5cb3a7eb3d90c",
+      "title": "我的恋爱逃生攻略|Love to Live",
+      "original_url": "https://nsthwj.cn/game/pc/138839",
+      "source_name": "NS头号玩家 PC",
+      "summary": "误入梦境游戏，无法逃离副本就要陷入永远的沉睡？在不同世界相遇的“他”，究竟只是困境中心有灵犀的伙伴，还是存在于遥远记忆里的那个人……穿越梦境之间的恋爱冒险——即将展开！",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.24490575",
+      "updated_at": "2026-12-18T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "7e7e1bca16461ee918944a9c6fdc205ca2e49764fe8dce014a4adc6a78196bf8",
+      "title": "不可以和偶像XXX吗？|Can I Not Fall for Idols?",
+      "original_url": "https://nsthwj.cn/game/pc/138838",
+      "source_name": "NS头号玩家 PC",
+      "summary": "",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.23856004",
+      "updated_at": "2026-12-18T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-18T09:52:46.850199+00:00"
     },
     {
       "id": "7d80afb7537767195c9e70ce022cce90435001d724568274774b41dfc27e6c05",
@@ -2070,138 +2205,6 @@
       "download_status": "not_verified",
       "version": "Build.26955412",
       "updated_at": "2026-12-04T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "21098c93ecac6936d3fb0b0166c250bf738021f73c6ee488c97e18ada45f634a",
-      "title": "黑森林密室：逃脱小队|Fearwoods",
-      "original_url": "https://nsthwj.cn/game/pc/138569",
-      "source_name": "NS头号玩家 PC",
-      "summary": "与朋友一起踏入这片“黑森林密室”，手电筒和罗盘是你们的武器，戏耍那些阴影里的敌人，揭开曾经发生在这里的秘密。作为专业逃脱小队的你们，当了解发生在那个女人身上的故事之后，是会选择拯救她，还是，任由她的诅咒延续？",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27035250",
-      "updated_at": "2026-12-04T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "2bd7b0686fab3c1145074985bc588bfebb56da9de80ce5f62bec941dbd87ff4a",
-      "title": "幻月迷踪|MONOMOON",
-      "original_url": "https://nsthwj.cn/game/pc/138568",
-      "source_name": "NS头号玩家 PC",
-      "summary": "在《MONOMOON: 幻月迷踪》中，前路只为知者与勇者而开。循着月光的指引，你将漫游一个小巧而神秘的开放世界，揭开深藏其中的真相。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.26603815",
-      "updated_at": "2026-12-04T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "2805966af84b85326c5ee3faa743c9a887509a436983f4ec5375f1815a8df559",
-      "title": "战锤40K：战争黎明4|Warhammer 40,000: Dawn of War IV",
-      "original_url": "https://nsthwj.cn/game/pc/138531",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《战锤40K：战争黎明4》（Warhammer 40,000: Dawn of War IV）Build.26978849 官方简体中文成品版：回归经典即时战略根源的战锤40K正统续作！指挥包括系列首次登场的“机械修会”在内的四大独特阵营，横跨 70+ 史诗战役任务，并包含背水一战（Last Stand）与遭遇战模式，已封装为本站官方 V2 签名一键安装包。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.26978849（官方简体中文）",
-      "updated_at": "2026-12-03T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "e3bf75ab1d1649eb0bef8ff9c0daf6babedf1e317b07a40454e0032221b7e7dd",
-      "title": "Hela：鼠鼠奇旅|Hela: of Mice & Magic",
-      "original_url": "https://nsthwj.cn/game/pc/138535",
-      "source_name": "NS头号玩家 PC",
-      "summary": "在这场迷人的3D合作冒险中，以一只勇敢鼠鼠的视角观察这个世界。探索取材于瑞典北部的绝美自然风光，解开各式谜题，在这片温情故事与山野美景交织的土地上，化身传递善意的小小力量。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27034156",
-      "updated_at": "2026-12-03T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "28857bf44441cbe6e35e44d47b8ec0443dd28ea1d6f4c1064af442991b54d850",
-      "title": "赛博骑士：闪点行动|Cyber Knights: Flashpoint",
-      "original_url": "https://nsthwj.cn/game/pc/138534",
-      "source_name": "NS头号玩家 PC",
-      "summary": "赛博朋克题材佣兵 RPG！融合回合制小队战术与独特的劫掠规划策略。明智地组建你的团队，他们的故事将与你的命运交织。利用强大的赛博义体、势力关系、多职业兼职、武器改装、潜行与黑客技术，在霓虹黑影中完成惊天劫掠！",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v3.0.15",
-      "updated_at": "2026-12-03T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "d5c58b74ec2a4bb592a0a03aa1958e05471606164af2ddd4989ef321baa81dcc",
-      "title": "除雪模拟器|Clear the Snow",
-      "original_url": "https://nsthwj.cn/game/pc/138533",
-      "source_name": "NS头号玩家 PC",
-      "summary": "与最多 4 位好友一起游戏，帮助清除城市积雪。使用铲子、吹雪机和重型机械协同工作，完成任务并升级装备。享受温馨的冬季氛围，以及自由自在的游戏方式！",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27053903",
-      "updated_at": "2026-12-03T00:00:00+08:00",
       "update_date_precision": "day"
     }
   ]

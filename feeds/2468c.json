@@ -1,9 +1,27 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-18T02:31:18.338699+00:00",
+  "generated_at": "2026-12-18T09:52:14.411332+00:00",
   "source_url": "https://2468c.com/wp-json/wp/v2/posts?categories=53,65,111,112,141,146,147&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "超级马里奥 奥德赛 Super Mario Odyssey",
+      "original_url": "https://2468c.com/122754.html",
+      "published_at": "2026-12-18T02:54:16Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-18T02:54:16Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5",
+      "summary_checked_at": "2026-12-18T09:52:16.428871+00:00"
+    },
     {
       "title": "超级疯狂节奏城堡.Super Crazy Rhythm Castle",
       "original_url": "https://2468c.com/107551.html",
@@ -1703,23 +1721,6 @@
       "language": "zh-Hans",
       "evidence": "community",
       "updated_at": "2026-12-07T01:19:50Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "女鬼桥 2：释魂路 The Bridge Curse 2 The Extrication",
-      "original_url": "https://2468c.com/104558.html",
-      "published_at": "2026-10-23T01:40:04Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-07T01:09:11Z",
       "platform": [
         "ps5"
       ],
