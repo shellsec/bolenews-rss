@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-19T00:44:42.212092+00:00",
+  "generated_at": "2026-12-19T06:33:02.884831+00:00",
   "source_url": "https://g.ccplay.cc/",
   "items": [
     {
@@ -81,14 +81,14 @@
       "category": "discovery"
     },
     {
-      "title": "碧蓝航线-9周年庆典",
-      "original_url": "https://g.ccplay.cc/package/119566.html",
+      "title": "光遇-宴会节",
+      "original_url": "https://g.ccplay.cc/package/224251.html",
       "published_at": "",
-      "updated_at": "2026-12-10T00:00:00+08:00",
+      "updated_at": "2026-12-14T00:00:00+08:00",
       "update_date_precision": "day",
-      "version": "9.8.3",
-      "summary": "1. SDK系统升级 2. 部分已知问题修复 3. 部分系统及功能优化",
-      "image_url": "https://ws-resource.ccplay.cc/media/images/author/2025/01/03/1044-49-041/c4a54bbe1cc2901f913dbb4c894df5af.png-icon.xhuge",
+      "version": "0.17.0",
+      "summary": "《光·遇》奇妙之旅：珍珠季 《光·遇》时装节 《光·遇》宴会节 多重福利好礼··· 即将上线",
+      "image_url": "https://ws-resource.ccplay.cc/media/images/author/2026/12/03/0947-23-642/guangy.png-icon.xhuge",
       "content": "",
       "content_scope": "summary",
       "language": "zh-Hans",
@@ -100,14 +100,14 @@
       "category": "discovery"
     },
     {
-      "title": "光遇-时装节",
-      "original_url": "https://g.ccplay.cc/package/224251.html",
+      "title": "碧蓝航线-9周年庆典",
+      "original_url": "https://g.ccplay.cc/package/119566.html",
       "published_at": "",
-      "updated_at": "2026-12-03T00:00:00+08:00",
+      "updated_at": "2026-12-10T00:00:00+08:00",
       "update_date_precision": "day",
-      "version": "0.16.9",
-      "summary": "《光·遇》奇妙之旅：珍珠季 《光·遇》时装节 《光·遇》宴会节 多重福利好礼··· 即将上线",
-      "image_url": "https://ws-resource.ccplay.cc/media/images/author/2026/12/03/0947-23-642/guangy.png-icon.xhuge",
+      "version": "9.8.3",
+      "summary": "1. SDK系统升级 2. 部分已知问题修复 3. 部分系统及功能优化",
+      "image_url": "https://ws-resource.ccplay.cc/media/images/author/2025/01/03/1044-49-041/c4a54bbe1cc2901f913dbb4c894df5af.png-icon.xhuge",
       "content": "",
       "content_scope": "summary",
       "language": "zh-Hans",

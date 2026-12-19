@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-19T00:43:43.432753+00:00",
+  "generated_at": "2026-12-19T06:32:07.750030+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -26,6 +26,52 @@
       "updated_at": "2026-12-19T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-18T20:42:27.181008+00:00"
+    },
+    {
+      "id": "4d59849b2b755f0cf860d8b5090cdf4fd0edb93465da08d3ed2a9c13a4038ce5",
+      "title": "宝可梦：始源蓝宝石|Pokémon Alpha Sapphire中文",
+      "original_url": "https://nsthwj.cn/game/switch/138865",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 Pokémon Alpha Sapphire 进入游戏 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-19T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-19T06:32:03.228541+00:00"
+    },
+    {
+      "id": "2246bd2d9865c1f6209a3e08e05b121fa86b1be646bb6be49f63a10876f2d128",
+      "title": "口袋妖怪X|宝可梦X|Pokémon X中文",
+      "original_url": "https://nsthwj.cn/game/switch/138864",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 Pokemon X 进入游戏 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-19T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-19T06:32:04.418650+00:00"
     },
     {
       "id": "7390b67e6a691b293cd390f075a0f9dc4e7048c946acde230e4654d8e94539e8",
@@ -297,7 +343,7 @@
       "version": "Build.23856004",
       "updated_at": "2026-12-18T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-19T00:43:42.811834+00:00"
+      "summary_checked_at": "2026-12-19T06:32:06.931996+00:00"
     },
     {
       "id": "e19e751d85bbbdb5c0214e43ecea8f6b0177f484a24bbf51ff2631a12623fee4",
@@ -1467,52 +1513,6 @@
       "version": "Build.24802567",
       "updated_at": "2026-12-14T00:00:00+08:00",
       "update_date_precision": "day"
-    },
-    {
-      "id": "32ec2b42f2be74e42a3e2a8900b644cf5ae06396831e634f69a0faa3442d4322",
-      "title": "战神3|God of War III中文",
-      "original_url": "https://nsthwj.cn/game/switch/138780",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.进游戏后先设置中文 5.成功运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.1.0",
-      "updated_at": "2026-12-13T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-14T01:09:39.980615+00:00"
-    },
-    {
-      "id": "6480ab9f747f58e8e03905ec6564e3559e6b54c52acfc6d81ccafd21c7d48699",
-      "title": "兄弟战争：珍爱宝贝|Brothers Conflict: Precious Baby中文",
-      "original_url": "https://nsthwj.cn/game/switch/3769",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "我和兄弟谈恋爱了。 由于父亲的再婚，主人公多了许多兄弟姐妹。 姓氏变成了“朝日奈”。 将与兄弟们一起住在公寓里。 然而，闯入这个全是男人的家的主人公的存在， 这将会给原本平静的朝日奈家带来麻烦和动荡。 那些逐渐对主人公产生了感情的兄弟们， 开始将彼此视为竞争对手了……。 发生在同一个屋檐下的种种事情/在同一屋檐下发生…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-13T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-13T08:45:53.645941+00:00"
     },
     {
       "id": "b86a029aad9271b2c6aed85fa90f7094ba0f00715747e662c4859495c13c698a",
