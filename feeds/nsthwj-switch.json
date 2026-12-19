@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-19T06:32:01.765924+00:00",
+  "generated_at": "2026-12-19T13:24:57.997493+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -72,6 +72,52 @@
       "updated_at": "2026-12-19T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-19T06:32:04.418650+00:00"
+    },
+    {
+      "id": "16eb527d461d91d9f99b9c10b1ac6ef08a539aa06f63e5f4b80a68df2e62f35b",
+      "title": "女神异闻录3：重制版|Persona 3 Reload中文",
+      "original_url": "https://nsthwj.cn/game/switch/138876",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.1.4.1",
+      "updated_at": "2026-12-19T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-19T13:24:59.920749+00:00"
+    },
+    {
+      "id": "287ebb060ebd25f39703fbddd7f0eac563173c5970a20f54fd46cee53ca9ce32",
+      "title": "超次元恋人|次元凸破恋战姬|ディメンション凸ラバース中文",
+      "original_url": "https://nsthwj.cn/game/switch/138866",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "自「黑列车」向全球散布反现实灾害「怪兽」、将人类逼至灭绝边缘，已过去两百年。日本在名为「学园」的反现实对策组织主导下迎来复兴。然而和平世界的背面，必然潜藏黑暗 —— 存在着被称为「魔术师」的不法之徒，他们为追求真理不惜漠视人性、践踏法律。 主人公**崩月槐**正是这样一名「魔术师」，也是人类的敌人。父亲命令他：「潜入…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-19T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-19T13:25:01.160612+00:00"
     },
     {
       "id": "7390b67e6a691b293cd390f075a0f9dc4e7048c946acde230e4654d8e94539e8",
@@ -2257,52 +2303,6 @@
       "updated_at": "2026-12-06T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-06T19:24:35.033922+00:00"
-    },
-    {
-      "id": "c78de484358c78551fb5b5c5e2b22c09772d81d1e31ac97785ccfac8de2f5f20",
-      "title": "模拟人生|The Sims中文",
-      "original_url": "https://nsthwj.cn/game/switch/138593",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 Wind Waker HD 进入游戏 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-05T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-05T10:56:24.319891+00:00"
-    },
-    {
-      "id": "60d7cdfd42765440abc6424257fb628d5d4ab3a982985165e6699e4e501741d5",
-      "title": "实况足球10|Pro Evolution Soccer 6",
-      "original_url": "https://nsthwj.cn/game/switch/138585",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 nsp前端拖入5盘安装 2.回到桌面打开游戏选择游戏按 A 键打开 3.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0",
-      "updated_at": "2026-12-05T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-05T10:56:25.569874+00:00"
     }
   ]
 }

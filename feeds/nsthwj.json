@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-19T06:32:07.750030+00:00",
+  "generated_at": "2026-12-19T13:25:08.737151+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -72,6 +72,230 @@
       "updated_at": "2026-12-19T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-19T06:32:04.418650+00:00"
+    },
+    {
+      "id": "16eb527d461d91d9f99b9c10b1ac6ef08a539aa06f63e5f4b80a68df2e62f35b",
+      "title": "女神异闻录3：重制版|Persona 3 Reload中文",
+      "original_url": "https://nsthwj.cn/game/switch/138876",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.1.4.1",
+      "updated_at": "2026-12-19T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-19T13:24:59.920749+00:00"
+    },
+    {
+      "id": "287ebb060ebd25f39703fbddd7f0eac563173c5970a20f54fd46cee53ca9ce32",
+      "title": "超次元恋人|次元凸破恋战姬|ディメンション凸ラバース中文",
+      "original_url": "https://nsthwj.cn/game/switch/138866",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "自「黑列车」向全球散布反现实灾害「怪兽」、将人类逼至灭绝边缘，已过去两百年。日本在名为「学园」的反现实对策组织主导下迎来复兴。然而和平世界的背面，必然潜藏黑暗 —— 存在着被称为「魔术师」的不法之徒，他们为追求真理不惜漠视人性、践踏法律。 主人公**崩月槐**正是这样一名「魔术师」，也是人类的敌人。父亲命令他：「潜入…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-19T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-19T13:25:01.160612+00:00"
+    },
+    {
+      "id": "b970beb9de3e7dcc55c57bec75477bea7d12b250fce5b8622b83d662c912a9e8",
+      "title": "侠盗猎车手6（12.17更新·VODKA v0.7.6+LarpCity双引擎）|Grand Theft Auto VI",
+      "original_url": "https://nsthwj.cn/game/pc/138446",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《侠盗猎车手6（抢先体验版）》（Grand Theft Auto VI）2026-12-17 双引擎重磅升级！Xbox Series X|S v1.0.2.1 本体（官方简中）+ 官方 VODKA v0.7.6 中文可视化图形启动器（N卡主力，预置全套 8 个 SHA-256 离线运行库）+ 官方 LarpCity v1.3.0 正式稳定版（A卡主力/N卡备选）！同台 RTX 5080 实测 VODKA v0.7.6 户外稳锁 60 FPS、1% Low 飙至 48 FPS、…",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "v0.7.6",
+      "updated_at": "2026-12-19T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "26b639e78fa576e6388dcaee54f77e9af4b2cc236b91a9ca04bfad9ba3763d1c",
+      "title": "马力欧赛车世界|Mario Kart World",
+      "original_url": "https://nsthwj.cn/game/pc/138875",
+      "source_name": "NS头号玩家 PC",
+      "summary": "马力欧赛车世界|Mario Kart World游戏资料",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "MKW Recomp v0.1.23（游戏 v1.8.0）",
+      "updated_at": "2026-12-19T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-19T13:25:05.437296+00:00"
+    },
+    {
+      "id": "ce8a287fa25c0d6a80d9b4ccdad043b1de572b14dce91867d23302e1148d7b20",
+      "title": "宝可梦 Pokopia|Pokémon Pokopia",
+      "original_url": "https://nsthwj.cn/game/pc/138874",
+      "source_name": "NS头号玩家 PC",
+      "summary": "宝可梦 Pokopia|Pokémon Pokopia游戏资料",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Recompia v0.25.4（游戏 v2.0.1a）",
+      "updated_at": "2026-12-19T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-19T13:25:06.585426+00:00"
+    },
+    {
+      "id": "d4789874e7a612a698f08bf752fceeb03e8c4a39969648321da10bcf0b91088c",
+      "title": "使命召唤16：现代战争|Call of Duty: Modern Warfare",
+      "original_url": "https://nsthwj.cn/game/pc/138873",
+      "source_name": "NS头号玩家 PC",
+      "summary": "体验激动人心的剧情战役，或组队踏入终极在线战场，其中包含多个特别行动、多人地图及模式。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "v1.67",
+      "updated_at": "2026-12-19T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "7cd186799242d75bd5e826fddf49b98ea8830745ad1759d7d4d77d2499a5af61",
+      "title": "实况战争|Live War",
+      "original_url": "https://nsthwj.cn/game/pc/138872",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《实况战争》是一个3D写实风格的便于操作且具有丰富而深度战术策略游戏。在这个以策略为核心玩法的游戏里面，我们可以恰当的部署和组合我们的步兵，战车，以及战机，并且根据战场环境搭配最合适的指挥官，制定最合理高效的战术，击败你的敌人！",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27314798",
+      "updated_at": "2026-12-19T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "6b6e43866821e72746fe90b15eab2ed070fddf432f90cfab30e9e169e2104fb5",
+      "title": "沙丘机械师：蒸汽朋克时代生存|Dune Mechanic : Survive The Steampunk Era",
+      "original_url": "https://nsthwj.cn/game/pc/138871",
+      "source_name": "NS头号玩家 PC",
+      "summary": "This is a game about the painstaking and gradual process of building a fully functional, resource-harvesting, and self-defending base in the desert from scratch. Cut, mine, dig, shoot, build, research, design, craft, explore and more in the…",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.26219461",
+      "updated_at": "2026-12-19T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "296a1d39b5cfdbc2599fc4cb0e31cabd2f6c25a0e500419bfbaee8dad4ccf925",
+      "title": "末日降临：我的物资摆不完！|Doomsday tidy up",
+      "original_url": "https://nsthwj.cn/game/pc/138870",
+      "source_name": "NS头号玩家 PC",
+      "summary": "末日之下，每一寸空间都弥足珍贵。在庇护所中整理各式枪械与生存物资，为杂乱的储备找到合适的位置，将有限空间变成井然有序的生存后盾。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27362455",
+      "updated_at": "2026-12-19T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "4640406cc1ee45a498077da0514ad8ae35d26bbb5090e7b76933afa14e2c6ec5",
+      "title": "汽车工业大亨|Automotive Tycoon",
+      "original_url": "https://nsthwj.cn/game/pc/138869",
+      "source_name": "NS头号玩家 PC",
+      "summary": "在1890年创立汽车制造公司，并维持经营至2040年。逐个部件设计汽车，将简易工棚扩建为工厂。在这个各国政府、战争与石油危机均未被预先写定的世界中开展销售，并消耗影响力改变历史走向。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27305195",
+      "updated_at": "2026-12-19T00:00:00+08:00",
+      "update_date_precision": "day"
     },
     {
       "id": "7390b67e6a691b293cd390f075a0f9dc4e7048c946acde230e4654d8e94539e8",
@@ -187,28 +411,6 @@
       "updated_at": "2026-12-18T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-18T16:23:38.954404+00:00"
-    },
-    {
-      "id": "b970beb9de3e7dcc55c57bec75477bea7d12b250fce5b8622b83d662c912a9e8",
-      "title": "侠盗猎车手6（12.17更新·VODKA v0.7.6+LarpCity双引擎）|Grand Theft Auto VI",
-      "original_url": "https://nsthwj.cn/game/pc/138446",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《侠盗猎车手6（抢先体验版）》（Grand Theft Auto VI）2026-12-17 双引擎重磅升级！Xbox Series X|S v1.0.2.1 本体（官方简中）+ 官方 VODKA v0.7.6 中文可视化图形启动器（N卡主力，预置全套 8 个 SHA-256 离线运行库）+ 官方 LarpCity v1.3.0 正式稳定版（A卡主力/N卡备选）！同台 RTX 5080 实测 VODKA v0.7.6 户外稳锁 60 FPS、1% Low 飙至 48 FPS、…",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v0.7.6",
-      "updated_at": "2026-12-18T00:00:00+08:00",
-      "update_date_precision": "day"
     },
     {
       "id": "2b7d8ce65f2f5511d99deab1a55c32294e60047661ab18ef12cb8382c20f0bfb",
@@ -343,7 +545,7 @@
       "version": "Build.23856004",
       "updated_at": "2026-12-18T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-19T06:32:06.931996+00:00"
+      "summary_checked_at": "2026-12-19T13:25:07.859257+00:00"
     },
     {
       "id": "e19e751d85bbbdb5c0214e43ecea8f6b0177f484a24bbf51ff2631a12623fee4",
@@ -1108,72 +1310,6 @@
       "update_date_precision": "day"
     },
     {
-      "id": "cb604075c4e6b529271895469bbcb3a92b3cf06ab38485e342afaadd26b75734",
-      "title": "任务栏僵尸|Task Bar Deads",
-      "original_url": "https://nsthwj.cn/game/pc/138808",
-      "source_name": "NS头号玩家 PC",
-      "summary": "一款住在 Windows 任务栏里的迷你丧尸生存游戏。你工作时，像素幸存者会持续与丧尸战斗、收集战利品并不断变强。锻造装备、搭配技能，挑战巨型首领！",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27333938",
-      "updated_at": "2026-12-15T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "ce27dfb707370e651dfd2e68235123df46e2ace181dbd2ec239f273e88dccd92",
-      "title": "龙与咖啡厅|Dragon's Brew",
-      "original_url": "https://nsthwj.cn/game/pc/138807",
-      "source_name": "NS头号玩家 PC",
-      "summary": "开始经营你梦想中的桌游咖啡厅吧！烹饪食物、调制饮品、配送订单、收集桌游，打造你的专属小店！",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27286866",
-      "updated_at": "2026-12-15T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "9d3c4e8f59948276985639754825f503910f17a0872fab1aec6453693b2a2d30",
-      "title": "工厂时代|Factory Time",
-      "original_url": "https://nsthwj.cn/game/pc/138806",
-      "source_name": "NS头号玩家 PC",
-      "summary": "一款设定在宇宙尽头的工厂自动化增量游戏。从手工制作开始，自动化生产，并建造 Chronoforge 逃离终局。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27316784",
-      "updated_at": "2026-12-15T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
       "id": "b2748a25bc37e16db6c15c5b7f2e2cba35b958ae8b35734064ac5136781c8e77",
       "title": "空洞骑士：丝之歌|Hollow Knight: Silksong中文",
       "original_url": "https://nsthwj.cn/game/switch/11800",
@@ -1379,140 +1515,6 @@
       "updated_at": "2026-12-14T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-14T15:53:04.093011+00:00"
-    },
-    {
-      "id": "d72ac12d076bd5c954cd03ac0c5cf6e0963822cf1369d41c6d10b07d0dca336a",
-      "title": "喵喵的结合|Mewgenics中文",
-      "original_url": "https://nsthwj.cn/game/switch/138799",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.1.4.1",
-      "updated_at": "2026-12-14T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-14T15:53:04.980200+00:00"
-    },
-    {
-      "id": "b55e9603b9baa59ada50c5a5424ca028892550934ab05e55a656c4aa1af0ce8d",
-      "title": "跑车浪漫旅4|GT4 Revisited",
-      "original_url": "https://nsthwj.cn/game/switch/138802",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 nsp前端拖入5盘安装 2.回到桌面打开游戏选择游戏按 A 键打开 3.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.1.5",
-      "updated_at": "2026-12-14T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-15T12:52:56.351327+00:00"
-    },
-    {
-      "id": "27d8fc0d9a67554e07926aa0746153acf7f1620d542c0b454169f2b5c8ec007e",
-      "title": "单板滑雪|Shredders",
-      "original_url": "https://nsthwj.cn/game/pc/138798",
-      "source_name": "NS头号玩家 PC",
-      "summary": "闯入今年的单板滑雪活动，朝着通过外卡获得独家邀请赛的资格而努力。为了证明你有能力接受挑战，掌握公园滑雪、平花动作、轨道滑行以及跳台滑雪等技术，在单板滑雪的世界中为自己赢得一席之地。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v20251201",
-      "updated_at": "2026-12-14T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "88f2c0914f352f386cc6211d9a55e05ba15e2164301a1be6acc5ab8be40776e8",
-      "title": "机动战队VS|Iron Saga VS",
-      "original_url": "https://nsthwj.cn/game/pc/138797",
-      "source_name": "NS头号玩家 PC",
-      "summary": "由Game Duchy出品、机动战队系列新作《机动战队VS》现已全球上线！ 游戏中，玩家将操控各类炫酷机体进行作战，与其他爱好者同台竞技。 除原创机体外，更有《魔神Z》等知名IP参战！",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v1.6.0",
-      "updated_at": "2026-12-14T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "f0922fef532045382a2d8281d8820336296b5a76a4df99743fba67aebbb1b9dc",
-      "title": "雪球大乱斗|SNOWBALLZ",
-      "original_url": "https://nsthwj.cn/game/pc/138796",
-      "source_name": "NS头号玩家 PC",
-      "summary": "叫上朋友在线打雪仗，满场嚷嚷，越玩越离谱！团好雪球，扔出去，闪开飞来的那颗，再把好友从屋顶砸到积雪的街上。死亡竞赛、团队死斗、Hold the Fort随你挑。朋友都没上线？先跟机器人热热身。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27314768",
-      "updated_at": "2026-12-14T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "fce783a327f93c6dabbdfd4bdfa6a2ab31018c03a68463b4c4abffee19b4b33b",
-      "title": "复古浪潮2|Retrowave 2",
-      "original_url": "https://nsthwj.cn/game/pc/138795",
-      "source_name": "NS头号玩家 PC",
-      "summary": "霓虹灯、棕榈树、合成波、80 年代的超级跑车在无尽的高速公路上飞驰……欢迎来到 Retrowave 的世界！",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.24802567",
-      "updated_at": "2026-12-14T00:00:00+08:00",
-      "update_date_precision": "day"
     },
     {
       "id": "b86a029aad9271b2c6aed85fa90f7094ba0f00715747e662c4859495c13c698a",

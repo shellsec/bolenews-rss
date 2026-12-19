@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-19T06:32:05.303019+00:00",
+  "generated_at": "2026-12-19T13:25:02.253567+00:00",
   "source_url": "https://nsthwj.cn/pc",
   "items": [
     {
@@ -23,7 +23,163 @@
       "category": "discovery",
       "download_status": "not_verified",
       "version": "v0.7.6",
-      "updated_at": "2026-12-18T00:00:00+08:00",
+      "updated_at": "2026-12-19T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "26b639e78fa576e6388dcaee54f77e9af4b2cc236b91a9ca04bfad9ba3763d1c",
+      "title": "马力欧赛车世界|Mario Kart World",
+      "original_url": "https://nsthwj.cn/game/pc/138875",
+      "source_name": "NS头号玩家 PC",
+      "summary": "马力欧赛车世界|Mario Kart World游戏资料",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "MKW Recomp v0.1.23（游戏 v1.8.0）",
+      "updated_at": "2026-12-19T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-19T13:25:05.437296+00:00"
+    },
+    {
+      "id": "ce8a287fa25c0d6a80d9b4ccdad043b1de572b14dce91867d23302e1148d7b20",
+      "title": "宝可梦 Pokopia|Pokémon Pokopia",
+      "original_url": "https://nsthwj.cn/game/pc/138874",
+      "source_name": "NS头号玩家 PC",
+      "summary": "宝可梦 Pokopia|Pokémon Pokopia游戏资料",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Recompia v0.25.4（游戏 v2.0.1a）",
+      "updated_at": "2026-12-19T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-19T13:25:06.585426+00:00"
+    },
+    {
+      "id": "d4789874e7a612a698f08bf752fceeb03e8c4a39969648321da10bcf0b91088c",
+      "title": "使命召唤16：现代战争|Call of Duty: Modern Warfare",
+      "original_url": "https://nsthwj.cn/game/pc/138873",
+      "source_name": "NS头号玩家 PC",
+      "summary": "体验激动人心的剧情战役，或组队踏入终极在线战场，其中包含多个特别行动、多人地图及模式。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "v1.67",
+      "updated_at": "2026-12-19T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "7cd186799242d75bd5e826fddf49b98ea8830745ad1759d7d4d77d2499a5af61",
+      "title": "实况战争|Live War",
+      "original_url": "https://nsthwj.cn/game/pc/138872",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《实况战争》是一个3D写实风格的便于操作且具有丰富而深度战术策略游戏。在这个以策略为核心玩法的游戏里面，我们可以恰当的部署和组合我们的步兵，战车，以及战机，并且根据战场环境搭配最合适的指挥官，制定最合理高效的战术，击败你的敌人！",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27314798",
+      "updated_at": "2026-12-19T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "6b6e43866821e72746fe90b15eab2ed070fddf432f90cfab30e9e169e2104fb5",
+      "title": "沙丘机械师：蒸汽朋克时代生存|Dune Mechanic : Survive The Steampunk Era",
+      "original_url": "https://nsthwj.cn/game/pc/138871",
+      "source_name": "NS头号玩家 PC",
+      "summary": "This is a game about the painstaking and gradual process of building a fully functional, resource-harvesting, and self-defending base in the desert from scratch. Cut, mine, dig, shoot, build, research, design, craft, explore and more in the…",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.26219461",
+      "updated_at": "2026-12-19T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "296a1d39b5cfdbc2599fc4cb0e31cabd2f6c25a0e500419bfbaee8dad4ccf925",
+      "title": "末日降临：我的物资摆不完！|Doomsday tidy up",
+      "original_url": "https://nsthwj.cn/game/pc/138870",
+      "source_name": "NS头号玩家 PC",
+      "summary": "末日之下，每一寸空间都弥足珍贵。在庇护所中整理各式枪械与生存物资，为杂乱的储备找到合适的位置，将有限空间变成井然有序的生存后盾。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27362455",
+      "updated_at": "2026-12-19T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "4640406cc1ee45a498077da0514ad8ae35d26bbb5090e7b76933afa14e2c6ec5",
+      "title": "汽车工业大亨|Automotive Tycoon",
+      "original_url": "https://nsthwj.cn/game/pc/138869",
+      "source_name": "NS头号玩家 PC",
+      "summary": "在1890年创立汽车制造公司，并维持经营至2040年。逐个部件设计汽车，将简易工棚扩建为工厂。在这个各国政府、战争与石油危机均未被预先写定的世界中开展销售，并消耗影响力改变历史走向。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27305195",
+      "updated_at": "2026-12-19T00:00:00+08:00",
       "update_date_precision": "day"
     },
     {
@@ -159,7 +315,7 @@
       "version": "Build.23856004",
       "updated_at": "2026-12-18T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-19T06:32:06.931996+00:00"
+      "summary_checked_at": "2026-12-19T13:25:07.859257+00:00"
     },
     {
       "id": "7d80afb7537767195c9e70ce022cce90435001d724568274774b41dfc27e6c05",
@@ -2051,160 +2207,6 @@
       "download_status": "not_verified",
       "version": "Build.27029052",
       "updated_at": "2026-12-05T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "71a5a97c1a9dab752029fb55877e013d170e4f84f35dfe734b07159db318eed7",
-      "title": "问君可同路|Going my way?",
-      "original_url": "https://nsthwj.cn/game/pc/138589",
-      "source_name": "NS头号玩家 PC",
-      "summary": "在这个人们不再入眠的世界里，你是一位列车长。人们正逐渐失去理智，而游荡者隐匿在人群之中。你的任务看似简单：将火车开到城市，观察乘客，并且永远不要忘记这列火车需要牺牲品。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27041688",
-      "updated_at": "2026-12-05T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "b544e5d3fa18998df7485b1a221077acaaf42e4ca2558b3d849068082b312a42",
-      "title": "EA SPORTS FC 27|EA SPORTS FC™ 27",
-      "original_url": "https://nsthwj.cn/game/pc/138566",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《EA SPORTS FC 27》（EA SPORTS FC™ 27）2026 年度最新足球大作官方简体中文成品版！踏入全新社交与街头球场乐园 The Grounds，体验基于社区反馈深度革新的真实足球物理与操作手感，畅玩经理生涯、球员生涯、快速开球与本地双人对战模式。已封装为本站官方 V2 签名一键安装包（解压即玩，双击 FC27.exe 启动）。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "正式成品版（官方简体中文｜含一键安装）",
-      "updated_at": "2026-12-04T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "e42c04cfe0801bb41f541addf5e3dc653e891e54f519291841e4fa85cc3dec21",
-      "title": "使命召唤20：现代战争3|Call of Duty®: Modern Warfare® III",
-      "original_url": "https://nsthwj.cn/game/pc/138567",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《使命召唤20：现代战争3》（Call of Duty®: Modern Warfare® III 2023）138.62 GB 完整官方简体中文成品版！普莱斯上尉与第 141 特遣队直面终极反派马卡洛夫，包含电影级剧情战役、开放式作战任务与丰富枪械改装体验。已封装为本站官方 V2 签名一键安装包，解压即玩。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "完整成品版（官方简体中文｜含一键安装）",
-      "updated_at": "2026-12-04T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "94d1fee883336cd72702b2c14be969b51c7aa0b50e70c1a5bc0ad055352f8085",
-      "title": "露玛岛|Luma Island",
-      "original_url": "https://nsthwj.cn/game/pc/136005",
-      "source_name": "NS头号玩家 PC",
-      "summary": "和你的朋友们一起在露玛岛上忘记时间，享受真正轻松休闲的游戏体验：不用担心任务、体力、进度追着你跑，你可以轻松探索、慢慢成长，还有神奇的露玛一路陪伴！",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.24648414",
-      "updated_at": "2026-12-04T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "5abe5992d73bcb76c4bbb432d5b7ac00cc900c14e3a0057e85e46bfa6d7f9256",
-      "title": "勇者小队全灭了。|Annihilated",
-      "original_url": "https://nsthwj.cn/game/pc/138572",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《勇者小队全灭了。》是一款剧情驱动的Roguelite游戏。作为救援队最后的幸存者，你需要从全灭的勇者小队中选择并救出一名成员，与其一同逃离被诅咒的地牢。在归途中，你将逐渐了解他们的过去，并帮助他们面对各自的缺陷。四位勇者，四段不同的故事。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.26573935",
-      "updated_at": "2026-12-04T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "b31107b23c7d857cd33ca4137b79abb41cba7587d3db202a1d7e4b6d30eca682",
-      "title": "氧气列车|OxyRail",
-      "original_url": "https://nsthwj.cn/game/pc/138571",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《氧气列车》是一款开放世界生存建造火车游戏。你将在一片因未知原因严重缺氧的世界中醒来，从零开始自制火车，砍树、采矿、收集资源以扩展并升级你的独特列车，通过种植、钓鱼、耕作、探索、战斗等来确保在这片世界中生存，并逐步打造一个火车王国。支持最多1-16人联机协作，支持单人游玩。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27046968",
-      "updated_at": "2026-12-04T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "6ff4f556987aa261c0bd94ac895fc3c49fd5ca1c5694ba1fe7bb519e8f08b4b9",
-      "title": "通古斯：禁区实录 - 终极剪辑版|Tunguska: The Visitation - Final Cut",
-      "original_url": "https://nsthwj.cn/game/pc/138570",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《通古斯：禁区实录》是一款45度视角生存射击RPG。你将来到险恶的通古斯禁区，面对致命的时空扭曲，剧毒的丧尸，还有装备精良的土匪和逃兵。你能在这里生存并发达吗？还是将被他们击败，永远消失在神秘的禁区里?",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.26955412",
-      "updated_at": "2026-12-04T00:00:00+08:00",
       "update_date_precision": "day"
     }
   ]
