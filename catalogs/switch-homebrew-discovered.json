@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "config_version": 26,
+  "config_version": 27,
   "min_app_version": "0.1.4",
-  "generated_at": "2026-12-18T00:55:52.411236+00:00",
+  "generated_at": "2026-12-19T23:58:16.736215+00:00",
   "sources": [
     {
       "id": "gh-homebrew-287271987",
@@ -1012,6 +1012,23 @@
       "name": "SwitchLogger",
       "url": "https://github.com/J0taEme/SwitchLogger/releases.atom",
       "repo": "J0taEme/SwitchLogger",
+      "category": "homebrew",
+      "language": "en",
+      "platforms": [
+        "switch1"
+      ],
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "evidence": "upstream",
+      "rights_policy": "direct upstream release feed; no mirrored binaries or game data"
+    },
+    {
+      "id": "gh-homebrew-1495572402",
+      "name": "eff1gy",
+      "url": "https://github.com/graypfroot/eff1gy/releases.atom",
+      "repo": "graypfroot/eff1gy",
       "category": "homebrew",
       "language": "en",
       "platforms": [
