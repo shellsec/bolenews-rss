@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-19T18:37:07.221602+00:00",
+  "generated_at": "2026-12-19T22:21:12.720243+00:00",
   "source_url": "https://gnn.gamer.com.tw/rss.xml",
   "items": [
     {
@@ -13,13 +13,13 @@
       "summary": "遊戲團隊 MINTROCKET 公開 2026 年最後一集開發者日誌，說明《潛水員戴夫》相關計畫，其中《潛水員戴夫》兩款合作 DLC《一番的休日》與《哥吉拉》因授權因素確定將於今年底從所有平台下架，而正在開發中《深海迷航 2》合作內容將是本作最後一款 DLC 形式更新內容。 MINTROCKET 在影片中表示，2026 年對團隊來說是成果豐碩的一年。《潛水員",
       "content": "",
       "image_url": "",
-      "content_scope": "summary",
+      "content_scope": "metadata",
       "evidence": "community",
       "tags": [
         "game_update"
       ],
-      "summary_checked_at": "2026-12-19T18:37:07.763610+00:00",
-      "summary_origin": "publisher_description"
+      "summary_origin": "publisher_description",
+      "summary_checked_at": "2026-12-19T18:37:07.763610+00:00"
     },
     {
       "title": "《魔獸爭霸》確定將改編成電視影集！《最後一戰》首部電影同步開發中",
