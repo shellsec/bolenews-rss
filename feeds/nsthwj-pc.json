@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-19T13:25:02.253567+00:00",
+  "generated_at": "2026-12-19T18:37:40.039805+00:00",
   "source_url": "https://nsthwj.cn/pc",
   "items": [
     {
@@ -183,6 +183,28 @@
       "update_date_precision": "day"
     },
     {
+      "id": "d1a388f7f81625a986adc2c84358bd5bef25f2e1345435529e3098aeeeb1c806",
+      "title": "掩蔽|Defilade",
+      "original_url": "https://nsthwj.cn/game/pc/138895",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《Defilade》是一款雄心勃勃的即时战略游戏，为这一类型带来前所未见的智能 AI 士兵系统。游戏以现代为背景，西方、东方和叛军三大阵营从复杂的堑壕战打到城市巷战，再打到沙漠平原。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "v0.1.250",
+      "updated_at": "2026-12-19T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
       "id": "2b7d8ce65f2f5511d99deab1a55c32294e60047661ab18ef12cb8382c20f0bfb",
       "title": "塞尔达传说：时之笛重制版|The Legend of Zelda: Ocarina of Time",
       "original_url": "https://nsthwj.cn/game/pc/138843",
@@ -315,7 +337,7 @@
       "version": "Build.23856004",
       "updated_at": "2026-12-18T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-19T13:25:07.859257+00:00"
+      "summary_checked_at": "2026-12-19T18:37:41.598804+00:00"
     },
     {
       "id": "7d80afb7537767195c9e70ce022cce90435001d724568274774b41dfc27e6c05",
@@ -2184,28 +2206,6 @@
       "category": "discovery",
       "download_status": "not_verified",
       "version": "Build.26984770",
-      "updated_at": "2026-12-05T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "54d64769831d08c5d427af861d147d5557f7473c88e57c4614387a9673dd4425",
-      "title": "烘焙人生：咖啡馆模拟器|The Roast - Coffee Shop Simulator",
-      "original_url": "https://nsthwj.cn/game/pc/138590",
-      "source_name": "NS头号玩家 PC",
-      "summary": "经营你自己的咖啡店，并与朋友一起游玩。将咖啡豆摆满柜台，创建菜单，自由设定价格，接待顾客订单，制作美味的咖啡。装饰并扩展你的咖啡店。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27029052",
       "updated_at": "2026-12-05T00:00:00+08:00",
       "update_date_precision": "day"
     }

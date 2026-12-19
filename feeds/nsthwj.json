@@ -1,9 +1,32 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-19T13:25:08.737151+00:00",
+  "generated_at": "2026-12-19T18:37:42.318305+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
+    {
+      "id": "b1eeee02fc76fd997fdb4bb3706420611751553f632a269158f166362e928c39",
+      "title": "新超级马里奥兄弟Wii|New Super Mario Bros. Wii",
+      "original_url": "https://nsthwj.cn/game/switch/138907",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 NSMBW Launcher 进入游戏 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-20T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-19T18:37:37.540583+00:00"
+    },
     {
       "id": "329917fc83f8629d90931e0012c4f5ea5836d096ba288167d99f7083d375ccd5",
       "title": "生化危机：代号维罗妮卡X|Resident Evil Code: Veronica X中文国语版",
@@ -298,6 +321,28 @@
       "update_date_precision": "day"
     },
     {
+      "id": "d1a388f7f81625a986adc2c84358bd5bef25f2e1345435529e3098aeeeb1c806",
+      "title": "掩蔽|Defilade",
+      "original_url": "https://nsthwj.cn/game/pc/138895",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《Defilade》是一款雄心勃勃的即时战略游戏，为这一类型带来前所未见的智能 AI 士兵系统。游戏以现代为背景，西方、东方和叛军三大阵营从复杂的堑壕战打到城市巷战，再打到沙漠平原。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "v0.1.250",
+      "updated_at": "2026-12-19T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
       "id": "7390b67e6a691b293cd390f075a0f9dc4e7048c946acde230e4654d8e94539e8",
       "title": "天河传说|Legend of Skyriver中文",
       "original_url": "https://nsthwj.cn/game/switch/138847",
@@ -545,7 +590,7 @@
       "version": "Build.23856004",
       "updated_at": "2026-12-18T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-19T13:25:07.859257+00:00"
+      "summary_checked_at": "2026-12-19T18:37:41.598804+00:00"
     },
     {
       "id": "e19e751d85bbbdb5c0214e43ecea8f6b0177f484a24bbf51ff2631a12623fee4",
@@ -572,7 +617,7 @@
     },
     {
       "id": "721655b72b2c543329835b694ffed23a9c90df090a2cf892b3f63af0a9dd04ce",
-      "title": "超级马里奥3D大陆|Super Mario 3D Land",
+      "title": "超级马里奥3D大陆|Super Mario 3D Land中文",
       "original_url": "https://nsthwj.cn/game/switch/138836",
       "source_name": "NS头号玩家 SWITCH",
       "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 Super Mario 3D Land NX 进入游戏 4.完美运行",
@@ -591,7 +636,7 @@
       "version": "最新版本：1.0.1",
       "updated_at": "2026-12-17T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-17T13:32:06.608791+00:00"
+      "summary_checked_at": "2026-12-19T18:37:38.920847+00:00"
     },
     {
       "id": "2ca163d5d5a4f3d741cf743bccdf271494709ff4ccd6f709ef7a345591648c22",
@@ -1288,28 +1333,6 @@
       "update_date_precision": "day"
     },
     {
-      "id": "d9ce33cd75f156b5cb33d64fb00cc9cf1f52d60529c3d99332e37a82740cae6c",
-      "title": "飞空艇探险物语|Skyship Quest Story",
-      "original_url": "https://nsthwj.cn/game/pc/138809",
-      "source_name": "NS头号玩家 PC",
-      "summary": "驾驶在空中飞行的船来一场大冒险！充满浪漫色彩的模拟角色扮演游戏",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.23142667",
-      "updated_at": "2026-12-15T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
       "id": "b2748a25bc37e16db6c15c5b7f2e2cba35b958ae8b35734064ac5136781c8e77",
       "title": "空洞骑士：丝之歌|Hollow Knight: Silksong中文",
       "original_url": "https://nsthwj.cn/game/switch/11800",
@@ -1492,29 +1515,6 @@
       "updated_at": "2026-12-14T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-14T15:53:03.045791+00:00"
-    },
-    {
-      "id": "5c2a40c4b599b0c30b18d14cfc8b4f88881c3c091dd008ab9b2f37ac1c932805",
-      "title": "铁拳TT2：Wii U版|Tekken Tag Tournament 2: Wii U Edition",
-      "original_url": "https://nsthwj.cn/game/switch/138800",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.0.1",
-      "updated_at": "2026-12-14T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-14T15:53:04.093011+00:00"
     },
     {
       "id": "b86a029aad9271b2c6aed85fa90f7094ba0f00715747e662c4859495c13c698a",

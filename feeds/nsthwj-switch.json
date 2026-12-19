@@ -1,9 +1,32 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-19T13:24:57.997493+00:00",
+  "generated_at": "2026-12-19T18:37:35.641790+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
+    {
+      "id": "b1eeee02fc76fd997fdb4bb3706420611751553f632a269158f166362e928c39",
+      "title": "新超级马里奥兄弟Wii|New Super Mario Bros. Wii",
+      "original_url": "https://nsthwj.cn/game/switch/138907",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 NSMBW Launcher 进入游戏 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-20T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-19T18:37:37.540583+00:00"
+    },
     {
       "id": "329917fc83f8629d90931e0012c4f5ea5836d096ba288167d99f7083d375ccd5",
       "title": "生化危机：代号维罗妮卡X|Resident Evil Code: Veronica X中文国语版",
@@ -259,7 +282,7 @@
     },
     {
       "id": "721655b72b2c543329835b694ffed23a9c90df090a2cf892b3f63af0a9dd04ce",
-      "title": "超级马里奥3D大陆|Super Mario 3D Land",
+      "title": "超级马里奥3D大陆|Super Mario 3D Land中文",
       "original_url": "https://nsthwj.cn/game/switch/138836",
       "source_name": "NS头号玩家 SWITCH",
       "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 Super Mario 3D Land NX 进入游戏 4.完美运行",
@@ -278,7 +301,7 @@
       "version": "最新版本：1.0.1",
       "updated_at": "2026-12-17T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-17T13:32:06.608791+00:00"
+      "summary_checked_at": "2026-12-19T18:37:38.920847+00:00"
     },
     {
       "id": "2ca163d5d5a4f3d741cf743bccdf271494709ff4ccd6f709ef7a345591648c22",
@@ -2280,29 +2303,6 @@
       "updated_at": "2026-12-06T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-06T19:24:33.624167+00:00"
-    },
-    {
-      "id": "b191c3cce87e49d98b65012311716ff957863aa69f0e33893eefa143599fb49c",
-      "title": "寄居隅怪奇事件簿|Hermitage: Strange Case Files中文",
-      "original_url": "https://nsthwj.cn/game/switch/5128",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "游戏主要讲述了旧书店“寄居隅”的店主卷入了种种神秘事件，并在寻求答案时所迫近的种种“超乎常理”的危机。 都市的夜晚并不安宁。浮华背后，暗潮在阴影中涌动。在密丹公寓楼下存在一个神秘的旧书店“Hermitage”，店长因为某种缘由被房主“送书人”收留并居身于此。在书店中的文献典籍，从日本大正年间在华学者的民俗野志，到千禧…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-06T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-06T19:24:35.033922+00:00"
     }
   ]
 }
