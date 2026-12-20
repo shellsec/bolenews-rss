@@ -1,17 +1,6 @@
 {
   "source": "gamer520-switch2",
-  "attempted_at": "2026-12-20T01:13:32.574381+00:00",
-  "status": "ok",
-  "summary_count": 34,
-  "summary_attempts": 0,
-  "summary_missing": 0,
-  "summary_errors": [],
-  "count": 34,
-  "fetched_count": 34,
-  "retained_count": 0,
-  "input_urls": [
-    "https://vip.gamers520.com/wp-json/wp/v2/posts?categories=1493&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
-    "https://vip.gamers520.com/wp-json/wp/v2/posts?categories=1493&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt&orderby=modified&order=desc"
-  ],
-  "dropped_by_limit": 0
+  "attempted_at": "2026-12-20T06:39:38.423217+00:00",
+  "status": "unavailable",
+  "error": "Remote end closed connection without response"
 }

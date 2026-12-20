@@ -1,9 +1,282 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-20T01:13:18.584695+00:00",
+  "generated_at": "2026-12-20T06:39:34.910736+00:00",
   "source_url": "https://2468c.com/wp-json/wp/v2/posts?categories=53,65,111,112,141,146,147&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "阴阳街 YinYang Street",
+      "original_url": "https://2468c.com/121605.html",
+      "published_at": "2026-10-27T02:42:44Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-20T03:20:00Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5",
+      "summary_checked_at": "2026-12-20T06:39:36.620775+00:00"
+    },
+    {
+      "title": "无限机兵 AI Limit",
+      "original_url": "https://2468c.com/112721.html",
+      "published_at": "2026-12-20T03:00:49Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-20T03:01:47Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "亚瑟王：传说骑士 King Arthur: Knight’s Tale",
+      "original_url": "https://2468c.com/122774.html",
+      "published_at": "2026-12-20T02:58:08Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-20T02:58:08Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "路易吉洋馆 3 Luigi’s Mansion 3",
+      "original_url": "https://2468c.com/122776.html",
+      "published_at": "2026-12-20T02:58:07Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-20T02:58:07Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "银白钢铁 X：1+2 双重收藏辑 Gunvolt Chronicles Luminous Avenger iX 1+2 Dual Collection",
+      "original_url": "https://2468c.com/122779.html",
+      "published_at": "2026-12-20T02:58:07Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-20T02:58:07Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "异梦迷城 Mato Anomalies",
+      "original_url": "https://2468c.com/122781.html",
+      "published_at": "2026-12-20T02:58:07Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-20T02:58:07Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "失序 DISORDER",
+      "original_url": "https://2468c.com/122783.html",
+      "published_at": "2026-12-20T02:58:07Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-20T02:58:07Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "避风港 Haven",
+      "original_url": "https://2468c.com/122785.html",
+      "published_at": "2026-12-20T02:58:06Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-20T02:58:06Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "女鬼桥 开魂路 The Bridge Curse Road to Salvation",
+      "original_url": "https://2468c.com/122787.html",
+      "published_at": "2026-12-20T02:58:06Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-20T02:58:06Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "冥朽：全意识 Necrophosis: Full Consciousness",
+      "original_url": "https://2468c.com/122789.html",
+      "published_at": "2026-12-20T02:58:06Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-20T02:58:06Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "亚尔默逊：冒险者的遗产 重制版 Amerzone The Explorers Legacy",
+      "original_url": "https://2468c.com/122791.html",
+      "published_at": "2026-12-20T02:58:06Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-20T02:58:06Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "寂静的天鹅 The Silent Swan",
+      "original_url": "https://2468c.com/122793.html",
+      "published_at": "2026-12-20T02:58:06Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-20T02:58:06Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "索拉斯塔：法师之冠 Solasta Crown of The Magister",
+      "original_url": "https://2468c.com/122795.html",
+      "published_at": "2026-12-20T02:58:05Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-20T02:58:05Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "自由锁链 Chains of Freedom",
+      "original_url": "https://2468c.com/122797.html",
+      "published_at": "2026-12-20T02:58:05Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-20T02:58:05Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "神探狗狗：爪不可及 Dog Man Mission Impawsible",
+      "original_url": "https://2468c.com/122799.html",
+      "published_at": "2026-12-20T02:58:05Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-20T02:58:05Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "融合 Mixture",
+      "original_url": "https://2468c.com/122801.html",
+      "published_at": "2026-12-20T02:57:43Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-20T02:57:43Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
     {
       "title": "百英雄传 Eiyuden Chronicle Hundred Heroes",
       "original_url": "https://2468c.com/122760.html",
@@ -1452,281 +1725,6 @@
       "language": "zh-Hans",
       "evidence": "community",
       "updated_at": "2026-12-10T01:23:23Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "派对之后 Afterparty",
-      "original_url": "https://2468c.com/122610.html",
-      "published_at": "2026-12-09T01:13:28Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-09T01:13:28Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-12-09T12:57:27.515382+00:00"
-    },
-    {
-      "title": "天国：拯救 – 皇家版.Kingdom Come: Deliverance – Royal Edition",
-      "original_url": "https://2468c.com/84038.html",
-      "published_at": "2026-12-09T01:05:10Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-09T01:10:01Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "七龙珠 电光炸裂！ZERO .Dragon Ball: Sparking! Zero",
-      "original_url": "https://2468c.com/102985.html",
-      "published_at": "2026-12-08T23:58:57Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-09T00:59:32Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "神秘海域：盗贼传奇合集.Uncharted: Legacy of Thieves Collection",
-      "original_url": "https://2468c.com/103196.html",
-      "published_at": "2026-12-09T00:00:15Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-09T00:54:37Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "猎天使魔女 3 Bayonetta 3",
-      "original_url": "https://2468c.com/122602.html",
-      "published_at": "2026-12-09T00:49:28Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-09T00:49:28Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "猎天使魔女 2 Bayonetta 2",
-      "original_url": "https://2468c.com/122600.html",
-      "published_at": "2026-12-09T00:45:12Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-09T00:45:12Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "小小梦魇3：豪华版.Little Nightmares III: Deluxe Edition",
-      "original_url": "https://2468c.com/103289.html",
-      "published_at": "2026-12-08T04:21:35Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-08T04:22:31Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-12-08T13:29:41.851313+00:00"
-    },
-    {
-      "title": "新・全民高尔夫 Everybody’s Golf",
-      "original_url": "https://2468c.com/122592.html",
-      "published_at": "2026-12-08T04:19:57Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-08T04:19:57Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "碧蓝幻想Versus：崛起 – 豪华版.Granblue Fantasy Versus: Rising – Deluxe Edition",
-      "original_url": "https://2468c.com/102389.html",
-      "published_at": "2026-12-08T04:14:49Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-08T04:15:06Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "轨道双子星 Orbitals",
-      "original_url": "https://2468c.com/122577.html",
-      "published_at": "2026-12-07T23:20:09Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-08T04:04:31Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "染红小镇 VR Paint the Town Red VR",
-      "original_url": "https://2468c.com/122530.html",
-      "published_at": "2026-12-05T01:29:40Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-08T03:27:00Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "纪念碑谷 Monument Valley",
-      "original_url": "https://2468c.com/122582.html",
-      "published_at": "2026-12-07T23:33:29Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-07T23:33:29Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-12-08T02:21:09.121179+00:00"
-    },
-    {
-      "title": "纪念碑谷 2 Monument Valley 2",
-      "original_url": "https://2468c.com/122584.html",
-      "published_at": "2026-12-07T23:33:29Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-07T23:33:29Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "纪念碑谷 3 Monument Valley 3",
-      "original_url": "https://2468c.com/122586.html",
-      "published_at": "2026-12-07T23:33:28Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-07T23:33:28Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "塞尔达无双：封印战纪 Hyrule Warriors: Age of Imprisonment",
-      "original_url": "https://2468c.com/122579.html",
-      "published_at": "2026-12-07T23:20:08Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-07T23:20:08Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "空之轨迹 the 1st Trails in the Sky 1st Chapter",
-      "original_url": "https://2468c.com/112496.html",
-      "published_at": "2026-12-07T22:28:33Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-07T22:29:39Z",
       "platform": [
         "ps5"
       ],

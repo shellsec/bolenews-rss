@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-20T01:13:57.853988+00:00",
+  "generated_at": "2026-12-20T06:40:05.360064+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -26,6 +26,29 @@
       "updated_at": "2026-12-20T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-19T18:37:37.540583+00:00"
+    },
+    {
+      "id": "8d385c15ce1d85185137721beb203ff67c57ff32ff6359b06a905a994c44374e",
+      "title": "塞尔达传说：梅祖拉的假面3D|The Legend of Zelda: Majora's Mask 3D中文",
+      "original_url": "https://nsthwj.cn/game/switch/138914",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后将两个文件夹覆盖到1盘根目录 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 The Legend of Zelda: Majora's Mask 3D 进入游戏 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-20T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-20T06:40:02.680002+00:00"
     },
     {
       "id": "329917fc83f8629d90931e0012c4f5ea5836d096ba288167d99f7083d375ccd5",
@@ -590,7 +613,7 @@
       "version": "Build.23856004",
       "updated_at": "2026-12-18T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-20T01:13:56.853354+00:00"
+      "summary_checked_at": "2026-12-20T06:40:04.642268+00:00"
     },
     {
       "id": "e19e751d85bbbdb5c0214e43ecea8f6b0177f484a24bbf51ff2631a12623fee4",
@@ -1492,29 +1515,6 @@
       "updated_at": "2026-12-14T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-14T15:53:01.773711+00:00"
-    },
-    {
-      "id": "5ac311b5f9fc6676b1cebaa1f1136008a002c383cce7ad6391d8d02f455c0e1a",
-      "title": "Wii运动合集|Sports Collection Launcher",
-      "original_url": "https://nsthwj.cn/game/switch/138801",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 Sports Collection Launcher 进入游戏 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-14T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-14T15:53:03.045791+00:00"
     },
     {
       "id": "b86a029aad9271b2c6aed85fa90f7094ba0f00715747e662c4859495c13c698a",
