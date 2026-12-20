@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-20T06:40:05.360064+00:00",
+  "generated_at": "2026-12-20T13:35:17.621752+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -49,6 +49,140 @@
       "updated_at": "2026-12-20T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-20T06:40:02.680002+00:00"
+    },
+    {
+      "id": "b970beb9de3e7dcc55c57bec75477bea7d12b250fce5b8622b83d662c912a9e8",
+      "title": "侠盗猎车手6（12.17更新·VODKA v0.7.6+LarpCity双引擎）|Grand Theft Auto VI",
+      "original_url": "https://nsthwj.cn/game/pc/138446",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《侠盗猎车手6（抢先体验版）》（Grand Theft Auto VI）2026-12-17 双引擎重磅升级！Xbox Series X|S v1.0.2.1 本体（官方简中）+ 官方 VODKA v0.7.6 中文可视化图形启动器（N卡主力，预置全套 8 个 SHA-256 离线运行库）+ 官方 LarpCity v1.3.0 正式稳定版（A卡主力/N卡备选）！同台 RTX 5080 实测 VODKA v0.7.6 户外稳锁 60 FPS、1% Low 飙至 48 FPS、…",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "v0.7.6",
+      "updated_at": "2026-12-20T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "0eb11551ce4d2229f70258ac8de81a4491e87faf315393be2f4d47ecb5fddf80",
+      "title": "火焰纹章：万缕千丝|Fire Emblem: Fortune's Weave",
+      "original_url": "https://nsthwj.cn/game/pc/138919",
+      "source_name": "NS头号玩家 PC",
+      "summary": "火焰纹章：万缕千丝|Fire Emblem: Fortune's Weave游戏资料",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "fefw-recomp v0.6.1（游戏 v1.1.1）",
+      "updated_at": "2026-12-20T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-20T13:35:14.100475+00:00"
+    },
+    {
+      "id": "9bd1fb590a20b233a0f1dce28359aeb3f3eef9e6e48c0489309943086dce20de",
+      "title": "极速融合|Fast Fusion",
+      "original_url": "https://nsthwj.cn/game/pc/138918",
+      "source_name": "NS头号玩家 PC",
+      "summary": "极速融合|Fast Fusion游戏资料",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "FZFr v1.0.5（游戏 v1.4）",
+      "updated_at": "2026-12-20T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-20T13:35:15.213790+00:00"
+    },
+    {
+      "id": "885d84dced3359c9534a3e7f84242bf9d6014e00fdb29f2805ebe57bf79956e1",
+      "title": "这是警察2|This Is the Police 2",
+      "original_url": "https://nsthwj.cn/game/pc/138917",
+      "source_name": "NS头号玩家 PC",
+      "summary": "用你认为合适的方式去诠释法律！运营警察局，管理手下的警察，做出艰难的决定——并且试着让自己免于牢狱之灾——一切都尽在这个由故事驱动的、混合了冒险、战略以及回合制策略战斗的游戏中。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "完整中文版",
+      "updated_at": "2026-12-20T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "82084142877bf8755db01a116fdefc73f4d2f7f99e2eedb62444685dded8083b",
+      "title": "闪电卡丁车|Kachow Kart Racing",
+      "original_url": "https://nsthwj.cn/game/pc/138916",
+      "source_name": "NS头号玩家 PC",
+      "summary": "与好友竞速，定制你的卡丁车，创建并壮大车队！在 Kachow Kart Racing 中漂移、加速，巧用技能击败对手。在线对战或本地分屏竞技，在排位赛中争夺第一！",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27344724",
+      "updated_at": "2026-12-20T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "496fefab9c13acc66e3aaf85332a1971f4899fddf3c873b6496e11c7157ce38e",
+      "title": "玻璃清洁模拟器|SqueeGee: Window Cleaning Simulator",
+      "original_url": "https://nsthwj.cn/game/pc/138915",
+      "source_name": "NS头号玩家 PC",
+      "summary": "SqueeGee is a cozy window cleaning game where you ride a gondola up towering skyscrapers and make every pane sparkle. Spray, squeegee and scrape away the grime, upgrade your gear, unlock abilities and robot helpers, and spot sightings from…",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27242441",
+      "updated_at": "2026-12-20T00:00:00+08:00",
+      "update_date_precision": "day"
     },
     {
       "id": "329917fc83f8629d90931e0012c4f5ea5836d096ba288167d99f7083d375ccd5",
@@ -164,28 +298,6 @@
       "updated_at": "2026-12-19T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-19T13:25:01.160612+00:00"
-    },
-    {
-      "id": "b970beb9de3e7dcc55c57bec75477bea7d12b250fce5b8622b83d662c912a9e8",
-      "title": "侠盗猎车手6（12.17更新·VODKA v0.7.6+LarpCity双引擎）|Grand Theft Auto VI",
-      "original_url": "https://nsthwj.cn/game/pc/138446",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《侠盗猎车手6（抢先体验版）》（Grand Theft Auto VI）2026-12-17 双引擎重磅升级！Xbox Series X|S v1.0.2.1 本体（官方简中）+ 官方 VODKA v0.7.6 中文可视化图形启动器（N卡主力，预置全套 8 个 SHA-256 离线运行库）+ 官方 LarpCity v1.3.0 正式稳定版（A卡主力/N卡备选）！同台 RTX 5080 实测 VODKA v0.7.6 户外稳锁 60 FPS、1% Low 飙至 48 FPS、…",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v0.7.6",
-      "updated_at": "2026-12-19T00:00:00+08:00",
-      "update_date_precision": "day"
     },
     {
       "id": "26b639e78fa576e6388dcaee54f77e9af4b2cc236b91a9ca04bfad9ba3763d1c",
@@ -613,7 +725,7 @@
       "version": "Build.23856004",
       "updated_at": "2026-12-18T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-20T06:40:04.642268+00:00"
+      "summary_checked_at": "2026-12-20T13:35:16.586573+00:00"
     },
     {
       "id": "e19e751d85bbbdb5c0214e43ecea8f6b0177f484a24bbf51ff2631a12623fee4",
@@ -1131,28 +1243,6 @@
       "update_date_precision": "day"
     },
     {
-      "id": "5f46e432e04e5f8adff9804bf83516e1eb194a17f8156e2c3e657596d2de0130",
-      "title": "超级卡牌开箱|Unbox Super Card",
-      "original_url": "https://nsthwj.cn/game/pc/138819",
-      "source_name": "NS头号玩家 PC",
-      "summary": "Buy CardBoxes, reveal valuable cards, build your automated opening factory, and Prestige to grow your fortune even faster. Complete every collection and become the ultimate card collector.",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27159495",
-      "updated_at": "2026-12-16T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
       "id": "3b0f4528b646e7e3d72fa390c2b2ca8d62bbe90407e81f247f3eef1fa614c3a3",
       "title": "蜘蛛侠：时空边缘|Spider-Man: Edge of Time",
       "original_url": "https://nsthwj.cn/game/switch/138805",
@@ -1266,94 +1356,6 @@
       "updated_at": "2026-12-15T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-16T18:08:57.968068+00:00"
-    },
-    {
-      "id": "8ca8de904e7416cb0b7678537d5769d5f12214f624b57856b3b702188ed37acd",
-      "title": "怪物能量超级越野赛车25|Monster Energy Supercross 25",
-      "original_url": "https://nsthwj.cn/game/pc/138813",
-      "source_name": "NS头号玩家 PC",
-      "summary": "准备迎接即将展开的2025赛季带来的全新开始，体验官方车手和赛道，感受基于虚幻引擎5的全新游戏玩法，还有更多精彩内容等你来探索！",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v1585442",
-      "updated_at": "2026-12-15T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "e5abe7aba15fcb80f02ce9c6bdddcaa2b8fcf2535c9dc8433c21d44f960353cc",
-      "title": "阅后即焚: 碎纸机公司|PAPERWORKS",
-      "original_url": "https://nsthwj.cn/game/pc/138812",
-      "source_name": "NS头号玩家 PC",
-      "summary": "扫描书籍、粉碎原稿，将人类的知识付之一炬，换取金钱。在这款第一人称增量游戏中，升级机器，让工作自动运转——但办公室为何空无一人？终端另一头，又是谁在下达指令？在人类文明化为灰烬之前，揭开这场阴谋。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27296029",
-      "updated_at": "2026-12-15T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "efc1598680ec0fe3f7ce87c782ea910043ecce6964392fff3d8b306764cc8b3e",
-      "title": "狂飙浪客|Driving Rogue",
-      "original_url": "https://nsthwj.cn/game/pc/138811",
-      "source_name": "NS头号玩家 PC",
-      "summary": "Own the streets, one reckless run at a time. Drift through traffic, chase impossible gaps, and push your luck to keep the combo alive. Turn your ride into a high-speed monster, tear up the road solo or with friends in co-op, and make your n…",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.25906579",
-      "updated_at": "2026-12-15T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "d06347b68cfd0fdffbb4a5e5f2cedbd860250ff836f2a95c370f6764b903fe5c",
-      "title": "美丽旧世界：纸牌塔|Brave Old World: Tower of Cards",
-      "original_url": "https://nsthwj.cn/game/pc/138810",
-      "source_name": "NS头号玩家 PC",
-      "summary": "一款角色扮演的文字冒险类游戏。玩家通过鼠标与键盘操控数位主角，在人类登陆200年后的新世界中，发掘一段阴暗，高亢，记录了腐朽与新生的宏大故事。 本作有沉浸式的叙事、丰富的玩法与多变的美术风格，只为给您带来一段难忘的时光！",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27311578",
-      "updated_at": "2026-12-15T00:00:00+08:00",
-      "update_date_precision": "day"
     },
     {
       "id": "b2748a25bc37e16db6c15c5b7f2e2cba35b958ae8b35734064ac5136781c8e77",

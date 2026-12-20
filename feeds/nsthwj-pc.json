@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-20T06:40:03.265856+00:00",
+  "generated_at": "2026-12-20T13:35:11.945784+00:00",
   "source_url": "https://nsthwj.cn/pc",
   "items": [
     {
@@ -23,7 +23,119 @@
       "category": "discovery",
       "download_status": "not_verified",
       "version": "v0.7.6",
-      "updated_at": "2026-12-19T00:00:00+08:00",
+      "updated_at": "2026-12-20T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "0eb11551ce4d2229f70258ac8de81a4491e87faf315393be2f4d47ecb5fddf80",
+      "title": "火焰纹章：万缕千丝|Fire Emblem: Fortune's Weave",
+      "original_url": "https://nsthwj.cn/game/pc/138919",
+      "source_name": "NS头号玩家 PC",
+      "summary": "火焰纹章：万缕千丝|Fire Emblem: Fortune's Weave游戏资料",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "fefw-recomp v0.6.1（游戏 v1.1.1）",
+      "updated_at": "2026-12-20T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-20T13:35:14.100475+00:00"
+    },
+    {
+      "id": "9bd1fb590a20b233a0f1dce28359aeb3f3eef9e6e48c0489309943086dce20de",
+      "title": "极速融合|Fast Fusion",
+      "original_url": "https://nsthwj.cn/game/pc/138918",
+      "source_name": "NS头号玩家 PC",
+      "summary": "极速融合|Fast Fusion游戏资料",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "FZFr v1.0.5（游戏 v1.4）",
+      "updated_at": "2026-12-20T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-20T13:35:15.213790+00:00"
+    },
+    {
+      "id": "885d84dced3359c9534a3e7f84242bf9d6014e00fdb29f2805ebe57bf79956e1",
+      "title": "这是警察2|This Is the Police 2",
+      "original_url": "https://nsthwj.cn/game/pc/138917",
+      "source_name": "NS头号玩家 PC",
+      "summary": "用你认为合适的方式去诠释法律！运营警察局，管理手下的警察，做出艰难的决定——并且试着让自己免于牢狱之灾——一切都尽在这个由故事驱动的、混合了冒险、战略以及回合制策略战斗的游戏中。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "完整中文版",
+      "updated_at": "2026-12-20T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "82084142877bf8755db01a116fdefc73f4d2f7f99e2eedb62444685dded8083b",
+      "title": "闪电卡丁车|Kachow Kart Racing",
+      "original_url": "https://nsthwj.cn/game/pc/138916",
+      "source_name": "NS头号玩家 PC",
+      "summary": "与好友竞速，定制你的卡丁车，创建并壮大车队！在 Kachow Kart Racing 中漂移、加速，巧用技能击败对手。在线对战或本地分屏竞技，在排位赛中争夺第一！",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27344724",
+      "updated_at": "2026-12-20T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "496fefab9c13acc66e3aaf85332a1971f4899fddf3c873b6496e11c7157ce38e",
+      "title": "玻璃清洁模拟器|SqueeGee: Window Cleaning Simulator",
+      "original_url": "https://nsthwj.cn/game/pc/138915",
+      "source_name": "NS头号玩家 PC",
+      "summary": "SqueeGee is a cozy window cleaning game where you ride a gondola up towering skyscrapers and make every pane sparkle. Spray, squeegee and scrape away the grime, upgrade your gear, unlock abilities and robot helpers, and spot sightings from…",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27242441",
+      "updated_at": "2026-12-20T00:00:00+08:00",
       "update_date_precision": "day"
     },
     {
@@ -337,7 +449,7 @@
       "version": "Build.23856004",
       "updated_at": "2026-12-18T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-20T06:40:04.642268+00:00"
+      "summary_checked_at": "2026-12-20T13:35:16.586573+00:00"
     },
     {
       "id": "7d80afb7537767195c9e70ce022cce90435001d724568274774b41dfc27e6c05",
@@ -2097,116 +2209,6 @@
       "download_status": "not_verified",
       "version": "Build.26857640",
       "updated_at": "2026-12-06T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "d2707941c579b7d23a971d3fd2c4486c22d2d590ee05e1e37a0fd61b314b70ea",
-      "title": "勇闯华强北",
-      "original_url": "https://nsthwj.cn/game/pc/138624",
-      "source_name": "NS头号玩家 PC",
-      "summary": "你今年22岁，大学刚毕业，但是马上就失业了。 你决定，带着大学4年积累下来的18000元， 冲进华强北，当一回背包客。 泪水打湿猪脚饭，发誓要赚一百万！",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.26866578",
-      "updated_at": "2026-12-06T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "3516ecd8f67ff45c43f163365df18cad76189cdb6676292221340d499f46fd64",
-      "title": "星球大战：银河赛车手|STAR WARS: Galactic Racer",
-      "original_url": "https://nsthwj.cn/game/pc/138587",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《星球大战：银河赛车手》（STAR WARS: Galactic Racer，又名《星球大战：银河竞速》）2026 年 10 月发售重磅星战科幻竞速新作官方简体中文成品版！帝国覆灭后的法外之地外环星域，加入地下“银河联赛”，驾驭高速悬浮载具穿梭于各大星系赛道，在混乱与冲撞中角逐银河冠军！",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "正式成品版（官方简体中文｜含一键安装）",
-      "updated_at": "2026-12-05T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "5b43bb9010d28cc46cdc26eb33b8c1c876441c74e441aa16aa962a172e5f8962",
-      "title": "使命召唤19：现代战争2|Call of Duty®: Modern Warfare® II",
-      "original_url": "https://nsthwj.cn/game/pc/138588",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《使命召唤19：现代战争2》（Call of Duty®: Modern Warfare® II 2022）32.89 GB 官方简体中文完整战役成品版！普莱斯上尉、幽灵、肥皂与盖兹领衔第 141 特遣队重返全球反恐一线，体验好莱坞级电影化单人剧情战役与精良战术枪械手感。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "完整战役成品版（官方简体中文｜含一键安装）",
-      "updated_at": "2026-12-05T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "e11946ab85c87b5633e6bb048b928954cffa5ed1d71be018b01a55f8c4e3a3d9",
-      "title": "T.S.K 战线指挥官|T.S.K Commander",
-      "original_url": "https://nsthwj.cn/game/pc/138592",
-      "source_name": "NS头号玩家 PC",
-      "summary": "以时间为唯一资源的即时战略：派步兵夺取旗帜、占领工厂，工厂便会为你生产所选的坦克、机甲和直升机。相连的领土让生产更快；摧毁敌方要塞即可获胜。3 大阵营、30 关全程配音任务、在线 1v1/2v2。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27087799",
-      "updated_at": "2026-12-05T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "a4d9fab3348359e567c87fc3043bfa99b6368d77ef29af98281f77965952ef61",
-      "title": "神话猎手|MYTHHUNT",
-      "original_url": "https://nsthwj.cn/game/pc/138591",
-      "source_name": "NS头号玩家 PC",
-      "summary": "独自行动，或与最多四名玩家合作，在危机四伏的开放森林中狩猎神秘生物。搜集补给、猎捕野生动物、制作装备并改装枪械。在每次遭遇中活下来，抵达撤离点，把来之不易的战利品带回猎人小屋。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.26984770",
-      "updated_at": "2026-12-05T00:00:00+08:00",
       "update_date_precision": "day"
     }
   ]

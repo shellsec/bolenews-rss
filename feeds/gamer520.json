@@ -1,9 +1,89 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-20T01:13:24.285396+00:00",
+  "generated_at": "2026-12-20T13:34:37.539389+00:00",
   "source_url": "https://vip.gamers520.com/wp-json/wp/v2/posts?categories=2&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "青鬼 蓝莓温泉之谜 Aooni The Horror of Blueberry Onsen|官方中文|本体+1.0.7升补|NSZ|原版|",
+      "original_url": "https://vip.gamers520.com/91955.html",
+      "published_at": "2026-12-19T19:00:54Z",
+      "summary": "挑战被恐惧追赶的自我！恐怖解谜动作冒险！ ■传奇恐怖游戏《青鬼》全新版本！ 【废弃温泉中，究竟爆发了怎样的“蓝色悲剧”？】 曾经以“美容温泉”闻名的热门温泉旅馆，如今已化为废墟。 曾有传言说这里闹鬼。 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-20T01:13:56Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.0.7"
+    },
+    {
+      "title": "战壕惊魂 CONSCRIPT|官方中文|本体+1.0.4升补+2DLC|NSZ|原版|",
+      "original_url": "https://vip.gamers520.com/79762.html",
+      "published_at": "2026-12-19T19:01:25Z",
+      "summary": "在第一次世界大战肆虐的战火中，你是一位孤身奋战的法国士兵。 战壕如同迷宫般错综曲折、危机四伏，资源和补给非常有限，还有各种复杂的谜题需要解开。 你能否克服重重挑战，在人类历史上最残酷、最恐怖的冲突中生 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-20T01:13:53Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.0.4"
+    },
+    {
+      "title": "以撒的结合 胎衣+|官方中文|本体+1.7.17升补|NSP|",
+      "original_url": "https://vip.gamers520.com/7379.html",
+      "published_at": "2026-12-19T19:05:03Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-20T01:13:49Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.7.17",
+      "summary_checked_at": "2026-12-20T13:34:40.350812+00:00"
+    },
+    {
+      "title": "百万世界.Million Depth|官方中文|本体+3.1.5升补|NSP|",
+      "original_url": "https://vip.gamers520.com/152754.html",
+      "published_at": "2026-12-19T19:10:20Z",
+      "summary": "Million Depth 一款“深层下落动作冒险游戏”。为了追寻失去联络的“你”，少女莫玛决意深入超100万层的地底世界——“Million Depth”。打造自己的原创武器，攻克极具战略性的时停战 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-20T01:13:46Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "3.1.5"
+    },
     {
       "title": "恶魔城 贝尔蒙特的诅咒|官方中文|本体+1.1.5升补+2DLC|NSP|",
       "original_url": "https://vip.gamers520.com/123961.html",
@@ -150,7 +230,7 @@
         "game_update"
       ],
       "version": "1.26.71",
-      "summary_checked_at": "2026-12-20T01:13:31.558340+00:00"
+      "summary_checked_at": "2026-12-20T13:34:43.377862+00:00"
     },
     {
       "title": "凯蒂猫 派对乐园 Hello Kitty: Party Land|官方中文|NSP|",
@@ -226,7 +306,7 @@
         "game_update"
       ],
       "version": "1.0.5",
-      "summary_checked_at": "2026-12-20T01:13:28.915116+00:00"
+      "summary_checked_at": "2026-12-20T13:34:42.163533+00:00"
     },
     {
       "title": "又一个僵尸幸存者|官方中文|NSP|",
@@ -622,7 +702,7 @@
         "game_update"
       ],
       "version": "1.0.3",
-      "summary_checked_at": "2026-12-20T01:13:27.662172+00:00"
+      "summary_checked_at": "2026-12-20T13:34:41.541143+00:00"
     },
     {
       "title": "生化奇兵2 重制版|官方中文|本体+1.0.3升补|NSP|",
@@ -642,7 +722,7 @@
         "game_update"
       ],
       "version": "1.0.3",
-      "summary_checked_at": "2026-12-20T01:13:30.299432+00:00"
+      "summary_checked_at": "2026-12-20T13:34:42.773952+00:00"
     },
     {
       "title": "生化奇兵 重制版 BioShock Remastered|官方中文|本体+1.0.3升补+1DLC|NSP|",
@@ -1118,7 +1198,7 @@
       "platform": [
         "switch1"
       ],
-      "summary_checked_at": "2026-12-20T01:13:26.411176+00:00"
+      "summary_checked_at": "2026-12-20T13:34:40.931102+00:00"
     },
     {
       "title": "星之侵略者 StarVaders|官方中文|本体+1.0.3升补|NSP|",
@@ -1781,79 +1861,6 @@
       ],
       "tags": [
         "game_update"
-      ]
-    },
-    {
-      "title": "倾听 EQQO|官方中文|本体+1.1.1升补|NSP|",
-      "original_url": "https://vip.gamers520.com/127173.html",
-      "published_at": "2026-12-01T22:15:32Z",
-      "summary": "揭开受埃塞俄比亚神话启发的诗意谜题冒险的线索。 移动的故事…… 母亲、盲人孩子和鸡蛋,充满了关于希望、爱、自然以及一切与我们相连的符号和隐喻。 • “在我与EQQO合作的最初几 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-12-02T02:27:10Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.1.1"
-    },
-    {
-      "title": "怪物火车2 支持者版|官方中文|本体+2.3.0升补+1DLC|NSZ|原版|",
-      "original_url": "https://vip.gamers520.com/93184.html",
-      "published_at": "2026-12-01T22:20:47Z",
-      "summary": "《怪物火车》续作归来，准备好迎接全新氏族、敌对派系、挑战、模式以及更多！感受享誉盛名的roguelike牌组构建机制，在经典的三层式纵向战场中保护自己的薪火。 Monster Train 2 关于此游 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-12-02T02:26:34Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "2.3.0"
-    },
-    {
-      "title": "小小麻烦 温馨侦探游戏 Little Problems|官方中文|本体+v1.0f8|NSP|",
-      "original_url": "https://vip.gamers520.com/127078.html",
-      "published_at": "2026-11-30T22:00:36Z",
-      "summary": "Little Problems（小小麻烦）是一款舒适侦探游戏，在这里你需要解决一些小问题和日常误解，当然了，以及一些“小小麻烦”。这个游戏不是为了拯救世界，而是为了丰富它，一次一个案子。 你睡过头了， …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-12-01T01:22:58Z",
-      "platform": [
-        "switch1"
-      ],
-      "version": "v1.0f8"
-    },
-    {
-      "title": "轩辕剑5|官方中文|移植版|",
-      "original_url": "https://vip.gamers520.com/127005.html",
-      "published_at": "2026-11-29T22:00:07Z",
-      "summary": "《轩辕剑伍》游戏发生在《轩辕剑外传汉之云》及《轩辕剑外传云之遥》之后，在故事时间轴上是【轩辕剑伍三部曲】的最后一部。 本作以古籍《山海经》为主轴，展示了十多个风格各异的山海界国家，置身游戏世界中仿若进 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-11-30T03:42:21Z",
-      "platform": [
-        "switch1"
       ]
     }
   ]
