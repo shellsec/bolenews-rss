@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-20T13:34:33.948316+00:00",
+  "generated_at": "2026-12-20T18:38:40.819333+00:00",
   "source_url": "https://gnn.gamer.com.tw/rss.xml",
   "items": [
     {
@@ -78,10 +78,10 @@
       "summary": "日本人氣動漫歌手 KEIKO 昨（19 日）受邀參加「台南好 YOUNG 南瀛草地音樂會」，在演出時親自宣布明年 3 月 27 日將於台北 HANA SPACE 舉行個人演唱會。而之前同樣身為 Kalafina 成員的 HIKARU，昨天上午台北的活動結束後，在同日晚間現身台南新營與 KEIKO 會合。 2008 年以 Kalafina 成員身分出道的 KEIKO，曾演唱《空之境界》、《魔法少女小圓》、《Fa",
       "content": "",
       "image_url": "",
-      "content_scope": "summary",
+      "content_scope": "metadata",
       "evidence": "community",
-      "summary_checked_at": "2026-12-20T13:34:34.390952+00:00",
-      "summary_origin": "publisher_description"
+      "summary_origin": "publisher_description",
+      "summary_checked_at": "2026-12-20T13:34:34.390952+00:00"
     },
     {
       "title": "大正浪漫女性向戀愛冒險遊戲《殊途落幕 ─蝶華的鳥籠─》全語音版 2027 年 1 月全球同步發售",

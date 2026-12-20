@@ -1,9 +1,101 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-20T13:35:10.020927+00:00",
+  "generated_at": "2026-12-20T18:39:08.979289+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
+    {
+      "id": "e788976c63934454fa0ec87401a3f29df6439948f95e0af25987106f0c0b236f",
+      "title": "苍翼：混沌效应X|BlazBlue: Entropy Effect X中文",
+      "original_url": "https://nsthwj.cn/game/switch/14745",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "本作为《BLAZBLUE》系列衍生的 Roguelite 动作游戏，拥有精美的 2D 画面、多样化的动作表现，以及注重使用者体验的出色操作手感。 操控来自《BLAZBLUE》系列与其他世界共 16 位个性鲜明的角色，尽享酣畅淋漓的巅峰动作体验。 故事 这里是为拯救濒临毁灭的世界而展开研究的异空间——「实验室（Lab）…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：ion20250925.31",
+      "updated_at": "2026-12-21T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-20T18:39:10.408708+00:00"
+    },
+    {
+      "id": "790dd6e6a56bef73a56264c0dda5fd562e732610313913f9284ec4b21ee26eec",
+      "title": "百万深渊|Million Depth中文",
+      "original_url": "https://nsthwj.cn/game/switch/138929",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "相信下落就是希望，只为和“你”相遇—— 宇宙中的人类莫玛，为了寻找她唯一的朋友——“你”，进而探索深达 100 万层以上的地下世界“Million Depth”。然而随着世界线的重重变化，莫玛的命运也将截然不同。 过去所作出的决定，将会对未来造成意想不到的影响。更是还会和别的世界线产生交错。你需要在重重世界线中搜索碎…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：3.1.5",
+      "updated_at": "2026-12-21T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-20T18:39:11.357059+00:00"
+    },
+    {
+      "id": "8ca3c7eed57ba6c67ebd3cd34a6e75c05f29ef847390702cad53ff7afbdb7b5c",
+      "title": "超级沃顿：拉力边缘|Super Woden: Rally Edge",
+      "original_url": "https://nsthwj.cn/game/switch/138930",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "《Super Woden》备受赞誉的衍生作品，将经典的街机精髓与深度玩法相结合，并充满了对汽车文化的真挚热爱。凭借独特的个性，Rally Edge 带你回到一个娱乐至上的时代，超越现实的极限。 ■ 一如既往，拥有丰富多样的车辆选择：从最小、最简单的车型到不可阻挡的 Hillclimb 机器。 ■ 全新、独特的图形风格…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.1",
+      "updated_at": "2026-12-21T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-20T18:39:12.269945+00:00"
+    },
+    {
+      "id": "f8b27a9245074ab48b6376bff10994b8a246954eb9e5e7e3f0640ee5ed354b7b",
+      "title": "合金装备5：幻痛|Metal Gear Solid V: The Phantom Pain中文",
+      "original_url": "https://nsthwj.cn/game/switch/138920",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行 [进游戏后语言选择日本语才能中文]",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.2.0",
+      "updated_at": "2026-12-21T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-20T18:39:13.166779+00:00"
+    },
     {
       "id": "b1eeee02fc76fd997fdb4bb3706420611751553f632a269158f166362e928c39",
       "title": "新超级马里奥兄弟Wii|New Super Mario Bros. Wii",
@@ -49,6 +141,29 @@
       "updated_at": "2026-12-20T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-20T06:40:02.680002+00:00"
+    },
+    {
+      "id": "43cf90c095c695c8c3b0e92b059bfd0b24dac1bb9f26e592f8687cbe00036d6c",
+      "title": "吞食天地HD-2D|さんごくし しょかつこうめいでん HD2D中文",
+      "original_url": "https://nsthwj.cn/game/switch/138928",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "在那个像素与想象力交织的年代，无数玩家踏上了属于自己的三国冒险。本作采用 HD-2D 美术风格，向 FC 时代广受喜爱的三国 RPG 致敬。玩家将追随**刘备、关羽、张飞以及诸葛亮**的脚步，在群雄逐鹿的乱世中招募名将、征战四方，亲历波澜壮阔的三国史诗。",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.25",
+      "updated_at": "2026-12-20T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-20T18:39:14.103911+00:00"
     },
     {
       "id": "329917fc83f8629d90931e0012c4f5ea5836d096ba288167d99f7083d375ccd5",
@@ -2188,121 +2303,6 @@
       "updated_at": "2026-12-07T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-08T02:21:35.791154+00:00"
-    },
-    {
-      "id": "720f781bc4170e5637f5f2be5edd671ec2563df361641ca4bcc275ef18c52a62",
-      "title": "武林群侠传|Legend of Wulin Heroes中文",
-      "original_url": "https://nsthwj.cn/game/switch/138679",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "《武林群侠传》是一款养成型角色扮演武侠游戏，主角东方未明丝毫不懂武功，却一心想要成为天下第一的侠客。随着故事进程，玩家可以训练各式各样的技能和武功。游戏中可培养的要素包括外功、内功、软硬功以及刀、剑、拳、脚各类武术之外，还有钓鱼、医术、棋力、打猎、挖矿、茶艺等各种技能。 游戏内包含琴、棋、书、画等生活技能系统。游戏结…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-07T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-08T02:21:36.753642+00:00"
-    },
-    {
-      "id": "6264bd869d21947788ef9a70d03350769faba80a1b7a719e31fea535b6cf8ae7",
-      "title": "辐射：新维加斯|Fallout: New Vegas中文",
-      "original_url": "https://nsthwj.cn/game/switch/138669",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "《辐射：新维加斯》是以后启示录时代的内华达州为背景的而创作的。在辐射世界中，为了争夺地球上所剩无几的资源，世界各国自 21 世纪初期开始进行了一连串的战争，在中美之间的 Great War 之后，即一场开始于 2077 年 10 月 23 日，持续不到两个小时却造成了巨大毁灭的全球热核战争。在 Great War 之…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：3.17",
-      "updated_at": "2026-12-07T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-08T02:21:37.689646+00:00"
-    },
-    {
-      "id": "c384332323b55e59ee769e739d3865606b40409b3f377a885f49111d9bcb8634",
-      "title": "地球的黎明|地球战争|Earth Wars中文",
-      "original_url": "https://nsthwj.cn/game/switch/2039",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "《地球战争》叙述2020年地球被异星生物「EBE」侵略，因为既有的武器对「EBE」效果不彰，导致各国陷入灭亡状态，就连美国大部分的土地也成为异星生物「EBE」的巢穴。 最后各国靠着从「EBE」尸体中收集的身体组织与金属制作出了特殊强化兵器，并且透过改造手术与人类结合，「ANTI」特殊强化兵部队就此诞生，成为人类全新的…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-06T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-06T10:36:49.773004+00:00"
-    },
-    {
-      "id": "2c570956ebd4473bfc1351a39e100531409843ca29c3d2ebdf33dfef6c0c6386",
-      "title": "詹姆斯・卡梅隆的阿凡达|James Cameron's Avatar中文",
-      "original_url": "https://nsthwj.cn/game/switch/138631",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.1.0",
-      "updated_at": "2026-12-06T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-06T10:36:51.029696+00:00"
-    },
-    {
-      "id": "6f39057fb6ede487a6ef560973d3c1137a0b89ec9055e37664812c7a965516e3",
-      "title": "斯巴达英雄|Hero of Sparta中文",
-      "original_url": "https://nsthwj.cn/game/switch/138630",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.1.0",
-      "updated_at": "2026-12-06T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-06T10:36:53.260972+00:00"
     }
   ]
 }

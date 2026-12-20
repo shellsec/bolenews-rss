@@ -1,9 +1,101 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-20T13:35:17.621752+00:00",
+  "generated_at": "2026-12-20T18:39:16.648846+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
+    {
+      "id": "e788976c63934454fa0ec87401a3f29df6439948f95e0af25987106f0c0b236f",
+      "title": "苍翼：混沌效应X|BlazBlue: Entropy Effect X中文",
+      "original_url": "https://nsthwj.cn/game/switch/14745",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "本作为《BLAZBLUE》系列衍生的 Roguelite 动作游戏，拥有精美的 2D 画面、多样化的动作表现，以及注重使用者体验的出色操作手感。 操控来自《BLAZBLUE》系列与其他世界共 16 位个性鲜明的角色，尽享酣畅淋漓的巅峰动作体验。 故事 这里是为拯救濒临毁灭的世界而展开研究的异空间——「实验室（Lab）…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：ion20250925.31",
+      "updated_at": "2026-12-21T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-20T18:39:10.408708+00:00"
+    },
+    {
+      "id": "790dd6e6a56bef73a56264c0dda5fd562e732610313913f9284ec4b21ee26eec",
+      "title": "百万深渊|Million Depth中文",
+      "original_url": "https://nsthwj.cn/game/switch/138929",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "相信下落就是希望，只为和“你”相遇—— 宇宙中的人类莫玛，为了寻找她唯一的朋友——“你”，进而探索深达 100 万层以上的地下世界“Million Depth”。然而随着世界线的重重变化，莫玛的命运也将截然不同。 过去所作出的决定，将会对未来造成意想不到的影响。更是还会和别的世界线产生交错。你需要在重重世界线中搜索碎…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：3.1.5",
+      "updated_at": "2026-12-21T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-20T18:39:11.357059+00:00"
+    },
+    {
+      "id": "8ca3c7eed57ba6c67ebd3cd34a6e75c05f29ef847390702cad53ff7afbdb7b5c",
+      "title": "超级沃顿：拉力边缘|Super Woden: Rally Edge",
+      "original_url": "https://nsthwj.cn/game/switch/138930",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "《Super Woden》备受赞誉的衍生作品，将经典的街机精髓与深度玩法相结合，并充满了对汽车文化的真挚热爱。凭借独特的个性，Rally Edge 带你回到一个娱乐至上的时代，超越现实的极限。 ■ 一如既往，拥有丰富多样的车辆选择：从最小、最简单的车型到不可阻挡的 Hillclimb 机器。 ■ 全新、独特的图形风格…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.1",
+      "updated_at": "2026-12-21T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-20T18:39:12.269945+00:00"
+    },
+    {
+      "id": "f8b27a9245074ab48b6376bff10994b8a246954eb9e5e7e3f0640ee5ed354b7b",
+      "title": "合金装备5：幻痛|Metal Gear Solid V: The Phantom Pain中文",
+      "original_url": "https://nsthwj.cn/game/switch/138920",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行 [进游戏后语言选择日本语才能中文]",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.2.0",
+      "updated_at": "2026-12-21T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-20T18:39:13.166779+00:00"
+    },
     {
       "id": "b1eeee02fc76fd997fdb4bb3706420611751553f632a269158f166362e928c39",
       "title": "新超级马里奥兄弟Wii|New Super Mario Bros. Wii",
@@ -49,6 +141,29 @@
       "updated_at": "2026-12-20T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-20T06:40:02.680002+00:00"
+    },
+    {
+      "id": "43cf90c095c695c8c3b0e92b059bfd0b24dac1bb9f26e592f8687cbe00036d6c",
+      "title": "吞食天地HD-2D|さんごくし しょかつこうめいでん HD2D中文",
+      "original_url": "https://nsthwj.cn/game/switch/138928",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "在那个像素与想象力交织的年代，无数玩家踏上了属于自己的三国冒险。本作采用 HD-2D 美术风格，向 FC 时代广受喜爱的三国 RPG 致敬。玩家将追随**刘备、关羽、张飞以及诸葛亮**的脚步，在群雄逐鹿的乱世中招募名将、征战四方，亲历波澜壮阔的三国史诗。",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.25",
+      "updated_at": "2026-12-20T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-20T18:39:14.103911+00:00"
     },
     {
       "id": "b970beb9de3e7dcc55c57bec75477bea7d12b250fce5b8622b83d662c912a9e8",
@@ -725,7 +840,7 @@
       "version": "Build.23856004",
       "updated_at": "2026-12-18T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-20T13:35:16.586573+00:00"
+      "summary_checked_at": "2026-12-20T18:39:15.983014+00:00"
     },
     {
       "id": "e19e751d85bbbdb5c0214e43ecea8f6b0177f484a24bbf51ff2631a12623fee4",
@@ -1402,121 +1517,6 @@
       "updated_at": "2026-12-14T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-14T01:09:34.122999+00:00"
-    },
-    {
-      "id": "3f2166bdc3c91c95396b6d24e522b4c9666caa19143b42238594030ddc32db93",
-      "title": "帕夏时代|柏查的根源|Roots of Pacha中文",
-      "original_url": "https://nsthwj.cn/game/switch/9031",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "你在荒野中游荡得够久了。现在，是时候安顿下来并建造一座能够屹立世代的村庄了。和你的好友们一起，共同建设繁荣的社区，一起发展出能够改变古代世界的科学技术。选育庄稼，驯化动物，成为最初的农民，参与各种节日，找到你的伴侣并将这一切传承下去。 发现、采集并培育蔬菜和药草。探索附近的荒野，找到动物来进行驯化和饲养；去各种深浅的…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.3.2.0",
-      "updated_at": "2026-12-14T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-14T01:09:35.300265+00:00"
-    },
-    {
-      "id": "3c8453cd5601d52d2ebbb51256e9da609262162c207f6fade468a42f1bbab039",
-      "title": "无尽幻樱阁|Eternal Palace Sakura中文",
-      "original_url": "https://nsthwj.cn/game/switch/137872",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "磨利刀锋，踏入樱花飞舞的永恒迷宫——“无尽幻樱阁”吧！这里是无法安息的怪物四处徘徊的梦幻迷宫。在不断变化的领域中杀出重围，用奖励道具强化自己！以华丽的战斗与机智策略挑战“高难度内容”的 Roguelite 3D 动作游戏！ 《无尽幻樱阁》是一款 3D 动作 Roguelite 游戏。玩家可以探索樱花飞舞的迷宫、强化角…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.1",
-      "updated_at": "2026-12-14T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-14T01:09:36.462816+00:00"
-    },
-    {
-      "id": "b1df9b8e5424d60b6d8f5c18c9cfaa34a86ce7f94eb2926c12cb6e3501e32a14",
-      "title": "99条命|99Vidas",
-      "original_url": "https://nsthwj.cn/game/switch/4616",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "《快打旋风》，《双截龙》，《忍者蛙》，《怒之铁拳》……这些游戏的共同点是什么？它们都是格斗游戏的代表，80 到 90 年代的典型风格。开发商 QUByte Interactive 从这些经典的游戏风格中吸取灵感，创造了这款《99 条命》。 《99 条命》中背景架设在现代世界中，是对于经典与新兴游戏产业的致敬。带你回到…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.4",
-      "updated_at": "2026-12-14T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-14T01:09:37.635814+00:00"
-    },
-    {
-      "id": "2ad7640bcb9ecddcc1dd9d64e21a1dcfd071c9857dc86cd3baa030efa0a3dd25",
-      "title": "双人成行|It Takes Two中文国语版",
-      "original_url": "https://nsthwj.cn/game/switch/7054",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "加入“双人成行”，踏入生命中最疯狂的旅程，这是一款别开生面的平台冒险游戏，纯粹为合作而设计。通过“远程同乐”邀请好友免费畅玩，共同体验各种搞笑又颠覆想象的游戏挑战。 扮演相互看不顺眼的 Cody 和 May 夫妇，这两个人被魔咒变成了玩偶。他们一起被困在一个奇幻世界里，每个角落都隐藏着意想不到的东西，他们不得不一起克…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.5",
-      "updated_at": "2026-12-14T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-14T01:09:38.793582+00:00"
-    },
-    {
-      "id": "f12737adc28f4705ec30658e137f3525d235558c3fbe709c4b2e0ac8554fb90d",
-      "title": "宝可梦Pokopia|Pokémon Pokopia中文",
-      "original_url": "https://nsthwj.cn/game/switch/138670",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：3.00",
-      "updated_at": "2026-12-14T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-14T15:53:01.773711+00:00"
     },
     {
       "id": "b86a029aad9271b2c6aed85fa90f7094ba0f00715747e662c4859495c13c698a",
