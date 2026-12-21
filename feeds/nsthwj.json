@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-21T02:22:48.641080+00:00",
+  "generated_at": "2026-12-21T09:20:37.648197+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -95,6 +95,98 @@
       "updated_at": "2026-12-21T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-20T18:39:13.166779+00:00"
+    },
+    {
+      "id": "d713b7373232f9b4d99b08e4bf52246ba4b87f9463653171b6c00b6ee7303040",
+      "title": "月夜响荡曲Rebirth|月夜に響くノクターン Rebirth中文",
+      "original_url": "https://nsthwj.cn/game/switch/138934",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "一款日本游戏能人独立制作的RPG游戏，RMXP作品,制作非常精良,曾经获得日本RPG制作大赛的冠军。更值得一提的是游戏的战斗系统，采取半即时，连携行动，真实位移等系统。相当华丽的2D画面和战斗效果，让战斗模式变得十分爽快。 ------ 生活在深邃暗夜之中的生物——吸血鬼 对于他们来说，人类的生命如同路边的石子一般，…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.22-R5",
+      "updated_at": "2026-12-21T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-21T09:20:32.166545+00:00"
+    },
+    {
+      "id": "710527f6874002893b5e36c1bbacbad104527b45b738744d1bb4c1a03eef0017",
+      "title": "魂识界|一击必死|Tamashika中文",
+      "original_url": "https://nsthwj.cn/game/switch/138933",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "TAMASHIKA 是一款快节奏的街机风格走廊射击游戏，注重流畅性、精准性和生存。 穿越不断变化的环境，迅速反应，保持专注。每一次游戏都是关于控制、时机和保持思维集中的挑战。 世界中的模式创造了连贯感，但一切都在运动。专注是你生存的关键。 特点： TAMASHIKA 是一款快节奏的街机风格走廊射击游戏，拥有手绘动画、…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-21T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-21T09:20:33.160724+00:00"
+    },
+    {
+      "id": "2dcef029a95b423c54f712ad27f09e294e65c02f37d0d596453ab39140389621",
+      "title": "星光咖啡馆与死神之蝶|Café Stella and the Reaper's Butterflies中文",
+      "original_url": "https://nsthwj.cn/game/switch/138932",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "《星光咖啡馆与死神之蝶》是日本超人气美少女游戏品牌 YUZUSOFT（柚子社）的最新作品。由创作《千恋＊万花》、《RIDDLE JOKER》、《魔女的夜宴》等多款人气作品的柚子社主创团队担当制作。由梦璃凛和小舞一担当原画与人物设计；菰绵遥华担当 SD 原画；剧本由天宫 Ritsu、KAZUKIFUMI 与濑尾顺共同负…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-21T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-21T09:20:34.097492+00:00"
+    },
+    {
+      "id": "2360bdc0d0013e7ebce61297153b77fcbbcc69d3762ee3500c5c1a8673991942",
+      "title": "纳迪亚之宝|Treasure of Nadia中文",
+      "original_url": "https://nsthwj.cn/game/switch/138931",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "《纳迪亚之宝 (Treasure of Nadia)》主角的父亲是一位世界著名的寻宝者，却在寻找神秘宝藏时突然离世，给主角留下了一栋房子和有关宝藏的线索。而主角早就想成为一名寻宝者，于是当场休学，来到了父亲生前停留的维拉德角，踏上了寻宝之旅。 但随着和岛上居民的接触，他发现宝藏背后藏着惊天的秘密，而父亲的死也没有那么…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.29",
+      "updated_at": "2026-12-21T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-21T09:20:35.072472+00:00"
     },
     {
       "id": "b1eeee02fc76fd997fdb4bb3706420611751553f632a269158f166362e928c39",
@@ -840,7 +932,7 @@
       "version": "Build.23856004",
       "updated_at": "2026-12-18T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-21T02:22:47.688750+00:00"
+      "summary_checked_at": "2026-12-21T09:20:37.020309+00:00"
     },
     {
       "id": "e19e751d85bbbdb5c0214e43ecea8f6b0177f484a24bbf51ff2631a12623fee4",
@@ -1425,98 +1517,6 @@
       "updated_at": "2026-12-15T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-15T12:52:54.595606+00:00"
-    },
-    {
-      "id": "c72273eb5bc9965f6f1d145937df048496098fba9db6cfaf4de2dc3b659ce4c6",
-      "title": "咚奇刚：蕉力全开|Donkey Kong Bananza中文",
-      "original_url": "https://nsthwj.cn/game/switch/138815",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.1.5",
-      "updated_at": "2026-12-15T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-16T06:41:13.976248+00:00"
-    },
-    {
-      "id": "ffc54e047869ee434332168b718e2db70f22d53c349a47d9787208bce0373e37",
-      "title": "月之彼方再会之时|在月之彼岸邂逅|月の彼方で逢いましょう中文",
-      "original_url": "https://nsthwj.cn/game/switch/138816",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.1.0",
-      "updated_at": "2026-12-15T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-16T18:08:57.968068+00:00"
-    },
-    {
-      "id": "b2748a25bc37e16db6c15c5b7f2e2cba35b958ae8b35734064ac5136781c8e77",
-      "title": "空洞骑士：丝之歌|Hollow Knight: Silksong中文",
-      "original_url": "https://nsthwj.cn/game/switch/11800",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "探索《空洞骑士：丝之歌》中庞大的诅咒王国！在这个由丝线与歌声统治的地下世界中，攀登顶峰的旅途，亦是探索、战斗与生存的考验。 化身公主骑士 扮演致命猎手“黄蜂”，踏入丝与歌统治的王国！被俘至陌生世界，在致命的朝圣之路上迎战强敌、破解远古谜团，直抵王国巅峰。 《空洞骑士：丝之歌》是动作冒险游戏《空洞骑士》的史诗续作。探索…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.1.33182",
-      "updated_at": "2026-12-14T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-14T01:09:32.932139+00:00"
-    },
-    {
-      "id": "ed489841f82df7f90d95e250169630dddd2f8c19afcbbe346192342e1302f98a",
-      "title": "极品飞车17：最高通缉|Need for Speed: Most Wanted中文",
-      "original_url": "https://nsthwj.cn/game/switch/138789",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.1.0",
-      "updated_at": "2026-12-14T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-14T01:09:34.122999+00:00"
     },
     {
       "id": "b86a029aad9271b2c6aed85fa90f7094ba0f00715747e662c4859495c13c698a",

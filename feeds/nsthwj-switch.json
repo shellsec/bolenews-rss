@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-21T02:22:43.510450+00:00",
+  "generated_at": "2026-12-21T09:20:31.046312+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -95,6 +95,98 @@
       "updated_at": "2026-12-21T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-20T18:39:13.166779+00:00"
+    },
+    {
+      "id": "d713b7373232f9b4d99b08e4bf52246ba4b87f9463653171b6c00b6ee7303040",
+      "title": "月夜响荡曲Rebirth|月夜に響くノクターン Rebirth中文",
+      "original_url": "https://nsthwj.cn/game/switch/138934",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "一款日本游戏能人独立制作的RPG游戏，RMXP作品,制作非常精良,曾经获得日本RPG制作大赛的冠军。更值得一提的是游戏的战斗系统，采取半即时，连携行动，真实位移等系统。相当华丽的2D画面和战斗效果，让战斗模式变得十分爽快。 ------ 生活在深邃暗夜之中的生物——吸血鬼 对于他们来说，人类的生命如同路边的石子一般，…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.22-R5",
+      "updated_at": "2026-12-21T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-21T09:20:32.166545+00:00"
+    },
+    {
+      "id": "710527f6874002893b5e36c1bbacbad104527b45b738744d1bb4c1a03eef0017",
+      "title": "魂识界|一击必死|Tamashika中文",
+      "original_url": "https://nsthwj.cn/game/switch/138933",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "TAMASHIKA 是一款快节奏的街机风格走廊射击游戏，注重流畅性、精准性和生存。 穿越不断变化的环境，迅速反应，保持专注。每一次游戏都是关于控制、时机和保持思维集中的挑战。 世界中的模式创造了连贯感，但一切都在运动。专注是你生存的关键。 特点： TAMASHIKA 是一款快节奏的街机风格走廊射击游戏，拥有手绘动画、…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-21T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-21T09:20:33.160724+00:00"
+    },
+    {
+      "id": "2dcef029a95b423c54f712ad27f09e294e65c02f37d0d596453ab39140389621",
+      "title": "星光咖啡馆与死神之蝶|Café Stella and the Reaper's Butterflies中文",
+      "original_url": "https://nsthwj.cn/game/switch/138932",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "《星光咖啡馆与死神之蝶》是日本超人气美少女游戏品牌 YUZUSOFT（柚子社）的最新作品。由创作《千恋＊万花》、《RIDDLE JOKER》、《魔女的夜宴》等多款人气作品的柚子社主创团队担当制作。由梦璃凛和小舞一担当原画与人物设计；菰绵遥华担当 SD 原画；剧本由天宫 Ritsu、KAZUKIFUMI 与濑尾顺共同负…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-21T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-21T09:20:34.097492+00:00"
+    },
+    {
+      "id": "2360bdc0d0013e7ebce61297153b77fcbbcc69d3762ee3500c5c1a8673991942",
+      "title": "纳迪亚之宝|Treasure of Nadia中文",
+      "original_url": "https://nsthwj.cn/game/switch/138931",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "《纳迪亚之宝 (Treasure of Nadia)》主角的父亲是一位世界著名的寻宝者，却在寻找神秘宝藏时突然离世，给主角留下了一栋房子和有关宝藏的线索。而主角早就想成为一名寻宝者，于是当场休学，来到了父亲生前停留的维拉德角，踏上了寻宝之旅。 但随着和岛上居民的接触，他发现宝藏背后藏着惊天的秘密，而父亲的死也没有那么…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.29",
+      "updated_at": "2026-12-21T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-21T09:20:35.072472+00:00"
     },
     {
       "id": "b1eeee02fc76fd997fdb4bb3706420611751553f632a269158f166362e928c39",
@@ -2211,98 +2303,6 @@
       "updated_at": "2026-12-08T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-09T00:52:08.271405+00:00"
-    },
-    {
-      "id": "57212d363470cff7721a95b438de7958d789420c4a751979e23a61d14c8a3fb3",
-      "title": "战火兄弟连2：全球阵线|Brothers in Arms 2: Global Front中文",
-      "original_url": "https://nsthwj.cn/game/switch/138661",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到桌面打开相册点击 [应用仓库]Sphaira 没有的话换系统包  3.选择需要安装前端的游戏 按X键 4.选择 安装前端应用 选项 5.地址空间选择36…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-07T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-07T11:48:13.441993+00:00"
-    },
-    {
-      "id": "00abaa54340aa66255de0cbe5c3d17593f2548c23ba4b0df843798bf9aa23396",
-      "title": "失落的星球3|Lost Planet 3中文",
-      "original_url": "https://nsthwj.cn/game/switch/138658",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.1",
-      "updated_at": "2026-12-07T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-07T11:48:14.621040+00:00"
-    },
-    {
-      "id": "766acf6d30aca98a7ee6245bcb9ba68e9a7c23a170737c9658a7a66a8e3f070e",
-      "title": "健身吧：海滩训练|健身：海滩锻炼|Get Fit: Beach Workout",
-      "original_url": "https://nsthwj.cn/game/switch/138698",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "跟随火辣的海滩教练一起训练，突破极限，在每一次课程中不断变得更强！选择你的教练、难度等级和训练计划，开启 30 分钟高强度、充满成就感的全身锻炼。 让健身化身为充满乐趣、激励人心的夏日互动体验。 选择你的专属私人教练，设定适合自己的训练等级，开启量身打造的健身之旅。循序渐进的课程安排将持续带来挑战，让你始终保持动力。…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-07T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-08T02:21:34.546851+00:00"
-    },
-    {
-      "id": "a5759b7fa77f0153db600ac53fb03e11b944f8c5e4b5f3fd8b881785fef22d50",
-      "title": "钢铁先锋：阿瑞斯计划|STEEL VANGUARD:Project ARES中文",
-      "original_url": "https://nsthwj.cn/game/switch/138697",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "在人类首次进入太空一个多世纪之后…… 各种威胁着人类和平的因素——比如猖獗的空间海盗活动以及与外星人的遭遇——都成了严重的挑战。 然而，随着人类活动范围的不断扩大，军事力量尤其是人力资源却十分匮乏，目前看来还没有解决办法。 为了解决这些问题，地球联邦政府启动了“ARES计划”——该计划旨在培养出最优秀的战士，也就是所…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：2.0.0",
-      "updated_at": "2026-12-07T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-08T02:21:35.791154+00:00"
     }
   ]
 }

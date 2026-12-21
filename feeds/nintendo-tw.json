@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-21T02:22:42.960988+00:00",
+  "generated_at": "2026-12-21T09:20:30.462006+00:00",
   "source_url": "https://www.nintendo.com/tw/topics",
   "items": [
     {
@@ -888,6 +888,20 @@
       "content_scope": "metadata",
       "summary_origin": "publisher_description",
       "summary_checked_at": "2026-12-18T09:52:38.664948+00:00"
+    },
+    {
+      "id": "21c06496f8af8f7ca84268a2e8edc0cbd525d6b3a1aed9f2b3a05cc7ba47eb57",
+      "title": "為大家介紹，如何使用「欲購清單」功能2026.12.18",
+      "original_url": "https://www.nintendo.com/tw/topics/article/5H8rPyFUq7nZPTzt2Fx5WA",
+      "summary": "為大家介紹，如何使用「欲購清單」功能",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "evidence": "community",
+      "language": "zh-Hant",
+      "content_scope": "summary",
+      "summary_checked_at": "2026-12-21T09:20:30.859382+00:00",
+      "summary_origin": "publisher_description"
     }
   ]
 }
