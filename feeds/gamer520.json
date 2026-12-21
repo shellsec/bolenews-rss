@@ -1,9 +1,65 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-20T22:35:31.006699+00:00",
+  "generated_at": "2026-12-21T02:22:12.422074+00:00",
   "source_url": "https://vip.gamers520.com/wp-json/wp/v2/posts?categories=2&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "Itta|官方中文|本体+1.63升补|NSP|",
+      "original_url": "https://vip.gamers520.com/152804.html",
+      "published_at": "2026-12-20T21:00:08Z",
+      "summary": "在ITTA中测试你的极限,这是一次以子弹击倒、老板冲刺式的冒险,你扮演一个年轻女孩,手持她父亲的左轮手枪,并由一只奇怪的幽灵猫引导。 ITTA 是一场以充满强大老板的世界为背景的惊险冒险。当伊塔醒来时 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-21T00:51:06Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.63"
+    },
+    {
+      "title": "灰姑娘的玻璃鞋 Cendrillon palikA|官方中文|NSP|",
+      "original_url": "https://vip.gamers520.com/152806.html",
+      "published_at": "2026-12-20T21:02:38Z",
+      "summary": "距離午夜零時，還有五分鐘。 來吧，灰姑娘。該從魔法中醒過來了—— 美麗的玻璃之城「透京」。 ——這座城市，受到了詛咒。 詛咒將透京的居民束縛於城內， 但只要佩戴玻璃製品，便能走出城外。 然而，必須在午 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-21T00:51:05Z",
+      "platform": [
+        "switch1"
+      ]
+    },
+    {
+      "title": "链兽角斗Chained Beasts|官方中文|本体+1.2.0升补|NSP|",
+      "original_url": "https://vip.gamers520.com/124138.html",
+      "published_at": "2026-12-20T21:10:08Z",
+      "summary": "链兽角斗 是一款支持 1–4 名玩家合作的角斗士类 Roguelike 游戏。 与你的伙伴相互锁链，在混乱的战斗中并肩作战。利用锁链或竞技场， 以创造性的方式击败敌人，赢得嗜血观众的欢呼。忍受身体与精 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-21T00:51:04Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.2.0"
+    },
     {
       "title": "青鬼 蓝莓温泉之谜 Aooni The Horror of Blueberry Onsen|官方中文|本体+1.0.7升补|NSZ|原版|",
       "original_url": "https://vip.gamers520.com/91955.html",
@@ -62,7 +118,7 @@
         "game_update"
       ],
       "version": "1.7.17",
-      "summary_checked_at": "2026-12-20T22:35:33.172852+00:00"
+      "summary_checked_at": "2026-12-21T02:22:15.336325+00:00"
     },
     {
       "title": "百万世界.Million Depth|官方中文|本体+3.1.5升补|NSP|",
@@ -230,7 +286,7 @@
         "game_update"
       ],
       "version": "1.26.71",
-      "summary_checked_at": "2026-12-20T22:35:35.192209+00:00"
+      "summary_checked_at": "2026-12-21T02:22:18.576197+00:00"
     },
     {
       "title": "凯蒂猫 派对乐园 Hello Kitty: Party Land|官方中文|NSP|",
@@ -306,7 +362,7 @@
         "game_update"
       ],
       "version": "1.0.5",
-      "summary_checked_at": "2026-12-20T22:35:34.401087+00:00"
+      "summary_checked_at": "2026-12-21T02:22:17.310389+00:00"
     },
     {
       "title": "又一个僵尸幸存者|官方中文|NSP|",
@@ -702,7 +758,7 @@
         "game_update"
       ],
       "version": "1.0.3",
-      "summary_checked_at": "2026-12-20T22:35:33.994341+00:00"
+      "summary_checked_at": "2026-12-21T02:22:16.643749+00:00"
     },
     {
       "title": "生化奇兵2 重制版|官方中文|本体+1.0.3升补|NSP|",
@@ -722,7 +778,7 @@
         "game_update"
       ],
       "version": "1.0.3",
-      "summary_checked_at": "2026-12-20T22:35:34.795099+00:00"
+      "summary_checked_at": "2026-12-21T02:22:17.942397+00:00"
     },
     {
       "title": "生化奇兵 重制版 BioShock Remastered|官方中文|本体+1.0.3升补+1DLC|NSP|",
@@ -1049,26 +1105,6 @@
       "version": "1.2.2"
     },
     {
-      "title": "链兽角斗Chained Beasts|官方中文|本体+1.1.0升补|NSP|",
-      "original_url": "https://vip.gamers520.com/124138.html",
-      "published_at": "2026-12-08T22:13:08Z",
-      "summary": "链兽角斗 是一款支持 1–4 名玩家合作的角斗士类 Roguelike 游戏。 与你的伙伴相互锁链，在混乱的战斗中并肩作战。利用锁链或竞技场， 以创造性的方式击败敌人，赢得嗜血观众的欢呼。忍受身体与精 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-12-09T03:18:46Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.1.0"
-    },
-    {
       "title": "龙之皇冠pro|国语配音|移植版|",
       "original_url": "https://vip.gamers520.com/131231.html",
       "published_at": "2026-12-08T22:00:32Z",
@@ -1198,7 +1234,7 @@
       "platform": [
         "switch1"
       ],
-      "summary_checked_at": "2026-12-20T22:35:33.599205+00:00"
+      "summary_checked_at": "2026-12-21T02:22:16.000281+00:00"
     },
     {
       "title": "星之侵略者 StarVaders|官方中文|本体+1.0.3升补|NSP|",
@@ -1823,45 +1859,6 @@
         "game_update"
       ],
       "version": "1.0.0.5"
-    },
-    {
-      "title": "班迪与黑暗复兴 Bendy and the Dark Revival|官方中文|本体+2.1.1升补|NSZ|原版|",
-      "original_url": "https://vip.gamers520.com/96002.html",
-      "published_at": "2026-12-01T22:12:16Z",
-      "summary": "经典邪典游戏的墨迹续作。在墨魔的魔爪下求生。 《班迪与黑暗复兴®》是一款第一人称生存恐怖游戏，也是备受期待的《班迪与墨水机器®》的续作。 扮演奥黛丽，探索一个诡异而令人毛骨悚然、彻底疯狂的动画工作室的 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-12-02T02:27:16Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "2.1.1"
-    },
-    {
-      "title": "苍翼 混沌效应X|官方中文|本体+V11升补+43DLC|NSZ|",
-      "original_url": "https://vip.gamers520.com/108565.html",
-      "published_at": "2026-12-01T22:11:02Z",
-      "summary": "苍翼 混沌效应X Blazblue Entropy Effect X 【超越無盡可能】 【遊戲說明】 本作為《BLAZBLUE》系列衍生的 Roguelite 動作遊戲，擁有精美的 2D 畫面、多樣化 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-12-02T02:27:14Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ]
     }
   ]
 }
