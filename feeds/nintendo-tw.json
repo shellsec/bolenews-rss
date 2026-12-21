@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-21T09:20:30.462006+00:00",
+  "generated_at": "2026-12-21T19:16:00.858958+00:00",
   "source_url": "https://www.nintendo.com/tw/topics",
   "items": [
     {
@@ -899,8 +899,22 @@
       "published_at": "",
       "evidence": "community",
       "language": "zh-Hant",
+      "content_scope": "metadata",
+      "summary_origin": "publisher_description",
+      "summary_checked_at": "2026-12-21T09:20:30.859382+00:00"
+    },
+    {
+      "id": "bdfa19d8a0a974ae6653a4ce68700d1eabc4c4fbe90c8b04a3e282113a9d3309",
+      "title": "跟著節奏指揮，前進吧！《啦嗒噹(Ratatan)》現已發售。2026.12.21",
+      "original_url": "https://www.nintendo.com/tw/topics/article/fRKYdjp79fmiX2bb4mMTZ",
+      "summary": "跟著節奏指揮，前進吧！《啦嗒噹(Ratatan)》現已發售。",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "evidence": "community",
+      "language": "zh-Hant",
       "content_scope": "summary",
-      "summary_checked_at": "2026-12-21T09:20:30.859382+00:00",
+      "summary_checked_at": "2026-12-21T19:16:01.570033+00:00",
       "summary_origin": "publisher_description"
     }
   ]
