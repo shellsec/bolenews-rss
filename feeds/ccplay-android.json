@@ -1,9 +1,28 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-22T01:40:44.888384+00:00",
+  "generated_at": "2026-12-22T09:14:43.470560+00:00",
   "source_url": "https://g.ccplay.cc/",
   "items": [
+    {
+      "title": "迷你世界-雪宝派对",
+      "original_url": "https://g.ccplay.cc/package/132769.html",
+      "published_at": "",
+      "updated_at": "2026-12-22T00:00:00+08:00",
+      "update_date_precision": "day",
+      "version": "1.62.0",
+      "summary": "【世界规则支持排行榜组件】 -支持世界规则添加排行榜组件 -支持玩家自定义排行榜适用范围、排序规则，降低上手门槛 -触发器新增排行榜事件动作 【双人牵手能力】 -动作支持双人牵手能力 -触发器新增牵手事件动作能力 【接口与事件能力】 -创作工具1.0下线，可转换2.0编辑 -新增获取鼠标点击或屏幕位置坐标 -新增设置元件跟随鼠标或触点 -资源背包新增方块、道具、生物、特效模板 -道具品质支持自定义图片，触发器支持获取品质图片 -优化了地图、资源加密能力，提升安全性 【同玩互动…",
+      "image_url": "https://ws-resource.ccplay.cc/media/images/author/2026/11/26/1047-56-616/icon.png-icon.xhuge",
+      "content": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "source_name": "虫虫助手 · Android",
+      "platform": [
+        "android"
+      ],
+      "category": "discovery"
+    },
     {
       "title": "米加小镇: 世界-冬季小屋",
       "original_url": "https://g.ccplay.cc/package/178390.html",
@@ -108,25 +127,6 @@
       "version": "9.8.3",
       "summary": "1. SDK系统升级 2. 部分已知问题修复 3. 部分系统及功能优化",
       "image_url": "https://ws-resource.ccplay.cc/media/images/author/2025/01/03/1044-49-041/c4a54bbe1cc2901f913dbb4c894df5af.png-icon.xhuge",
-      "content": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "source_name": "虫虫助手 · Android",
-      "platform": [
-        "android"
-      ],
-      "category": "discovery"
-    },
-    {
-      "title": "迷你世界-雪宝派对",
-      "original_url": "https://g.ccplay.cc/package/132769.html",
-      "published_at": "",
-      "updated_at": "2026-11-26T00:00:00+08:00",
-      "update_date_precision": "day",
-      "version": "1.61.0",
-      "summary": "【一起堆雪人】 [聚灵手套]：全新手套工具上线——聚灵手套，戴上它，只需一步就能生成雪人素体。雪人材料在冒险途中可以轻松收集，快和朋友一起堆雪人吧； [雪人装扮]：雪人装扮由头、脸、身体、手臂四个部位组成。四个装扮部位有共22个不同的装扮外观，可随时变换自己喜欢的雪人外观。官方精选两套特色外观组合作为特殊搭配。 雪人还新增了多个动作，超萌超生动。 【创作工具优化】 [道具新增包裹模板]：新增包裹组件；支持配置包裹固定概率、随机概率产出包裹对象，可以更方便地制作掉落玩法； [实…",
-      "image_url": "https://ws-resource.ccplay.cc/media/images/author/2026/11/26/1047-56-616/icon.png-icon.xhuge",
       "content": "",
       "content_scope": "summary",
       "language": "zh-Hans",

@@ -1,9 +1,95 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-22T01:39:03.815505+00:00",
+  "generated_at": "2026-12-22T09:12:58.876842+00:00",
   "source_url": "https://2468c.com/wp-json/wp/v2/posts?categories=53,65,111,112,141,146,147&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "荒神 2 Aragami 2",
+      "original_url": "https://2468c.com/112896.html",
+      "published_at": "2026-12-22T01:57:03Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-22T01:58:41Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5",
+      "summary_checked_at": "2026-12-22T09:13:01.075478+00:00"
+    },
+    {
+      "title": "永恒边缘 Edge of Eternity",
+      "original_url": "https://2468c.com/122859.html",
+      "published_at": "2026-12-22T01:55:10Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-22T01:55:10Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "麦迪逊 MADiSON",
+      "original_url": "https://2468c.com/106048.html",
+      "published_at": "2026-12-22T01:48:56Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-22T01:49:32Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "高达破坏者 4 Gundam Breaker 4",
+      "original_url": "https://2468c.com/106630.html",
+      "published_at": "2026-12-22T01:45:52Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-22T01:46:54Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "奇芽：感谢版 Tchia Oléti Edition",
+      "original_url": "https://2468c.com/122853.html",
+      "published_at": "2026-12-22T01:43:45Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-22T01:43:45Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
     {
       "title": "真・女神转生V：复仇.Shin Megami Tensei V: Vengeance",
       "original_url": "https://2468c.com/103497.html",
@@ -1644,93 +1730,6 @@
       "updated_at": "2026-12-12T23:56:00Z",
       "platform": [
         "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "鬼武者 Onimusha Way of The Sword",
-      "original_url": "https://2468c.com/120803.html",
-      "published_at": "2026-12-12T01:48:55Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-12T01:50:21Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-12-12T04:21:38.991695+00:00"
-    },
-    {
-      "title": "麻布仔大冒险.Sackboy: A Big Adventure",
-      "original_url": "https://2468c.com/82187.html",
-      "published_at": "2026-12-07T22:20:52Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-12T01:47:57Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-12-12T19:55:44.210673+00:00"
-    },
-    {
-      "title": "优米雅的炼金工房：追忆之炼金术士与幻创之地 Atelier Yumia: The Alchemist of Memories & the Envisioned Land",
-      "original_url": "https://2468c.com/122672.html",
-      "published_at": "2026-12-12T01:23:40Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-12T01:23:40Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "红色的炼金术士和白色的守护者 ～蕾斯莱莉娅娜的炼金工房～ Atelier Resleriana: The Red Alchemist & The White Guardian",
-      "original_url": "https://2468c.com/112719.html",
-      "published_at": "2026-10-30T02:15:03Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-12T01:15:01Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "实况足球 2021 （多版本合集）Pro Evolution Soccer 2021",
-      "original_url": "https://2468c.com/108946.html",
-      "published_at": "2026-12-12T00:58:59Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-12T01:00:00Z",
-      "platform": [
-        "ps4"
       ],
       "category": "hot",
       "source_name": "奥德彪计划 PS4 / PS5"

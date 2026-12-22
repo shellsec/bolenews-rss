@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-22T01:39:40.821959+00:00",
+  "generated_at": "2026-12-22T09:13:37.821053+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -164,6 +164,204 @@
       "updated_at": "2026-12-22T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-21T19:16:11.255746+00:00"
+    },
+    {
+      "id": "b970beb9de3e7dcc55c57bec75477bea7d12b250fce5b8622b83d662c912a9e8",
+      "title": "侠盗猎车手6（12.17更新·VODKA v0.7.6+LarpCity双引擎）|Grand Theft Auto VI",
+      "original_url": "https://nsthwj.cn/game/pc/138446",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《侠盗猎车手6（抢先体验版）》（Grand Theft Auto VI）2026-12-17 双引擎重磅升级！Xbox Series X|S v1.0.2.1 本体（官方简中）+ 官方 VODKA v0.7.6 中文可视化图形启动器（N卡主力，预置全套 8 个 SHA-256 离线运行库）+ 官方 LarpCity v1.3.0 正式稳定版（A卡主力/N卡备选）！同台 RTX 5080 实测 VODKA v0.7.6 户外稳锁 60 FPS、1% Low 飙至 48 FPS、…",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "v0.7.6",
+      "updated_at": "2026-12-22T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "99815e58b19a3db1dc924681a62d66f834e43cf2e49f3e9f227ee421fa958c89",
+      "title": "血色铁轨|Blood Rails",
+      "original_url": "https://nsthwj.cn/game/pc/139006",
+      "source_name": "NS头号玩家 PC",
+      "summary": "一列装甲列车，一条笔直贯穿死寂大陆的铁轨，还有一群永不停止追赶你的亡者。把列车打造成堡垒，搜刮废弃的村庄，并决定下一公里是否值得冒险。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27488190",
+      "updated_at": "2026-12-22T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "2145e6805f7f8c8485b0fb1285421397e0a02ad471fba6e6dbdbcc150e86046e",
+      "title": "力量术士|Mightmancer",
+      "original_url": "https://nsthwj.cn/game/pc/139005",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《Mightmancer》将 90 年代经典开放世界 RPG 的精华，融入一款节奏明快的现代第一人称动作 RPG。探索逾 15 平方公里精心打造的大地与地下城，自由混搭四大职业，拜访各地大师修习技艺，招募同伴，以你自己的方式揭开世界的秘密。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27517745",
+      "updated_at": "2026-12-22T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "a056fc0b7c771d622147c88b83c962c6451fe5d728520bf331e14bbded62bd50",
+      "title": "逃往阿莉娅|Escape to Ariah",
+      "original_url": "https://nsthwj.cn/game/pc/139004",
+      "source_name": "NS头号玩家 PC",
+      "summary": "打造深度技能树，锻造神级装备，在这款黑暗奇幻 ARPG 中杀出无尽敌潮。体验多样角色构筑、激烈首领战，以及充满挑战的终局冒险。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27500006",
+      "updated_at": "2026-12-22T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "7d9394f5f67ca40037d17009a67724a49239d1357f009cbcbee46b20d7d198af",
+      "title": "酒馆老板|The Barkeeper",
+      "original_url": "https://nsthwj.cn/game/pc/139003",
+      "source_name": "NS头号玩家 PC",
+      "summary": "把意式咖啡机换成雪克壶！与时间赛跑，调制、摇匀并送出饮品，在城市各处的酒吧掌握新配方，让顾客满意而归——可单人游玩，也能和朋友进行双人合作。只要放错一种配料，这杯就直接倒进垃圾桶！",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27405501",
+      "updated_at": "2026-12-22T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "db381e40b39701a234950559b121ca62d0b76bf1bfcbd67ac575ae3335fcaad8",
+      "title": "南京大屠杀：拉贝日记|Nanjing Massacre: John Rabe's Diary",
+      "original_url": "https://nsthwj.cn/game/pc/139002",
+      "source_name": "NS头号玩家 PC",
+      "summary": "这是一款以南京大屠杀真实历史为背景、基于约翰·拉贝人道主义事迹及其日记原文的文字互动类游戏。你将扮演德国商人约翰·拉贝，置身于南京安全区的绝境之中。每日面对的历史突发事件与沉重抉择，都将随着你的选择，化为纸面上字字泣血的日记篇章，你的笔触将直接决定众多中国难民的生死存亡。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27333221",
+      "updated_at": "2026-12-22T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "bf1c8f6c6d46dace9c1f87bb8944c4019e6c0cca1c29659801423d9571898d6d",
+      "title": "铁岛：群岛霸权|Ironholm: Reign of the Isles",
+      "original_url": "https://nsthwj.cn/game/pc/139001",
+      "source_name": "NS头号玩家 PC",
+      "summary": "Ironholm: Reign of the Isles（铁屿：群岛霸业）是一款以征服中世纪群岛为主题的即时战略游戏。扩张王国，招募军队，攻占一片又一片新地区。你指挥的是整支部队，而不是单个士兵。规划扩张路线，加固关键据点，看准时机，果断出击。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27414559",
+      "updated_at": "2026-12-22T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "73303d62b7f42e8657ba2d71e32895b74a6d7956cac31f2fbcd32b6423b5b28d",
+      "title": "仙路烟尘",
+      "original_url": "https://nsthwj.cn/game/pc/139000",
+      "source_name": "NS头号玩家 PC",
+      "summary": "这是一款修仙模拟养成游戏。你将扮演一名初入仙门的凡人修士，通过回合制修炼、功法突破、历练事件与战斗，在宗门中步步成长。每一次行动都消耗时间，每一次选择都可能导向不同的结局。修凡成仙，一念之间。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27463593",
+      "updated_at": "2026-12-22T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "c9b25858aa11042cc61716add043257fe02ecc0d52aee7b7307929e4143a13f4",
+      "title": "蚂蚁工厂|Ant Mill Inc",
+      "original_url": "https://nsthwj.cn/game/pc/138999",
+      "source_name": "NS头号玩家 PC",
+      "summary": "喂养蚁巢。壮大蚁群。吞噬世界。一款黑暗风格的即时增量式蚁群游戏，一只蚂蚁终将化作千千万万只。收集食物，升级蚁巢，发现诡异的供品，为生存而战。直面远古饥饿。或成为饥饿本身……",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27508707",
+      "updated_at": "2026-12-22T00:00:00+08:00",
+      "update_date_precision": "day"
     },
     {
       "id": "e788976c63934454fa0ec87401a3f29df6439948f95e0af25987106f0c0b236f",
@@ -348,28 +546,6 @@
       "updated_at": "2026-12-21T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-21T09:20:35.072472+00:00"
-    },
-    {
-      "id": "b970beb9de3e7dcc55c57bec75477bea7d12b250fce5b8622b83d662c912a9e8",
-      "title": "侠盗猎车手6（12.17更新·VODKA v0.7.6+LarpCity双引擎）|Grand Theft Auto VI",
-      "original_url": "https://nsthwj.cn/game/pc/138446",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《侠盗猎车手6（抢先体验版）》（Grand Theft Auto VI）2026-12-17 双引擎重磅升级！Xbox Series X|S v1.0.2.1 本体（官方简中）+ 官方 VODKA v0.7.6 中文可视化图形启动器（N卡主力，预置全套 8 个 SHA-256 离线运行库）+ 官方 LarpCity v1.3.0 正式稳定版（A卡主力/N卡备选）！同台 RTX 5080 实测 VODKA v0.7.6 户外稳锁 60 FPS、1% Low 飙至 48 FPS、…",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v0.7.6",
-      "updated_at": "2026-12-21T00:00:00+08:00",
-      "update_date_precision": "day"
     },
     {
       "id": "75260b54902191e3ba6227109526b43f9273728c1b260dea4b4de4139dd52b2b",
@@ -1227,29 +1403,6 @@
       "update_date_precision": "day"
     },
     {
-      "id": "7e7e1bca16461ee918944a9c6fdc205ca2e49764fe8dce014a4adc6a78196bf8",
-      "title": "不可以和偶像XXX吗？|Can I Not Fall for Idols?",
-      "original_url": "https://nsthwj.cn/game/pc/138838",
-      "source_name": "NS头号玩家 PC",
-      "summary": "",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.23856004",
-      "updated_at": "2026-12-18T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-22T01:39:40.000654+00:00"
-    },
-    {
       "id": "e19e751d85bbbdb5c0214e43ecea8f6b0177f484a24bbf51ff2631a12623fee4",
       "title": "穹顶守护者|Dome Keeper中文",
       "original_url": "https://nsthwj.cn/game/switch/138828",
@@ -1342,138 +1495,6 @@
       "summary_checked_at": "2026-12-17T19:08:43.916095+00:00"
     },
     {
-      "id": "7d80afb7537767195c9e70ce022cce90435001d724568274774b41dfc27e6c05",
-      "title": "记忆边缘|Edge of Memories",
-      "original_url": "https://nsthwj.cn/game/pc/138834",
-      "source_name": "NS头号玩家 PC",
-      "summary": "Avaris 的人口正遭受 Corrosion 的肆虐，这是一种可怕的瘟疫，会将所有感染者突变成诡异的怪物。扮演年轻的游牧者 Eline，与盟友并肩作战，共同拯救世界免于毁灭。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27113637",
-      "updated_at": "2026-12-17T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "34f304e8bb3ddbd6e88975fb9f983f694af7be85c3196e9d3e50351bfe1dfcb0",
-      "title": "雷顿教授与蒸汽新世界|Professor Layton and the New World of Steam",
-      "original_url": "https://nsthwj.cn/game/pc/138833",
-      "source_name": "NS头号玩家 PC",
-      "summary": "累计销量突破2000万套的奇幻解谜冒险游戏《雷顿》系列，迎来全新篇章！ 西部开拓时代落幕后，美国社会急速发展，蒸汽机的发明掀起了一场迅猛的科技革命。 以在发明小镇“真契拜森”发生的一起离奇事件为契机，雷顿教授和路克踏上了全新的冒险之旅。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27252488",
-      "updated_at": "2026-12-17T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "4c63ac74b819e0770d04d40806be9c976c3a1b209264b4214d5f383366ba686e",
-      "title": "迪士尼·皮克斯 玩具总动员3 完整版|Disney·Pixar Toy Story 3 Complete Edition",
-      "original_url": "https://nsthwj.cn/game/pc/138832",
-      "source_name": "NS头号玩家 PC",
-      "summary": "重新打开玩具箱，备鞍上马，化身为胡迪、巴斯光年和杰茜，在《Toy Story 3 Complete Edition》中展开一场3D冒险。这款游戏根据2010年的热门动画电影《玩具总动员3》改编。在剧情模式中亲身演绎电影里的经典桥段，或进入玩具盒模式，在胡迪的牛仔乐园中自由探索西部沙盒世界。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.25668953",
-      "updated_at": "2026-12-17T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "3527b141955e8c4de20958585b93217600e760045aa570bd8b34c4b9fcbbf331",
-      "title": "桌面公路求生：开局一辆皮卡|Deskpocalypse: Idle ARPG",
-      "original_url": "https://nsthwj.cn/game/pc/138831",
-      "source_name": "NS头号玩家 PC",
-      "summary": "桌面挂机刷宝，自动迎战无尽尸潮！收集装备、搭配技能，打造最强战斗流派。解锁多种载具，体验不同进化路线，培养空中与地面双伙伴，从破旧战车进化为末日战争机器！",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27379317",
-      "updated_at": "2026-12-17T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "4755a6affeb8b136754110caca9f2402730935985d6bb3bf79adec73e4ff3b60",
-      "title": "中国篮球经理：王朝之路|Chinese Basketball Manager",
-      "original_url": "https://nsthwj.cn/game/pc/138830",
-      "source_name": "NS头号玩家 PC",
-      "summary": "经营你的球队，养成你的球员，建立你的王朝，看着那些喜欢“唱、跳、Rap和篮球”的年轻人兑现天赋！",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27354646",
-      "updated_at": "2026-12-17T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "9de156c2f433874735071313ee75b43d4b9436d87f81d3ab28bf8eac7c8ab6a7",
-      "title": "无相刀|Mystic Cleaver",
-      "original_url": "https://nsthwj.cn/game/pc/138829",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《无相刀》是一款以极致操作为核心的国风动作游戏，回归刀锋对决的纯粹本质。手持长刀，于肃杀江湖中迎战尸潮，以精准闪避与轻重连击斩开生路，在刀光血影间淬炼“人刀合一”的凌厉快感。独特的褪色水墨风格将冷冽兵锋与黑血飞溅凝为暴力画卷，辅以逐帧调校的丝滑动画，让每一次斩杀迸发张力。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27356260",
-      "updated_at": "2026-12-17T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
       "id": "b1f3c7516161cce87edf950f44520ddff41471ee153ffd2bd5bd9138696d1947",
       "title": "马里奥赛车世界|Mario Kart World中文",
       "original_url": "https://nsthwj.cn/game/switch/138817",
@@ -1495,29 +1516,6 @@
       "updated_at": "2026-12-16T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-16T06:41:12.693865+00:00"
-    },
-    {
-      "id": "a5e09ddb9f0d3f2ef84021d2eba9de7c238f71ef253a68ebfbcf457a83cb326e",
-      "title": "湾岸午夜俱乐部3：DUB版|Midnight Club 3: DUB Edition中文",
-      "original_url": "https://nsthwj.cn/game/switch/138814",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到桌面打开相册点击 [应用仓库]Sphaira 没有的话换系统包  3.选择需要安装前端的游戏 按X键 4.选择 安装前端应用 选项 5.地址空间选择39…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.1.0",
-      "updated_at": "2026-12-16T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-16T18:08:53.899395+00:00"
     },
     {
       "id": "b86a029aad9271b2c6aed85fa90f7094ba0f00715747e662c4859495c13c698a",
