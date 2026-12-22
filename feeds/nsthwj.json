@@ -1,9 +1,55 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-22T16:59:51.375223+00:00",
+  "generated_at": "2026-12-22T22:13:16.066305+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
+    {
+      "id": "d04c3fe00c44e6d5c800c28623e0e69421c3702f89c048b53eddb7b8f1ad87e2",
+      "title": "塞尔达传说：众神的三角力量2|The Legend of Zelda: A Link Between Worlds中文",
+      "original_url": "https://nsthwj.cn/game/switch/139014",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 A Link Between Worlds 进入游戏 4.完美运行 [提示：长按L3+R3打开菜单]",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.1.0",
+      "updated_at": "2026-12-23T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-22T22:13:11.477618+00:00"
+    },
+    {
+      "id": "a7e0ddbe9614367a46da3949b179d9a3aeeb2b02af5de1ca4050bd2af268e791",
+      "title": "虐杀原形|Prototype中文",
+      "original_url": "https://nsthwj.cn/game/switch/137403",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "你是个原型体，艾力克斯莫赫，一个没有记忆但却拥有能随意改变自身外形能力的人，用自己的方式回到一切阴谋的起点——你诞生的地方；让那些始作俑者受到应有的惩罚。 ◎ 快速且致命的变身能力:通过改变双手来解决各种难题。从尖爪到利刃、从巨锤到长鞭，根据当时的情况选择适合自己的武器。也可改变成护盾或是铠甲来保护自己，或是运用超人…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0.8",
+      "updated_at": "2026-12-23T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-22T22:13:12.675749+00:00"
+    },
     {
       "id": "9a212e052fe08086fb4aacf9c25ab773f6be94c9cc02b24e2b3421f64ab578f5",
       "title": "三国群英传7|Heroes of the Three Kingdoms 7中文",
@@ -164,29 +210,6 @@
       "updated_at": "2026-12-22T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-21T19:16:11.255746+00:00"
-    },
-    {
-      "id": "d04c3fe00c44e6d5c800c28623e0e69421c3702f89c048b53eddb7b8f1ad87e2",
-      "title": "塞尔达传说：众神的三角力量2|The Legend of Zelda: A Link Between Worlds中文",
-      "original_url": "https://nsthwj.cn/game/switch/139014",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 A Link Between Worlds 进入游戏 4.完美运行 [提示：长按L3+R3打开菜单]",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.1.0",
-      "updated_at": "2026-12-22T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-22T16:59:45.835050+00:00"
     },
     {
       "id": "9feb637e99726d3d663aea136ed84bc4f3333a7884af68ed8d5efc4b0d176646",
@@ -1493,29 +1516,6 @@
       "updated_at": "2026-12-17T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-19T18:37:38.920847+00:00"
-    },
-    {
-      "id": "2ca163d5d5a4f3d741cf743bccdf271494709ff4ccd6f709ef7a345591648c22",
-      "title": "勇气默示录HD：重制版|Bravely Default: Flying Fairy - HD Remaster中文",
-      "original_url": "https://nsthwj.cn/game/switch/138835",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.2",
-      "updated_at": "2026-12-17T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-17T13:32:07.783415+00:00"
     },
     {
       "id": "b86a029aad9271b2c6aed85fa90f7094ba0f00715747e662c4859495c13c698a",
