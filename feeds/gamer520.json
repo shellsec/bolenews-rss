@@ -1,9 +1,41 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-21T19:15:38.787181+00:00",
+  "generated_at": "2026-12-22T01:39:10.145054+00:00",
   "source_url": "https://vip.gamers520.com/wp-json/wp/v2/posts?categories=2&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "三国群英传1-7|移植版|",
+      "original_url": "https://vip.gamers520.com/152844.html",
+      "published_at": "2026-12-21T21:00:26Z",
+      "summary": "包含; 三国群英传1 三国群英传2 三国群英传3 三国群英传4 三国群英传5 三国群英传6 三国群英传7 《三国群英传1-7系列合集》是经典三国策略游戏的终极合集，囊括了从初代到第七代的 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-22T01:11:36Z",
+      "platform": [
+        "switch1"
+      ]
+    },
+    {
+      "title": "月夜响荡曲 Rebirth|豪华中文|移植版|",
+      "original_url": "https://vip.gamers520.com/152846.html",
+      "published_at": "2026-12-21T19:00:52Z",
+      "summary": "故事围绕吸血鬼与人类之间的冲突、试探与羁绊展开： • 主角（雷比亚鲁 / 雷贝尔）：接近吸血鬼存在的魔剑士，在森林中顺手解决追击匪徒后被误认为救命恩人，由此卷入村庄与后续事件。 • 露娜：居住在村庄的 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-22T01:11:29Z",
+      "platform": [
+        "switch1"
+      ]
+    },
     {
       "title": "Itta|官方中文|本体+1.63升补|NSP|",
       "original_url": "https://vip.gamers520.com/152804.html",
@@ -118,7 +150,7 @@
         "game_update"
       ],
       "version": "1.7.17",
-      "summary_checked_at": "2026-12-21T19:15:41.371149+00:00"
+      "summary_checked_at": "2026-12-22T01:39:12.980676+00:00"
     },
     {
       "title": "百万世界.Million Depth|官方中文|本体+3.1.5升补|NSP|",
@@ -286,7 +318,7 @@
         "game_update"
       ],
       "version": "1.26.71",
-      "summary_checked_at": "2026-12-21T19:15:44.181932+00:00"
+      "summary_checked_at": "2026-12-22T01:39:15.853449+00:00"
     },
     {
       "title": "凯蒂猫 派对乐园 Hello Kitty: Party Land|官方中文|NSP|",
@@ -362,7 +394,7 @@
         "game_update"
       ],
       "version": "1.0.5",
-      "summary_checked_at": "2026-12-21T19:15:43.093336+00:00"
+      "summary_checked_at": "2026-12-22T01:39:14.681130+00:00"
     },
     {
       "title": "又一个僵尸幸存者|官方中文|NSP|",
@@ -758,7 +790,7 @@
         "game_update"
       ],
       "version": "1.0.3",
-      "summary_checked_at": "2026-12-21T19:15:42.530350+00:00"
+      "summary_checked_at": "2026-12-22T01:39:14.117750+00:00"
     },
     {
       "title": "生化奇兵2 重制版|官方中文|本体+1.0.3升补|NSP|",
@@ -778,7 +810,7 @@
         "game_update"
       ],
       "version": "1.0.3",
-      "summary_checked_at": "2026-12-21T19:15:43.643268+00:00"
+      "summary_checked_at": "2026-12-22T01:39:15.266539+00:00"
     },
     {
       "title": "生化奇兵 重制版 BioShock Remastered|官方中文|本体+1.0.3升补+1DLC|NSP|",
@@ -1234,7 +1266,7 @@
       "platform": [
         "switch1"
       ],
-      "summary_checked_at": "2026-12-21T19:15:41.967275+00:00"
+      "summary_checked_at": "2026-12-22T01:39:13.558818+00:00"
     },
     {
       "title": "星之侵略者 StarVaders|官方中文|本体+1.0.3升补|NSP|",
@@ -1819,46 +1851,6 @@
       "platform": [
         "switch1"
       ]
-    },
-    {
-      "title": "往左一点|官方中文|本体+3.7.2升补+2DLC|NSZ|原版|",
-      "original_url": "https://vip.gamers520.com/45461.html",
-      "published_at": "2026-12-01T22:10:01Z",
-      "summary": "向左一点 A Little to the Left 在 A Little to the Left 中将家居物品分类、堆叠和整理到恰到好处的位置， 这是一款整洁的益智游戏，里面有一只喜欢摇摆不定的淘气猫 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-12-02T02:27:20Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "3.7.2"
-    },
-    {
-      "title": "动物迷城 Back to the Dawn|官方中文|本体+1.0.0.5升补+3DLC|NSZ|",
-      "original_url": "https://vip.gamers520.com/109739.html",
-      "published_at": "2026-12-01T22:11:21Z",
-      "summary": "这是一款关于越狱的游戏，犯罪、阴谋、陷害交织其中，当然也少不了纷杂的感情线。你将扮演动物囚犯在严酷的监狱中生存、探索、成长以及逃脱。 此外，你也会遇到众多个性十足的角色，并置身于令人印象深刻的剧情之中 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-12-02T02:27:17Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.0.0.5"
     }
   ]
 }
