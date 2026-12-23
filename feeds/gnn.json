@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-23T17:59:03.933026+00:00",
+  "generated_at": "2026-12-23T23:16:46.953327+00:00",
   "source_url": "https://gnn.gamer.com.tw/rss.xml",
   "items": [
     {
@@ -130,10 +130,10 @@
       "summary": "以三國歷史為背景的水墨風策略戰棋遊戲《三國觀滄海》，將於 2026 年 12 月 24 日推出 1.5 版本「破鏡歸鳧」，全新「超」級別主將孫尚香正式登場，限定招募卡池「破鏡歸鳧」及同名主題活動同步開啟。版本期間亦將開放貂蟬、許褚招募卡池，限時挑戰玩法「衆力討敵」及隨機挑戰玩法「傲視群雄」也將陸續登場。 【以下內容為廠商提供",
       "content": "",
       "image_url": "",
-      "content_scope": "summary",
+      "content_scope": "metadata",
       "evidence": "community",
-      "summary_checked_at": "2026-12-23T17:59:04.496149+00:00",
-      "summary_origin": "publisher_description"
+      "summary_origin": "publisher_description",
+      "summary_checked_at": "2026-12-23T17:59:04.496149+00:00"
     },
     {
       "title": "《阿爾涅事件簿》Case.1 完全重製版今日推出 畫面全面換新、新增「羈絆系統」等",
@@ -157,10 +157,10 @@
       "summary": "台灣獨立開發者 Leo Kuo 歷時兩年多打造的棒球手機遊戲《終局棒球》（Final Inning Baseball），將於 2027 年 1 月 21 日至 24 日參加在南港展覽館 1 館舉辦的台北國際電玩展（Taipei Game Show），並在攤位開放現場試玩。 【以下內容為廠商提供資料原文】 不靠課金堆數值 主審誤判？用 ABS 挑戰討回來 《終局棒球》主打「能養成、重判斷、有手感」。",
       "content": "",
       "image_url": "",
-      "content_scope": "summary",
+      "content_scope": "metadata",
       "evidence": "community",
-      "summary_checked_at": "2026-12-23T17:59:05.160789+00:00",
-      "summary_origin": "publisher_description"
+      "summary_origin": "publisher_description",
+      "summary_checked_at": "2026-12-23T17:59:05.160789+00:00"
     },
     {
       "title": "【TpGS 27】開放世界 RO《RO 仙境傳說：守護永恆的愛 2》正式亮相 將於台北電玩展開放試玩",
