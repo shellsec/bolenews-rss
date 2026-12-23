@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-22T22:13:13.290651+00:00",
+  "generated_at": "2026-12-23T02:38:11.050778+00:00",
   "source_url": "https://nsthwj.cn/pc",
   "items": [
     {
@@ -23,7 +23,51 @@
       "category": "discovery",
       "download_status": "not_verified",
       "version": "v0.7.6",
-      "updated_at": "2026-12-22T00:00:00+08:00",
+      "updated_at": "2026-12-23T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "39ac8aa4cc460244a4c159885005ddadc97297a7c955c5d878a50cefd932033b",
+      "title": "空洞骑士：丝之歌|Hollow Knight: Silksong",
+      "original_url": "https://nsthwj.cn/game/pc/134391",
+      "source_name": "NS头号玩家 PC",
+      "summary": "探索《空洞骑士：丝之歌》中庞大的诅咒王国！在这个由丝线与歌声统治的地下世界中，攀登顶峰的旅途，亦是探索、战斗与生存的考验。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "v1.1.3339",
+      "updated_at": "2026-12-23T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "a81d6b0879f641f4d585590e3d346be0e5caa3367df1e610d71e43fce161a289",
+      "title": "王国保卫战6：新启程|Kingdom Rush 6: Genesis TD",
+      "original_url": "https://nsthwj.cn/game/pc/137667",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《王国保卫战 6：新启程》是一款策略奇幻塔防游戏，将带您穿越时间回到更早些以前的王国，并同时带来大胆的革新。建造防御塔、号令手下的多名英雄……阻止曾经的\"卫兹南\"踏上魔道，改变魔王到来，为王国带来浩劫的命运吧！",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "v3.00.018",
+      "updated_at": "2026-12-23T00:00:00+08:00",
       "update_date_precision": "day"
     },
     {
@@ -779,7 +823,7 @@
       "version": "Build.23856004",
       "updated_at": "2026-12-18T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-22T22:13:15.441609+00:00"
+      "summary_checked_at": "2026-12-23T02:38:12.894718+00:00"
     },
     {
       "id": "7d80afb7537767195c9e70ce022cce90435001d724568274774b41dfc27e6c05",
@@ -2164,50 +2208,6 @@
       "category": "discovery",
       "download_status": "not_verified",
       "version": "Build.27156333",
-      "updated_at": "2026-12-08T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "7e63bf13ee4e12cc31d237380e27d46786b87dabb578b45d4f8fa6489cdb2193",
-      "title": "差使：黄昏引魂人|CHASA : Twilight Reaper",
-      "original_url": "https://nsthwj.cn/game/pc/138707",
-      "source_name": "NS头号玩家 PC",
-      "summary": "化身阴间差使，横扫汹涌亡者大军的等距视角类幸存者动作游戏。选择武器，组合术法并使其大成，挑战强大的守门将。差使之路绝非坦途。但凭借装备与灵脉（被动技能树），差使的力量将随着一次次出征愈发庞大而强悍。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27143223",
-      "updated_at": "2026-12-08T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "918b05e54fd2402e561c3cda67c05d8f42962ffd6119f5bee8347f23a26403e9",
-      "title": "金字塔是怎样建成的|How They Built the Pyramids",
-      "original_url": "https://nsthwj.cn/game/pc/138706",
-      "source_name": "NS头号玩家 PC",
-      "summary": "一款支持 1–8 人联机合作的欢乐建造游戏。制作砖块，建造一座巨型金字塔，将小小的工地发展成庞大的自动化生产线。和朋友一起分工合作，招募帮手，用各种越来越离谱的方式把砖块运到金字塔顶端！",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27091805",
       "updated_at": "2026-12-08T00:00:00+08:00",
       "update_date_precision": "day"
     }

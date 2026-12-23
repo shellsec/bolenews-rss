@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-22T22:13:16.066305+00:00",
+  "generated_at": "2026-12-23T02:38:13.982887+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -49,6 +49,72 @@
       "updated_at": "2026-12-23T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-22T22:13:12.675749+00:00"
+    },
+    {
+      "id": "b970beb9de3e7dcc55c57bec75477bea7d12b250fce5b8622b83d662c912a9e8",
+      "title": "侠盗猎车手6（12.17更新·VODKA v0.7.6+LarpCity双引擎）|Grand Theft Auto VI",
+      "original_url": "https://nsthwj.cn/game/pc/138446",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《侠盗猎车手6（抢先体验版）》（Grand Theft Auto VI）2026-12-17 双引擎重磅升级！Xbox Series X|S v1.0.2.1 本体（官方简中）+ 官方 VODKA v0.7.6 中文可视化图形启动器（N卡主力，预置全套 8 个 SHA-256 离线运行库）+ 官方 LarpCity v1.3.0 正式稳定版（A卡主力/N卡备选）！同台 RTX 5080 实测 VODKA v0.7.6 户外稳锁 60 FPS、1% Low 飙至 48 FPS、…",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "v0.7.6",
+      "updated_at": "2026-12-23T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "39ac8aa4cc460244a4c159885005ddadc97297a7c955c5d878a50cefd932033b",
+      "title": "空洞骑士：丝之歌|Hollow Knight: Silksong",
+      "original_url": "https://nsthwj.cn/game/pc/134391",
+      "source_name": "NS头号玩家 PC",
+      "summary": "探索《空洞骑士：丝之歌》中庞大的诅咒王国！在这个由丝线与歌声统治的地下世界中，攀登顶峰的旅途，亦是探索、战斗与生存的考验。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "v1.1.3339",
+      "updated_at": "2026-12-23T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "a81d6b0879f641f4d585590e3d346be0e5caa3367df1e610d71e43fce161a289",
+      "title": "王国保卫战6：新启程|Kingdom Rush 6: Genesis TD",
+      "original_url": "https://nsthwj.cn/game/pc/137667",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《王国保卫战 6：新启程》是一款策略奇幻塔防游戏，将带您穿越时间回到更早些以前的王国，并同时带来大胆的革新。建造防御塔、号令手下的多名英雄……阻止曾经的\"卫兹南\"踏上魔道，改变魔王到来，为王国带来浩劫的命运吧！",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "v3.00.018",
+      "updated_at": "2026-12-23T00:00:00+08:00",
+      "update_date_precision": "day"
     },
     {
       "id": "9a212e052fe08086fb4aacf9c25ab773f6be94c9cc02b24e2b3421f64ab578f5",
@@ -233,28 +299,6 @@
       "updated_at": "2026-12-22T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-22T16:59:47.035597+00:00"
-    },
-    {
-      "id": "b970beb9de3e7dcc55c57bec75477bea7d12b250fce5b8622b83d662c912a9e8",
-      "title": "侠盗猎车手6（12.17更新·VODKA v0.7.6+LarpCity双引擎）|Grand Theft Auto VI",
-      "original_url": "https://nsthwj.cn/game/pc/138446",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《侠盗猎车手6（抢先体验版）》（Grand Theft Auto VI）2026-12-17 双引擎重磅升级！Xbox Series X|S v1.0.2.1 本体（官方简中）+ 官方 VODKA v0.7.6 中文可视化图形启动器（N卡主力，预置全套 8 个 SHA-256 离线运行库）+ 官方 LarpCity v1.3.0 正式稳定版（A卡主力/N卡备选）！同台 RTX 5080 实测 VODKA v0.7.6 户外稳锁 60 FPS、1% Low 飙至 48 FPS、…",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v0.7.6",
-      "updated_at": "2026-12-22T00:00:00+08:00",
-      "update_date_precision": "day"
     },
     {
       "id": "99815e58b19a3db1dc924681a62d66f834e43cf2e49f3e9f227ee421fa958c89",
@@ -1424,50 +1468,6 @@
       "category": "discovery",
       "download_status": "not_verified",
       "version": "v20261210",
-      "updated_at": "2026-12-18T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "4d2d1b364d22aea9fd3f86cb3f4cd1485bc3cbfb91e8c38aea9c42549ce9ee27",
-      "title": "控制: 共振数字豪华版|CONTROL Resonant Digital Deluxe Edition",
-      "original_url": "https://nsthwj.cn/game/pc/138840",
-      "source_name": "NS头号玩家 PC",
-      "summary": "畅玩这款惊险刺激的动作冒险角色扮演游戏，探索濒临超自然毁灭、遭扭曲的曼哈顿。释放迪伦·法登的非凡力量，对抗扭曲现实的宇宙威胁，努力守护其人性，并为全人类的存续而战。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v20261210",
-      "updated_at": "2026-12-18T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "7526214995f62433c15bc86aaebd6fbead4add666926dbd31da5cb3a7eb3d90c",
-      "title": "我的恋爱逃生攻略|Love to Live",
-      "original_url": "https://nsthwj.cn/game/pc/138839",
-      "source_name": "NS头号玩家 PC",
-      "summary": "误入梦境游戏，无法逃离副本就要陷入永远的沉睡？在不同世界相遇的“他”，究竟只是困境中心有灵犀的伙伴，还是存在于遥远记忆里的那个人……穿越梦境之间的恋爱冒险——即将展开！",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.24490575",
       "updated_at": "2026-12-18T00:00:00+08:00",
       "update_date_precision": "day"
     },

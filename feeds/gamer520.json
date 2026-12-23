@@ -1,9 +1,161 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-22T22:12:47.501176+00:00",
+  "generated_at": "2026-12-23T02:37:40.444149+00:00",
   "source_url": "https://vip.gamers520.com/wp-json/wp/v2/posts?categories=2&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "塞尔达 众神三角力量2|豪华中文|移植版|",
+      "original_url": "https://vip.gamers520.com/152893.html",
+      "published_at": "2026-12-22T22:00:17Z",
+      "summary": "故事从铁匠铺学徒林克的一场噩梦与送剑任务展开：巫师尤伽袭击教堂，将神甫女儿瑟尔丝与卫队长变成壁画并掳走。林克在戴着紫色兔子头套的商人拉维奥（Ravio）帮助下获得手镯能力，随后踏上拯救同伴、揭开海拉鲁 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-23T02:27:56Z",
+      "platform": [
+        "switch1"
+      ]
+    },
+    {
+      "title": "神界 原罪2 决定版|官方中文|本体+1.0.13升补|NSZ|",
+      "original_url": "https://vip.gamers520.com/8627.html",
+      "published_at": "2026-12-22T22:01:27Z",
+      "summary": "来自《博德之门3》的开发团队，倍受好评的本作提升了RPG业界标杆。召集你的队伍，驾驭富有深度和挑战性的战斗。以最多四人的队伍进行冒险 – 但是请记住，只有其中一人才能成神。 圣者已逝，虚空 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-23T02:27:54Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.0.13"
+    },
+    {
+      "title": "荒野巴士|官方中文|本体+1.1.7升补|NSP|原版|",
+      "original_url": "https://vip.gamers520.com/22930.html",
+      "published_at": "2026-12-22T21:01:07Z",
+      "summary": "荒野巴士 Wildbus 有没有想过用完全可定制的战斗巴士击败变异怪物？是时候启动引擎了！ 狂野巴士是一款复古风格的经典游戏，拥有大量武器，包括巨型拳套、巨型钻头、扩音器加农炮甚至龙。 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-23T02:27:53Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.1.7"
+    },
+    {
+      "title": "西瓜游戏 合成大西瓜 スイカゲーム|官方中文|本体+2.4.4升补+30DLC|NSZ|原版|",
+      "original_url": "https://vip.gamers520.com/66897.html",
+      "published_at": "2026-12-22T21:02:15Z",
+      "summary": "下载在底部 西瓜游戏 合成大西瓜 スイカゲーム 尝试将相似的水果相互撞击，以防止水果溢出盒子。如果你把水果互相撞击，水果的类型就会改变，如果你瞄准西瓜，可能很难溢出！？ 这是一款游戏，您可以 通过组合 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-23T02:27:50Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "2.4.4"
+    },
+    {
+      "title": "奇怪场地足球 Strange Field Football|官方中文|本体+2.2.1升补|NSZ|",
+      "original_url": "https://vip.gamers520.com/105125.html",
+      "published_at": "2026-12-22T21:00:47Z",
+      "summary": "这款游戏让轻玩家能够享受足球的乐趣。没有犯规,没有越界,唯一的规则就是在规定时间内进更多球。职业玩家也可以找到自己的乐趣。球员的命中点、特殊技能的运用以及战术上的差异,每一次微小的操作都可能影响最终结 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-23T02:27:48Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "2.2.1"
+    },
+    {
+      "title": "星之海洋 初次启程R|官方中文|NSP|",
+      "original_url": "https://vip.gamers520.com/118344.html",
+      "published_at": "2026-12-22T22:05:41Z",
+      "summary": "下面的图片是官方的英文截图 非汉化的截图 从尚未发现的力量中,新一代将诞生。 我们的故事始于罗克的原始星球,罗迪克就住在宁静而宁静的小镇克拉图斯。 作为该村负责保护克拉图斯的当地“防卫部队”的一员,罗 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-23T02:27:46Z",
+      "platform": [
+        "switch1"
+      ]
+    },
+    {
+      "title": "雷顿教授与蒸汽新世界|官方中文|本体+1.0.2升补+1DLC|NSP|",
+      "original_url": "https://vip.gamers520.com/135249.html",
+      "published_at": "2026-12-22T22:15:33Z",
+      "summary": "累计销量突破2000万套的奇幻解谜冒险游戏《雷顿》系列，迎来全新篇章！ 西部开拓时代落幕后，美国社会急速发展，蒸汽机的发明掀起了一场迅猛的科技革命。 以在发明小镇“真契拜森”发生的一起离奇事件为契机， …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-23T02:27:45Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.0.2"
+    },
+    {
+      "title": "漫漫长路 沙巫之旅 Caravan SandWitch|官方中文|本体+1.0.10升补|NSZ|原版|",
+      "original_url": "https://vip.gamers520.com/85579.html",
+      "published_at": "2026-12-22T22:00:16Z",
+      "summary": "走进《漫漫长路 沙巫之旅》的世界，踏上旅途，在充满普罗旺斯风情的科幻世界穿梭，一步步走向姐姐失踪的真相。 你将与西加罗社区的居民交流，帮助他们完成任务，沿路结识新朋友。乘车也好，徒步也罢，尽管慢慢探索 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-23T02:27:44Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.0.10"
+    },
     {
       "title": "三国群英传1-7|移植版|",
       "original_url": "https://vip.gamers520.com/152844.html",
@@ -150,7 +302,7 @@
         "game_update"
       ],
       "version": "1.7.17",
-      "summary_checked_at": "2026-12-22T22:12:49.622931+00:00"
+      "summary_checked_at": "2026-12-23T02:37:43.288975+00:00"
     },
     {
       "title": "百万世界.Million Depth|官方中文|本体+3.1.5升补|NSP|",
@@ -318,7 +470,7 @@
         "game_update"
       ],
       "version": "1.26.71",
-      "summary_checked_at": "2026-12-22T22:12:51.641150+00:00"
+      "summary_checked_at": "2026-12-23T02:37:49.093033+00:00"
     },
     {
       "title": "凯蒂猫 派对乐园 Hello Kitty: Party Land|官方中文|NSP|",
@@ -394,7 +546,7 @@
         "game_update"
       ],
       "version": "1.0.5",
-      "summary_checked_at": "2026-12-22T22:12:50.835957+00:00"
+      "summary_checked_at": "2026-12-23T02:37:46.476765+00:00"
     },
     {
       "title": "又一个僵尸幸存者|官方中文|NSP|",
@@ -790,7 +942,7 @@
         "game_update"
       ],
       "version": "1.0.3",
-      "summary_checked_at": "2026-12-22T22:12:50.434338+00:00"
+      "summary_checked_at": "2026-12-23T02:37:45.141764+00:00"
     },
     {
       "title": "生化奇兵2 重制版|官方中文|本体+1.0.3升补|NSP|",
@@ -810,7 +962,7 @@
         "game_update"
       ],
       "version": "1.0.3",
-      "summary_checked_at": "2026-12-22T22:12:51.270485+00:00"
+      "summary_checked_at": "2026-12-23T02:37:47.769814+00:00"
     },
     {
       "title": "生化奇兵 重制版 BioShock Remastered|官方中文|本体+1.0.3升补+1DLC|NSP|",
@@ -1057,26 +1209,6 @@
       "version": "4.6.1"
     },
     {
-      "title": "雷顿教授与蒸汽新世界|官方中文|本体+1.0.1升补+1DLC|NSP|",
-      "original_url": "https://vip.gamers520.com/135249.html",
-      "published_at": "2026-12-09T22:00:33Z",
-      "summary": "累计销量突破2000万套的奇幻解谜冒险游戏《雷顿》系列，迎来全新篇章！ 西部开拓时代落幕后，美国社会急速发展，蒸汽机的发明掀起了一场迅猛的科技革命。 以在发明小镇“真契拜森”发生的一起离奇事件为契机， …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-12-10T01:38:28Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.0.1"
-    },
-    {
       "title": "塞尔达传说 王国之泪|官方中文|本体+1.5.0升补|NSZ|原版|",
       "original_url": "https://vip.gamers520.com/103808.html",
       "published_at": "2026-12-09T22:05:23Z",
@@ -1266,7 +1398,7 @@
       "platform": [
         "switch1"
       ],
-      "summary_checked_at": "2026-12-22T22:12:50.021576+00:00"
+      "summary_checked_at": "2026-12-23T02:37:43.864174+00:00"
     },
     {
       "title": "星之侵略者 StarVaders|官方中文|本体+1.0.3升补|NSP|",
@@ -1725,129 +1857,6 @@
       "evidence": "community",
       "summary_origin": "publisher_excerpt",
       "updated_at": "2026-12-02T02:27:37Z",
-      "platform": [
-        "switch1"
-      ]
-    },
-    {
-      "title": "挖地钻钻钻 DigDigDrill|官方中文|本体+1.0.3升补|NSP|",
-      "original_url": "https://vip.gamers520.com/127156.html",
-      "published_at": "2026-12-01T22:02:14Z",
-      "summary": "下面介绍是PC和NS是一样的",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-12-02T02:27:35Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.0.3"
-    },
-    {
-      "title": "掘地球升 Golfing Over It with Alva Majo|官方中文|NSP|",
-      "original_url": "https://vip.gamers520.com/127158.html",
-      "published_at": "2026-12-01T22:03:19Z",
-      "summary": "体验攀登一座不屈不挠的山峰,而不冒气管制作为挑战的一部分。 与贝内特·福迪在2017年的热门歌曲《Getting Over It》截然不同。 与阿尔瓦·马约一起打高尔夫球,是一场令人气馁的游戏,讲述了 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-12-02T02:27:34Z",
-      "platform": [
-        "switch1"
-      ]
-    },
-    {
-      "title": "迷你公路|官方中文|本体+1.22升补|NSZ|原版|",
-      "original_url": "https://vip.gamers520.com/31137.html",
-      "published_at": "2026-12-01T22:05:53Z",
-      "summary": "迷你公路 Mini Motorways Mini Motorways 是关于在城市发展中设计道路网的策略模拟游戏。按部就班地建设交通网络，创造繁华的大都市。 重新设计您的道路并放置高速公 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-12-02T02:27:32Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.22"
-    },
-    {
-      "title": "ALICE＝ALICE＆BAD MEDICINE 危险老师的特别授课2合1合集",
-      "original_url": "https://vip.gamers520.com/127161.html",
-      "published_at": "2026-12-01T22:06:39Z",
-      "summary": "人頭麥克風視覺小說遊戲的金字塔 那段刺激的時光，再次降臨—— 本作由《ALICE＝ALICE》及《BAD MEDICINE 危險老師的特別授課》合二為一，移植至Nintendo Switch™平台。 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-12-02T02:27:31Z",
-      "platform": [
-        "switch1"
-      ]
-    },
-    {
-      "title": "GT赛车Pro GT Racing Pro|官方中文|本体+4DLC|NSP|",
-      "original_url": "https://vip.gamers520.com/127163.html",
-      "published_at": "2026-12-01T22:07:22Z",
-      "summary": "超越極限。Race like a PRO. 隨時隨地，全速衝刺！駕駛 GT Racing PRO 中的高性能 GT 猛獸，在技術性十足的高速柏油賽道上爭奪頒獎台。 無論是在大螢幕上盡情遊玩，還是以掌機 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-12-02T02:27:29Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ]
-    },
-    {
-      "title": "地狱快递有限公司 HELLBOUND INC|官方中文|NSP|",
-      "original_url": "https://vip.gamers520.com/127165.html",
-      "published_at": "2026-12-01T22:08:22Z",
-      "summary": "HELLBOUND INC 是一款精準平台遊戲，你將扮演一名被困在撒旦收購的物流中心裡的亡靈快遞員。 你是亡靈，但你還是有工作 穿越充滿尖刺、火焰噴射器、惡魔機械與崩塌平台的房間。 推動箱子、切換開關 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-12-02T02:27:27Z",
-      "platform": [
-        "switch1"
-      ]
-    },
-    {
-      "title": "小小疑案 温馨侦探游戏 Little Problems A Cozy Detective|官方中文|NSP|",
-      "original_url": "https://vip.gamers520.com/127167.html",
-      "published_at": "2026-12-01T22:09:34Z",
-      "summary": "下面是PC介绍和NS是一样的",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-12-02T02:27:24Z",
       "platform": [
         "switch1"
       ]

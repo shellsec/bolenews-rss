@@ -1,9 +1,129 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-22T22:12:42.707353+00:00",
+  "generated_at": "2026-12-23T02:37:35.962004+00:00",
   "source_url": "https://2468c.com/wp-json/wp/v2/posts?categories=53,65,111,112,141,146,147&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "侠盗猎车手6.Grand Theft Auto Vl",
+      "original_url": "https://2468c.com/122376.html",
+      "published_at": "2026-12-23T00:51:32Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-23T00:52:49Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5",
+      "summary_checked_at": "2026-12-23T02:37:37.963524+00:00"
+    },
+    {
+      "title": "怪物猎人：荒野 Monster Hunter Wilds",
+      "original_url": "https://2468c.com/108138.html",
+      "published_at": "2026-12-23T00:42:41Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-23T00:43:33Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "艾诺提亚：失落之歌.Enotria: The Last Song",
+      "original_url": "https://2468c.com/103470.html",
+      "published_at": "2026-12-23T00:38:58Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-23T00:40:08Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "辐射 4 Fallout 4",
+      "original_url": "https://2468c.com/108146.html",
+      "published_at": "2026-12-23T00:36:24Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-23T00:37:07Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "使命召唤：现代战争 4 Call of Duty Modern Warfare 4",
+      "original_url": "https://2468c.com/122866.html",
+      "published_at": "2026-12-23T00:32:46Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-23T00:32:46Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "超级炸弹人合辑 Super Bomberman Collection",
+      "original_url": "https://2468c.com/122864.html",
+      "published_at": "2026-12-23T00:29:13Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-23T00:29:13Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "拉娜之星 2 Planet of Lana 2",
+      "original_url": "https://2468c.com/122862.html",
+      "published_at": "2026-12-23T00:25:53Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-23T00:25:53Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
     {
       "title": "荒神 2 Aragami 2",
       "original_url": "https://2468c.com/112896.html",
@@ -1394,23 +1514,6 @@
       "source_name": "奥德彪计划 PS4 / PS5"
     },
     {
-      "title": "怪物猎人：荒野 Monster Hunter Wilds",
-      "original_url": "https://2468c.com/108138.html",
-      "published_at": "2026-12-15T03:29:41Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-15T03:30:52Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
       "title": "光与影：33 号远征队 Clair Obscur: Expedition 33",
       "original_url": "https://2468c.com/107589.html",
       "published_at": "2026-12-15T03:25:32Z",
@@ -1628,110 +1731,6 @@
       "updated_at": "2026-12-14T01:33:34Z",
       "platform": [
         "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "猫咪斗恶龙3.Cat Quest III",
-      "original_url": "https://2468c.com/103200.html",
-      "published_at": "2026-12-13T00:05:48Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-13T01:51:33Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-12-13T08:45:11.442711+00:00"
-    },
-    {
-      "title": "鬼泣5：豪华版 – 维吉尔.Devil May Cry 5: Deluxe Edition Vergil",
-      "original_url": "https://2468c.com/98440.html",
-      "published_at": "2026-12-12T23:50:46Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-13T00:31:35Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-12-14T01:08:49.907667+00:00"
-    },
-    {
-      "title": "化妆镜 黄金之梦 Pocket Mirror: GoldenerTraum",
-      "original_url": "https://2468c.com/122681.html",
-      "published_at": "2026-12-13T00:29:07Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-13T00:29:07Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "空洞骑士：丝之歌.Hollow Knight: Silksong",
-      "original_url": "https://2468c.com/103088.html",
-      "published_at": "2026-12-13T00:23:28Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-13T00:24:45Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "侠盗猎车手6.Grand Theft Auto Vl",
-      "original_url": "https://2468c.com/122376.html",
-      "published_at": "2026-12-13T00:00:32Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-13T00:01:31Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "最终幻想7：重生 – 数字豪华版.Final Fantasy VII Rebirth: Digital Deluxe Edition",
-      "original_url": "https://2468c.com/112324.html",
-      "published_at": "2026-12-12T23:54:37Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-12T23:56:00Z",
-      "platform": [
-        "ps5"
       ],
       "category": "hot",
       "source_name": "奥德彪计划 PS4 / PS5"
