@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-23T10:30:29.118216+00:00",
+  "generated_at": "2026-12-23T17:59:45.129226+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -164,6 +164,98 @@
       "updated_at": "2026-12-23T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-23T10:30:21.919408+00:00"
+    },
+    {
+      "id": "704dd5ed98c98715678dfaf21e3c040ec6d0ddba24b53638622232160f172517",
+      "title": "骰子骑士录|Dice Gambit中文",
+      "original_url": "https://nsthwj.cn/game/switch/139033",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "成为一名光荣的裁决使，带领你（债台高筑的）的家族扑杀城里猖獗肆虐的异色怪物。解锁独一无二的技能，结识古怪的贵族，探索城内的秘密，还能抽空帮人送送冰淇淋！ 回合制战略玩法与骰子结合 - 凭借天赐强运，带领一干骑士披荆斩棘 - 奇招百变，杀得敌人片甲不留 - 落子有悔，让你主宰自己的命运 - 随机应变，机巧尽出，最终胜算…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-23T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-23T17:59:37.358812+00:00"
+    },
+    {
+      "id": "cc9a949f58f2a6729ebcd0cbb85233104da77e234335e50f316a3afc23b13487",
+      "title": "一回杀|One Turn Kill中文",
+      "original_url": "https://nsthwj.cn/game/switch/139032",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "游戏简介 “One Turn Kill”是一款专注于抽卡与牌组构筑的 PvE 型卡牌游戏。 着重于抽卡带来的爽快感，同时施加必须在一回合内破敌制胜的严苛条件，营造出不容犯错的紧张氛围与独树一帜的游戏体验。 你将来到一片像素美术描绘的荒凉世界，与主角一起对抗强敌并成为结局的见证者。 游戏特色 以抽卡充当发动代价的独特系…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.1.0",
+      "updated_at": "2026-12-23T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-23T17:59:38.749946+00:00"
+    },
+    {
+      "id": "a837526680ea0d962c042247387c591269285cef80069dd6d31aec498bb9a938",
+      "title": "致亲爱的我|Dear me, I was...中文",
+      "original_url": "https://nsthwj.cn/game/switch/139030",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "《致亲爱的我》将透过鲜明的水彩风画面，编织出一段视觉与情感兼具的动人故事。栩栩如生的角色们将深深触动玩家的心灵。 在这段旅程中，玩家将追随一位女性的生命轨迹。她的日常平凡而细腻，透过她的视角，故事描绘出喜悦、哀伤与成长的点滴。请见证她在与他人相遇、相知的过程中，亲手编织出属于她自己的生命故事。",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.1",
+      "updated_at": "2026-12-23T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-23T17:59:40.268839+00:00"
+    },
+    {
+      "id": "235703a6fdcdcc7e15515360f69d916f5be4b49e3f34cd0599275a807ec2d908",
+      "title": "朋友恋人 ～Friend to Lover～|フレラバ ～Friend to Lover～中文",
+      "original_url": "https://nsthwj.cn/game/switch/139029",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "春天新学期开始，一直想交女朋友却屡屡失败的男主角青叶恭介，在开学当天和朋友聊起前一天搭讪失败的糗事时，一时兴起在全班面前大声宣布「今年一定要交到女朋友」。在老师和同学的起哄鼓励下，他就此硬着头皮开始行动 —— 故事围绕「**从朋友关系一步步发展成恋人**」的过程展开。 恭介就读城彩学园，母子家庭出身，和母亲同住；功课…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-23T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-23T17:59:41.290801+00:00"
     },
     {
       "id": "b970beb9de3e7dcc55c57bec75477bea7d12b250fce5b8622b83d662c912a9e8",
@@ -1358,75 +1450,6 @@
       "summary_checked_at": "2026-12-19T06:32:03.228541+00:00"
     },
     {
-      "id": "2246bd2d9865c1f6209a3e08e05b121fa86b1be646bb6be49f63a10876f2d128",
-      "title": "口袋妖怪X|宝可梦X|Pokémon X中文",
-      "original_url": "https://nsthwj.cn/game/switch/138864",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 Pokemon X 进入游戏 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-19T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-19T06:32:04.418650+00:00"
-    },
-    {
-      "id": "16eb527d461d91d9f99b9c10b1ac6ef08a539aa06f63e5f4b80a68df2e62f35b",
-      "title": "女神异闻录3：重制版|Persona 3 Reload中文",
-      "original_url": "https://nsthwj.cn/game/switch/138876",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.1.4.1",
-      "updated_at": "2026-12-19T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-19T13:24:59.920749+00:00"
-    },
-    {
-      "id": "287ebb060ebd25f39703fbddd7f0eac563173c5970a20f54fd46cee53ca9ce32",
-      "title": "超次元恋人|次元凸破恋战姬|ディメンション凸ラバース中文",
-      "original_url": "https://nsthwj.cn/game/switch/138866",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "自「黑列车」向全球散布反现实灾害「怪兽」、将人类逼至灭绝边缘，已过去两百年。日本在名为「学园」的反现实对策组织主导下迎来复兴。然而和平世界的背面，必然潜藏黑暗 —— 存在着被称为「魔术师」的不法之徒，他们为追求真理不惜漠视人性、践踏法律。 主人公**崩月槐**正是这样一名「魔术师」，也是人类的敌人。父亲命令他：「潜入…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-19T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-19T13:25:01.160612+00:00"
-    },
-    {
       "id": "26b639e78fa576e6388dcaee54f77e9af4b2cc236b91a9ca04bfad9ba3763d1c",
       "title": "马力欧赛车世界|Mario Kart World",
       "original_url": "https://nsthwj.cn/game/pc/138875",
@@ -1473,33 +1496,11 @@
       "summary_checked_at": "2026-12-19T13:25:06.585426+00:00"
     },
     {
-      "id": "d4789874e7a612a698f08bf752fceeb03e8c4a39969648321da10bcf0b91088c",
-      "title": "使命召唤16：现代战争|Call of Duty: Modern Warfare",
-      "original_url": "https://nsthwj.cn/game/pc/138873",
-      "source_name": "NS头号玩家 PC",
-      "summary": "体验激动人心的剧情战役，或组队踏入终极在线战场，其中包含多个特别行动、多人地图及模式。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v1.67",
-      "updated_at": "2026-12-19T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "7390b67e6a691b293cd390f075a0f9dc4e7048c946acde230e4654d8e94539e8",
-      "title": "天河传说|Legend of Skyriver中文",
-      "original_url": "https://nsthwj.cn/game/switch/138847",
+      "id": "2246bd2d9865c1f6209a3e08e05b121fa86b1be646bb6be49f63a10876f2d128",
+      "title": "口袋妖怪X|宝可梦X|Pokémon X中文",
+      "original_url": "https://nsthwj.cn/game/switch/138864",
       "source_name": "NS头号玩家 SWITCH",
-      "summary": "故事以杨别寻找天河为主线，以对人类的“欲望”的质疑而隐线展开，一路行来，杨别和他那群百宝出尽，不良嗜好多多的伙伴们有着各自的梦想，而实现这些梦想的途径却是同一个：那传说中，能实现人类任何愿望的“天河”。但是，天河在何处？天河是什么？天河，真的像传说中那样，能够实现一切愿望吗？那躲在阴暗角落里冷笑的，又是谁？…… 使主…",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 Pokemon X 进入游戏 4.完美运行",
       "summary_origin": "publisher_description",
       "content": "",
       "image_url": "",
@@ -1513,9 +1514,9 @@
       "category": "discovery",
       "download_status": "not_verified",
       "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-18T00:00:00+08:00",
+      "updated_at": "2026-12-19T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-18T09:52:40.729562+00:00"
+      "summary_checked_at": "2026-12-19T06:32:04.418650+00:00"
     },
     {
       "id": "b86a029aad9271b2c6aed85fa90f7094ba0f00715747e662c4859495c13c698a",
