@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-23T02:38:09.614297+00:00",
+  "generated_at": "2026-12-23T10:30:15.029173+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -49,6 +49,121 @@
       "updated_at": "2026-12-23T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-22T22:13:12.675749+00:00"
+    },
+    {
+      "id": "a03445e06ca5e5e6de8684f534d5dd9056de33754de384e4f2920edc21ec072e",
+      "title": "初音岛5 Plus Happiness|D.C.5 Plus Happiness中文",
+      "original_url": "https://nsthwj.cn/game/switch/139028",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "舞台是离天空最近的岛屿 ——香々見岛，岛上有镜面般倒映天空的水镜湖，以及矗立着巨大樱花树的香々見学园。学园里有一棵被称为「想秤之樱」的奇妙樱花树，学生们遇到需要投票表决的事情时，会在制服外披上白或黑的披风，借助这棵樱花树汇集众人的心意，以此作为校内的约定俗成。 男主角玖星创真，与青梅竹马般的傲娇女王八坂爱乃亚、身兼学…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-23T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-23T10:30:17.051625+00:00"
+    },
+    {
+      "id": "beb344cab0e37086707112bcb799142a8e067e8bd22bd77ab7ec836b5bae0267",
+      "title": "破碎的像素地牢|Shattered Pixel Dungeon中文",
+      "original_url": "https://nsthwj.cn/game/switch/139020",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "《破碎的像素地牢》是一款 Roguelike 地牢探索角色扮演游戏，包含 4 个不同的可用角色，随机生成的关卡和敌人，以及数百种可寻获的道具。每一局游戏都是独特的挑战。要想通关，策略必不可少！ 破碎的像素地牢 是一款带有 RPG 要素的像素风地下城探索游戏。4 位不同的可玩角色、随机生成的地图与敌人、上百种各有妙用的…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：2.2.1",
+      "updated_at": "2026-12-23T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-23T10:30:18.127780+00:00"
+    },
+    {
+      "id": "b959aab0b1949d56f78c4194c7fd25bc96dd0b4e9e641d32ed586a8c4671df05",
+      "title": "对决之星赛马|Rival Stars Horse Racing",
+      "original_url": "https://nsthwj.cn/game/switch/139016",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "玩《家族传奇》，享有极致的赛马和骑乘体验。 拿到没落马场的钥匙，今后，恢复家族的荣耀，缔造马术界传奇，就交给您了！在众多鲜活角色的辅助之下，您可养育漂亮的良驹，管理梦想中的马厩，让马场回到从前的荣景。 骑在坦途上—拿起缰绳，感受赛场的那份刺激和雷霆万钧，在越野赛马场磨练跳跃的技巧，带着马匹探索马场，还有其他许多充实的…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.2",
+      "updated_at": "2026-12-23T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-23T10:30:19.502939+00:00"
+    },
+    {
+      "id": "15fe0e519f236492bb24c7d991cf0c84bfa1c2ab4bd7c26792efca715227899a",
+      "title": "闪乱神乐：少女们的选择|Senran Kagura: Estival Versus",
+      "original_url": "https://nsthwj.cn/game/switch/139009",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-23T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-23T10:30:20.859106+00:00"
+    },
+    {
+      "id": "8919eab01bee25c6a6850053ea33016b1746120beb67375c2da2c1c2e9440a86",
+      "title": "近月少女的礼仪|月に寄りそう乙女の作法中文",
+      "original_url": "https://nsthwj.cn/game/switch/139019",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "《近月少女的礼仪》是由日本美少女游戏知名品牌 Navel 为纪念创立 10 周年而制作的女装题材作品。因其经久不衰的超高人气而衍生出多款续作以及外传《少女理论及其周边》系列，成为了过去十年间业内最具影响力的系列作品之一。本作也荣获了萌系游戏大赏的年度大赏，同时也在美少女游戏大赏中拿下了诸多奖项。",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.1.9",
+      "updated_at": "2026-12-23T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-23T10:30:21.919408+00:00"
     },
     {
       "id": "9a212e052fe08086fb4aacf9c25ab773f6be94c9cc02b24e2b3421f64ab578f5",
@@ -233,6 +348,29 @@
       "updated_at": "2026-12-22T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-22T16:59:47.035597+00:00"
+    },
+    {
+      "id": "500b160b05349d20982f6d6dc4128cdcde2de02e952296a9a88b40ad37a89fb3",
+      "title": "鬼泣4[360移植版]|Devil May Cry 4 Refrain",
+      "original_url": "https://nsthwj.cn/game/switch/139008",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后将两个文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.1.0",
+      "updated_at": "2026-12-22T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-23T10:30:23.018701+00:00"
     },
     {
       "id": "e788976c63934454fa0ec87401a3f29df6439948f95e0af25987106f0c0b236f",
@@ -2165,144 +2303,6 @@
       "updated_at": "2026-12-09T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-10T04:19:51.000364+00:00"
-    },
-    {
-      "id": "f0d63ed7f9efe759851570687ca4a00dd26a6e7ad1476e3b7d613eac13b38501",
-      "title": "塞尔达传说：王国之泪|The Legend of Zelda: Tears of the Kingdom中文",
-      "original_url": "https://nsthwj.cn/game/switch/7959",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "无尽的冒险，扩张至无垠的天空。《萨尔达传说 旷野之息》续篇登场。 广阔无垠的“大地”，接下来更扩张至浮云之上的“天空”——在这个世界里，所往之处、所做之事，一切皆由自己作主。要在空中穿梭翱翔，或是在不可思议的空岛进行探索？还是要运用林克手中的全新力量，迎战海拉鲁的异变？专属于你的无尽冒险，再度启程。",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.5.0",
-      "updated_at": "2026-12-09T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-10T04:19:52.409110+00:00"
-    },
-    {
-      "id": "30201f91f9b6bd6b805d6dd4e1cd75c69f5ccdfc2a751fe0c6327d2506e4805f",
-      "title": "孤胆车神：西海岸行动|Gangstar: West Coast Hustle中文",
-      "original_url": "https://nsthwj.cn/game/switch/138747",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.进游戏后先设置一下中文选项 5.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.1.0",
-      "updated_at": "2026-12-09T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-10T04:19:53.839885+00:00"
-    },
-    {
-      "id": "1fe715b240ea3089dac1308344cd546edd1ca89597c2374b1b52805674ac3ac8",
-      "title": "失落的龙约[单机版]|Dragalia Lost中文",
-      "original_url": "https://nsthwj.cn/game/switch/138684",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "“传说之龙啊，请赐予我力量！” 龙栖息其中的王国——阿尔贝里亚。 这里的王族，皆拥有特殊的能力。 “龙化”——与龙缔结契约后可化为其形，借用其强大的力量。 某日，王国发生了异变。 守护王都的“圣片”之力开始衰弱。 为了拯救民众，一直未与龙缔结契约的第七王子 踏上了“选龙试炼”的旅途。 在寻找契约龙的旅途中，展开了各式…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.1.4",
-      "updated_at": "2026-12-08T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-08T02:21:32.525890+00:00"
-    },
-    {
-      "id": "d1bf0d69876f276f6fe9ac22e54044c00653b48a2bb4d62f99985ed6c9ac4eb0",
-      "title": "悠之空|ハルカナソラ中文",
-      "original_url": "https://nsthwj.cn/game/switch/138692",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "《缘之空》中无法攻略的次要角色——“仓永梢”与“伊福部八寻”的角色路线，以及“春日野穹”的后续故事，都在 Fan disc《悠之空》中登场！体验过《缘之空》的精彩剧情后，请千万不要错过《悠之空》，在更加广阔的《缘之空》世界中尽情享受吧！ 登场角色 或许是因为梢有着班长这一身份，平日虽然会对男生唠叨或是有些班级事务上的…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：S-13.0",
-      "updated_at": "2026-12-08T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-08T02:21:33.534694+00:00"
-    },
-    {
-      "id": "33bf6510a7efdb914668d265b05fb4c21bc11896e1a59d2cf0eec478c1101207",
-      "title": "又一个僵尸幸存者|Yet Another Zombie Survivors中文",
-      "original_url": "https://nsthwj.cn/game/switch/138712",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "你已经受够了躲在障碍后面。现在是时候让大群僵尸为他们邪恶的存在付出代价了。病毒已在全球蔓延，但人类远未放弃。 忘掉那些复杂的操作和超长的过场动画 - 直接加入战斗并观看最精彩的部分！这是一款每个人都会喜欢的游戏，无论游戏经验如何。只需躺在沙发上，在类生存玩法循环中享受游戏带来的快感！ 你的小队会在游戏过程中根据你做出…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-08T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-08T13:30:11.851438+00:00"
-    },
-    {
-      "id": "8863cdbb26847c8ef61923a3ef01f3e1be9e9edf3856634aa93005f2a5ad7483",
-      "title": "速度与激情5|Fast & Furious 5中文",
-      "original_url": "https://nsthwj.cn/game/switch/138711",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到桌面打开相册点击 [应用仓库]Sphaira 没有的话换系统包  3.选择需要安装前端的游戏 按X键 4.选择 安装前端应用 选项 5.地址空间选择39…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.0.1",
-      "updated_at": "2026-12-08T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-08T13:30:12.812338+00:00"
     }
   ]
 }

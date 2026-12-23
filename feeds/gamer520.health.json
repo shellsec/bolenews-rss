@@ -1,6 +1,6 @@
 {
   "source": "gamer520",
-  "attempted_at": "2026-12-23T02:37:40.444149+00:00",
+  "attempted_at": "2026-12-23T10:29:52.311473+00:00",
   "status": "ok",
   "summary_count": 94,
   "summary_attempts": 6,
@@ -13,5 +13,5 @@
     "https://vip.gamers520.com/wp-json/wp/v2/posts?categories=2&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
     "https://vip.gamers520.com/wp-json/wp/v2/posts?categories=2&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt&orderby=modified&order=desc"
   ],
-  "dropped_by_limit": 11
+  "dropped_by_limit": 5
 }

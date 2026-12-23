@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-23T02:38:11.050778+00:00",
+  "generated_at": "2026-12-23T10:30:24.073673+00:00",
   "source_url": "https://nsthwj.cn/pc",
   "items": [
     {
@@ -67,6 +67,184 @@
       "category": "discovery",
       "download_status": "not_verified",
       "version": "v3.00.018",
+      "updated_at": "2026-12-23T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "98bd1bb8f436432ccea799671a5eda141fc8db6968e8fe237d8b2bf892383544",
+      "title": "异度神剑2|Xenoblade Chronicles 2",
+      "original_url": "https://nsthwj.cn/game/pc/139027",
+      "source_name": "NS头号玩家 PC",
+      "summary": "异度神剑2|Xenoblade Chronicles 2游戏资料",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "XC2 Recomp v0.1.14（v3.0.0 + 含黄金之国伊拉全 DLC）",
+      "updated_at": "2026-12-23T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-23T10:30:25.901925+00:00"
+    },
+    {
+      "id": "a649757a1c8b0aed503cf7ed301e5aeeb6062bdedcef013e97b764e6d77df442",
+      "title": "斯普拉遁：涂击队|Splatoon Raiders",
+      "original_url": "https://nsthwj.cn/game/pc/139026",
+      "source_name": "NS头号玩家 PC",
+      "summary": "斯普拉遁：涂击队|Splatoon Raiders游戏资料",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "SPR Recomp v0.3.0（游戏 v1.1.0）",
+      "updated_at": "2026-12-23T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-23T10:30:27.035864+00:00"
+    },
+    {
+      "id": "aaa9bbf7514c627eaca7ece4c35f6cc89747b01b9597c00dad260e1c00f6abfa",
+      "title": "真女神转生5：复仇|Shin Megami Tensei V: Vengeance",
+      "original_url": "https://nsthwj.cn/game/pc/139025",
+      "source_name": "NS头号玩家 PC",
+      "summary": "以荒废的东京为舞台，编织出两个创世的故事。 将超过270种恶魔收为仲魔，挑战紧张刺激的战斗吧！",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.17140961",
+      "updated_at": "2026-12-23T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "89151b3127d6bd7c027e8fd416e369e632f4eeae5453ff3e250fc9562d1a5d77",
+      "title": "拾光修复|Reshine",
+      "original_url": "https://nsthwj.cn/game/pc/139024",
+      "source_name": "NS头号玩家 PC",
+      "summary": "拂去积尘、除去锈迹、抹去岁月的痕迹，温柔修复古老物件。你可以在《Reshine》中获得极简主义的放松体验：使用各种工具，亲眼见证经年的污垢在你眼前消融。无需经营，毫无压力 - 只有你，以及让复古珍宝重获新生的满满成就感。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.26947901",
+      "updated_at": "2026-12-23T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "c70357473753f42f3a95ed0119c98ce37c82d5afa20498574a6aac59f53d8220",
+      "title": "杯与吧台：咖啡店模拟器|Cup and Counter: Coffee Shop Simulator",
+      "original_url": "https://nsthwj.cn/game/pc/139023",
+      "source_name": "NS头号玩家 PC",
+      "summary": "打造属于你自己的咖啡馆。制作各种咖啡，让顾客满意。保持咖啡店货源充足，资金流动顺畅，你就能迅速扩张，打造梦想中的咖啡馆。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27208338",
+      "updated_at": "2026-12-23T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "c57ae7f441c4aadd7ae246ebcc1edd297defada9fd3670aaba4461abe784432e",
+      "title": "侦探杀：罪恶之城|Dupery: A Game of Solo Deduction",
+      "original_url": "https://nsthwj.cn/game/pc/139022",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《侦探杀：罪恶之城》是一款主打单机体验的社会派推理Roguelite游戏，你需要在每起案件中识别证人们的真话与谎言，推敲他们的身份与动机，并巧用不同证人的独特身份技能，协助你排除干扰，梳理思路，直捣邪恶辛迪加的老巢。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.26539353",
+      "updated_at": "2026-12-23T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "d26ffbb6d1d19ece63a17b60974762fec47b7f4b0a923ceee8dc862524af1747",
+      "title": "酒鬼女神的酒诡|Drunken Goddess Reflux",
+      "original_url": "https://nsthwj.cn/game/pc/139021",
+      "source_name": "NS头号玩家 PC",
+      "summary": "与一位爱你爱到想杀了你的恶魔，展开一场俄罗斯轮盘赌形式的豪饮生存战，看谁先撑不住呕心吐魂。喝得越醉，越能挣脱规则，纵情享受快活到死的酩酊一晚。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27263398",
+      "updated_at": "2026-12-23T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "9f4896614a4bb93962ac91a276d64e8a0cb6e20305ddb1254572fd81a8539f4d",
+      "title": "王国保卫战5：联盟|Kingdom Rush 5: Alliance TD",
+      "original_url": "https://nsthwj.cn/game/pc/134327",
+      "source_name": "NS头号玩家 PC",
+      "summary": "【启动必读】 1. 请务必双击解压目录内的 steamclient_loader.exe 启动游戏，切勿直接双击 Kingdom Rush Alliance.exe，否则会跳转 Steam 提示“无许可证/拒绝访问”。 2. 若目录内缺少 steamclient_loader.exe，请前往 Windows 安全中心或第三方杀软隔离区还原，并将游戏根目录加入排除项。 当一种强大的邪恶浮现时，一个意想不到的联盟正在形成！需要Linirea的最佳战士和不屈不挠的黑暗军团来阻止它。…",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "v7.00",
       "updated_at": "2026-12-23T00:00:00+08:00",
       "update_date_precision": "day"
     },
@@ -823,7 +1001,7 @@
       "version": "Build.23856004",
       "updated_at": "2026-12-18T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-23T02:38:12.894718+00:00"
+      "summary_checked_at": "2026-12-23T10:30:28.371984+00:00"
     },
     {
       "id": "7d80afb7537767195c9e70ce022cce90435001d724568274774b41dfc27e6c05",
@@ -2033,182 +2211,6 @@
       "download_status": "not_verified",
       "version": "Build.27121279",
       "updated_at": "2026-12-09T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "c7072bb5d8622c4babe23f690c98d306e0bbec343d32a04ba9274ff065e41d5c",
-      "title": "通魂纸|Tonghun Paper",
-      "original_url": "https://nsthwj.cn/game/pc/138736",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《通魂纸》是一款第一人称恐怖探索游戏。寻找线索、阅读旧信，在躲避危险的过程中拼凑被掩藏的往事。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27174348",
-      "updated_at": "2026-12-09T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "31e700805bfde8b395c887bbdd9c7a8cefe0abc1319f304cc95dff8224b1dd90",
-      "title": "狼群|Wolfpack",
-      "original_url": "https://nsthwj.cn/game/pc/138735",
-      "source_name": "NS头号玩家 PC",
-      "summary": "A crew of players experience the tense atmosphere of a WW2 U-boat, manning the stations in this realistic co-op simulation game. Several crews may play together in a wolfpack, completing missions based on iconic events during the different…",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.24991795",
-      "updated_at": "2026-12-09T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "110c4247ae660ea41fb9419227160ca00744ca488b4899b5d3c2844908d6a0e3",
-      "title": "莫利：野木林|Muri: Wildwoods",
-      "original_url": "https://nsthwj.cn/game/pc/138734",
-      "source_name": "NS头号玩家 PC",
-      "summary": "化身为热心又好奇的莫利族小清洁工佩乐，踏上一场使岛屿重获新生的旅程！在这款温馨治愈的清洁模拟冒险游戏中，你将探索古老遗迹、清除腐化、和可爱的小动物们交朋友、收集各式画稿，并一步步拯救野木林中的森之精灵！",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27187373",
-      "updated_at": "2026-12-09T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "aa578d2ed378818708360ea3b3556018aaa035e183c02776a2118f29a78f08ba",
-      "title": "不送就烧：合作快递|Ship or Burn! Coop express",
-      "original_url": "https://nsthwj.cn/game/pc/138733",
-      "source_name": "NS头号玩家 PC",
-      "summary": "有人订的东西烧了？至少火车到站了！探索危险的开放世界，运送货物，保护它们免遭僵尸袭击。燃料用光了？把别人的包裹、僵尸，或者你那个烦人的朋友扔进炉膛吧！支持1至4人在线合作。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27150497",
-      "updated_at": "2026-12-09T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "069ed36ab334e80284b0923416b3624a127f9b01c6ec081626199ff6375cec5c",
-      "title": "出摊啦！我的寿司餐车|Sushi On Wheels",
-      "original_url": "https://nsthwj.cn/game/pc/138732",
-      "source_name": "NS头号玩家 PC",
-      "summary": "这是一款温馨惬意的模拟经营游戏。你将继承奶奶的寿司餐车，在一座唯美小岛经营你的梦想。准备食材、定制餐车，为当地居民制作手工寿司。不断积攒口碑，参与盛大庆典，开一家全伊豆最棒的寿司餐厅吧！",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27202907",
-      "updated_at": "2026-12-09T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "f3bb334d685c3b654b2536ed3608d87632bc7c3b07a944325e713f4f56532b2e",
-      "title": "地铁模拟2|SubwaySim 2",
-      "original_url": "https://nsthwj.cn/game/pc/138710",
-      "source_name": "NS头号玩家 PC",
-      "summary": "进入 Simuverse Interactive 的全新公共交通模拟游戏！ 探索德国风景如画的三条地铁线路！柏林 U1/U3 和汉堡 U3 正在等着您。 让自己沉浸在这两个德国大都市的日常生活中，探索汉堡港口或柏林奥伯鲍姆大桥等著名景点。 掌握各种场景，将乘客安全准时地送达目的地。不过要注意，干扰和红色信号可能会突然改变您的工作量！ 您准备好开始第一班工作了吗？",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.26894989",
-      "updated_at": "2026-12-08T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "14fdbfdf42ab80641cc1c3986cf7583db2d771d2b9cf2d421a0091eca5ff970c",
-      "title": "末日行尸|Walkers",
-      "original_url": "https://nsthwj.cn/game/pc/138709",
-      "source_name": "NS头号玩家 PC",
-      "summary": "Walkers 是一款开放世界僵尸生存游戏,拥有先进的基地建造和NPC系统。在末日废土上搜刮物资、制作装备、进行掠夺。从街头招募幸存者,将他们分配为工人、守卫或同伴。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27136669",
-      "updated_at": "2026-12-08T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "09b971e7ed314faa10d456a0729995227970a92087900b7d4faa2aa6e7a70aef",
-      "title": "绿意新生|The Regreening",
-      "original_url": "https://nsthwj.cn/game/pc/138708",
-      "source_name": "NS头号玩家 PC",
-      "summary": "绿意新生是一款温馨的模拟游戏，讲述如何治愈世界。您将恢复栖息地，与自然之灵成为朋友，让荒地重焕生机。重塑一切，打造属于您的天堂。您能否将这个被遗弃的世界再次变成一个温馨的家？",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27156333",
-      "updated_at": "2026-12-08T00:00:00+08:00",
       "update_date_precision": "day"
     }
   ]
