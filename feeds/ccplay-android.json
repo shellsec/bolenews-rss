@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-24T03:31:27.568107+00:00",
+  "generated_at": "2026-12-24T11:46:05.765190+00:00",
   "source_url": "https://g.ccplay.cc/",
   "items": [
     {
@@ -13,6 +13,25 @@
       "version": "1.6.30.7",
       "summary": "《月圆之夜》12月24日迎来年终重磅版本更新，镜中对决全新S14赛季【冬日的礼赠】上线，携全新「礼物」机制、新英雄织雪夫人开启冬日对局；单机模式小狗头人历险记解锁全新职业【红爪套】；同时限时回归荣誉关卡、冬日系列臻品外观与海量福利同步登场，共赴这场冰雪卡牌冒险�� 一、镜中对决S14：全新「礼物」机制与新英雄上线 S14赛季全新「礼物」机制正式上线。 新英雄【织雪夫人】同步亮相。在冰雪国度的古老传说中，她总在冬日的最后一天抖动丝织品，为善良勤劳者降下瑞雪，保佑他们来年能够平安…",
       "image_url": "https://ws-resource.ccplay.cc/media/jy/logoImage/2022/01/12/1111-24-759/20031036.png-icon.xhuge",
+      "content": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "source_name": "虫虫助手 · Android",
+      "platform": [
+        "android"
+      ],
+      "category": "discovery"
+    },
+    {
+      "title": "机甲战队（九游版）",
+      "original_url": "https://g.ccplay.cc/package/217095.html",
+      "published_at": "",
+      "updated_at": "2026-12-24T00:00:00+08:00",
+      "update_date_precision": "day",
+      "version": "12.6.0",
+      "summary": "全新12.6版本【升级焕新】 启动异常处理优化：当出现服务器、网络或账号加载错误时，弹窗新增客服入口；登录后的授权设置与进度恢复界面同步增加帮助入口，问题反馈更快捷。 战术转移机制上线：归零地中央广场的光束区域将周期性触发临时状态效果，区域激活前会进行提示，进入范围内的机器人可获得对应效果，战局变化更具策略性。 教程引导优化：教程画面变暗时，将高亮带有活动教程标记的目标机甲，帮助玩家更快识别目标、完成教程。 联赛界面 UI 升级：重构联赛界面组件并新增动画表现，视觉反馈更清晰…",
+      "image_url": "https://ws-resource.ccplay.cc/media/images/author/2024/04/26/1412-02-194/icon.png-icon.xhuge",
       "content": "",
       "content_scope": "summary",
       "language": "zh-Hans",
@@ -393,25 +412,6 @@
       "version": "1.112.0.116",
       "summary": "旧印封缄，浮光往昔。 《洛克王国：世界》S5赛季「圣龙宝藏」正式开岛，神秘的传说将小洛克引向那座热热闹闹的圣龙乐园。循着往昔的浮光，一段追寻圣龙宝藏的冒险，就此开场。 >>>全新赛季主题「圣龙宝藏」上线 乐园的骰子已经擦亮，圣龙的宝藏也已埋好。在骰子滚落之时，与赛季奇遇异色精灵不期而遇，与传说精灵「冥古龙」缔结契约。还有丰富的赛季奖励，等你来「圣龙乐园」探索！ >>>全新精灵 蛋包蛋、乐乐鲨、蟹蟹椰、豆粒鹅、滴溜豚、西瓜虫、小剪影、鲸羽，8个全新赛季奇遇精灵家族出现在卡洛西亚…",
       "image_url": "https://ws-resource.ccplay.cc/media/images/author/2026/05/21/0949-19-464/icon.jpg-icon.xhuge",
-      "content": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "source_name": "虫虫助手 · Android",
-      "platform": [
-        "android"
-      ],
-      "category": "discovery"
-    },
-    {
-      "title": "机甲战队（九游版）",
-      "original_url": "https://g.ccplay.cc/package/217095.html",
-      "published_at": "",
-      "updated_at": "2026-10-22T00:00:00+08:00",
-      "update_date_precision": "day",
-      "version": "12.4.0",
-      "summary": "全新12.4版本【升级焕新】 新手任务调整：优化新手任务引导流程，让新手玩家更快上手，体验更顺畅。 界面体验升级：重构资源面板展示逻辑，升级弹窗视觉效果，界面呈现更清晰、更统一。 UI 与弹窗优化：打磨界面细节并新增动效，优化弹窗展示顺序，重要内容更直观、更优先。 修复了一些已知BUG：修复部分已知问题，进一步提升整体体验与运行稳定性。",
-      "image_url": "https://ws-resource.ccplay.cc/media/images/author/2024/04/26/1412-02-194/icon.png-icon.xhuge",
       "content": "",
       "content_scope": "summary",
       "language": "zh-Hans",

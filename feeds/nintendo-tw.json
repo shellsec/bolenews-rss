@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-24T03:30:11.713099+00:00",
+  "generated_at": "2026-12-24T11:44:51.339021+00:00",
   "source_url": "https://www.nintendo.com/tw/topics",
   "items": [
     {
@@ -927,8 +927,36 @@
       "published_at": "",
       "evidence": "community",
       "language": "zh-Hant",
+      "content_scope": "metadata",
+      "summary_origin": "publisher_description",
+      "summary_checked_at": "2026-12-24T03:30:12.261815+00:00"
+    },
+    {
+      "id": "a0dcd1347ebadd7abfb7bf9f80f30edd2d375b3e20f16bbe985d5926186f3d2e",
+      "title": "Nintendo Switch 2／Nintendo Switch 2026年，年度下載版遊戲軟體排行榜2026.12.24",
+      "original_url": "https://www.nintendo.com/tw/topics/article/3rYjW2j8NeFT1TFBXDSjYW",
+      "summary": "Nintendo Switch 2／Nintendo Switch 2026年，年度下載版遊戲軟體排行榜",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "evidence": "community",
+      "language": "zh-Hant",
       "content_scope": "summary",
-      "summary_checked_at": "2026-12-24T03:30:12.261815+00:00",
+      "summary_checked_at": "2026-12-24T11:44:51.704582+00:00",
+      "summary_origin": "publisher_description"
+    },
+    {
+      "id": "87534f7d5c771d1d889c40ed6fc07110306e551293369f6912de2e54bd704fef",
+      "title": "要來試試用喜歡的角色建立頭像嗎？過往曾經發布的頭像零件以每日輪替的形式再次登場。2026.12.24",
+      "original_url": "https://www.nintendo.com/tw/topics/article/QElhA5fjj5u4IrKwf2eDl",
+      "summary": "要來試試用喜歡的角色建立頭像嗎？過往曾經發布的頭像零件以每日輪替的形式再次登場。",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "evidence": "community",
+      "language": "zh-Hant",
+      "content_scope": "summary",
+      "summary_checked_at": "2026-12-24T11:44:52.248613+00:00",
       "summary_origin": "publisher_description"
     }
   ]

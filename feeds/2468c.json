@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-24T03:29:42.701153+00:00",
+  "generated_at": "2026-12-24T11:44:26.673723+00:00",
   "source_url": "https://2468c.com/wp-json/wp/v2/posts?categories=53,65,111,112,141,146,147&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
     {
@@ -37,7 +37,8 @@
         "ps4"
       ],
       "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
+      "source_name": "奥德彪计划 PS4 / PS5",
+      "summary_checked_at": "2026-12-24T11:44:28.422308+00:00"
     },
     {
       "title": "怪物猎人物语2：破灭之翼 – 豪华版.Monster Hunter Stories 2: Wings of Ruin Deluxe Edition",

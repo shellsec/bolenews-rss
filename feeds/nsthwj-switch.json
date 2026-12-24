@@ -1,9 +1,55 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-24T03:30:12.552444+00:00",
+  "generated_at": "2026-12-24T11:44:52.446545+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
+    {
+      "id": "c389b307febea69f8b7b9a2cfbf83470d4efd1828513388b61b9625272b449d8",
+      "title": "无敌号|The Invincible中文",
+      "original_url": "https://nsthwj.cn/game/switch/139035",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "玩家将扮演才华过人而且心灵手巧的天体生物学家明思娜。因为深陷太空竞赛之中，你和你的船员们降落在了瑞吉斯 3 号这颗神秘星球的表面。原本的科研探索之旅迅速沦为了寻找失踪同伴的搜救任务。寻找生死未卜的船员，你所做的每一次决定都将带来前所未有的危险。 置身于光怪陆离的异域星球，在这段跨越星辰的哲学叩问中见证难以想象的科学奇…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-24T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-24T11:44:54.130127+00:00"
+    },
+    {
+      "id": "3f7ce7f1d43e65882a9c3e9538b6f1043ab32e15db81a7bba2684a1b365fb670",
+      "title": "银色遥远|銀色、遥か中文",
+      "original_url": "https://nsthwj.cn/game/switch/139034",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：v16",
+      "updated_at": "2026-12-24T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-24T11:44:55.095201+00:00"
+    },
     {
       "id": "d04c3fe00c44e6d5c800c28623e0e69421c3702f89c048b53eddb7b8f1ad87e2",
       "title": "塞尔达传说：众神的三角力量2|The Legend of Zelda: A Link Between Worlds中文",
@@ -256,6 +302,29 @@
       "updated_at": "2026-12-23T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-23T17:59:41.290801+00:00"
+    },
+    {
+      "id": "b67cc369f131733465832d6a7218b6407928107d3af1d76ad4addd9ee1ea8d1e",
+      "title": "枪手酱|Gunner-chan中文",
+      "original_url": "https://nsthwj.cn/game/switch/139031",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "这是一款以被机器人叛乱占领的基地为舞台展开的 2.5D 俯视角射击动作游戏。 游戏特点 - 每次攻略都会生成不同地图的‌肉鸽游戏。 - 可以在基地里拾取各种枪械。利用它们的特性制定战略。 - 无需装填或补充子弹。即使没有枪也可以使用光束刀进行近距离攻击。 - 不同于双摇杆射击游戏，武器会自动瞄准敌人。 - 无敌冲刺，…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-23T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-24T11:44:56.030896+00:00"
     },
     {
       "id": "9a212e052fe08086fb4aacf9c25ab773f6be94c9cc02b24e2b3421f64ab578f5",
@@ -2234,75 +2303,6 @@
       "updated_at": "2026-12-09T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-09T12:58:05.008658+00:00"
-    },
-    {
-      "id": "aceb65a11947c7d76fab688c2b059d14bf817322054b2c218a1e849317a1ad99",
-      "title": "迈尔斯和奇洛|荒岛大冒险|Miles & Kilo",
-      "original_url": "https://nsthwj.cn/game/switch/138743",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "在快速的节奏中，轻松愉快的穿越一个奇异的岛屿！ Miles 和 Kilo 被调皮的幽灵袭击了！由于他们的飞机成了碎片，一帮无赖的贼人抢去了飞机重要的部分。不幸的二人，唯一的希望就是逃离那座幽灵般的小岛。 Miles＆Kilo 是一款节奏快速的动作平台游戏，其中包含有 36 个充满挑战性的关卡和 5 个令人兴奋的魔头大…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.2",
-      "updated_at": "2026-12-09T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-09T12:58:06.495173+00:00"
-    },
-    {
-      "id": "6bd4f5aa194a820493f9cdb6a46fb866374e5f06cabf52441682d56ab61f9e7e",
-      "title": "门：悖论|悖论之门|Doors: Paradox中文",
-      "original_url": "https://nsthwj.cn/game/switch/138742",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "Doors: Paradox 是个轻松，立体模型的谜题逃脱游戏。这款游戏设定在充满魔法的世界，烧脑，8 个小时以上的乐趣！ 在时间旅行的导游 Zula 的陪伴下，你将通过未探知的管道通往绿树成荫的森林，然后到往肥沃的沙漠绿洲，然后到达未来？ 不管你去到哪里，任务非常简单 - 破解谜题，开门，前往下个目的地。只需确保不…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.04",
-      "updated_at": "2026-12-09T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-09T12:58:09.853086+00:00"
-    },
-    {
-      "id": "af9ccccdfd712091bb80eefbcfd6cbde9386cde2d2246f3fb50cfc95405678d4",
-      "title": "金字塔探秘2|金字塔任务2|Pyramid Quest 2",
-      "original_url": "https://nsthwj.cn/game/switch/138741",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "《金字塔探险 2》是一款受经典平台游戏启发的探索与寻宝游戏。游戏目标是在关卡中找到神器的三部分，开启通往下一关的门，同时收集钻石和金币。 在这段冒险中，玩家将身处丛林中的金字塔，周围环绕着茂密的植被。 古老的陷阱、障碍物和敌人使得探险充满危险和挑战。3D 图形结合精美的画风，出色的 2.5D 关卡设计以及经过验证的玩…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-09T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-09T12:58:10.925124+00:00"
     }
   ]
 }
