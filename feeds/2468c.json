@@ -1,9 +1,112 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-23T23:16:44.966887+00:00",
+  "generated_at": "2026-12-24T03:29:42.701153+00:00",
   "source_url": "https://2468c.com/wp-json/wp/v2/posts?categories=53,65,111,112,141,146,147&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "模拟山羊3.Goat Simulator 3",
+      "original_url": "https://2468c.com/104526.html",
+      "published_at": "2026-12-24T00:25:56Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-24T00:26:39Z",
+      "platform": [
+        "ps4"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5",
+      "summary_checked_at": "2026-12-24T03:29:44.690357+00:00"
+    },
+    {
+      "title": "无双深渊 Warriors: Abyss",
+      "original_url": "https://2468c.com/106712.html",
+      "published_at": "2026-12-24T00:24:33Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-24T00:25:19Z",
+      "platform": [
+        "ps4"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "怪物猎人物语2：破灭之翼 – 豪华版.Monster Hunter Stories 2: Wings of Ruin Deluxe Edition",
+      "original_url": "https://2468c.com/102363.html",
+      "published_at": "2026-12-24T00:22:47Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-24T00:23:29Z",
+      "platform": [
+        "ps4"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "轮回之兽：豪华版 Beast of Reincarnation Digital Deluxe Edition",
+      "original_url": "https://2468c.com/116045.html",
+      "published_at": "2026-12-24T00:19:45Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-24T00:20:37Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "上古卷轴5：天际 – 十周年纪念版.The Elder Scrolls V: Skyrim Anniversary Edition",
+      "original_url": "https://2468c.com/103412.html",
+      "published_at": "2026-12-24T00:15:06Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-24T00:17:15Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "地铁：离去 – 完整版.Metro Exodus: Complete Edition",
+      "original_url": "https://2468c.com/112422.html",
+      "published_at": "2026-12-24T00:12:32Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-24T00:13:37Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
     {
       "title": "侠盗猎车手6.Grand Theft Auto Vl",
       "original_url": "https://2468c.com/122376.html",
@@ -1632,108 +1735,6 @@
       "updated_at": "2026-12-14T01:33:57Z",
       "platform": [
         "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "第九藏古堂 The 9th Charnel",
-      "original_url": "https://2468c.com/122693.html",
-      "published_at": "2026-12-14T01:33:57Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-14T01:33:57Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "正义的吸尘器 Justice Sucks: Tactical Vacuum Action",
-      "original_url": "https://2468c.com/122695.html",
-      "published_at": "2026-12-14T01:33:57Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-14T01:33:57Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "撕裂的肖像",
-      "original_url": "https://2468c.com/122697.html",
-      "published_at": "2026-12-14T01:33:57Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-14T01:33:57Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "鸣禽计划 Project Songbird",
-      "original_url": "https://2468c.com/122700.html",
-      "published_at": "2026-12-14T01:33:57Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-14T01:33:57Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "阿利吉耶里之环：但丁的血脉 The Alighieri Circle: Dante’s Bloodline",
-      "original_url": "https://2468c.com/122702.html",
-      "published_at": "2026-12-14T01:33:56Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-14T01:33:56Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "狸狸：胖哒的夏日 Tanuki: Pon’s Summer",
-      "original_url": "https://2468c.com/122704.html",
-      "published_at": "2026-12-14T01:33:34Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-14T01:33:34Z",
-      "platform": [
-        "ps4"
       ],
       "category": "hot",
       "source_name": "奥德彪计划 PS4 / PS5"

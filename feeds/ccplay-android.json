@@ -1,9 +1,28 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-23T23:18:13.121776+00:00",
+  "generated_at": "2026-12-24T03:31:27.568107+00:00",
   "source_url": "https://g.ccplay.cc/",
   "items": [
+    {
+      "title": "月圆之夜-八周年庆",
+      "original_url": "https://g.ccplay.cc/package/114973.html",
+      "published_at": "",
+      "updated_at": "2026-12-24T00:00:00+08:00",
+      "update_date_precision": "day",
+      "version": "1.6.30.7",
+      "summary": "《月圆之夜》12月24日迎来年终重磅版本更新，镜中对决全新S14赛季【冬日的礼赠】上线，携全新「礼物」机制、新英雄织雪夫人开启冬日对局；单机模式小狗头人历险记解锁全新职业【红爪套】；同时限时回归荣誉关卡、冬日系列臻品外观与海量福利同步登场，共赴这场冰雪卡牌冒险�� 一、镜中对决S14：全新「礼物」机制与新英雄上线 S14赛季全新「礼物」机制正式上线。 新英雄【织雪夫人】同步亮相。在冰雪国度的古老传说中，她总在冬日的最后一天抖动丝织品，为善良勤劳者降下瑞雪，保佑他们来年能够平安…",
+      "image_url": "https://ws-resource.ccplay.cc/media/jy/logoImage/2022/01/12/1111-24-759/20031036.png-icon.xhuge",
+      "content": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "source_name": "虫虫助手 · Android",
+      "platform": [
+        "android"
+      ],
+      "category": "discovery"
+    },
     {
       "title": "时光杂货店加速版-送终生权益卡",
       "original_url": "https://g.ccplay.cc/package/227238.html",
@@ -138,7 +157,7 @@
       "category": "discovery"
     },
     {
-      "title": "光遇-宴会节",
+      "title": "光遇-红狐狸先祖",
       "original_url": "https://g.ccplay.cc/package/224251.html",
       "published_at": "",
       "updated_at": "2026-12-14T00:00:00+08:00",
@@ -176,7 +195,7 @@
       "category": "discovery"
     },
     {
-      "title": "无畏契约：源能行动-超越极限",
+      "title": "无畏契约：源能行动-熊熊的冬日假期",
       "original_url": "https://g.ccplay.cc/package/146098.html",
       "published_at": "",
       "updated_at": "2026-11-26T00:00:00+08:00",
@@ -412,25 +431,6 @@
       "version": "1.14.35",
       "summary": "9月29日，金铲铲之战「画之灵」赛季限时返场！重游东方画卷，山河入画；全新绘境机制挥毫布阵，为对局带来更多策略；狂风奇遇颠倒乾坤，让每场战斗都变得疯狂起来；吉星焕新风水轮转，天降福运不再是梦。弈士们准备好了吗？落笔绘阵，再遇画之灵，落子成画，笔定山河！",
       "image_url": "https://ws-resource.ccplay.cc/media/packages/2026/04/23/0957-03-169/2.png-icon.xhuge",
-      "content": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "source_name": "虫虫助手 · Android",
-      "platform": [
-        "android"
-      ],
-      "category": "discovery"
-    },
-    {
-      "title": "月圆之夜-八周年庆",
-      "original_url": "https://g.ccplay.cc/package/114973.html",
-      "published_at": "",
-      "updated_at": "2026-09-28T00:00:00+08:00",
-      "update_date_precision": "day",
-      "version": "1.6.30.5",
-      "summary": "一、单机经典模式：新职业「猎魔人」登场 单机模式迎来重磅更新，主线回归，故事续写——经典模式新职业【猎魔人】登场，在战斗中，猎魔人通过获得“狂热”使自身变成脆弱而恐怖的输出机器；不断“磨砺”卡牌，精进自己的技巧，使能力随着战斗的进行不断增长；最后，用源源不断的“追猎”让那些曾自以为逃过一劫的魔物们陷入更深的绝望... 二、镜中对决：全新阵营、全新英雄、全新赛季 1. 全新阵营「元素」上线 万物本源，新章开启——全新阵营【元素】正式上线！火元素持续施加烧伤带来持续性伤害；电元素…",
-      "image_url": "https://ws-resource.ccplay.cc/media/jy/logoImage/2022/01/12/1111-24-759/20031036.png-icon.xhuge",
       "content": "",
       "content_scope": "summary",
       "language": "zh-Hans",

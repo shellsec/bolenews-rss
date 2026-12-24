@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-23T23:17:14.920562+00:00",
+  "generated_at": "2026-12-24T03:30:11.713099+00:00",
   "source_url": "https://www.nintendo.com/tw/topics",
   "items": [
     {
@@ -916,6 +916,20 @@
       "content_scope": "metadata",
       "summary_origin": "publisher_description",
       "summary_checked_at": "2026-12-21T19:16:01.570033+00:00"
+    },
+    {
+      "id": "52a08e0d5ab80b82b7736863a9aa54a0207f16e044a2d106ae13288dbd8dae06",
+      "title": "任天堂 「台灣限定冬季特典」 活動將於12月25日開始！2026.12.24",
+      "original_url": "https://www.nintendo.com/tw/topics/article/5dXPGB50Ac295CHydzbW1G",
+      "summary": "任天堂 「台灣限定冬季特典」 活動將於12月25日開始！",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "evidence": "community",
+      "language": "zh-Hant",
+      "content_scope": "summary",
+      "summary_checked_at": "2026-12-24T03:30:12.261815+00:00",
+      "summary_origin": "publisher_description"
     }
   ]
 }
