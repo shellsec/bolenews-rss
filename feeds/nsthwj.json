@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-24T11:45:02.168690+00:00",
+  "generated_at": "2026-12-24T18:59:46.997139+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -49,6 +49,144 @@
       "updated_at": "2026-12-24T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-24T11:44:55.095201+00:00"
+    },
+    {
+      "id": "16eb527d461d91d9f99b9c10b1ac6ef08a539aa06f63e5f4b80a68df2e62f35b",
+      "title": "女神异闻录3：重制版|Persona 3 Reload中文",
+      "original_url": "https://nsthwj.cn/game/switch/138876",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.1.6",
+      "updated_at": "2026-12-24T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-24T18:59:37.153569+00:00"
+    },
+    {
+      "id": "885cd901e733f352ccf2f6450bb5d6f9ed8a42ee4cad693e3607572516446ba0",
+      "title": "火焰纹章：万缕千丝|Fire Emblem: Fortune's Weave中文",
+      "original_url": "https://nsthwj.cn/game/switch/138761",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.1.6",
+      "updated_at": "2026-12-24T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-24T18:59:38.513835+00:00"
+    },
+    {
+      "id": "f65646ad9cf9b30edd6878f01a03233406ab60ec43c7585fc77f7bd4023b0bb8",
+      "title": "酒鬼女神的酒诡|Drunken Goddess Reflux中文",
+      "original_url": "https://nsthwj.cn/game/switch/139047",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 nsp前端拖入5盘安装 2.回到桌面打开游戏选择游戏按 A 键打开 3.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.3",
+      "updated_at": "2026-12-24T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-24T18:59:39.825370+00:00"
+    },
+    {
+      "id": "96933de46da7357b8b43dfff5a4993547980aff1a5ea0cced3657015bf660784",
+      "title": "变形金刚3：月黑之时|Transformers: Dark of the Moon中文",
+      "original_url": "https://nsthwj.cn/game/switch/139044",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "游戏是 2011 年同名电影的前传，时间设定在《变形金刚 2：卷土重来》约三年后。地球仍被汽车人与霸天虎的战争吞噬：以擎天柱为首的汽车人与人类 NEST 部队合作，调查并阻止霸天虎在世界各地的活动；而威震天率领的霸天虎正在秘密筹备「支柱行动（Operation: Pillar）」，企图借此彻底击败汽车人、复兴母星赛博…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.1",
+      "updated_at": "2026-12-24T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-24T18:59:41.191933+00:00"
+    },
+    {
+      "id": "fb3ee1fcbc72bc3aa4c163ea6280aec438acdd6cab71db9d47019eeb87a38a76",
+      "title": "天命奇御|Fate Seeker中文",
+      "original_url": "https://nsthwj.cn/game/switch/139046",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-24T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-24T18:59:42.313351+00:00"
+    },
+    {
+      "id": "79c800b8458ab64b3e40710ad4c122316c3e6b4f7fa8a76fc26afb763129c4f2",
+      "title": "潜伏之赤途|Qianfu zhi Chitu中文",
+      "original_url": "https://nsthwj.cn/game/switch/139045",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "这是一款谍战题材游戏，以抗战期间的上海滩为背景，玩家扮演一位潜伏日军情报机关的地下党，角色名为方别，进行暗杀、窃取情报等一系列活动。游戏中玩家扮演的方别，两年前还是上海一个慷慨激昂的爱国学生，在街上奔走疾呼“抗日救亡”，并秘密加入中国共产党，后因故被捕入狱。游戏中的人物设定较为鲜明。",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.4.0",
+      "updated_at": "2026-12-24T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-24T18:59:43.330347+00:00"
     },
     {
       "id": "b970beb9de3e7dcc55c57bec75477bea7d12b250fce5b8622b83d662c912a9e8",
@@ -228,6 +366,52 @@
       "version": "Build.27298865",
       "updated_at": "2026-12-24T00:00:00+08:00",
       "update_date_precision": "day"
+    },
+    {
+      "id": "5f688a3c077262db14d4c50a853c3c8b1cec6591103a12f9ccdf985df5c8b6d4",
+      "title": "马克思佩恩3|Max Payne 3中文",
+      "original_url": "https://nsthwj.cn/game/ps4/139043",
+      "source_name": "NS头号玩家 PS4",
+      "summary": "失去纽约市警察的身份之后，马克思·佩恩前往巴西的圣保罗接下一份工作，负责保护一个富有家族，试图藉此摆脱自己不堪的过去。 此为 Max Payne 3 完整版，内含完整的原版游戏及早前发布的所有可下载内容。",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "ps4"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：2.00 系统要求：≥ 5.05",
+      "updated_at": "2026-12-24T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-24T18:59:48.473683+00:00"
+    },
+    {
+      "id": "be00f9d87550a8cd1a9e55aa8a6d77d62e45fc3853ec1c0837d17c517bee1ed2",
+      "title": "空洞骑士：丝之歌|Hollow Knight: Silksong中文",
+      "original_url": "https://nsthwj.cn/game/ps4/14450",
+      "source_name": "NS头号玩家 PS4",
+      "summary": "探索《空洞骑士：丝之歌》中庞大的诅咒王国！在这个由丝线与歌声统治的地下世界中，攀登顶峰的旅途，亦是探索、战斗与生存的考验。",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "ps4"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.11系统要求：≥ 5.05",
+      "updated_at": "2026-12-24T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-24T18:59:49.525389+00:00"
     },
     {
       "id": "d04c3fe00c44e6d5c800c28623e0e69421c3702f89c048b53eddb7b8f1ad87e2",
@@ -1203,98 +1387,6 @@
       "summary_checked_at": "2026-12-20T18:39:13.166779+00:00"
     },
     {
-      "id": "d713b7373232f9b4d99b08e4bf52246ba4b87f9463653171b6c00b6ee7303040",
-      "title": "月夜响荡曲Rebirth|月夜に響くノクターン Rebirth中文",
-      "original_url": "https://nsthwj.cn/game/switch/138934",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "一款日本游戏能人独立制作的RPG游戏，RMXP作品,制作非常精良,曾经获得日本RPG制作大赛的冠军。更值得一提的是游戏的战斗系统，采取半即时，连携行动，真实位移等系统。相当华丽的2D画面和战斗效果，让战斗模式变得十分爽快。 ------ 生活在深邃暗夜之中的生物——吸血鬼 对于他们来说，人类的生命如同路边的石子一般，…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.22-R5",
-      "updated_at": "2026-12-21T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-21T09:20:32.166545+00:00"
-    },
-    {
-      "id": "710527f6874002893b5e36c1bbacbad104527b45b738744d1bb4c1a03eef0017",
-      "title": "魂识界|一击必死|Tamashika中文",
-      "original_url": "https://nsthwj.cn/game/switch/138933",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "TAMASHIKA 是一款快节奏的街机风格走廊射击游戏，注重流畅性、精准性和生存。 穿越不断变化的环境，迅速反应，保持专注。每一次游戏都是关于控制、时机和保持思维集中的挑战。 世界中的模式创造了连贯感，但一切都在运动。专注是你生存的关键。 特点： TAMASHIKA 是一款快节奏的街机风格走廊射击游戏，拥有手绘动画、…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-21T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-21T09:20:33.160724+00:00"
-    },
-    {
-      "id": "2dcef029a95b423c54f712ad27f09e294e65c02f37d0d596453ab39140389621",
-      "title": "星光咖啡馆与死神之蝶|Café Stella and the Reaper's Butterflies中文",
-      "original_url": "https://nsthwj.cn/game/switch/138932",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "《星光咖啡馆与死神之蝶》是日本超人气美少女游戏品牌 YUZUSOFT（柚子社）的最新作品。由创作《千恋＊万花》、《RIDDLE JOKER》、《魔女的夜宴》等多款人气作品的柚子社主创团队担当制作。由梦璃凛和小舞一担当原画与人物设计；菰绵遥华担当 SD 原画；剧本由天宫 Ritsu、KAZUKIFUMI 与濑尾顺共同负…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-21T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-21T09:20:34.097492+00:00"
-    },
-    {
-      "id": "2360bdc0d0013e7ebce61297153b77fcbbcc69d3762ee3500c5c1a8673991942",
-      "title": "纳迪亚之宝|Treasure of Nadia中文",
-      "original_url": "https://nsthwj.cn/game/switch/138931",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "《纳迪亚之宝 (Treasure of Nadia)》主角的父亲是一位世界著名的寻宝者，却在寻找神秘宝藏时突然离世，给主角留下了一栋房子和有关宝藏的线索。而主角早就想成为一名寻宝者，于是当场休学，来到了父亲生前停留的维拉德角，踏上了寻宝之旅。 但随着和岛上居民的接触，他发现宝藏背后藏着惊天的秘密，而父亲的死也没有那么…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.29",
-      "updated_at": "2026-12-21T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-21T09:20:35.072472+00:00"
-    },
-    {
       "id": "75260b54902191e3ba6227109526b43f9273728c1b260dea4b4de4139dd52b2b",
       "title": "空战奇兵8：希孚之翼|ACE COMBAT 8: WINGS OF THEVE",
       "original_url": "https://nsthwj.cn/game/pc/138941",
@@ -1449,11 +1541,11 @@
       "update_date_precision": "day"
     },
     {
-      "id": "b1eeee02fc76fd997fdb4bb3706420611751553f632a269158f166362e928c39",
-      "title": "新超级马里奥兄弟Wii|New Super Mario Bros. Wii",
-      "original_url": "https://nsthwj.cn/game/switch/138907",
+      "id": "d713b7373232f9b4d99b08e4bf52246ba4b87f9463653171b6c00b6ee7303040",
+      "title": "月夜响荡曲Rebirth|月夜に響くノクターン Rebirth中文",
+      "original_url": "https://nsthwj.cn/game/switch/138934",
       "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 NSMBW Launcher 进入游戏 4.完美运行",
+      "summary": "一款日本游戏能人独立制作的RPG游戏，RMXP作品,制作非常精良,曾经获得日本RPG制作大赛的冠军。更值得一提的是游戏的战斗系统，采取半即时，连携行动，真实位移等系统。相当华丽的2D画面和战斗效果，让战斗模式变得十分爽快。 ------ 生活在深邃暗夜之中的生物——吸血鬼 对于他们来说，人类的生命如同路边的石子一般，…",
       "summary_origin": "publisher_description",
       "content": "",
       "image_url": "",
@@ -1466,56 +1558,10 @@
       ],
       "category": "discovery",
       "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-20T00:00:00+08:00",
+      "version": "最新版本：1.22-R5",
+      "updated_at": "2026-12-21T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-19T18:37:37.540583+00:00"
-    },
-    {
-      "id": "8d385c15ce1d85185137721beb203ff67c57ff32ff6359b06a905a994c44374e",
-      "title": "塞尔达传说：梅祖拉的假面3D|The Legend of Zelda: Majora's Mask 3D中文",
-      "original_url": "https://nsthwj.cn/game/switch/138914",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后将两个文件夹覆盖到1盘根目录 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 The Legend of Zelda: Majora's Mask 3D 进入游戏 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-20T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-20T06:40:02.680002+00:00"
-    },
-    {
-      "id": "43cf90c095c695c8c3b0e92b059bfd0b24dac1bb9f26e592f8687cbe00036d6c",
-      "title": "吞食天地HD-2D|さんごくし しょかつこうめいでん HD2D中文",
-      "original_url": "https://nsthwj.cn/game/switch/138928",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "在那个像素与想象力交织的年代，无数玩家踏上了属于自己的三国冒险。本作采用 HD-2D 美术风格，向 FC 时代广受喜爱的三国 RPG 致敬。玩家将追随**刘备、关羽、张飞以及诸葛亮**的脚步，在群雄逐鹿的乱世中招募名将、征战四方，亲历波澜壮阔的三国史诗。",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.25",
-      "updated_at": "2026-12-20T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-20T18:39:14.103911+00:00"
+      "summary_checked_at": "2026-12-21T09:20:32.166545+00:00"
     },
     {
       "id": "b86a029aad9271b2c6aed85fa90f7094ba0f00715747e662c4859495c13c698a",
@@ -2229,52 +2275,6 @@
       "updated_at": "2026-11-24T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-11-30T11:55:48.256474+00:00"
-    },
-    {
-      "id": "ba90d5480097fa36029a9cdcf327242351ba05a7bf333abcc48685c93b63a2ba",
-      "title": "病态：艾尔之王|病态：愤怒之王|Morbid: The Lords of Ire中文",
-      "original_url": "https://nsthwj.cn/game/ps4/138020",
-      "source_name": "NS头号玩家 PS4",
-      "summary": "由《Morbid:The Seven Acolytes》的创作者倾力打造……引领您踏上一场血腥险恶的冒险，体验令人不安的场景、深渊怪物和大量鲜血，在严酷的恐怖朋克世界中击败艾尔之王。",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "ps4"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.06 系统要求：≥ 5.05",
-      "updated_at": "2026-11-23T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-23T14:59:09.526498+00:00"
-    },
-    {
-      "id": "cf01871c893ab37ac6b7e44a3d2f2ee4dc49dff68c5656e65b0a9c08abd0e831",
-      "title": "星界战士|Astral Ascent中文",
-      "original_url": "https://nsthwj.cn/game/ps4/138402",
-      "source_name": "NS头号玩家 PS4",
-      "summary": "《星界战士》（原名：星座上升）是一款以现代幻想世界为背景的2D平台rogue-lite游戏。作为4个性格迥异的英雄之一，你必须设法从花园逃离，这个大花园是一座由12个强大且邪恶的boss守护的星界监狱，另称“十二星宫”。",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "ps4"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.23 系统要求：≥ 5.05",
-      "updated_at": "2026-11-23T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-11-24T02:23:28.072421+00:00"
     }
   ]
 }

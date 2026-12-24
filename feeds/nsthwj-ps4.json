@@ -1,9 +1,55 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-24T11:45:02.168690+00:00",
+  "generated_at": "2026-12-24T18:59:46.997139+00:00",
   "source_url": "https://nsthwj.cn/ps4",
   "items": [
+    {
+      "id": "5f688a3c077262db14d4c50a853c3c8b1cec6591103a12f9ccdf985df5c8b6d4",
+      "title": "马克思佩恩3|Max Payne 3中文",
+      "original_url": "https://nsthwj.cn/game/ps4/139043",
+      "source_name": "NS头号玩家 PS4",
+      "summary": "失去纽约市警察的身份之后，马克思·佩恩前往巴西的圣保罗接下一份工作，负责保护一个富有家族，试图藉此摆脱自己不堪的过去。 此为 Max Payne 3 完整版，内含完整的原版游戏及早前发布的所有可下载内容。",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "ps4"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：2.00 系统要求：≥ 5.05",
+      "updated_at": "2026-12-24T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-24T18:59:48.473683+00:00"
+    },
+    {
+      "id": "be00f9d87550a8cd1a9e55aa8a6d77d62e45fc3853ec1c0837d17c517bee1ed2",
+      "title": "空洞骑士：丝之歌|Hollow Knight: Silksong中文",
+      "original_url": "https://nsthwj.cn/game/ps4/14450",
+      "source_name": "NS头号玩家 PS4",
+      "summary": "探索《空洞骑士：丝之歌》中庞大的诅咒王国！在这个由丝线与歌声统治的地下世界中，攀登顶峰的旅途，亦是探索、战斗与生存的考验。",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "ps4"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.11系统要求：≥ 5.05",
+      "updated_at": "2026-12-24T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-24T18:59:49.525389+00:00"
+    },
     {
       "id": "b86a029aad9271b2c6aed85fa90f7094ba0f00715747e662c4859495c13c698a",
       "title": "代号：海洋守护者|Codename: Ocean Keeper中文",
@@ -2359,7 +2405,7 @@
           "extraction_code": "jdsy"
         }
       ],
-      "summary_checked_at": "2026-12-24T11:45:03.363082+00:00"
+      "summary_checked_at": "2026-12-24T18:59:50.927494+00:00"
     },
     {
       "id": "ab7c206e9352b578ccd33269d35767111a6f67f2e01edcdb64c85f804f09e3b3",

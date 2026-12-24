@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-24T11:44:51.339021+00:00",
+  "generated_at": "2026-12-24T18:59:34.538500+00:00",
   "source_url": "https://www.nintendo.com/tw/topics",
   "items": [
     {
@@ -941,9 +941,9 @@
       "published_at": "",
       "evidence": "community",
       "language": "zh-Hant",
-      "content_scope": "summary",
-      "summary_checked_at": "2026-12-24T11:44:51.704582+00:00",
-      "summary_origin": "publisher_description"
+      "content_scope": "metadata",
+      "summary_origin": "publisher_description",
+      "summary_checked_at": "2026-12-24T11:44:51.704582+00:00"
     },
     {
       "id": "87534f7d5c771d1d889c40ed6fc07110306e551293369f6912de2e54bd704fef",
@@ -955,9 +955,9 @@
       "published_at": "",
       "evidence": "community",
       "language": "zh-Hant",
-      "content_scope": "summary",
-      "summary_checked_at": "2026-12-24T11:44:52.248613+00:00",
-      "summary_origin": "publisher_description"
+      "content_scope": "metadata",
+      "summary_origin": "publisher_description",
+      "summary_checked_at": "2026-12-24T11:44:52.248613+00:00"
     }
   ]
 }

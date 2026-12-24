@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-24T11:44:28.522221+00:00",
+  "generated_at": "2026-12-24T18:59:08.364107+00:00",
   "source_url": "https://gnn.gamer.com.tw/rss.xml",
   "items": [
     {
@@ -125,7 +125,7 @@
       "summary_origin": "publisher_feed_excerpt"
     },
     {
-      "title": "《歌劇裁判 ～午夜判決～》第 1 話正是開放免費試玩 可體驗從開庭到判決的內容",
+      "title": "《歌劇裁判 ～午夜判決～》第 1 話正式開放免費試玩 可體驗從開庭到判決的內容",
       "original_url": "https://gnn.gamer.com.tw/detail.php?sn=317473",
       "published_at": "2026-12-24T10:08:34Z",
       "source_name": "巴哈姆特 GNN",
@@ -318,10 +318,10 @@
       "summary": "由希娜科技藝術團隊所自製營運的手機遊戲《境界之詩 Tactics》（iOS / Android），宣布開放「獻給女王與好友的誓約」特別企劃及五星角色「新任女王的貼身女官．吉娜」昇星活動；【收集任務】魔物討伐實務測驗以及胡蘿蔔系列鍊金值提高 50% 活動限時活動也一併登場。 【以下內容為廠商提供資料原文】 「綻放幸福的配方限定轉蛋」 本轉",
       "content": "",
       "image_url": "",
-      "content_scope": "summary",
+      "content_scope": "metadata",
       "evidence": "community",
-      "summary_checked_at": "2026-12-24T11:44:28.876598+00:00",
-      "summary_origin": "publisher_description"
+      "summary_origin": "publisher_description",
+      "summary_checked_at": "2026-12-24T11:44:28.876598+00:00"
     },
     {
       "title": "《晃晃人生》Switch 2 繁體中文版正式發售 免費釋出冬季限定更新",
