@@ -612,7 +612,7 @@ def ccplay_item(body, url, site):
     title = " ".join(html_entities.unescape(field(r'<meta property="og:title" content="([^"]+)"')).split())
     date = dt.date.fromisoformat(field(r'<meta property="og:release_date"\s+content="([^"]+)"'))
     version = field(r'<div class="detail_related">\s*<p>版本：([0-9][0-9A-Za-z.+_-]{0,63})</p>')
-    cover = urllib.parse.urljoin(url, field(r'<dt class="dt-(?:developer|cps)">\s*<img src="([^"]+)"'))
+    cover = urllib.parse.urljoin(url, field(r'<dt class="dt-(?:developer|cps|cpa)">\s*<img src="([^"]+)"'))
     image = urllib.parse.urlsplit(cover)
     if image.scheme != "https" or image.netloc != "ws-resource.ccplay.cc" or not re.fullmatch(CCPLAY_COVER_PATH, image.path) or image.query or image.fragment:
         raise ValueError("Unexpected game cover")

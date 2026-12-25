@@ -10,6 +10,29 @@ spec.loader.exec_module(c)
 
 
 class CollectorTest(unittest.TestCase):
+    def test_ccplay_cover_layouts_and_origin(self):
+        site = c.SITES["ccplay-android"]
+        url = "https://g.ccplay.cc/package/258019.html"
+        cover = "//ws-resource.ccplay.cc/media/images/author/2026/12/25/0951-02-177/icon.png-icon.xhuge"
+        body = """<meta property="og:title" content="测试游戏" />
+            <meta property="og:release_date"
+                content="2026-12-24" />
+            <dt class="dt-{}"><img src="{}" /></dt>
+            <div class="detail_related"><p>版本：19.7.7</p></div>
+            <h2>游戏介绍</h2><pre>简介</pre>
+            <h2>更新内容</h2><div><pre>优化界面和游戏体验。</pre></div>"""
+        for layout in ("developer", "cps", "cpa"):
+            with self.subTest(layout=layout):
+                item = c.ccplay_item(body.format(layout, cover), url, site)
+                self.assertEqual(item["image_url"], "https:" + cover)
+                self.assertEqual(item["version"], "19.7.7")
+                self.assertEqual(item["updated_at"], "2026-12-24T00:00:00+08:00")
+                self.assertEqual(item["summary"], "优化界面和游戏体验。")
+        with self.assertRaisesRegex(ValueError, "Unexpected game cover"):
+            c.ccplay_item(body.format("cpa", cover.replace("ws-resource.ccplay.cc", "other.test")), url, site)
+        with self.assertRaisesRegex(ValueError, "Missing game detail field"):
+            c.ccplay_item(body.format("unknown", cover), url, site)
+
     def test_calendar_keeps_tbc_platforms_and_excludes_surrounding_widgets(self):
         html = """<div><li><strong>Outside</strong> (PC)</li></div>
         <div id="article-body"><h3 id="section-tbc-2029"><span>TBC 2029</span></h3>
