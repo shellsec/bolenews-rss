@@ -1,9 +1,22 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-25T06:31:59.139931+00:00",
+  "generated_at": "2026-12-25T14:55:38.262405+00:00",
   "source_url": "https://gnn.gamer.com.tw/rss.xml",
   "items": [
+    {
+      "title": "【電玩瘋】837 集 2027 年 37 款期待遊戲整理《FFVII 啟示》《惡靈古堡：維若妮卡》等遊戲",
+      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=317484",
+      "published_at": "2026-12-25T13:00:01Z",
+      "source_name": "巴哈姆特 GNN",
+      "language": "zh-Hant",
+      "summary": "本週巴哈姆特電玩瘋將回顧 2026 年發表的遊戲作品，並帶來預定或可能於 2027 年發售的 PS5、XBOX、PC 與 Switch 2 期待遊戲陣容特輯，包含《Final Fantasy VII》重製三部曲最終章《Final Fantasy VII 啟示》、由人中之龍工作室打造的全新作品《異於天堂》、網易開....",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "evidence": "community",
+      "summary_origin": "publisher_feed_excerpt"
+    },
     {
       "title": "穿梭時空力挽狂瀾！ 《仁王 3》DLC 第二彈「天草大亂」製作人柴田剛平訪問報導",
       "original_url": "https://gnn.gamer.com.tw/detail.php?sn=317483",
@@ -1311,20 +1324,6 @@
       "content_scope": "summary",
       "evidence": "community",
       "summary_origin": "publisher_feed_excerpt"
-    },
-    {
-      "title": "CFO 攜手中信反毒教育基金會 帶領青少年一窺職業電競真實的後台日常",
-      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=317282",
-      "published_at": "2026-12-22T10:03:02Z",
-      "source_name": "巴哈姆特 GNN",
-      "language": "zh-Hant",
-      "summary": "中信飛牡蠣職業電競戰隊（CTBC Flying Oyster，以下簡稱 CFO）與中國信託反毒教育基金會舉辦「勇往職前，中信挺少年—電競職業探索」公益活動。今年找來財團法人台灣世界展望會基隆中心與鍇睿國際，邀請基隆青少年踏進頂級賽事殿堂 LCP Arena，一窺職業電競真實的後台日常。 【以下內容為廠商提供資料原文】 成立於 2015 年的中國信託",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "evidence": "community",
-      "summary_origin": "publisher_description",
-      "summary_checked_at": "2026-12-22T16:59:13.221065+00:00"
     }
   ]
 }

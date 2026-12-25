@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-25T06:32:29.996792+00:00",
+  "generated_at": "2026-12-25T14:56:21.585437+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -49,6 +49,78 @@
       "updated_at": "2026-12-25T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-25T06:32:33.029227+00:00"
+    },
+    {
+      "id": "f42929a5b7e35004ab85f188da767ae0e61aa9e64a36c7608b34ce23b4b5b90d",
+      "title": "★[系统升级]大气层整合包1.12.3+Hekate6.5.6(含23.6.0固件包)",
+      "original_url": "https://nsthwj.cn/game/switch/3220",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "四、升级系统固件 复制好后将SD卡插回switch，并引导开机。 1.进入到hekate界面主程序后触屏点击左侧的 【启动菜单】 按钮 2.触屏点击 【虚拟系统】 进入大气层系统 国行版的机器请注意！！！！！ 系统为19.0.1版本以下的国行机器到这一步骤需要将机器转换为国际版之后再升级固件！否则系统会报错！！！ 国…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "1.12.3",
+      "updated_at": "2026-12-25T00:00:00+08:00",
+      "update_date_precision": "day",
+      "tags": [
+        "firmware_update"
+      ],
+      "summary_checked_at": "2026-12-25T14:56:23.210603+00:00"
+    },
+    {
+      "id": "ce7c8aa83c56c27022cbc2461da72a96523831528be2b36a195909e0c941d1fa",
+      "title": "职业方程式赛车2027|Formula Racing Pro 2027中文",
+      "original_url": "https://nsthwj.cn/game/switch/139060",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "准备好迎接《Formula Racing Pro 2027》中终极赛车进化吧！ 坐进驾驶舱，将6辆尖端开放式赛车推向极限，并在12条专为考验纯粹车技而打造的高速赛道上证明你的驾驶统治力。 体验在动态变化环境下的竞速。 在灼热的白昼中奋力突围，在壮丽的日落下攻克弯道，或在激烈的夜间比赛中于聚光灯下驾驭赛道。 随着天气动…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-25T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-25T14:56:24.253182+00:00"
+    },
+    {
+      "id": "5b8bc78c4ef11c491f3d057e5513fec2564db572f531f110159702b49bd5f04c",
+      "title": "神奇蜘蛛侠|The Amazing Spider-Man中文",
+      "original_url": "https://nsthwj.cn/game/switch/139059",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-25T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-25T14:56:25.180608+00:00"
     },
     {
       "id": "c389b307febea69f8b7b9a2cfbf83470d4efd1828513388b61b9625272b449d8",
@@ -2234,75 +2306,6 @@
       "updated_at": "2026-12-11T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-12T19:56:24.725736+00:00"
-    },
-    {
-      "id": "57d514449172679442c2d0ad2b27968eae23017cad7784d218c68700771be107",
-      "title": "亚路塔：狐狸狐途的面包冒险|Aeruta中文",
-      "original_url": "https://nsthwj.cn/game/switch/138760",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "一场席卷全世界的面包革命现在开始！主人公查雅阴错阳差之下，开始了在荒废的岛屿上经营面包店的生活。出外冒险搜集食材、研发崭新面包配方、遇见性格各异的伙伴们，建造更丰富的设施，用面包香气使无人问津的广场再次热闹起来！ 关于游戏 回忆里的面包香气……此时此刻，卷土重来！ 这是一个面包逐渐被遗忘的世界。 直到有一天，在世界的…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-10T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-10T19:56:10.866758+00:00"
-    },
-    {
-      "id": "3ae1099152d4adb668686b363f30dd96a45fea80b79f5e63352e0496b2946ac2",
-      "title": "NXRadio[收音机工具带690个频道]",
-      "original_url": "https://nsthwj.cn/game/switch/138759",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 SWITCH 进入游戏 4.完美运行 [ 提示：大气层需要联网运行 ]",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：3.0.3",
-      "updated_at": "2026-12-10T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-10T19:56:11.832322+00:00"
-    },
-    {
-      "id": "b8ce435e09b4ae4b38276663272198459f22d3968ec162f12bea4e48ac07cfe8",
-      "title": "千里的棋谱：现代将棋之谜|The Cases of the Thousands Shogi Records中文",
-      "original_url": "https://nsthwj.cn/game/switch/138758",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "“最强的名人，究竟去了哪里？”这是一个深入探索棋手真相的推理悬疑冒险游戏。 ◆ 内心的热情碰撞，戏剧性的推理悬疑故事 自由记者步未和青梅竹马的长野卷入了名人失踪事件。 这是一场试图结束 50 年前宿命的大对决的序幕。 推理悬疑冒险游戏生动地描绘了棋士们的生活、痛苦以及对决的深刻意义。 在现代棋界为舞台，故事线纷至沓来…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-10T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-10T19:56:12.749822+00:00"
     }
   ]
 }

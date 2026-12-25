@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-25T06:32:37.707644+00:00",
+  "generated_at": "2026-12-25T14:56:28.195007+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -49,6 +49,78 @@
       "updated_at": "2026-12-25T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-25T06:32:33.029227+00:00"
+    },
+    {
+      "id": "f42929a5b7e35004ab85f188da767ae0e61aa9e64a36c7608b34ce23b4b5b90d",
+      "title": "★[系统升级]大气层整合包1.12.3+Hekate6.5.6(含23.6.0固件包)",
+      "original_url": "https://nsthwj.cn/game/switch/3220",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "四、升级系统固件 复制好后将SD卡插回switch，并引导开机。 1.进入到hekate界面主程序后触屏点击左侧的 【启动菜单】 按钮 2.触屏点击 【虚拟系统】 进入大气层系统 国行版的机器请注意！！！！！ 系统为19.0.1版本以下的国行机器到这一步骤需要将机器转换为国际版之后再升级固件！否则系统会报错！！！ 国…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "1.12.3",
+      "updated_at": "2026-12-25T00:00:00+08:00",
+      "update_date_precision": "day",
+      "tags": [
+        "firmware_update"
+      ],
+      "summary_checked_at": "2026-12-25T14:56:23.210603+00:00"
+    },
+    {
+      "id": "ce7c8aa83c56c27022cbc2461da72a96523831528be2b36a195909e0c941d1fa",
+      "title": "职业方程式赛车2027|Formula Racing Pro 2027中文",
+      "original_url": "https://nsthwj.cn/game/switch/139060",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "准备好迎接《Formula Racing Pro 2027》中终极赛车进化吧！ 坐进驾驶舱，将6辆尖端开放式赛车推向极限，并在12条专为考验纯粹车技而打造的高速赛道上证明你的驾驶统治力。 体验在动态变化环境下的竞速。 在灼热的白昼中奋力突围，在壮丽的日落下攻克弯道，或在激烈的夜间比赛中于聚光灯下驾驭赛道。 随着天气动…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-25T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-25T14:56:24.253182+00:00"
+    },
+    {
+      "id": "5b8bc78c4ef11c491f3d057e5513fec2564db572f531f110159702b49bd5f04c",
+      "title": "神奇蜘蛛侠|The Amazing Spider-Man中文",
+      "original_url": "https://nsthwj.cn/game/switch/139059",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-25T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-25T14:56:25.180608+00:00"
     },
     {
       "id": "b970beb9de3e7dcc55c57bec75477bea7d12b250fce5b8622b83d662c912a9e8",
@@ -1297,29 +1369,6 @@
       "summary_checked_at": "2026-12-22T16:59:47.035597+00:00"
     },
     {
-      "id": "500b160b05349d20982f6d6dc4128cdcde2de02e952296a9a88b40ad37a89fb3",
-      "title": "鬼泣4[360移植版]|Devil May Cry 4 Refrain",
-      "original_url": "https://nsthwj.cn/game/switch/139008",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后将两个文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.1.0",
-      "updated_at": "2026-12-22T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-23T10:30:23.018701+00:00"
-    },
-    {
       "id": "99815e58b19a3db1dc924681a62d66f834e43cf2e49f3e9f227ee421fa958c89",
       "title": "血色铁轨|Blood Rails",
       "original_url": "https://nsthwj.cn/game/pc/139006",
@@ -1496,11 +1545,11 @@
       "update_date_precision": "day"
     },
     {
-      "id": "e788976c63934454fa0ec87401a3f29df6439948f95e0af25987106f0c0b236f",
-      "title": "苍翼：混沌效应X|BlazBlue: Entropy Effect X中文",
-      "original_url": "https://nsthwj.cn/game/switch/14745",
+      "id": "500b160b05349d20982f6d6dc4128cdcde2de02e952296a9a88b40ad37a89fb3",
+      "title": "鬼泣4[360移植版]|Devil May Cry 4 Refrain",
+      "original_url": "https://nsthwj.cn/game/switch/139008",
       "source_name": "NS头号玩家 SWITCH",
-      "summary": "本作为《BLAZBLUE》系列衍生的 Roguelite 动作游戏，拥有精美的 2D 画面、多样化的动作表现，以及注重使用者体验的出色操作手感。 操控来自《BLAZBLUE》系列与其他世界共 16 位个性鲜明的角色，尽享酣畅淋漓的巅峰动作体验。 故事 这里是为拯救濒临毁灭的世界而展开研究的异空间——「实验室（Lab）…",
+      "summary": "1.下载压缩包解压后将两个文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
       "summary_origin": "publisher_description",
       "content": "",
       "image_url": "",
@@ -1513,56 +1562,10 @@
       ],
       "category": "discovery",
       "download_status": "not_verified",
-      "version": "最新版本：ion20250925.31",
-      "updated_at": "2026-12-21T00:00:00+08:00",
+      "version": "最新版本：0.1.0",
+      "updated_at": "2026-12-22T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-20T18:39:10.408708+00:00"
-    },
-    {
-      "id": "790dd6e6a56bef73a56264c0dda5fd562e732610313913f9284ec4b21ee26eec",
-      "title": "百万深渊|Million Depth中文",
-      "original_url": "https://nsthwj.cn/game/switch/138929",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "相信下落就是希望，只为和“你”相遇—— 宇宙中的人类莫玛，为了寻找她唯一的朋友——“你”，进而探索深达 100 万层以上的地下世界“Million Depth”。然而随着世界线的重重变化，莫玛的命运也将截然不同。 过去所作出的决定，将会对未来造成意想不到的影响。更是还会和别的世界线产生交错。你需要在重重世界线中搜索碎…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：3.1.5",
-      "updated_at": "2026-12-21T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-20T18:39:11.357059+00:00"
-    },
-    {
-      "id": "8ca3c7eed57ba6c67ebd3cd34a6e75c05f29ef847390702cad53ff7afbdb7b5c",
-      "title": "超级沃顿：拉力边缘|Super Woden: Rally Edge",
-      "original_url": "https://nsthwj.cn/game/switch/138930",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "《Super Woden》备受赞誉的衍生作品，将经典的街机精髓与深度玩法相结合，并充满了对汽车文化的真挚热爱。凭借独特的个性，Rally Edge 带你回到一个娱乐至上的时代，超越现实的极限。 ■ 一如既往，拥有丰富多样的车辆选择：从最小、最简单的车型到不可阻挡的 Hillclimb 机器。 ■ 全新、独特的图形风格…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.1",
-      "updated_at": "2026-12-21T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-20T18:39:12.269945+00:00"
+      "summary_checked_at": "2026-12-23T10:30:23.018701+00:00"
     },
     {
       "id": "b86a029aad9271b2c6aed85fa90f7094ba0f00715747e662c4859495c13c698a",
