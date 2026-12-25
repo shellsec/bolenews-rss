@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-25T16:55:27.235915+00:00",
+  "generated_at": "2026-12-25T20:41:25.578973+00:00",
   "source_url": "https://vip.gamers520.com/wp-json/wp/v2/posts?categories=2&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
     {
@@ -22,7 +22,7 @@
         "game_update"
       ],
       "version": "1.1.4",
-      "summary_checked_at": "2026-12-25T16:55:30.251097+00:00"
+      "summary_checked_at": "2026-12-25T20:41:28.372027+00:00"
     },
     {
       "title": "网球王子 心跳求生 Tie break ♡ game.The Prince of Tennis: Doki Doki Survival – Eternal Passion! Tie Break Game|官方中文|本体+1.2.1升补|NSP|",
@@ -402,7 +402,7 @@
         "game_update"
       ],
       "version": "1.7.17",
-      "summary_checked_at": "2026-12-25T16:55:30.981677+00:00"
+      "summary_checked_at": "2026-12-25T20:41:29.005107+00:00"
     },
     {
       "title": "百万世界.Million Depth|官方中文|本体+3.1.5升补|NSP|",
@@ -570,7 +570,7 @@
         "game_update"
       ],
       "version": "1.26.71",
-      "summary_checked_at": "2026-12-25T16:55:34.620476+00:00"
+      "summary_checked_at": "2026-12-25T20:41:32.215777+00:00"
     },
     {
       "title": "凯蒂猫 派对乐园 Hello Kitty: Party Land|官方中文|NSP|",
@@ -646,7 +646,7 @@
         "game_update"
       ],
       "version": "1.0.5",
-      "summary_checked_at": "2026-12-25T16:55:33.176326+00:00"
+      "summary_checked_at": "2026-12-25T20:41:30.997548+00:00"
     },
     {
       "title": "又一个僵尸幸存者|官方中文|NSP|",
@@ -1042,7 +1042,7 @@
         "game_update"
       ],
       "version": "1.0.3",
-      "summary_checked_at": "2026-12-25T16:55:32.438451+00:00"
+      "summary_checked_at": "2026-12-25T20:41:30.346387+00:00"
     },
     {
       "title": "生化奇兵2 重制版|官方中文|本体+1.0.3升补|NSP|",
@@ -1062,7 +1062,7 @@
         "game_update"
       ],
       "version": "1.0.3",
-      "summary_checked_at": "2026-12-25T16:55:33.883588+00:00"
+      "summary_checked_at": "2026-12-25T20:41:31.607871+00:00"
     },
     {
       "title": "生化奇兵 重制版 BioShock Remastered|官方中文|本体+1.0.3升补+1DLC|NSP|",
@@ -1498,7 +1498,7 @@
       "platform": [
         "switch1"
       ],
-      "summary_checked_at": "2026-12-25T16:55:31.715491+00:00"
+      "summary_checked_at": "2026-12-25T20:41:29.665365+00:00"
     },
     {
       "title": "星之侵略者 StarVaders|官方中文|本体+1.0.3升补|NSP|",
