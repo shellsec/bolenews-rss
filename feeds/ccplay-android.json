@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-25T16:53:47.724406+00:00",
+  "generated_at": "2026-12-25T16:57:16.692365+00:00",
   "source_url": "https://g.ccplay.cc/",
   "items": [
     {
@@ -32,6 +32,25 @@
       "version": "12.6.0",
       "summary": "全新12.6版本【升级焕新】 启动异常处理优化：当出现服务器、网络或账号加载错误时，弹窗新增客服入口；登录后的授权设置与进度恢复界面同步增加帮助入口，问题反馈更快捷。 战术转移机制上线：归零地中央广场的光束区域将周期性触发临时状态效果，区域激活前会进行提示，进入范围内的机器人可获得对应效果，战局变化更具策略性。 教程引导优化：教程画面变暗时，将高亮带有活动教程标记的目标机甲，帮助玩家更快识别目标、完成教程。 联赛界面 UI 升级：重构联赛界面组件并新增动画表现，视觉反馈更清晰…",
       "image_url": "https://ws-resource.ccplay.cc/media/images/author/2024/04/26/1412-02-194/icon.png-icon.xhuge",
+      "content": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "source_name": "虫虫助手 · Android",
+      "platform": [
+        "android"
+      ],
+      "category": "discovery"
+    },
+    {
+      "title": "球球大作战官服-冰雪大乱斗",
+      "original_url": "https://g.ccplay.cc/package/258019.html",
+      "published_at": "",
+      "updated_at": "2026-12-24T00:00:00+08:00",
+      "update_date_precision": "day",
+      "version": "19.7.7",
+      "summary": "圣诞的钟声敲响波拉哩~上线领超大、圣诞装扮！圣诞锦鲤抽88888金蘑菇，最高拿塔坦杯孢子！巅峰挑战赛抽欧皇，数万金蘑菇等你！冰雪大乱斗焕新返场，对局赢超大钥匙，登顶龙晶塔直送藏宝图！ 【玩法更新】 1.冰雪大乱斗12.25-1.14返场，新增圣诞雪球，对局末得分翻倍 2.夺宝大逃杀、团战、迷雾团战改为限时轮换 3.巅峰赛新赛季开启，新增巅峰特签、徽记 4.本赛季12.25提前结算，记得领奖励 【福利更新】 1.圣诞集袜，领超大、套装、超大钥匙 2.对局任务拿圣诞头像、留言框、…",
+      "image_url": "https://ws-resource.ccplay.cc/media/images/author/2026/12/25/0951-02-177/icon.png-icon.xhuge",
       "content": "",
       "content_scope": "summary",
       "language": "zh-Hans",
