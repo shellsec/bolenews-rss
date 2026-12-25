@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-24T23:39:08.852167+00:00",
+  "generated_at": "2026-12-25T06:33:38.534560+00:00",
   "source_url": "https://g.ccplay.cc/",
   "items": [
     {
@@ -70,6 +70,25 @@
       "version": "132.4.11.0",
       "summary": "DNF手游“爽玩季”上线！9月豪华赛季回馈【阿拉德爽玩季】开启，所有玩法任意选，条条大路都能提升，累计送500欢乐代币券！4张+6增幅券、定制抗魔星源石等，全民都有新奔头！回流勇士/小号定制深渊副本【进化之路】加速养成，高星史诗装备、强化宝珠、徽章随便掉，缺啥补啥，搭配【黄金胶囊】3分钟直升15万抗魔，跳过繁琐养成，回来即巅峰战力！IP人气职业【魔枪士】燃魂降临，手游经典【罗特斯团本】复刻，唤醒勇士当年的热血！首个PVEVP搜打撤主线玩法【撤离：风暴禁区】刺激开战，摸金还是硬…",
       "image_url": "https://ws-resource.ccplay.cc/media/images/author/2026/04/15/1038-37-698/icon.png-icon.xhuge",
+      "content": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "source_name": "虫虫助手 · Android",
+      "platform": [
+        "android"
+      ],
+      "category": "discovery"
+    },
+    {
+      "title": "燕云十六声-破界",
+      "original_url": "https://g.ccplay.cc/package/235348.html",
+      "published_at": "",
+      "updated_at": "2026-12-23T00:00:00+08:00",
+      "update_date_precision": "day",
+      "version": "4.25",
+      "summary": "新区域「姑苏泽」现世，探索奇诡武侠；新变形武器「盘龙棍」登场，金像奖武指打造；身形、武学、身份解锁自由度；传世名著「红楼梦」联动推出；还可获得258时装、100+抽和鸣道具、动态配饰+题跋+帷屏等丰富福利！",
+      "image_url": "https://ws-resource.ccplay.cc/media/images/author/2026/12/25/1001-24-855/icon.png-icon.xhuge",
       "content": "",
       "content_scope": "summary",
       "language": "zh-Hans",
@@ -233,25 +252,6 @@
       "category": "discovery"
     },
     {
-      "title": "燕云十六声-凌波踏月",
-      "original_url": "https://g.ccplay.cc/package/235348.html",
-      "published_at": "",
-      "updated_at": "2026-11-25T00:00:00+08:00",
-      "update_date_precision": "day",
-      "version": "4.23",
-      "summary": "金船接运，荧光环岛：海上奇境“未央城”正式开放，四海游侠齐聚蜃楼竞宝，潜游海底探秘。现诸多问题已修复，包体更如扬帆般顺畅无碍，待与少东家同启不夜之旅！",
-      "image_url": "https://ws-resource.ccplay.cc/media/images/author/2026/01/16/1015-28-473/icon.png-icon.xhuge",
-      "content": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "source_name": "虫虫助手 · Android",
-      "platform": [
-        "android"
-      ],
-      "category": "discovery"
-    },
-    {
       "title": "乱涂彩世界官服-星紫童话季",
       "original_url": "https://g.ccplay.cc/package/275256.html",
       "published_at": "",
@@ -290,7 +290,7 @@
       "category": "discovery"
     },
     {
-      "title": "火影忍者手游-神威连结",
+      "title": "火影忍者手游-原创A忍",
       "original_url": "https://g.ccplay.cc/package/104320.html",
       "published_at": "",
       "updated_at": "2026-11-13T00:00:00+08:00",
@@ -404,7 +404,7 @@
       "category": "discovery"
     },
     {
-      "title": "洛克王国：世界-可爱猿出没",
+      "title": "洛克王国：世界-小翼龙出没",
       "original_url": "https://g.ccplay.cc/package/122653.html",
       "published_at": "",
       "updated_at": "2026-11-05T00:00:00+08:00",

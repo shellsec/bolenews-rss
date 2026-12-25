@@ -1,9 +1,55 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-24T23:37:57.688964+00:00",
+  "generated_at": "2026-12-25T06:32:29.996792+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
+    {
+      "id": "fb728e1426372a9029655f6ac5255f755ec777a2a134fd7ba8c1606e31495abe",
+      "title": "亚力梦|Yarimon中文",
+      "original_url": "https://nsthwj.cn/game/switch/139051",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "超过150种以上的怪兽!!内容丰富度爆表的超大型RPG。 训练你的Yarimon挑战冠军的头衔!! 就在自己的伙伴Yarimon习得超无敌的「作弊冲撞」这个世界都不一样了...",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.1.4",
+      "updated_at": "2026-12-25T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-25T06:32:31.886820+00:00"
+    },
+    {
+      "id": "71f6b1d46c7bc70d35da25dd68bf33961f004376ded6d864bcd00dc5ea6ca8fa",
+      "title": "细胞分裂5：断罪|Tom Clancy's Splinter Cell: Conviction中文",
+      "original_url": "https://nsthwj.cn/game/switch/139048",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.1.0",
+      "updated_at": "2026-12-25T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-25T06:32:33.029227+00:00"
+    },
     {
       "id": "c389b307febea69f8b7b9a2cfbf83470d4efd1828513388b61b9625272b449d8",
       "title": "无敌号|The Invincible中文",
@@ -2257,52 +2303,6 @@
       "updated_at": "2026-12-10T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-10T19:56:12.749822+00:00"
-    },
-    {
-      "id": "9eb1eaf510589f5b68e77b80268491422053b8d3cefc4fdfa3398fa5a59dc9f3",
-      "title": "终极象棋|Chess Ultra中文",
-      "original_url": "https://nsthwj.cn/game/switch/138757",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "史上最激动人心的国际象棋游戏。 Chess Ultra 采用现代风格呈现史上最出色的战略游戏；精美的 4K 视觉效果，获得国际象棋大师认可的人工智能等级，完全兼容虚拟现实，一切旨在带给你绝佳的象棋体验。 ◎ 绝佳的棋子，优美的环境 ◎ 10 个获得国际象棋大师认可的人工智能等级 ◎ 直观且完全重新设计的本地和在线多人…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.42",
-      "updated_at": "2026-12-10T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-10T19:56:13.963068+00:00"
-    },
-    {
-      "id": "50d4c8d91e3f5240dc537bc437246d032ae1839c0dcc87f5c2879e7aee02f011",
-      "title": "三角圆舞曲|Triple Pairing中文",
-      "original_url": "https://nsthwj.cn/game/switch/138756",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "享受三角恋情的三人行恋爱 ADV《三角圆舞曲 -Triple Pairing-》正式登陆！ 面对天降的大小姐、孽缘的青梅竹马，以及充满母性的看板娘，你会作出何种选择？ 玩家将化身为身陷情感漩涡的主角，于接踵而至的修罗场中，感受甜蜜与烦恼交织的青春物语。 通过本作特色的「三角关系」与「雷达图」系统，你将亲手拨动少女们的…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-10T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-11T10:26:39.715268+00:00"
     }
   ]
 }

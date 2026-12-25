@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-24T23:38:00.035873+00:00",
+  "generated_at": "2026-12-25T06:32:34.092107+00:00",
   "source_url": "https://nsthwj.cn/pc",
   "items": [
     {
@@ -23,7 +23,162 @@
       "category": "discovery",
       "download_status": "not_verified",
       "version": "v0.7.6",
-      "updated_at": "2026-12-24T00:00:00+08:00",
+      "updated_at": "2026-12-25T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "e2f75c413d1a566733ab0ee75d76839fa06a61388c4ca308c5550066523b9f2e",
+      "title": "进击的巨人3|Attack on Titan 3",
+      "original_url": "https://nsthwj.cn/game/pc/139058",
+      "source_name": "NS头号玩家 PC",
+      "summary": "作为《进击的巨人》系列集大成之作，本作带来从开篇到结局的完整故事体验。立体机动动作系统再度进化，带来系列最高水准的爽快感与华丽动作表现，尽享酣畅淋漓的动作体验。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Steam完整版",
+      "updated_at": "2026-12-25T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "0f1d28472528202246cf581bdf12653323cc729dcb6d44353d7fa69a84e54945",
+      "title": "塞尔达无双：封印战记|Hyrule Warriors: Age of Imprisonment",
+      "original_url": "https://nsthwj.cn/game/pc/139057",
+      "source_name": "NS头号玩家 PC",
+      "summary": "Switch 2 独占塞尔达正史无双大作《塞尔达无双：封印战记》PC 原生静态重编译版（Age of Decomp v0.3.6），无需模拟器，默认官方简体中文与简中移植设置菜单，亲历《王国之泪》太古封印战争史诗战役。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Age of Decomp v0.3.6（v1.0.3）",
+      "updated_at": "2026-12-25T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "1afa416236645e8929d5b39e8f1c02eb438f882e8b161b8cf179e4316a89e35c",
+      "title": "超级马力欧银河2|Super Mario Galaxy 2",
+      "original_url": "https://nsthwj.cn/game/pc/139056",
+      "source_name": "NS头号玩家 PC",
+      "summary": "超级马力欧银河2|Super Mario Galaxy 2游戏资料",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "SuperNova2 v0.0.3（ ）",
+      "updated_at": "2026-12-25T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-25T06:32:35.869364+00:00"
+    },
+    {
+      "id": "13ed7f9d2a8b089ef58203f9167ddd48705fd7b18998cdc42e72e71ccd5d01cb",
+      "title": "哦莫！美女们的闪婚修罗场|Too Hot to Be True",
+      "original_url": "https://nsthwj.cn/game/pc/139055",
+      "source_name": "NS头号玩家 PC",
+      "summary": "“随便谁都好，快来和我结婚吧~~~~！” 来自催婚父母的最后通牒： 下周之前，必须给我带个准新娘回来！ 你经营的海边民宿， 在这时候住进来了五位美女？！ 一直陪在身边的青梅竹马、 氛围感拉满的撩人 OL、 还有……吸引所有目光的自由派海归美女！ 时间只剩下一周。 在比海浪还摇摆不定的修罗场里， 你最终会和谁步入婚姻呢？",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Steam完整版",
+      "updated_at": "2026-12-25T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "b7c925608d3739da1cd7198e8c06df4e27603e6fe8db5d397fe42e42557f5e3f",
+      "title": "最终幻想13-2|Final Fantasy XIII-2",
+      "original_url": "https://nsthwj.cn/game/pc/139054",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《最终幻想13-2》（Final Fantasy XIII-2）是 Square Enix 打造的经典日式 RPG《最终幻想13》正统续作。玩家将携手塞拉与诺艾尔穿越多个时空维度，改写历史、驯服超过 150 种怪物并肩作战，在多分支剧情与动态即时战斗中追寻雷霆的踪迹。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "3DM简中整合版",
+      "updated_at": "2026-12-25T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "e65a7043f909a7b4c2b6020f9e59c020236bbc3a8edd6c3616ac80d85720ca18",
+      "title": "惊悚乐园：平田的世界|LIMINAL: Within",
+      "original_url": "https://nsthwj.cn/game/pc/139053",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《平田的世界》是一款超现实悬疑推理游戏。20 世纪 90 年代海滨小镇上，一场谋杀与一款游戏，将一位逝去女演员和三个还活着的男人的命运纠缠在一起。你将穿行于像素RPG冒险与互动动画之间，追查“游戏杀人”的真相，揭开案件背后即将毁灭一切的秘密。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Steam完整版",
+      "updated_at": "2026-12-25T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "c92e419606b0d95fdc33bb661f363aeb7f54fc45d7e53358cd05a223cbf9d74d",
+      "title": "定海|Dinghai: The Ocean Pillar",
+      "original_url": "https://nsthwj.cn/game/pc/139052",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《定海》是一款以《山海经》与《大禹治水》传说为背景的 ARPG + Roguelike 游戏。持双武器穿梭于层层轮回之间，每一趟冒险，都将带你更深入命运的核心。重重答案，等你亲手揭开。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Steam完整版",
+      "updated_at": "2026-12-25T00:00:00+08:00",
       "update_date_precision": "day"
     },
     {
@@ -1158,7 +1313,7 @@
       "version": "Build.23856004",
       "updated_at": "2026-12-18T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-24T23:38:02.230510+00:00"
+      "summary_checked_at": "2026-12-25T06:32:36.923280+00:00"
     },
     {
       "id": "7d80afb7537767195c9e70ce022cce90435001d724568274774b41dfc27e6c05",
@@ -2060,160 +2215,6 @@
       "download_status": "not_verified",
       "version": "",
       "updated_at": "2026-12-12T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "23250bee7b158d24e96afa0dfb9ead577ef3a2150bf99d00b5d7b3c4d4e77cd9",
-      "title": "ONE PIECE 海洋盛宴|ONE PIECE: Grand Gourmet",
-      "original_url": "https://nsthwj.cn/game/pc/138773",
-      "source_name": "NS头号玩家 PC",
-      "summary": "跟草帽一伙一起经营芭拉蒂2号店！ 从小船上揭幕的是专属于您的海上餐厅。 收集食材开发新菜单、用室内装饰随心所欲装潢店内…… 随着提升餐厅的水平，这间店会成长得越来越充满朝气与活力，就连“那个角色”也有机会变成这里的常客。 每当伙伴或常客增加，您的餐厅便会离大海上人人赞不绝口的店更迈进一步！ “ONE PIECE”角色们大排长龙的海上餐厅，今日开业！",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.26565595",
-      "updated_at": "2026-12-12T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "7ddec41786180ef054a8681ec6c1d607ce5957b9eddee9959a441529ba326624",
-      "title": "生化危机0：高清重制版|Resident Evil 0 HD Remaster",
-      "original_url": "https://nsthwj.cn/game/pc/138768",
-      "source_name": "NS头号玩家 PC",
-      "summary": "重制版之Resident Evil 0包括令人惊叹的HD画面、可选择之现代化控制及更多的新元素。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v20250317",
-      "updated_at": "2026-12-11T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "de2565c32702bd19b45e58ba5c278454f205bf86cf9c33cff4373a309d8f276c",
-      "title": "真人快打：遗产合集|Mortal Kombat: Legacy Kollection",
-      "original_url": "https://nsthwj.cn/game/pc/138767",
-      "source_name": "NS头号玩家 PC",
-      "summary": "踏入竞技场，选择你的斗士！从开创《Mortal Kombat》这一传奇系列游戏的经典街机版本，到最受欢迎的精选家用机版本以及深受粉丝喜爱的罕见版本，你将在游戏中验传奇起源，共同见证这一突破性游戏一路以来的辉煌历程",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v20260428",
-      "updated_at": "2026-12-11T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "a8afcd0d218eeddac0cff167e04e57738026c443084553acae6723f3952e2a1d",
-      "title": "直播别停：幽灵观众|Stay Live: Ghost Viewers",
-      "original_url": "https://nsthwj.cn/game/pc/138766",
-      "source_name": "NS头号玩家 PC",
-      "summary": "走进这座封闭病房的主播，直播都在上天台前断了。今晚轮到你开播。每上一层，走廊都一模一样。找出异常并拍下来，靠线索打开被锁住的路，从追来的东西手里活下来。一款被观众盯着看的第一人称生存恐怖游戏。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27194281",
-      "updated_at": "2026-12-11T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "323f095716964b5ec98f10605b59283c7aea7218cbd1f08913048016cb2d4570",
-      "title": "驾驶拉力赛|#DRIVE Rally",
-      "original_url": "https://nsthwj.cn/game/pc/138765",
-      "source_name": "NS头号玩家 PC",
-      "summary": "#DRIVE Rally 让你重温 90 年代，赛车运动史上最激动人心的时代，尘土、泥浆和雪是荣誉的象征。释放传奇拉力赛车的原始力量，欣赏每一秒令人惊叹的风景，记住：速度越快越好！",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.24837351",
-      "updated_at": "2026-12-11T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "73c2ef1443e783764ac12c52693a6332bcaa42bcb232f3b15858df506b24ddbf",
-      "title": "中医模拟器|Traditional Chinese medicine simulator",
-      "original_url": "https://nsthwj.cn/game/pc/138764",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《中医模拟器》是一款独特的个人制作游戏，风格和市面绝大多游戏不同，定位是帮助中医爱好者或学生更有兴趣和效率学习中医，并且帮助中医0基础玩家入门。 有中医基础可以加群 494811550（学习群），697138589（已满），302219333（第2群已满），欢迎参加讨论。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.20230926",
-      "updated_at": "2026-12-11T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "03d480a25ce2952ad4cd6f47106342c225dc8103a4b7535af66e497fa39d16d7",
-      "title": "哆啦A梦铜锣烧店物语|Doraemon Dorayaki Shop Story",
-      "original_url": "https://nsthwj.cn/game/pc/138763",
-      "source_name": "NS头号玩家 PC",
-      "summary": "与哆啦A梦一起打造梦幻甜品店的模拟经营游戏",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v1.13",
-      "updated_at": "2026-12-11T00:00:00+08:00",
       "update_date_precision": "day"
     }
   ]

@@ -1,9 +1,69 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-24T23:37:36.852010+00:00",
+  "generated_at": "2026-12-25T06:32:03.262638+00:00",
   "source_url": "https://vip.gamers520.com/wp-json/wp/v2/posts?categories=2&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "猎厨狂欢 美食探险之旅 SEDAP A Culinary|官方中文|本体+1.1.4升补|NSZ|",
+      "original_url": "https://vip.gamers520.com/101314.html",
+      "published_at": "2026-12-24T21:00:18Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-25T01:44:08Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.1.4",
+      "summary_checked_at": "2026-12-25T06:32:05.831175+00:00"
+    },
+    {
+      "title": "网球王子 心跳求生 Tie break ♡ game.The Prince of Tennis: Doki Doki Survival – Eternal Passion! Tie Break Game|官方中文|本体+1.2.1升补|NSP|",
+      "original_url": "https://vip.gamers520.com/153045.html",
+      "published_at": "2026-12-24T21:01:49Z",
+      "summary": "在中学网球全国大赛即将来临的某个夏日。 你和朋友与前往绝海孤岛进行强化集训的选手们恰好搭乘相同的船只，却遭遇突如其来的暴风雨，漂流到一座无人岛。 在仅有最低限度工具的封闭环境中，你与选手们被迫展开求生 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-25T01:44:05Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.2.1"
+    },
+    {
+      "title": "孤岛猎神.Day of the Shell|官方中文|本体+1.3升补|NSP|",
+      "original_url": "https://vip.gamers520.com/153047.html",
+      "published_at": "2026-12-24T21:10:16Z",
+      "summary": "《Day of the Shell》是一款“一键一回合”的轻 Rogue 战棋游戏。 除了一腔希望与一把左轮便一无所有的你，将跋涉于诸多岛屿之间、勇闯洪水滔天的破碎世界，挑战天意，平息诸神的怒火。 《 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-25T01:43:51Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.3"
+    },
     {
       "title": "怪物舞会XXL.Monster Prom XXL|官方中文|本体+1.4升补|NSP|",
       "original_url": "https://vip.gamers520.com/152954.html",
@@ -342,7 +402,7 @@
         "game_update"
       ],
       "version": "1.7.17",
-      "summary_checked_at": "2026-12-24T23:37:39.522140+00:00"
+      "summary_checked_at": "2026-12-25T06:32:06.325614+00:00"
     },
     {
       "title": "百万世界.Million Depth|官方中文|本体+3.1.5升补|NSP|",
@@ -510,7 +570,7 @@
         "game_update"
       ],
       "version": "1.26.71",
-      "summary_checked_at": "2026-12-24T23:37:42.633885+00:00"
+      "summary_checked_at": "2026-12-25T06:32:09.052150+00:00"
     },
     {
       "title": "凯蒂猫 派对乐园 Hello Kitty: Party Land|官方中文|NSP|",
@@ -586,7 +646,7 @@
         "game_update"
       ],
       "version": "1.0.5",
-      "summary_checked_at": "2026-12-24T23:37:41.390825+00:00"
+      "summary_checked_at": "2026-12-25T06:32:07.980556+00:00"
     },
     {
       "title": "又一个僵尸幸存者|官方中文|NSP|",
@@ -982,7 +1042,7 @@
         "game_update"
       ],
       "version": "1.0.3",
-      "summary_checked_at": "2026-12-24T23:37:40.762800+00:00"
+      "summary_checked_at": "2026-12-25T06:32:07.435489+00:00"
     },
     {
       "title": "生化奇兵2 重制版|官方中文|本体+1.0.3升补|NSP|",
@@ -1002,7 +1062,7 @@
         "game_update"
       ],
       "version": "1.0.3",
-      "summary_checked_at": "2026-12-24T23:37:42.008443+00:00"
+      "summary_checked_at": "2026-12-25T06:32:08.559742+00:00"
     },
     {
       "title": "生化奇兵 重制版 BioShock Remastered|官方中文|本体+1.0.3升补+1DLC|NSP|",
@@ -1438,7 +1498,7 @@
       "platform": [
         "switch1"
       ],
-      "summary_checked_at": "2026-12-24T23:37:40.140500+00:00"
+      "summary_checked_at": "2026-12-25T06:32:06.879223+00:00"
     },
     {
       "title": "星之侵略者 StarVaders|官方中文|本体+1.0.3升补|NSP|",
@@ -1808,66 +1868,6 @@
         "game_update"
       ],
       "version": "1.0.1"
-    },
-    {
-      "title": "超级马力欧派对 空前盛会|官方中文|本体+2.4.0升补|XCI|原版|",
-      "original_url": "https://vip.gamers520.com/97287.html",
-      "published_at": "2026-12-01T22:51:42Z",
-      "summary": "Super Mario Party Jamboree 墨境《超级马里奥派对：空前盛会》是合家欢游戏《马里奥派对》的全新作品，这次玩家将来到度假岛，共有七张地图和史上最多的22名角色供大家选择，本地最多 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-12-02T03:14:56Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "2.4.0"
-    },
-    {
-      "title": "亰都幻都 樱花幻舞|官方中文|本体+1.0.4升补+39DLC|NSZ|原版|",
-      "original_url": "https://vip.gamers520.com/118194.html",
-      "published_at": "2026-12-01T22:55:46Z",
-      "summary": "KYOTO XANADU -the Blooming Phantom- 关于此游戏 从亰开始走进的非日常（青涩时光） 在以亰都为首都的现代日本，少年少女们作为《符合资格者》相继觉醒，一段围绕着异界的冒 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-12-02T03:14:52Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.0.4"
-    },
-    {
-      "title": "火影忍者 终极风暴羁绊|港版中文|本体+1.7.1补丁+11DLC|NSZ|原版|",
-      "original_url": "https://vip.gamers520.com/67803.html",
-      "published_at": "2026-12-01T22:58:17Z",
-      "summary": "全系列最多可遊玩角色的「終極風暴」終極版 慶祝動畫「NARUTO火影忍者」20周年的「終極風暴」系列終極版登場！ ■新增數個可遊玩的角色，全系列最多的忍者在此集合 本作有超過130個忍者可操控，以及驚 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-12-02T03:14:02Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.7.1"
     }
   ]
 }

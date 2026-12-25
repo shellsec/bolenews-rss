@@ -1,9 +1,197 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-24T23:37:30.141717+00:00",
+  "generated_at": "2026-12-25T06:31:57.147923+00:00",
   "source_url": "https://2468c.com/wp-json/wp/v2/posts?categories=53,65,111,112,141,146,147&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "特技摩托：血龙 Trials of the Blood Dragon",
+      "original_url": "https://2468c.com/122896.html",
+      "published_at": "2026-12-25T01:52:18Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-25T01:52:18Z",
+      "platform": [
+        "ps4"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5",
+      "summary_checked_at": "2026-12-25T06:31:59.016660+00:00"
+    },
+    {
+      "title": "失忆症：地堡 Amnesia The Bunker",
+      "original_url": "https://2468c.com/122894.html",
+      "published_at": "2026-12-25T01:46:33Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-25T01:46:33Z",
+      "platform": [
+        "ps4"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "开拓者：正义之怒 Pathfinder: Wrath of the Righteous",
+      "original_url": "https://2468c.com/122892.html",
+      "published_at": "2026-12-25T01:40:18Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-25T01:40:18Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "断钢.Severed Steel",
+      "original_url": "https://2468c.com/100027.html",
+      "published_at": "2026-12-25T01:34:14Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-25T01:35:48Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "吸血鬼：避世血族 – 绝唱.Vampire: The Masquerade – Swansong",
+      "original_url": "https://2468c.com/99904.html",
+      "published_at": "2026-12-25T01:27:44Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-25T01:33:01Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "强力四轮越野车2.Overpass 2",
+      "original_url": "https://2468c.com/100040.html",
+      "published_at": "2025-12-25T01:30:19Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-25T01:31:12Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "卡戎的阶梯.Charon’s Staircase",
+      "original_url": "https://2468c.com/100124.html",
+      "published_at": "2026-12-25T01:25:13Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-25T01:26:13Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "乐高：2K竞速.LEGO 2K Drive",
+      "original_url": "https://2468c.com/100075.html",
+      "published_at": "2026-12-25T01:22:29Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-25T01:23:09Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "恐怖故事：红酒.Horror Tales: The Wine",
+      "original_url": "https://2468c.com/103459.html",
+      "published_at": "2026-12-25T01:19:43Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-25T01:20:56Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "异形：火力小队.Aliens Fireteam Elite",
+      "original_url": "https://2468c.com/82586.html",
+      "published_at": "2026-12-25T01:17:31Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-25T01:18:22Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "暗邪西部.Evil West",
+      "original_url": "https://2468c.com/103418.html",
+      "published_at": "2026-12-25T01:13:31Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-25T01:15:04Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
     {
       "title": "模拟山羊3.Goat Simulator 3",
       "original_url": "https://2468c.com/104526.html",
@@ -1547,195 +1735,6 @@
       "language": "zh-Hans",
       "evidence": "community",
       "updated_at": "2026-12-16T00:39:25Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "暴走大鹅 Mighty Goose",
-      "original_url": "https://2468c.com/122713.html",
-      "published_at": "2026-12-15T03:47:16Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-15T03:51:34Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-12-15T12:51:00.870361+00:00"
-    },
-    {
-      "title": "巨人杀手：暗黑之潮 Jotunnslayer Hordes of Hel",
-      "original_url": "https://2468c.com/122716.html",
-      "published_at": "2026-12-15T03:50:44Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-15T03:50:44Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "SD 高达 激斗同盟 SD Gundam Battle Alliance",
-      "original_url": "https://2468c.com/111075.html",
-      "published_at": "2026-12-15T03:40:11Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-15T03:42:14Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "异界揭踪 ANOMALITH",
-      "original_url": "https://2468c.com/122639.html",
-      "published_at": "2026-12-15T03:34:27Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-15T03:35:24Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "光与影：33 号远征队 Clair Obscur: Expedition 33",
-      "original_url": "https://2468c.com/107589.html",
-      "published_at": "2026-12-15T03:25:32Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-15T03:26:59Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "死亡搁浅 2：冥滩之上 Death Stranding 2 On The Beach",
-      "original_url": "https://2468c.com/112322.html",
-      "published_at": "2026-12-15T03:21:55Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-15T03:23:04Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "死亡搁浅：导演剪辑版 Death Stranding: Director’s Cut",
-      "original_url": "https://2468c.com/112717.html",
-      "published_at": "2026-12-15T03:17:05Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-15T03:19:01Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "咒 Incantation",
-      "original_url": "https://2468c.com/122685.html",
-      "published_at": "2026-12-14T01:33:58Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-14T01:33:58Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-12-14T15:52:33.627571+00:00"
-    },
-    {
-      "title": "破神者 Godbreakers",
-      "original_url": "https://2468c.com/122687.html",
-      "published_at": "2026-12-14T01:33:58Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-14T01:33:58Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "梦灯花 Noctuary",
-      "original_url": "https://2468c.com/122689.html",
-      "published_at": "2026-12-14T01:33:57Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-14T01:33:57Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "禁忌试炼 Taboo Trial",
-      "original_url": "https://2468c.com/122691.html",
-      "published_at": "2026-12-14T01:33:57Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-14T01:33:57Z",
       "platform": [
         "ps5"
       ],
