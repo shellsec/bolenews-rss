@@ -1,9 +1,27 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-25T20:41:20.465784+00:00",
+  "generated_at": "2026-12-26T01:23:39.809350+00:00",
   "source_url": "https://2468c.com/wp-json/wp/v2/posts?categories=53,65,111,112,141,146,147&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "汤姆克兰西：全境封锁 Tom Clancy’s The Division",
+      "original_url": "https://2468c.com/122898.html",
+      "published_at": "2026-12-26T01:15:24Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-26T01:15:24Z",
+      "platform": [
+        "ps4"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5",
+      "summary_checked_at": "2026-12-26T01:23:41.729726+00:00"
+    },
     {
       "title": "特技摩托：血龙 Trials of the Blood Dragon",
       "original_url": "https://2468c.com/122896.html",
@@ -1722,23 +1740,6 @@
       "language": "zh-Hans",
       "evidence": "community",
       "updated_at": "2026-12-16T00:39:43Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "异度神剑 3 Xenoblade Chronicles 3",
-      "original_url": "https://2468c.com/122725.html",
-      "published_at": "2026-12-16T00:39:25Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-16T00:39:25Z",
       "platform": [
         "ps5"
       ],
