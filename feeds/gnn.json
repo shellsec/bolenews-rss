@@ -1,9 +1,48 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-26T08:49:22.546426+00:00",
+  "generated_at": "2026-12-26T15:46:23.690169+00:00",
   "source_url": "https://gnn.gamer.com.tw/rss.xml",
   "items": [
+    {
+      "title": "《傳說對決》AIC 2026 四強賽上演泰國 RPL 賽區內戰、TEN 4：1 逆轉 BRU 明日敗部決賽迎戰 FPL",
+      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=317492",
+      "published_at": "2026-12-26T15:05:09Z",
+      "source_name": "巴哈姆特 GNN",
+      "language": "zh-Hant",
+      "summary": "《Garena 傳說對決》2026 國際錦標賽（AIC 2026）四強賽事於泰國曼谷 IMPACT Arena 進行。今日第二場敗部對決由泰國 RPL 賽區內戰，RPL 冬季賽冠軍 Buriram United Esports（BRU）迎戰 Tenacity（TEN），勝者將晉級敗部決賽，敗者則確定以第四名作收....",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "evidence": "community",
+      "summary_origin": "publisher_feed_excerpt"
+    },
+    {
+      "title": "【電玩瘋】手機週報《怪物必須死》、《雨過天晴少女》與《異人之下》等遊戲",
+      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=317491",
+      "published_at": "2026-12-26T12:00:01Z",
+      "source_name": "巴哈姆特 GNN",
+      "language": "zh-Hant",
+      "summary": "巴哈姆特電玩瘋本週介紹共 10 款手機遊戲，包含 1-5 人遊玩的回合制桌遊《龍焰魔法鎮》登上手機平台、像素風格的類倖存者遊戲《晶靈小隊 Shard Squad》、敘事冒險遊戲《Ghost on the Shore mobile》、無厘頭的物理動作遊戲《喵喵雪崩！》、推出《弓箭傳說》和《噠噠特攻》等遊戲的 HA....",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "evidence": "community",
+      "summary_origin": "publisher_feed_excerpt"
+    },
+    {
+      "title": "《傳說對決》AIC 2026 四強賽 GCS 最後希望 ANK 4：3 力退 FPL 成功晉級總決賽",
+      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=317490",
+      "published_at": "2026-12-26T10:09:16Z",
+      "source_name": "巴哈姆特 GNN",
+      "language": "zh-Hant",
+      "summary": "《Garena 傳說對決》2026 國際錦標賽（AIC 2026）四強賽事於泰國曼谷 IMPACT Arena 進行。GCS 賽區夏季賽冠軍 ANK Gaming（ANK）是 GCS 唯一挺進四強的隊伍，而他們在今日於勝部決賽（BO7）迎戰越南 AOG 賽區代表 FPT Polytechnic（FPL）；同日，泰....",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "evidence": "community",
+      "summary_origin": "publisher_feed_excerpt"
+    },
     {
       "title": "《傳說對決》公開 2027 年賽事規劃 將舉辦全新賽事並參加東南亞運動會、邀請《王者榮耀》國際版戰隊同台競技",
       "original_url": "https://gnn.gamer.com.tw/detail.php?sn=317489",
@@ -1283,47 +1322,6 @@
       "evidence": "community",
       "summary_origin": "publisher_description",
       "summary_checked_at": "2026-12-22T16:59:11.393980+00:00"
-    },
-    {
-      "title": "名越稔洋、神谷英樹、小高和剛、原田勝弘將齊聚直播 暢談遊戲圈大小事",
-      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=317289",
-      "published_at": "2026-12-22T10:34:04Z",
-      "source_name": "巴哈姆特 GNN",
-      "language": "zh-Hant",
-      "summary": "日本遊戲媒體 Fami 通宣布，睽違 5 年的直播節目「遊戲圈閒聊會（ゲーム界隈井戸端会議）」將於今年年底再度復活，預定於台灣時間 12 月 27 日（日）18:00～21:00 舉辦年末特別節目，邀請名越稔洋、神谷英樹、小高和剛、原田勝弘及打越鋼太郎等知名遊戲創作者齊聚一堂。 「遊戲圈閒....",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "evidence": "community",
-      "summary_origin": "publisher_feed_excerpt"
-    },
-    {
-      "title": "《RPG Developer Bakin》Ver.2.8（測試版）更新推出 讓事件製作更便捷",
-      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=317288",
-      "published_at": "2026-12-22T10:32:28Z",
-      "source_name": "巴哈姆特 GNN",
-      "language": "zh-Hant",
-      "summary": "遊戲廠商 SmileBoom 今日釋出《RPG Developer Bakin（以下簡稱 Bakin）》Ver.2.8（測試版）更新，本次新增了事件面板的插入方式等便於遊戲製作的新功能。此外，《RPG Developer Bakin》參加 Steam 冬季特賣，祭出遊戲本體與 DLC 等相關優惠。 【以下內容為廠商提供資料原文】 新增支援遊戲製作的功能！更新至 Ver.2.8（測試版） 在 Ver.2.8（測試版）中，我",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "evidence": "community",
-      "summary_origin": "publisher_description",
-      "summary_checked_at": "2026-12-22T16:59:11.996744+00:00"
-    },
-    {
-      "title": "《新天上碑》改版「江湖煥新」今日上線 勇闖天界百層、四階遺物登場",
-      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=317287",
-      "published_at": "2026-12-22T10:22:32Z",
-      "source_name": "巴哈姆特 GNN",
-      "language": "zh-Hant",
-      "summary": "由億泰利多媒體代理營運的《新天上碑》今日推出大型改版「江湖煥新」，本次開放天界之塔第 81 至 100 層，帶來天等級寶珠與（天）新避邪、念力上限突破、全新遺物與四階進化、套裝收集圖鑑等內容。 【以下內容為廠商提供資料原文】 天界之塔更新 天界之塔新增第 81 至 100 層，挑戰更高極限！首次通關第 85、90、95 及 100 層，可依序",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "evidence": "community",
-      "summary_origin": "publisher_description",
-      "summary_checked_at": "2026-12-22T16:59:12.622922+00:00"
     }
   ]
 }
