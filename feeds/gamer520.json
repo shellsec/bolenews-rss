@@ -1,9 +1,41 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-26T01:23:44.548895+00:00",
+  "generated_at": "2026-12-26T08:49:26.110424+00:00",
   "source_url": "https://vip.gamers520.com/wp-json/wp/v2/posts?categories=2&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "恶灵附身|豪华中文|移植版|",
+      "original_url": "https://vip.gamers520.com/153120.html",
+      "published_at": "2026-12-25T22:35:55Z",
+      "summary": "玩家将扮演刑警塞巴斯蒂安·卡斯特拉诺斯（Sebastian Castellanos）。在一次前往灯塔精神病院（Beacon Mental Hospital）调查大规模血腥凶杀案的行动中，他与搭档遭到了 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-26T03:17:52Z",
+      "platform": [
+        "switch1"
+      ]
+    },
+    {
+      "title": "幻想三国志1-4|官方中文|移植版|",
+      "original_url": "https://vip.gamers520.com/153099.html",
+      "published_at": "2026-12-25T22:00:54Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-26T03:06:47Z",
+      "platform": [
+        "switch1"
+      ],
+      "summary_checked_at": "2026-12-26T08:49:28.729413+00:00"
+    },
     {
       "title": "猎厨狂欢 美食探险之旅 SEDAP A Culinary|官方中文|本体+1.1.4升补|NSZ|",
       "original_url": "https://vip.gamers520.com/101314.html",
@@ -22,7 +54,7 @@
         "game_update"
       ],
       "version": "1.1.4",
-      "summary_checked_at": "2026-12-26T01:23:47.150484+00:00"
+      "summary_checked_at": "2026-12-26T08:49:29.320709+00:00"
     },
     {
       "title": "网球王子 心跳求生 Tie break ♡ game.The Prince of Tennis: Doki Doki Survival – Eternal Passion! Tie Break Game|官方中文|本体+1.2.1升补|NSP|",
@@ -402,7 +434,7 @@
         "game_update"
       ],
       "version": "1.7.17",
-      "summary_checked_at": "2026-12-26T01:23:47.709508+00:00"
+      "summary_checked_at": "2026-12-26T08:49:29.865062+00:00"
     },
     {
       "title": "百万世界.Million Depth|官方中文|本体+3.1.5升补|NSP|",
@@ -570,7 +602,7 @@
         "game_update"
       ],
       "version": "1.26.71",
-      "summary_checked_at": "2026-12-26T01:23:50.406038+00:00"
+      "summary_checked_at": "2026-12-26T08:49:32.725449+00:00"
     },
     {
       "title": "凯蒂猫 派对乐园 Hello Kitty: Party Land|官方中文|NSP|",
@@ -646,7 +678,7 @@
         "game_update"
       ],
       "version": "1.0.5",
-      "summary_checked_at": "2026-12-26T01:23:49.303482+00:00"
+      "summary_checked_at": "2026-12-26T08:49:31.581631+00:00"
     },
     {
       "title": "又一个僵尸幸存者|官方中文|NSP|",
@@ -1042,7 +1074,7 @@
         "game_update"
       ],
       "version": "1.0.3",
-      "summary_checked_at": "2026-12-26T01:23:48.745690+00:00"
+      "summary_checked_at": "2026-12-26T08:49:30.982361+00:00"
     },
     {
       "title": "生化奇兵2 重制版|官方中文|本体+1.0.3升补|NSP|",
@@ -1062,7 +1094,7 @@
         "game_update"
       ],
       "version": "1.0.3",
-      "summary_checked_at": "2026-12-26T01:23:49.873688+00:00"
+      "summary_checked_at": "2026-12-26T08:49:32.137684+00:00"
     },
     {
       "title": "生化奇兵 重制版 BioShock Remastered|官方中文|本体+1.0.3升补+1DLC|NSP|",
@@ -1498,7 +1530,7 @@
       "platform": [
         "switch1"
       ],
-      "summary_checked_at": "2026-12-26T01:23:48.236654+00:00"
+      "summary_checked_at": "2026-12-26T08:49:30.405784+00:00"
     },
     {
       "title": "星之侵略者 StarVaders|官方中文|本体+1.0.3升补|NSP|",
@@ -1828,46 +1860,6 @@
         "game_update"
       ],
       "version": "1.0.6"
-    },
-    {
-      "title": "卢湖采风 Lou’s Lagoon|官方中文|本体+1.2.1升补+1DLC|NSP|",
-      "original_url": "https://vip.gamers520.com/120972.html",
-      "published_at": "2026-12-01T22:39:43Z",
-      "summary": "Lou’s Lagoon 驾驶你的水上飞机，在热带群岛开启一段探索与建造的冒险！一场毁灭性的风暴席卷了群岛，你需要使用你的“涡流 ”收集材料，重建被摧毁的社区，并揭开卢叔叔神秘失踪的真相。 关于此游戏 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-12-02T03:15:04Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.2.1"
-    },
-    {
-      "title": "无尽幻樱阁 Eternal Palace Sakura|官方中文|本体+1.0.1升补|NSZ|",
-      "original_url": "https://vip.gamers520.com/125435.html",
-      "published_at": "2026-12-01T22:50:22Z",
-      "summary": "磨利刀锋，踏入樱花飞舞的永恒迷宫——“无尽幻樱阁”吧！这里是无法安息的怪物四处徘徊的梦幻迷宫。在不断变化的领域中杀出重围，用奖励道具强化自己！以华丽的战斗与机智策略挑战“高难度内容”的 Rogueli …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-12-02T03:15:00Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.0.1"
     }
   ]
 }

@@ -1,9 +1,22 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-26T01:23:41.843849+00:00",
+  "generated_at": "2026-12-26T08:49:22.546426+00:00",
   "source_url": "https://gnn.gamer.com.tw/rss.xml",
   "items": [
+    {
+      "title": "《傳說對決》公開 2027 年賽事規劃 將舉辦全新賽事並參加東南亞運動會、邀請《王者榮耀》國際版戰隊同台競技",
+      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=317489",
+      "published_at": "2026-12-26T05:17:36Z",
+      "source_name": "巴哈姆特 GNN",
+      "language": "zh-Hant",
+      "summary": "今日於 AIC 國際錦標賽（AoV International Championship，AIC）總決賽曼谷開幕日，揭曉《傳說對決》2027 電競藍圖。此次公告，接續在長達一年、由社群共同參與的十週年慶祝活動之後發布，為《Garena 傳說對決》電競揭開全新篇章。 官方表示，《Garena....",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "evidence": "community",
+      "summary_origin": "publisher_feed_excerpt"
+    },
     {
       "title": "《傳說對決》AIC 2026 GCS 最後希望 ANK 賽前訪談 分享團隊磨合轉變與迎戰強敵備戰狀態",
       "original_url": "https://gnn.gamer.com.tw/detail.php?sn=317488",
@@ -1311,19 +1324,6 @@
       "evidence": "community",
       "summary_origin": "publisher_description",
       "summary_checked_at": "2026-12-22T16:59:12.622922+00:00"
-    },
-    {
-      "title": "SQUARE ENIX 佳節優惠活動第一彈即日登場 多款《Final Fantasy》系列作品優惠促銷",
-      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=317286",
-      "published_at": "2026-12-22T10:15:33Z",
-      "source_name": "巴哈姆特 GNN",
-      "language": "zh-Hant",
-      "summary": "SQUARE ENIX 宣布，自己日起舉辦「SQUARE ENIX 佳節優惠活動 第一彈」。 在本次優惠活動中，不僅有《Final Fantasy VII 重生》打 一五折， 還有《Final Fantasy VII 重製版 Intergrade》、《Final Fantasy ....",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "evidence": "community",
-      "summary_origin": "publisher_feed_excerpt"
     }
   ]
 }

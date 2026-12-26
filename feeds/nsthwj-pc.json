@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-26T01:24:19.082630+00:00",
+  "generated_at": "2026-12-26T08:50:34.136612+00:00",
   "source_url": "https://nsthwj.cn/pc",
   "items": [
     {
@@ -23,7 +23,161 @@
       "category": "discovery",
       "download_status": "not_verified",
       "version": "v0.7.6",
-      "updated_at": "2026-12-25T00:00:00+08:00",
+      "updated_at": "2026-12-26T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "292b7988e624de17c52f1d5fcc5becd15230afcf81fa10686329dd8a0b6138f4",
+      "title": "卡比的驭天飞行者|Kirby Air Riders",
+      "original_url": "https://nsthwj.cn/game/pc/139072",
+      "source_name": "NS头号玩家 PC",
+      "summary": "樱井政博执导 Switch 2 独占新作《卡比的驭天飞行者》PC 原生静态重编译版（kar-recomp v0.2.1），无需模拟器，默认官方简体中文与简中移植菜单，畅玩极速飞天竞速与城市试炼大乱斗。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "kar-recomp v0.2.1（Ver.1.7.0）",
+      "updated_at": "2026-12-26T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "8e3a6fac39ef140b456636df06b13e5571a28f1ac4f968d590e89102477e0988",
+      "title": "隐藏真探|Once,in Times of Chaos",
+      "original_url": "https://nsthwj.cn/game/pc/139071",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《隐藏真探》是一款民国谍战题材的全动态真人互动影游，你将成为特工“胡杨”，亲历20世纪二十年代那段波诡云谲的民国传奇。在这个谎言与真相交织的棋局中，你能否揭开关于你自己身世的谜题，拯救你所珍视的一切？你会为了家国放弃挚爱，还是为了守护背叛信仰？破晓之前，由你拨开历史的隐藏，探寻时代的真理！",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Steam完整版",
+      "updated_at": "2026-12-26T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "280cab910524a2d6c10ff86b7318d4d25cb3800a19e7e6d583d695fe0f545f4e",
+      "title": "异度神剑X：终极版|Xenoblade Chronicles X: Definitive Edition",
+      "original_url": "https://nsthwj.cn/game/pc/139070",
+      "source_name": "NS头号玩家 PC",
+      "summary": "Switch 科幻开放世界神作《异度神剑X：终极版》PC 原生静态重编译版（XCX Recomp v0.1.22），无需模拟器，默认官方简体中文与简中移植菜单，驾驶机偶无缝探索未知行星米拉。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "XCX Recomp v0.1.22（v2.0.0）",
+      "updated_at": "2026-12-26T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "11703ae1deccca517217b0cad167c54e41bf085e51a959850f879c87028f6e95",
+      "title": "初音未来：歌姬计划 超级混音版+|Hatsune Miku: Project DIVA Mega Mix+",
+      "original_url": "https://nsthwj.cn/game/pc/139069",
+      "source_name": "NS头号玩家 PC",
+      "summary": "初音未来主演的节奏游戏最新作《初音未来 Project DIVA MEGA39's+》于Steam登场！ “Project DIVA”系列的集大成之作在升级之后重新回归。 本作收录了超过170首初音未来历史上的名曲！ 并收录有400多个模型（服装）。 此外，本作的3DPV可以在“Future Tone原版”以及“动画画风”中进行切换。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Steam完整版",
+      "updated_at": "2026-12-26T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "fc5775bfc56313d9d3f21b01fb0537a809412395c14677052390fdf3f6cd9204",
+      "title": "最终幻想13：雷霆归来|Lightning Returns: Final Fantasy XIII",
+      "original_url": "https://nsthwj.cn/game/pc/139068",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《最终幻想13：雷霆归来》（Lightning Returns: Final Fantasy XIII）是《最终幻想13》三部曲的史诗终章。世界仅剩十三天即将走向终结，苏醒的解放者“雷霆”将在自由穿梭的四片开放大陆中，通过高度自由的装扮切换与即时动作战斗系统拯救人类灵魂。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "3DM简中整合版",
+      "updated_at": "2026-12-26T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "65b6d552f1232cf72d06250be0045349298903aed4d569a047452f6d2473dc88",
+      "title": "勇者斗恶龙4：被引导的人们|Dragon Quest IV: Chapters of the Chosen",
+      "original_url": "https://nsthwj.cn/game/pc/139067",
+      "source_name": "NS头号玩家 PC",
+      "summary": "国民级经典 RPG《勇者斗恶龙4：被引导的人们》PC 原生重编译版（DQIV-Recompiled v1.4A），无需模拟器，默认简体中文，支持宽屏、最高 4 倍战斗速度、随时快速存档与完整队伍对话。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "DQIV-Recompiled v1.4A（PC原生重编译）",
+      "updated_at": "2026-12-26T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "1e1eaa819a25bfd14b124bfd5586215065303195a3d1b1ed0fbd315c5537ddad",
+      "title": "旅途守望者|Waywardens",
+      "original_url": "https://nsthwj.cn/game/pc/139066",
+      "source_name": "NS头号玩家 PC",
+      "summary": "在这款黑暗奇幻战术肉鸽卡牌游戏中，率领三名英雄共用一副牌组。每张牌既能发动行动，也能用于国际象棋式的移动。看穿敌人的攻击，打乱他们的阵形，将一手险牌化为制胜之计。组建你的队伍，踏上危机四伏的旅途。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27380937",
+      "updated_at": "2026-12-26T00:00:00+08:00",
       "update_date_precision": "day"
     },
     {
@@ -1313,7 +1467,7 @@
       "version": "Build.23856004",
       "updated_at": "2026-12-18T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-26T01:24:21.124854+00:00"
+      "summary_checked_at": "2026-12-26T08:50:35.779293+00:00"
     },
     {
       "id": "7d80afb7537767195c9e70ce022cce90435001d724568274774b41dfc27e6c05",
@@ -2061,160 +2215,6 @@
       "download_status": "not_verified",
       "version": "Build.27292646",
       "updated_at": "2026-12-13T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "8d9533f2a3565fe6301c25091611308253e5eaeeea4ec51f5b7046747563ff63",
-      "title": "魔王城物语|Demon Castle Story",
-      "original_url": "https://nsthwj.cn/game/pc/138783",
-      "source_name": "NS头号玩家 PC",
-      "summary": "建造魔王城的迷宫模拟经营游戏",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.21810923",
-      "updated_at": "2026-12-13T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "969d6898bb6197695d2624741fddcf995c6c3b42ff1dc4dfa70fa889f8d66af3",
-      "title": "元素命运|Elements Destiny",
-      "original_url": "https://nsthwj.cn/game/pc/138784",
-      "source_name": "NS头号玩家 PC",
-      "summary": "Unleash the power of the elements and face your destiny. Elements Destiny is a 2D fantasy RPG with pixelated retro visuals. Embark on an emotional journey and experience a deep story, challenging turn-based combat, handcrafted artwork, and…",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27258478",
-      "updated_at": "2026-12-13T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "9bd7908bfc1b4ad347dbe12846dc755339018b15c664834e7a482aa795bc33a6",
-      "title": "余烬列车|Ember Express",
-      "original_url": "https://nsthwj.cn/game/pc/138782",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《余烬列车》是一款科幻主题的轻百合叙事冒险游戏。在人类即将走向寰宇的新世纪，你作为新晋的研究员进入巨型企业COSMIC，在挖掘「ember」事件真相的过程中，与那位看似陌生的上司，共同重启一段被尘封的记忆。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27284980",
-      "updated_at": "2026-12-13T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "356fa7be0f52f84a7c9f6939c51ed71951b899572e84447fe3fc2eac3e222baf",
-      "title": "最终幻想：共鸣（PC 原生正式版）|FINAL FANTASY RESONANCE",
-      "original_url": "https://nsthwj.cn/game/pc/137894",
-      "source_name": "NS头号玩家 PC",
-      "summary": "【2026-12-12 重大升级：由旧版 Switch 模拟器整合版全面升级为真正的 PC 原生正式版！】如果“FINAL FANTASY”一直以像素风格持续进化…… 本作是以此为概念，并以崭新像素风格描绘的“FINAL FANTASY”系列最新作品。 除了围绕“水晶”展开的故事，以及回合制指令战斗与能力更换等系列经典要素外，亦收录了丰富多样的反复游玩内容。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.24250053（PC原生正式版｜官方简体中文）",
-      "updated_at": "2026-12-12T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "9ddb16b532a264e4bb1c0a15c45865dd93f038c1db9f2a031ff07bafb1460834",
-      "title": "血统|The Bloodline",
-      "original_url": "https://nsthwj.cn/game/pc/138776",
-      "source_name": "NS头号玩家 PC",
-      "summary": "一款高自由度的开放世界冒险RPG，你想怎么玩，就可以怎么玩。在几大王国之间进行斡旋，探索危机四伏的荒野，制作和使用各种装备与魔法，规划自己的冒险策略，为即将到来的灾厄做好准备……",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.26927441",
-      "updated_at": "2026-12-12T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "307344c737702423b30b241b21764e56fecedd2cb224f08dca62785573ae8046",
-      "title": "漫威vs卡普空格斗合集：经典街机|MARVEL vs. CAPCOM Fighting Collection",
-      "original_url": "https://nsthwj.cn/game/pc/138775",
-      "source_name": "NS头号玩家 PC",
-      "summary": "传奇的英雄对战，再度揭幕！畅玩席卷游戏中心的7款MARVEL与CAPCOM合作作品！除了《X-MEN CHILDREN OF THE ATOM》、《MARVEL vs. CAPCOM CLASH OF SUPER HEROES》等对战格斗游戏外，还收录横向动作名作《THE PUNISHER》！集合了一系列能够令您回味当时的狂热之作品！",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v1.0.0.4",
-      "updated_at": "2026-12-12T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "2b31bdc58e4bf8a12088bcb3b7048cf88771f96ad235cbfa089241405d697c96",
-      "title": "最终幻想8：重制版|Final Fantasy VIII Remastered",
-      "original_url": "https://nsthwj.cn/game/pc/138774",
-      "source_name": "NS头号玩家 PC",
-      "summary": "超级热门角色扮演游戏《最终幻想8》回来了！这款Steam®版本拥有全新的图形增强和一系列可定制游戏体验的选项。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "",
-      "updated_at": "2026-12-12T00:00:00+08:00",
       "update_date_precision": "day"
     }
   ]

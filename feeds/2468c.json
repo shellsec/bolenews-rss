@@ -1,9 +1,163 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-26T01:23:39.809350+00:00",
+  "generated_at": "2026-12-26T08:49:20.305797+00:00",
   "source_url": "https://2468c.com/wp-json/wp/v2/posts?categories=53,65,111,112,141,146,147&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "绝地潜兵 2 Helldivers 2",
+      "original_url": "https://2468c.com/122900.html",
+      "published_at": "2026-12-26T02:16:29Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-26T02:16:29Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5",
+      "summary_checked_at": "2026-12-26T08:49:22.361735+00:00"
+    },
+    {
+      "title": "狂飙计划 Project Motor Racing",
+      "original_url": "https://2468c.com/122902.html",
+      "published_at": "2026-12-26T02:16:29Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-26T02:16:29Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "方程式传奇.Formula Legends",
+      "original_url": "https://2468c.com/122905.html",
+      "published_at": "2026-12-26T02:16:29Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-26T02:16:29Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "UFL",
+      "original_url": "https://2468c.com/122908.html",
+      "published_at": "2026-12-26T02:16:29Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-26T02:16:29Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "哈利·波特：魁地奇锦标赛 Harry Potter Quidditch Champions",
+      "original_url": "https://2468c.com/122910.html",
+      "published_at": "2026-12-26T02:16:28Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-26T02:16:28Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "海绵宝宝：宇宙摇摆 Spongebob SquarePants The Cosmic Shake",
+      "original_url": "https://2468c.com/122912.html",
+      "published_at": "2026-12-26T02:16:28Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-26T02:16:28Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "宇宙不意打 VRS C-Smash VRS",
+      "original_url": "https://2468c.com/122914.html",
+      "published_at": "2026-12-26T02:16:28Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-26T02:16:28Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "幻音骑士 Synth Riders",
+      "original_url": "https://2468c.com/122916.html",
+      "published_at": "2026-12-26T02:16:24Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-26T02:16:24Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "方程式传奇.Formula Legends",
+      "original_url": "https://2468c.com/103186.html",
+      "published_at": "2025-11-30T17:01:08Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-26T01:36:35Z",
+      "platform": [
+        "ps4"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
     {
       "title": "汤姆克兰西：全境封锁 Tom Clancy’s The Division",
       "original_url": "https://2468c.com/122898.html",
@@ -1587,164 +1741,6 @@
       "category": "hot",
       "source_name": "奥德彪计划 PS4 / PS5",
       "summary_checked_at": "2026-12-17T13:31:33.786431+00:00"
-    },
-    {
-      "title": "梦工厂 驯龙高手：九界龙族传说 DreamWorks Dragons Legends of The Nine Realms",
-      "original_url": "https://2468c.com/122733.html",
-      "published_at": "2026-12-17T02:05:32Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-17T02:05:32Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-12-17T19:08:17.852361+00:00"
-    },
-    {
-      "title": "虚时异境：迷离时空 DYSCHRONIA Chronos Alternate",
-      "original_url": "https://2468c.com/122735.html",
-      "published_at": "2026-12-17T02:05:32Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-17T02:05:32Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-12-17T22:55:02.080627+00:00"
-    },
-    {
-      "title": "恶神 Lempo",
-      "original_url": "https://2468c.com/122737.html",
-      "published_at": "2026-12-17T02:05:32Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-17T02:05:32Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "精灵机弗烈利特 Divine Dynamo Flamefrit",
-      "original_url": "https://2468c.com/122739.html",
-      "published_at": "2026-12-17T02:05:32Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-17T02:05:32Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "生化奇兵 2：传承版 Bioshock 2 Legacy Edition",
-      "original_url": "https://2468c.com/122743.html",
-      "published_at": "2026-12-17T02:05:11Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-17T02:05:11Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "咚奇刚：蕉力全开 Donkey Kong Bananza",
-      "original_url": "https://2468c.com/122596.html",
-      "published_at": "2026-12-16T00:00:38Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-16T00:44:23Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-12-16T06:40:35.495527+00:00"
-    },
-    {
-      "title": "塞尔达传说：王国之泪 The Legend of Zelda: Tears of the Kingdom",
-      "original_url": "https://2468c.com/122719.html",
-      "published_at": "2026-12-16T00:39:43Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-16T00:39:43Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-12-16T18:08:24.795353+00:00"
-    },
-    {
-      "title": "塞尔达传说：旷野之息 The Legend of Zelda: Breath of the Wild",
-      "original_url": "https://2468c.com/122721.html",
-      "published_at": "2026-12-16T00:39:43Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-16T00:39:43Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-12-17T00:22:40.984009+00:00"
-    },
-    {
-      "title": "火焰纹章：万缕千丝 Fire Emblem: Fortune’s Weave",
-      "original_url": "https://2468c.com/122723.html",
-      "published_at": "2026-12-16T00:39:43Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-16T00:39:43Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
     }
   ]
 }
