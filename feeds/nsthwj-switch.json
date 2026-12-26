@@ -1,9 +1,32 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-26T15:46:52.382398+00:00",
+  "generated_at": "2026-12-26T20:13:38.338797+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
+    {
+      "id": "c72273eb5bc9965f6f1d145937df048496098fba9db6cfaf4de2dc3b659ce4c6",
+      "title": "咚奇刚：蕉力全开|Donkey Kong Bananza中文",
+      "original_url": "https://nsthwj.cn/game/switch/138815",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "《咚奇刚 蕉力全开》设定为大金刚王国掀起淘金热，主角需要挖掘宝石钻石并与怪兽战斗。 咚奇刚进入奇妙的地下世界勇往直前！喜欢香蕉，有点糊涂了。“咚奇刚”将以压倒性的力量破坏敌人和地形，在未知的世界展开大冒险！ 被卷入大风之中，回过神来，发现自己身处陌生的地下世界。咚奇刚和在那里遇到的少女“宝琳”一起，传说“什么愿望都能…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：3.2.0",
+      "updated_at": "2026-12-27T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-26T20:13:39.851667+00:00"
+    },
     {
       "id": "77cfba1e9608a7d777363cdf22b43b4f7048b6500577b6f45e819442906becda",
       "title": "幻想三国志4|Fantasia Sango 4中文",
@@ -95,6 +118,29 @@
       "updated_at": "2026-12-26T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-26T08:50:33.074986+00:00"
+    },
+    {
+      "id": "68755d0eb895390e2fe720622870d33ae501e3831dfe9bd69d8a61c8d1c70076",
+      "title": "忍者龙剑传2|Ninja Gaiden II中文",
+      "original_url": "https://nsthwj.cn/game/switch/139073",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 NG2 Recompiled 进入游戏 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.1.41",
+      "updated_at": "2026-12-26T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-26T20:13:40.798686+00:00"
     },
     {
       "id": "fb728e1426372a9029655f6ac5255f755ec777a2a134fd7ba8c1606e31495abe",
@@ -193,7 +239,7 @@
     },
     {
       "id": "5b8bc78c4ef11c491f3d057e5513fec2564db572f531f110159702b49bd5f04c",
-      "title": "神奇蜘蛛侠|The Amazing Spider-Man中文",
+      "title": "超凡蜘蛛侠2|神奇蜘蛛侠|The Amazing Spider-Man中文",
       "original_url": "https://nsthwj.cn/game/switch/139059",
       "source_name": "NS头号玩家 SWITCH",
       "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
@@ -212,7 +258,7 @@
       "version": "最新版本：1.0.0",
       "updated_at": "2026-12-25T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-25T14:56:25.180608+00:00"
+      "summary_checked_at": "2026-12-26T20:13:41.796308+00:00"
     },
     {
       "id": "c389b307febea69f8b7b9a2cfbf83470d4efd1828513388b61b9625272b449d8",
@@ -1618,29 +1664,6 @@
       "summary_checked_at": "2026-12-15T12:52:54.595606+00:00"
     },
     {
-      "id": "c72273eb5bc9965f6f1d145937df048496098fba9db6cfaf4de2dc3b659ce4c6",
-      "title": "咚奇刚：蕉力全开|Donkey Kong Bananza中文",
-      "original_url": "https://nsthwj.cn/game/switch/138815",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.1.5",
-      "updated_at": "2026-12-15T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-16T06:41:13.976248+00:00"
-    },
-    {
       "id": "ffc54e047869ee434332168b718e2db70f22d53c349a47d9787208bce0373e37",
       "title": "月之彼方再会之时|在月之彼岸邂逅|月の彼方で逢いましょう中文",
       "original_url": "https://nsthwj.cn/game/switch/138816",
@@ -2283,29 +2306,6 @@
       "updated_at": "2026-12-12T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-12T19:56:23.230538+00:00"
-    },
-    {
-      "id": "53154363299a3d866dc948fdf20d947ee897a91bf7e25d8f7dd1283a4c07fb91",
-      "title": "东方红辉心|Touhou: Scarlet Curiosity中文",
-      "original_url": "https://nsthwj.cn/game/switch/138762",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "东方 Project“东方红辉心” Nintendo Switch™ 全新登场！ 冒险幻想乡，揭开异变之谜。 吸血鬼大小姐蕾米莉亚·斯卡雷特 与她的侍从十六夜咲夜，为了追查巨大怪物的传闻，展开了在幻想乡的冒险旅程…… 轻快的动作感和丰富技能，让你爽快地扫荡敌人！爽快 3D 弹幕动作角色扮演游戏。 ● 关于本游戏 居住…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-11T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-11T10:26:38.658690+00:00"
     }
   ]
 }

@@ -1,9 +1,32 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-26T15:46:57.897512+00:00",
+  "generated_at": "2026-12-26T20:13:44.536545+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
+    {
+      "id": "c72273eb5bc9965f6f1d145937df048496098fba9db6cfaf4de2dc3b659ce4c6",
+      "title": "咚奇刚：蕉力全开|Donkey Kong Bananza中文",
+      "original_url": "https://nsthwj.cn/game/switch/138815",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "《咚奇刚 蕉力全开》设定为大金刚王国掀起淘金热，主角需要挖掘宝石钻石并与怪兽战斗。 咚奇刚进入奇妙的地下世界勇往直前！喜欢香蕉，有点糊涂了。“咚奇刚”将以压倒性的力量破坏敌人和地形，在未知的世界展开大冒险！ 被卷入大风之中，回过神来，发现自己身处陌生的地下世界。咚奇刚和在那里遇到的少女“宝琳”一起，传说“什么愿望都能…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：3.2.0",
+      "updated_at": "2026-12-27T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-26T20:13:39.851667+00:00"
+    },
     {
       "id": "77cfba1e9608a7d777363cdf22b43b4f7048b6500577b6f45e819442906becda",
       "title": "幻想三国志4|Fantasia Sango 4中文",
@@ -95,6 +118,29 @@
       "updated_at": "2026-12-26T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-26T08:50:33.074986+00:00"
+    },
+    {
+      "id": "68755d0eb895390e2fe720622870d33ae501e3831dfe9bd69d8a61c8d1c70076",
+      "title": "忍者龙剑传2|Ninja Gaiden II中文",
+      "original_url": "https://nsthwj.cn/game/switch/139073",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 NG2 Recompiled 进入游戏 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.1.41",
+      "updated_at": "2026-12-26T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-26T20:13:40.798686+00:00"
     },
     {
       "id": "b970beb9de3e7dcc55c57bec75477bea7d12b250fce5b8622b83d662c912a9e8",
@@ -369,7 +415,7 @@
     },
     {
       "id": "5b8bc78c4ef11c491f3d057e5513fec2564db572f531f110159702b49bd5f04c",
-      "title": "神奇蜘蛛侠|The Amazing Spider-Man中文",
+      "title": "超凡蜘蛛侠2|神奇蜘蛛侠|The Amazing Spider-Man中文",
       "original_url": "https://nsthwj.cn/game/switch/139059",
       "source_name": "NS头号玩家 SWITCH",
       "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
@@ -388,7 +434,7 @@
       "version": "最新版本：1.0.0",
       "updated_at": "2026-12-25T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-25T14:56:25.180608+00:00"
+      "summary_checked_at": "2026-12-26T20:13:41.796308+00:00"
     },
     {
       "id": "e2f75c413d1a566733ab0ee75d76839fa06a61388c4ca308c5550066523b9f2e",
@@ -1477,52 +1523,6 @@
       "summary_checked_at": "2026-12-21T19:16:05.058378+00:00"
     },
     {
-      "id": "d81d038db4c4e510a40333a90fbbeb5be26aef26eb00687328c04839a7d317a3",
-      "title": "三国群英传5|Sānguó Qúnyīng Zhuán V中文",
-      "original_url": "https://nsthwj.cn/game/switch/137651",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "《三国群英传Ⅴ》是由宇峻奥汀研发的一款即时战略类游戏，也是三国群英传系列的第五部作品 。 玩家在游戏中将扮演三国时期的君主，调兵遣将、攻城掠池。画面清晰度全面升级至1024*768分辨率，并实现千人同屏的超大型战役。 游戏特色： 1. 猛将强人，军师谋士皆可扮演 拥有800余名三国武将，无论是猛将强人，或是军师谋士，…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-22T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-21T19:16:06.130741+00:00"
-    },
-    {
-      "id": "d6426fc5836407ecbc221f1c2efdb8956e04ff10cd56a457fe9469e37a4dba7c",
-      "title": "三国群英传4|Sānguó Qúnyīng Zhuán IV中文",
-      "original_url": "https://nsthwj.cn/game/switch/137650",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "《三国群英传IV》是由奥汀科技研发的一款即时战略类游戏，是三国群英传系列的第四作。玩家将在游戏中重历三国时代，指挥武将驰骋于华夏神州大地之上，征战于天南地北之间，平定乱世，以一统中原为目标，最终建立属于自己的英雄事业。 游戏特色： 1. 内政系统即时演算，文官智力大有所用 游戏整体即时化，在内政上也进行了全面的调整。…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-22T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-21T19:16:07.528665+00:00"
-    },
-    {
       "id": "99815e58b19a3db1dc924681a62d66f834e43cf2e49f3e9f227ee421fa958c89",
       "title": "血色铁轨|Blood Rails",
       "original_url": "https://nsthwj.cn/game/pc/139006",
@@ -1545,11 +1545,11 @@
       "update_date_precision": "day"
     },
     {
-      "id": "3ad6f4c0d59c99aa9cf407cb10811489a3d7adc9e65339fe417185e0ea669099",
-      "title": "三国群英传3|Heroes of the Three Kingdoms 3中文",
-      "original_url": "https://nsthwj.cn/game/switch/137649",
+      "id": "d81d038db4c4e510a40333a90fbbeb5be26aef26eb00687328c04839a7d317a3",
+      "title": "三国群英传5|Sānguó Qúnyīng Zhuán V中文",
+      "original_url": "https://nsthwj.cn/game/switch/137651",
       "source_name": "NS头号玩家 SWITCH",
-      "summary": "《三国群英传Ⅲ》是三国群英传系列第三部作品。游戏拥有壮丽的战争场面，战争兵数最多可增加到800人，且战斗受不同地形影响。画面镜头可自行调整，方便玩家调兵遣将。 游戏特色： 1. 丰富的历史事件增加人文色彩 游戏中除了原本精彩的战争内容外，更增添了一分丰富的人文色彩。新加入的历史故事模式，让游戏更有活力、使玩家更能陶醉…",
+      "summary": "《三国群英传Ⅴ》是由宇峻奥汀研发的一款即时战略类游戏，也是三国群英传系列的第五部作品 。 玩家在游戏中将扮演三国时期的君主，调兵遣将、攻城掠池。画面清晰度全面升级至1024*768分辨率，并实现千人同屏的超大型战役。 游戏特色： 1. 猛将强人，军师谋士皆可扮演 拥有800余名三国武将，无论是猛将强人，或是军师谋士，…",
       "summary_origin": "publisher_description",
       "content": "",
       "image_url": "",
@@ -1565,7 +1565,7 @@
       "version": "最新版本：1.0.0",
       "updated_at": "2026-12-22T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-21T19:16:08.844540+00:00"
+      "summary_checked_at": "2026-12-21T19:16:06.130741+00:00"
     },
     {
       "id": "b86a029aad9271b2c6aed85fa90f7094ba0f00715747e662c4859495c13c698a",
