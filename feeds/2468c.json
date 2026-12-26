@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-26T20:13:11.461512+00:00",
+  "generated_at": "2026-12-26T23:47:52.504392+00:00",
   "source_url": "https://2468c.com/wp-json/wp/v2/posts?categories=53,65,111,112,141,146,147&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
     {
@@ -73,7 +73,8 @@
         "ps5"
       ],
       "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
+      "source_name": "奥德彪计划 PS4 / PS5",
+      "summary_checked_at": "2026-12-26T23:47:54.604954+00:00"
     },
     {
       "title": "哈利·波特：魁地奇锦标赛 Harry Potter Quidditch Champions",
