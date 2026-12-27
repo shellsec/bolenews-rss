@@ -1,9 +1,22 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-26T23:47:54.837846+00:00",
+  "generated_at": "2026-12-27T06:04:33.310882+00:00",
   "source_url": "https://gnn.gamer.com.tw/rss.xml",
   "items": [
+    {
+      "title": "《傳說對決》AIC 2026 FPL 與 TEN 決戰爭奪總決賽門票、GCS 隊伍 ANK 將於晚間迎戰勝隊",
+      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=317493",
+      "published_at": "2026-12-27T03:33:43Z",
+      "source_name": "巴哈姆特 GNN",
+      "language": "zh-Hant",
+      "summary": "《Garena 傳說對決》2026 國際錦標賽（AIC 2026）今日（12 月 27 日）將於泰國曼谷 IMPACT Arena 迎來最終決戰。昨日勝部決賽，GCS 最後希望 ANK Gaming（ANK）以 4：3 驚險擊敗 FPT Polytechnic（FPL），率先晉級總決賽；敗部對決則由 Tenac....",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "evidence": "community",
+      "summary_origin": "publisher_feed_excerpt"
+    },
     {
       "title": "《傳說對決》AIC 2026 四強賽上演泰國 RPL 賽區內戰、TEN 4：1 逆轉 BRU 明日敗部決賽迎戰 FPL",
       "original_url": "https://gnn.gamer.com.tw/detail.php?sn=317492",
@@ -1308,20 +1321,6 @@
       "evidence": "community",
       "summary_origin": "publisher_description",
       "summary_checked_at": "2026-12-22T16:59:10.768334+00:00"
-    },
-    {
-      "title": "《魔女：終末旅途》推出大型更新 帶來四位新魔女等內容",
-      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=317290",
-      "published_at": "2026-12-22T10:39:31Z",
-      "source_name": "巴哈姆特 GNN",
-      "language": "zh-Hant",
-      "summary": "MeowAlive 旗下支援多人連線的卡牌 Roguelite《魔女：終末旅途》推出大型更新，帶來四位新魔女、兩套新卡包、重新設計的主選單與全新的劇情演出方式，既有卡包也增添了多項新內容。 【以下內容為廠商提供資料原文】 本次更新內容 四位新魔女登場 魔王・罪業原體 以累積「罪業」層數作戰。層數越高，傷害越大，一旦判定成功，就能直",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "evidence": "community",
-      "summary_origin": "publisher_description",
-      "summary_checked_at": "2026-12-22T16:59:11.393980+00:00"
     }
   ]
 }

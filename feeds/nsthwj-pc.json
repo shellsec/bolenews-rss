@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-26T23:48:29.276533+00:00",
+  "generated_at": "2026-12-27T06:05:23.213250+00:00",
   "source_url": "https://nsthwj.cn/pc",
   "items": [
     {
@@ -23,7 +23,161 @@
       "category": "discovery",
       "download_status": "not_verified",
       "version": "v0.7.6",
-      "updated_at": "2026-12-26T00:00:00+08:00",
+      "updated_at": "2026-12-27T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "70140153a91546c155f528715569de4120f32cf291271f88ff05233295229eb4",
+      "title": "任天堂明星大乱斗 特别版|Super Smash Bros. Ultimate",
+      "original_url": "https://nsthwj.cn/game/pc/139083",
+      "source_name": "NS头号玩家 PC",
+      "summary": "任天堂全明星格斗乱斗神作《任天堂明星大乱斗 特别版》PC 原生静态重编译版（v0.0.3，含 v13.0.4 与全 DLC 斗士及场景），无需模拟器，默认官方简体中文与 F1 简中配置界面，60帧爽快开打。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "OpenSmash-Ultimate v0.0.3（v13.0.4+全DLC）",
+      "updated_at": "2026-12-27T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "8fff83a34cc1194a5d66f0739438dbffbfa0bec5b952feaba2ec0258409431b3",
+      "title": "宝可梦传说 Z-A|Pokémon Legends: Z-A",
+      "original_url": "https://nsthwj.cn/game/pc/139082",
+      "source_name": "NS头号玩家 PC",
+      "summary": "宝可梦系列重磅新作《宝可梦传说 Z-A》PC 原生静态重编译版（v0.1.30，整合 v2.0.2 与《超次元爆涌》扩展），无需模拟器，预置中文启动页与官方简体中文，畅游密阿雷市都市冒险与超级进化即时对战。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "ZA Recomp v0.1.30（v2.0.2+超次元爆涌）",
+      "updated_at": "2026-12-27T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "18f3e41154419cb07d05dcad18363b9942bcd44898ef47bbaf7974ceb26ad7cb",
+      "title": "星际火狐|Star Fox",
+      "original_url": "https://nsthwj.cn/game/pc/139081",
+      "source_name": "NS头号玩家 PC",
+      "summary": "Nintendo Switch 2 独占科幻空战射击新作《星际火狐》PC 原生静态重编译版（SpaceAnimalsRecomp v1.1.0），无需模拟器，默认官方简体中文与 60 帧高画质，重燃莱拉特星系热血空战。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "SpaceAnimalsRecomp v1.1.0（v2.0.0）",
+      "updated_at": "2026-12-27T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "be55e4022fbde6bf2d05b04594b51df727b795a554e870f258f289c15a46c363",
+      "title": "[Xbox移植]战争机器2|Gears of War 2",
+      "original_url": "https://nsthwj.cn/game/pc/139080",
+      "source_name": "NS头号玩家 PC",
+      "summary": "Xbox 360 殿堂级第三人称射击神作《战争机器2》PC 原生静态重编译版（v0.3.7），无需模拟器，支持 F10 简中设置菜单自由调 1440p/4K 与 60+ 高帧率、原生键鼠与手柄操作，官方繁体中文。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "gears-of-war-2-pc-port v0.3.7（PC原生重编译）",
+      "updated_at": "2026-12-27T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "875ebc94e8c8eaf7598b600bc3d4c249c58c1c455e5fd55f1fec2100d07d2608",
+      "title": "统一指挥2|Unity of Command II",
+      "original_url": "https://nsthwj.cn/game/pc/139079",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《统一指挥II》是迄今最受好评的战略游戏之一的续集，一名游戏评论家甚至称之为电脑战争游戏的“完美入门作品”。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "全DLC完整版",
+      "updated_at": "2026-12-27T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "5c17fbbc8f54d75feeb368096e5d39d091f57eaaa3948b6c08277accd2eb0f47",
+      "title": "日本巴士模拟器|JAPAN BUS SIMULATOR",
+      "original_url": "https://nsthwj.cn/game/pc/139078",
+      "source_name": "NS头号玩家 PC",
+      "summary": "因慢性病无法考取驾照的开发者，怀着“要是能开公交车就好了”的心情制作的公交驾驶与经营游戏。可以自己规划线路并亲自驾驶。这不是超硬核模拟，建议先看看视频再决定。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.26774185",
+      "updated_at": "2026-12-27T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "d6ea25b4d96a0d267d999edf7fcf8ba2c6740bfe50fcd1cc684c33de7eb67086",
+      "title": "YGGDRA：遗物之路|YGGDRA: Path of Relics",
+      "original_url": "https://nsthwj.cn/game/pc/139077",
+      "source_name": "NS头号玩家 PC",
+      "summary": "世界树惨遭腐化，九大界域岌岌可危。在融合北欧神话与肉鸽牌组构筑的《YGGDRA：遗物之路》中，召集各具特色的瓦尔基里战士组建专属牌组，向世界树之心进发，以精妙策略阻止末日浩劫。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27501815",
+      "updated_at": "2026-12-27T00:00:00+08:00",
       "update_date_precision": "day"
     },
     {
@@ -1467,7 +1621,7 @@
       "version": "Build.23856004",
       "updated_at": "2026-12-18T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-26T23:48:31.491604+00:00"
+      "summary_checked_at": "2026-12-27T06:05:44.862760+00:00"
     },
     {
       "id": "7d80afb7537767195c9e70ce022cce90435001d724568274774b41dfc27e6c05",
@@ -2061,160 +2215,6 @@
       "download_status": "not_verified",
       "version": "Build.24802567",
       "updated_at": "2026-12-14T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "861776b8dfe5c4d3a37e94c4cf2e3e6aaecde4f52d25227554b306a70f59734f",
-      "title": "废土寻猫记|A Wasteland Full of Cats",
-      "original_url": "https://nsthwj.cn/game/pc/138794",
-      "source_name": "NS头号玩家 PC",
-      "summary": "踏上温馨的开放世界寻物之旅，在受《Fallout》启发的世界中进行探险。你可以解救佛菲欧失踪的朋友们、寻访废土经典地点、和同伴组队同行，还能通过哔哔猫咪解开谜团——逐个击破，一次专注一只猫咪。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27330039",
-      "updated_at": "2026-12-14T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "7455f4bbe0b7fcd9212d57eac8fc5d5abea446114331fa5726bd2a459dfd62fc",
-      "title": "数据中心大亨|Data Center Tycoon",
-      "original_url": "https://nsthwj.cn/game/pc/138793",
-      "source_name": "NS头号玩家 PC",
-      "summary": "打造属于你自己的数据中心，从车库里的一个机柜，到摆满尖端硬件的大厅。亲手布置电力、冷却和网络，保持机器运转，开发产品、挖掘加密货币、推出自己的 AI 平台，或出租算力。可单人游玩，也可与最多三位好友在线合作。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27299738",
-      "updated_at": "2026-12-14T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "b966687a95298edf4ee506ab1ff868b2d258631db0db94284bf11e88a0d56860",
-      "title": "电影院大亨|Cinema Tycoon",
-      "original_url": "https://nsthwj.cn/game/pc/138792",
-      "source_name": "NS头号玩家 PC",
-      "summary": "Build and manage your own cinema empire in Cinema Tycoon. License movies, plan screenings, hire and train staff, run the food court, launch marketing campaigns, compete with rival cinemas, expand to new locations, and grow your reputation o…",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27283951",
-      "updated_at": "2026-12-14T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "4c2edc2370fb9a24be689a29b047f52eef00b9b54954a1c659660519229ba4df",
-      "title": "曼岛TT：边缘竞速3|TT Isle Of Man: Ride on the Edge 3",
-      "original_url": "https://nsthwj.cn/game/pc/138788",
-      "source_name": "NS头号玩家 PC",
-      "summary": "摩托车爱好者的标志性赛道。200公里的开放公路可供练习。充满挑战性的物理效果。一款为最佳车手而生的模拟游戏。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v20250122",
-      "updated_at": "2026-12-13T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "b437b11673471d0e09bbe8f7a71b3870203fead542416ee1db04639b9bb722ef",
-      "title": "街霸30周年收藏版|Street Fighter 30th Anniversary Collection",
-      "original_url": "https://nsthwj.cn/game/pc/138787",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《SF 30th Anniversary Collection》旨在纪念《Street Fighter》的历史发展。这是首次在主机和 PC 上发布街机版 12 人《Street Fighter》纪念合集，包括四款开创性作品：《SFII Hyper Fighting》、《Super SFII Turbo》、《SF Alpha 3》和《SFIII: Third Strike》，玩家可通过在线街机模式与好友对战！",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.11627219",
-      "updated_at": "2026-12-13T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "aace0cb6f188d5042b5855407ef5484e031d75b3233dfc37ec1e4b0cb241c5b8",
-      "title": "凌晨4点|4:AM",
-      "original_url": "https://nsthwj.cn/game/pc/138786",
-      "source_name": "NS头号玩家 PC",
-      "summary": "躲藏。解谜。奔逃。求生。 在被“黄灾”摧毁的近未来反乌托邦世界中，光线足以致命，艾拉必须依靠观察力与聪明才智逃离这片险境。你可以复制环境中的各类物品，在重压之下灵活应变，在这款充满电影感的黑暗潜行冒险游戏中开辟属于自己的求生之路。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27302547",
-      "updated_at": "2026-12-13T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "b39fe863e9517ddbefe56104694c63fe897e485fd0adb5fb8c9559015714b74f",
-      "title": "城市国度：大都会|Citystate Metropolis",
-      "original_url": "https://nsthwj.cn/game/pc/138785",
-      "source_name": "NS头号玩家 PC",
-      "summary": "一款充满创意、脚踏实地、无拘无束的城市建造游戏。精心打造一座城市设计的杰作，一个可持续发展的小镇，或是一座未来主义的大都市。借助程序化生成的建筑、无网格的自由分区和强大的编辑器工具，游戏中的一切皆可定制：这座城市，由你做主。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27292646",
-      "updated_at": "2026-12-13T00:00:00+08:00",
       "update_date_precision": "day"
     }
   ]

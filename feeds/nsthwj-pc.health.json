@@ -1,6 +1,6 @@
 {
   "source": "nsthwj-pc",
-  "attempted_at": "2026-12-26T23:48:29.276533+00:00",
+  "attempted_at": "2026-12-27T06:05:23.213250+00:00",
   "status": "ok",
   "summary_count": 99,
   "summary_attempts": 1,
@@ -14,5 +14,5 @@
   "input_urls": [
     "https://nsthwj.cn/pc"
   ],
-  "dropped_by_limit": 0
+  "dropped_by_limit": 7
 }

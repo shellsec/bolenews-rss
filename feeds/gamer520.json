@@ -1,9 +1,165 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-26T23:47:58.963768+00:00",
+  "generated_at": "2026-12-27T06:04:35.881494+00:00",
   "source_url": "https://vip.gamers520.com/wp-json/wp/v2/posts?categories=2&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "耶稣的神迹 Miracles of Jesus|官方中文|NSP|",
+      "original_url": "https://vip.gamers520.com/153176.html",
+      "published_at": "2026-12-26T22:00:22Z",
+      "summary": "Miracles of Jesus 探索耶稣最非凡的奇迹,用受圣经故事启发的惊艳影像精美地绘制。 今年圣诞节,通过一次将乐趣、放松与爱融为一体的体验,共同庆祝这个季节的真正意义。 将每一幅美丽的图像拼 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-27T02:17:15Z",
+      "platform": [
+        "switch1"
+      ]
+    },
+    {
+      "title": "飞翔的恐龙.Flappy Dino|官方中文|NSP|",
+      "original_url": "https://vip.gamers520.com/153178.html",
+      "published_at": "2026-12-26T22:01:39Z",
+      "summary": "与Flappy Dino一起跳入史前冒险之旅! 谁说恐龙不能飞?证明他们错了! 直接跳入一片充满秘密的狂野而色彩斑斓的丛林,帮助历史上最勇敢的小恐龙避开巨型藤蔓、危险的岩石和茂密的灌木丛。 屏幕上只需 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-27T02:17:14Z",
+      "platform": [
+        "switch1"
+      ]
+    },
+    {
+      "title": "足球传奇2026.Football Legends 2026|官方中文|本体+1.1.0升补|NSP|",
+      "original_url": "https://vip.gamers520.com/153180.html",
+      "published_at": "2026-12-26T22:03:52Z",
+      "summary": "足球传奇2026 – 为所有人带来纯粹的足球乐趣! 拿起你的控制器,从开场哨声开始就感受球场的刺激! 足球传奇2026带来动感十足、精彩进球和纯粹的街机足球乐趣。 这是快速比赛或与亲朋好友一起参加精彩 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-27T02:17:13Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.1.0"
+    },
+    {
+      "title": "魔法画布 涂色书.Magic Canvas: Coloring Book|官方中文|NSP|",
+      "original_url": "https://vip.gamers520.com/153182.html",
+      "published_at": "2026-12-26T22:00:07Z",
+      "summary": "你的魔法世界! 拿起你的画笔,唤醒你内心的艺术家! 在《魔法画布:着色书》中,每个轮廓都变成了童话般的冒险,色彩在你触手可及时瞬间焕发了生机。 选择您喜爱的色调,创作独特的杰作,享受无穷无尽的创意乐趣 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-27T02:17:12Z",
+      "platform": [
+        "switch1"
+      ]
+    },
+    {
+      "title": "大秽.Ooe|官方中文|NSP|",
+      "original_url": "https://vip.gamers520.com/153184.html",
+      "published_at": "2026-12-26T22:10:49Z",
+      "summary": "被信任之人背叛的扭曲之愛 昭和三十年，日本。一群人被困在與世隔絕的孤島上，引發了一系列事件與猜忌。以昭和×孤島×廢棄漁村為舞台，由九名罪犯與一名偵探交織而成的懸疑恐怖遊戲。 ■概要 比東京八丈島還要偏 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-27T02:17:11Z",
+      "platform": [
+        "switch1"
+      ]
+    },
+    {
+      "title": "宠物美容屋 萌犬SPA.Pet Groomer: Puppy Spa|官方中文|本体+1.1.0升补|NSP|",
+      "original_url": "https://vip.gamers520.com/153186.html",
+      "published_at": "2026-12-26T22:06:52Z",
+      "summary": "快乐的尾巴变得时尚的地方! 欢迎来到Pet Groomer Pupispa——终极的Paw-some沙龙! 你喜欢小狗吗,梦想着自己经营宠物温泉?拿起你的控制器,成为城里顶尖的狗狗造型师!一群可爱的毛 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-27T02:17:09Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.1.0"
+    },
+    {
+      "title": "扣杀伙伴 网球.Smash Buddies Tennis|官方中文|NSP|",
+      "original_url": "https://vip.gamers520.com/153188.html",
+      "published_at": "2026-12-26T22:11:03Z",
+      "summary": "拿起球拍,上场,冲向胜利! 用Smash Buddies网球队登场! 拿起你的球拍,准备快速、丰富多彩的网球动作! Smash Buddies 网球全注重街机乐趣——没有无聊的规则,只有纯粹的兴奋。 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-27T02:17:08Z",
+      "platform": [
+        "switch1"
+      ]
+    },
+    {
+      "title": "魔法奇遇 有苦衷的少女为赢取未来前往异国魔法学校留学|官方中文|NSP|",
+      "original_url": "https://vip.gamers520.com/153190.html",
+      "published_at": "2026-12-26T22:20:03Z",
+      "summary": "Trouble Magia: Wakeari Shoujo ha Mirai wo Kachitoru Tame ni Ikoku no Mahou Gakkou he Ryuugaku Shimas …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-27T02:17:05Z",
+      "platform": [
+        "switch1"
+      ]
+    },
+    {
+      "title": "Staffer Retro 异能追忆|官方中文|本体+1.2.0升补|NSZ|",
+      "original_url": "https://vip.gamers520.com/120315.html",
+      "published_at": "2026-12-26T22:22:16Z",
+      "summary": "《Staffer Retro – 异能追忆》是一款推理冒险游戏，你将揭开法力的过往，追溯超能力的起源。通过对话和探索收集信息，从档案中找出线索拼凑真相，一步步引导主角薇莉塔·雷切尔做出选择 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-27T02:17:00Z",
+      "platform": [
+        "switch1"
+      ],
+      "tags": [
+        "game_update"
+      ],
+      "version": "1.2.0"
+    },
     {
       "title": "恶灵附身|豪华中文|移植版|",
       "original_url": "https://vip.gamers520.com/153120.html",
@@ -34,7 +190,7 @@
       "platform": [
         "switch1"
       ],
-      "summary_checked_at": "2026-12-26T23:48:01.800001+00:00"
+      "summary_checked_at": "2026-12-27T06:04:38.477618+00:00"
     },
     {
       "title": "猎厨狂欢 美食探险之旅 SEDAP A Culinary|官方中文|本体+1.1.4升补|NSZ|",
@@ -54,7 +210,7 @@
         "game_update"
       ],
       "version": "1.1.4",
-      "summary_checked_at": "2026-12-26T23:48:02.449772+00:00"
+      "summary_checked_at": "2026-12-27T06:04:39.031733+00:00"
     },
     {
       "title": "网球王子 心跳求生 Tie break ♡ game.The Prince of Tennis: Doki Doki Survival – Eternal Passion! Tie Break Game|官方中文|本体+1.2.1升补|NSP|",
@@ -434,7 +590,7 @@
         "game_update"
       ],
       "version": "1.7.17",
-      "summary_checked_at": "2026-12-26T23:48:03.862815+00:00"
+      "summary_checked_at": "2026-12-27T06:04:39.597481+00:00"
     },
     {
       "title": "百万世界.Million Depth|官方中文|本体+3.1.5升补|NSP|",
@@ -602,7 +758,7 @@
         "game_update"
       ],
       "version": "1.26.71",
-      "summary_checked_at": "2026-12-26T23:48:07.913270+00:00"
+      "summary_checked_at": "2026-12-27T06:04:42.396630+00:00"
     },
     {
       "title": "凯蒂猫 派对乐园 Hello Kitty: Party Land|官方中文|NSP|",
@@ -678,7 +834,7 @@
         "game_update"
       ],
       "version": "1.0.5",
-      "summary_checked_at": "2026-12-26T23:48:05.844349+00:00"
+      "summary_checked_at": "2026-12-27T06:04:41.281558+00:00"
     },
     {
       "title": "又一个僵尸幸存者|官方中文|NSP|",
@@ -1074,7 +1230,7 @@
         "game_update"
       ],
       "version": "1.0.3",
-      "summary_checked_at": "2026-12-26T23:48:05.156140+00:00"
+      "summary_checked_at": "2026-12-27T06:04:40.727703+00:00"
     },
     {
       "title": "生化奇兵2 重制版|官方中文|本体+1.0.3升补|NSP|",
@@ -1094,7 +1250,7 @@
         "game_update"
       ],
       "version": "1.0.3",
-      "summary_checked_at": "2026-12-26T23:48:07.246502+00:00"
+      "summary_checked_at": "2026-12-27T06:04:41.856817+00:00"
     },
     {
       "title": "生化奇兵 重制版 BioShock Remastered|官方中文|本体+1.0.3升补+1DLC|NSP|",
@@ -1530,7 +1686,7 @@
       "platform": [
         "switch1"
       ],
-      "summary_checked_at": "2026-12-26T23:48:04.487499+00:00"
+      "summary_checked_at": "2026-12-27T06:04:40.171332+00:00"
     },
     {
       "title": "星之侵略者 StarVaders|官方中文|本体+1.0.3升补|NSP|",
@@ -1681,185 +1837,6 @@
         "game_update"
       ],
       "version": "1.2.2.0"
-    },
-    {
-      "title": "小猫咪大城市 Little Kitty, Big City|官方中文|本体+1.26.11.17_7693升补|NSZ|原版|",
-      "original_url": "https://vip.gamers520.com/76397.html",
-      "published_at": "2026-12-02T22:03:22Z",
-      "summary": "小猫咪大城市 Little Kitty, Big City 扮演一只个性十足的好奇小猫，踏上寻找回家之路的大冒险！ 探索这座巨大的城市，结交各色的流浪动物朋友， 戴上可爱的帽子装扮，顺便再制造一点小混 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-12-03T03:30:07Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ]
-    },
-    {
-      "title": "指环王 北境之战 The Lord of the Rings|官方中文|本体+1.0.3升补|NSZ|",
-      "original_url": "https://vip.gamers520.com/119860.html",
-      "published_at": "2026-12-01T22:30:20Z",
-      "summary": "组建你的同盟。战火一触即发！ 北方阴影再起。踏入一个更加黑暗与残酷的中土大陆吧。战火已蔓延至远离护戒使者旅途的疆域。 《指环王™：北境之战™》传世版扩展了托尔金的史诗传说，揭示了阿甘达尔的残酷秘史—— …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-12-02T03:15:29Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.0.3"
-    },
-    {
-      "title": "浅红2|官方中文|本体+1.31升补+4DLC|NSZ|原版|",
-      "original_url": "https://vip.gamers520.com/41061.html",
-      "published_at": "2026-12-01T22:31:12Z",
-      "summary": "步兵与装甲车、坦克、大炮以及飞机协力共同参与庞大的战斗。现实地管理你的武器和装备， 和你的小队通力协作，有战术地在广袤的、 完全可破坏的开放式地图上移动。在单人、PVP 以及合作模式中体 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-12-02T03:15:27Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.31"
-    },
-    {
-      "title": "星之终途 Stella of The End|官方中文|本体+1.0.2升补|NSZ|原版|",
-      "original_url": "https://vip.gamers520.com/86098.html",
-      "published_at": "2026-12-01T22:33:50Z",
-      "summary": "STORY 地球已经很长一段时间不再是属于人类的世界了。 世界被超越了奇点的机器群所统治，人们在大地的角落中大气不敢出地苟活。 货运人“裘德”有一天收到了一个委托。要求他去运送一位不受奇点机器群影响的 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-12-02T03:15:26Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.0.2"
-    },
-    {
-      "title": "呓语小镇 Whisper of the House|官方中文|本体+1.3.0.0升补|NSZ|",
-      "original_url": "https://vip.gamers520.com/118511.html",
-      "published_at": "2026-12-01T22:34:30Z",
-      "summary": "《呓语小镇》是一款轻松治愈的装修收纳游戏。你将接受小镇居民的各种委托——搬家、整理、打扫卫生，在不经意间影响他们的生活轨迹，或许还会发现一些小秘密…… 欢迎来到《呓语小镇》——一款轻松治愈的装修收纳游 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-12-02T03:15:25Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.3.0.0"
-    },
-    {
-      "title": "最终夺回小分队 TheLastSalvageSquad|官方中文|本体+1.0.4升补|NSZ|",
-      "original_url": "https://vip.gamers520.com/116087.html",
-      "published_at": "2026-12-01T22:35:30Z",
-      "summary": "即使一切结束,我们仍在为完成人类赋予我们的使命而奋斗。 敌方战斗力量在这款单人2.5D FPS中,令人联想到来自复古科幻的外星武器。 ■ 故事 一天,一艘巨大的外星飞船入侵并向地球释放无数战斗武器,一 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-12-02T03:15:23Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.0.4"
-    },
-    {
-      "title": "离奇发现|官方中文|本体+1.0.7升补|NSZ|原版|",
-      "original_url": "https://vip.gamers520.com/43251.html",
-      "published_at": "2026-12-01T22:37:55Z",
-      "summary": "离奇发现 Unusual Findings 现在是 80 年代，圣诞节快到了，Vinny、Nick 和 Tony 都很年轻，他们的新有线信号解扰器刚刚到货。同一天晚上，当他们试图解密按次付费成人频道时 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-12-02T03:15:21Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.0.7"
-    },
-    {
-      "title": "异能缉凶 Staffer Case|官方中文|本体+3.2.0升补|NSZ|原版|",
-      "original_url": "https://vip.gamers520.com/93536.html",
-      "published_at": "2026-12-01T22:36:13Z",
-      "summary": "《Staffer Case – 异能缉凶》是一款别具一格的悬疑游戏。玩家需要寻找蛛丝马迹整理成文档， 并指出它们之间的矛盾，揭开一系列凶案背后的真相。 故事发生在经过虚构的1960年代。 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-12-02T03:15:18Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "3.2.0"
-    },
-    {
-      "title": "火灵之源 Solateria|官方中文|本体+1.0.6升补|NSZ|",
-      "original_url": "https://vip.gamers520.com/118712.html",
-      "published_at": "2026-12-01T22:37:38Z",
-      "summary": "你是一位失去记忆的小小火焰战士，为了拯救世界，踏上寻找「王」的旅程——那是拯救世界的唯一希望。 太阳之地──索拉特利亚，曾经在「初火」的祝福下繁荣昌盛。 但某一天，最致命的灾厄「暗影瘟疫」席卷而来，让 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-12-02T03:15:13Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.0.6"
     }
   ]
 }

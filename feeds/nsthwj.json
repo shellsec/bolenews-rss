@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-26T23:48:32.372746+00:00",
+  "generated_at": "2026-12-27T06:05:46.364384+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -26,6 +26,182 @@
       "updated_at": "2026-12-27T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-26T20:13:39.851667+00:00"
+    },
+    {
+      "id": "b970beb9de3e7dcc55c57bec75477bea7d12b250fce5b8622b83d662c912a9e8",
+      "title": "侠盗猎车手6（12.17更新·VODKA v0.7.6+LarpCity双引擎）|Grand Theft Auto VI",
+      "original_url": "https://nsthwj.cn/game/pc/138446",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《侠盗猎车手6（抢先体验版）》（Grand Theft Auto VI）2026-12-17 双引擎重磅升级！Xbox Series X|S v1.0.2.1 本体（官方简中）+ 官方 VODKA v0.7.6 中文可视化图形启动器（N卡主力，预置全套 8 个 SHA-256 离线运行库）+ 官方 LarpCity v1.3.0 正式稳定版（A卡主力/N卡备选）！同台 RTX 5080 实测 VODKA v0.7.6 户外稳锁 60 FPS、1% Low 飙至 48 FPS、…",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "v0.7.6",
+      "updated_at": "2026-12-27T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "70140153a91546c155f528715569de4120f32cf291271f88ff05233295229eb4",
+      "title": "任天堂明星大乱斗 特别版|Super Smash Bros. Ultimate",
+      "original_url": "https://nsthwj.cn/game/pc/139083",
+      "source_name": "NS头号玩家 PC",
+      "summary": "任天堂全明星格斗乱斗神作《任天堂明星大乱斗 特别版》PC 原生静态重编译版（v0.0.3，含 v13.0.4 与全 DLC 斗士及场景），无需模拟器，默认官方简体中文与 F1 简中配置界面，60帧爽快开打。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "OpenSmash-Ultimate v0.0.3（v13.0.4+全DLC）",
+      "updated_at": "2026-12-27T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "8fff83a34cc1194a5d66f0739438dbffbfa0bec5b952feaba2ec0258409431b3",
+      "title": "宝可梦传说 Z-A|Pokémon Legends: Z-A",
+      "original_url": "https://nsthwj.cn/game/pc/139082",
+      "source_name": "NS头号玩家 PC",
+      "summary": "宝可梦系列重磅新作《宝可梦传说 Z-A》PC 原生静态重编译版（v0.1.30，整合 v2.0.2 与《超次元爆涌》扩展），无需模拟器，预置中文启动页与官方简体中文，畅游密阿雷市都市冒险与超级进化即时对战。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "ZA Recomp v0.1.30（v2.0.2+超次元爆涌）",
+      "updated_at": "2026-12-27T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "18f3e41154419cb07d05dcad18363b9942bcd44898ef47bbaf7974ceb26ad7cb",
+      "title": "星际火狐|Star Fox",
+      "original_url": "https://nsthwj.cn/game/pc/139081",
+      "source_name": "NS头号玩家 PC",
+      "summary": "Nintendo Switch 2 独占科幻空战射击新作《星际火狐》PC 原生静态重编译版（SpaceAnimalsRecomp v1.1.0），无需模拟器，默认官方简体中文与 60 帧高画质，重燃莱拉特星系热血空战。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "SpaceAnimalsRecomp v1.1.0（v2.0.0）",
+      "updated_at": "2026-12-27T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "be55e4022fbde6bf2d05b04594b51df727b795a554e870f258f289c15a46c363",
+      "title": "[Xbox移植]战争机器2|Gears of War 2",
+      "original_url": "https://nsthwj.cn/game/pc/139080",
+      "source_name": "NS头号玩家 PC",
+      "summary": "Xbox 360 殿堂级第三人称射击神作《战争机器2》PC 原生静态重编译版（v0.3.7），无需模拟器，支持 F10 简中设置菜单自由调 1440p/4K 与 60+ 高帧率、原生键鼠与手柄操作，官方繁体中文。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "gears-of-war-2-pc-port v0.3.7（PC原生重编译）",
+      "updated_at": "2026-12-27T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "875ebc94e8c8eaf7598b600bc3d4c249c58c1c455e5fd55f1fec2100d07d2608",
+      "title": "统一指挥2|Unity of Command II",
+      "original_url": "https://nsthwj.cn/game/pc/139079",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《统一指挥II》是迄今最受好评的战略游戏之一的续集，一名游戏评论家甚至称之为电脑战争游戏的“完美入门作品”。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "全DLC完整版",
+      "updated_at": "2026-12-27T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "5c17fbbc8f54d75feeb368096e5d39d091f57eaaa3948b6c08277accd2eb0f47",
+      "title": "日本巴士模拟器|JAPAN BUS SIMULATOR",
+      "original_url": "https://nsthwj.cn/game/pc/139078",
+      "source_name": "NS头号玩家 PC",
+      "summary": "因慢性病无法考取驾照的开发者，怀着“要是能开公交车就好了”的心情制作的公交驾驶与经营游戏。可以自己规划线路并亲自驾驶。这不是超硬核模拟，建议先看看视频再决定。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.26774185",
+      "updated_at": "2026-12-27T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "d6ea25b4d96a0d267d999edf7fcf8ba2c6740bfe50fcd1cc684c33de7eb67086",
+      "title": "YGGDRA：遗物之路|YGGDRA: Path of Relics",
+      "original_url": "https://nsthwj.cn/game/pc/139077",
+      "source_name": "NS头号玩家 PC",
+      "summary": "世界树惨遭腐化，九大界域岌岌可危。在融合北欧神话与肉鸽牌组构筑的《YGGDRA：遗物之路》中，召集各具特色的瓦尔基里战士组建专属牌组，向世界树之心进发，以精妙策略阻止末日浩劫。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27501815",
+      "updated_at": "2026-12-27T00:00:00+08:00",
+      "update_date_precision": "day"
     },
     {
       "id": "77cfba1e9608a7d777363cdf22b43b4f7048b6500577b6f45e819442906becda",
@@ -141,28 +317,6 @@
       "updated_at": "2026-12-26T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-26T20:13:40.798686+00:00"
-    },
-    {
-      "id": "b970beb9de3e7dcc55c57bec75477bea7d12b250fce5b8622b83d662c912a9e8",
-      "title": "侠盗猎车手6（12.17更新·VODKA v0.7.6+LarpCity双引擎）|Grand Theft Auto VI",
-      "original_url": "https://nsthwj.cn/game/pc/138446",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《侠盗猎车手6（抢先体验版）》（Grand Theft Auto VI）2026-12-17 双引擎重磅升级！Xbox Series X|S v1.0.2.1 本体（官方简中）+ 官方 VODKA v0.7.6 中文可视化图形启动器（N卡主力，预置全套 8 个 SHA-256 离线运行库）+ 官方 LarpCity v1.3.0 正式稳定版（A卡主力/N卡备选）！同台 RTX 5080 实测 VODKA v0.7.6 户外稳锁 60 FPS、1% Low 飙至 48 FPS、…",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v0.7.6",
-      "updated_at": "2026-12-26T00:00:00+08:00",
-      "update_date_precision": "day"
     },
     {
       "id": "292b7988e624de17c52f1d5fcc5becd15230afcf81fa10686329dd8a0b6138f4",
@@ -1367,116 +1521,6 @@
       "update_date_precision": "day"
     },
     {
-      "id": "89151b3127d6bd7c027e8fd416e369e632f4eeae5453ff3e250fc9562d1a5d77",
-      "title": "拾光修复|Reshine",
-      "original_url": "https://nsthwj.cn/game/pc/139024",
-      "source_name": "NS头号玩家 PC",
-      "summary": "拂去积尘、除去锈迹、抹去岁月的痕迹，温柔修复古老物件。你可以在《Reshine》中获得极简主义的放松体验：使用各种工具，亲眼见证经年的污垢在你眼前消融。无需经营，毫无压力 - 只有你，以及让复古珍宝重获新生的满满成就感。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.26947901",
-      "updated_at": "2026-12-23T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "c70357473753f42f3a95ed0119c98ce37c82d5afa20498574a6aac59f53d8220",
-      "title": "杯与吧台：咖啡店模拟器|Cup and Counter: Coffee Shop Simulator",
-      "original_url": "https://nsthwj.cn/game/pc/139023",
-      "source_name": "NS头号玩家 PC",
-      "summary": "打造属于你自己的咖啡馆。制作各种咖啡，让顾客满意。保持咖啡店货源充足，资金流动顺畅，你就能迅速扩张，打造梦想中的咖啡馆。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27208338",
-      "updated_at": "2026-12-23T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "c57ae7f441c4aadd7ae246ebcc1edd297defada9fd3670aaba4461abe784432e",
-      "title": "侦探杀：罪恶之城|Dupery: A Game of Solo Deduction",
-      "original_url": "https://nsthwj.cn/game/pc/139022",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《侦探杀：罪恶之城》是一款主打单机体验的社会派推理Roguelite游戏，你需要在每起案件中识别证人们的真话与谎言，推敲他们的身份与动机，并巧用不同证人的独特身份技能，协助你排除干扰，梳理思路，直捣邪恶辛迪加的老巢。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.26539353",
-      "updated_at": "2026-12-23T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "d26ffbb6d1d19ece63a17b60974762fec47b7f4b0a923ceee8dc862524af1747",
-      "title": "酒鬼女神的酒诡|Drunken Goddess Reflux",
-      "original_url": "https://nsthwj.cn/game/pc/139021",
-      "source_name": "NS头号玩家 PC",
-      "summary": "与一位爱你爱到想杀了你的恶魔，展开一场俄罗斯轮盘赌形式的豪饮生存战，看谁先撑不住呕心吐魂。喝得越醉，越能挣脱规则，纵情享受快活到死的酩酊一晚。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27263398",
-      "updated_at": "2026-12-23T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "9f4896614a4bb93962ac91a276d64e8a0cb6e20305ddb1254572fd81a8539f4d",
-      "title": "王国保卫战5：联盟|Kingdom Rush 5: Alliance TD",
-      "original_url": "https://nsthwj.cn/game/pc/134327",
-      "source_name": "NS头号玩家 PC",
-      "summary": "【启动必读】 1. 请务必双击解压目录内的 steamclient_loader.exe 启动游戏，切勿直接双击 Kingdom Rush Alliance.exe，否则会跳转 Steam 提示“无许可证/拒绝访问”。 2. 若目录内缺少 steamclient_loader.exe，请前往 Windows 安全中心或第三方杀软隔离区还原，并将游戏根目录加入排除项。 当一种强大的邪恶浮现时，一个意想不到的联盟正在形成！需要Linirea的最佳战士和不屈不挠的黑暗军团来阻止它。…",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v7.00",
-      "updated_at": "2026-12-23T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
       "id": "9a212e052fe08086fb4aacf9c25ab773f6be94c9cc02b24e2b3421f64ab578f5",
       "title": "三国群英传7|Heroes of the Three Kingdoms 7中文",
       "original_url": "https://nsthwj.cn/game/switch/137653",
@@ -1521,51 +1565,6 @@
       "updated_at": "2026-12-22T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-21T19:16:05.058378+00:00"
-    },
-    {
-      "id": "99815e58b19a3db1dc924681a62d66f834e43cf2e49f3e9f227ee421fa958c89",
-      "title": "血色铁轨|Blood Rails",
-      "original_url": "https://nsthwj.cn/game/pc/139006",
-      "source_name": "NS头号玩家 PC",
-      "summary": "一列装甲列车，一条笔直贯穿死寂大陆的铁轨，还有一群永不停止追赶你的亡者。把列车打造成堡垒，搜刮废弃的村庄，并决定下一公里是否值得冒险。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27488190",
-      "updated_at": "2026-12-22T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "d81d038db4c4e510a40333a90fbbeb5be26aef26eb00687328c04839a7d317a3",
-      "title": "三国群英传5|Sānguó Qúnyīng Zhuán V中文",
-      "original_url": "https://nsthwj.cn/game/switch/137651",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "《三国群英传Ⅴ》是由宇峻奥汀研发的一款即时战略类游戏，也是三国群英传系列的第五部作品 。 玩家在游戏中将扮演三国时期的君主，调兵遣将、攻城掠池。画面清晰度全面升级至1024*768分辨率，并实现千人同屏的超大型战役。 游戏特色： 1. 猛将强人，军师谋士皆可扮演 拥有800余名三国武将，无论是猛将强人，或是军师谋士，…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-22T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-21T19:16:06.130741+00:00"
     },
     {
       "id": "b86a029aad9271b2c6aed85fa90f7094ba0f00715747e662c4859495c13c698a",
