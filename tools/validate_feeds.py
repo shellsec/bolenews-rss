@@ -4,6 +4,10 @@ from urllib.parse import urlsplit
 import re
 from collect_web_feeds import CCPLAY_COVER_PATH
 root=Path(__file__).resolve().parents[1]
+# Only explicitly audited direct feeds can request syndicated body or cover display.
+updates = {row['id']: row for row in json.loads((root/'audits/game-updates-20261227.json').read_bytes())}
+source_fields = {'id','name','url','category','language','repo','enabled','images','fullContent','builtin',
+                 'platforms','rights_policy','requiresConsent','evidence','kind','parent_id'}
 catalog=json.loads((root/'sources.json').read_text(encoding='utf-8'))
 assert catalog['schema_version']==1 and isinstance(catalog['config_version'],int) and catalog['config_version']>0
 for path in [root/'sources.json', *sorted((root/'catalogs').glob('*.json'))]:
@@ -13,12 +17,30 @@ for path in [root/'sources.json', *sorted((root/'catalogs').glob('*.json'))]:
     assert isinstance(document['sources'], list) and len(document['sources']) <= 64
     assert document['sources'] or discovery_catalog
     ids=set()
+    urls=set()
+    assert path.stat().st_size <= 256 * 1024, path
+    assert set(document) <= {'schema_version','config_version','min_app_version','generated_at','sources'}, path
     for source in document['sources']:
-        assert source['id'] not in ids
+        assert source.keys() <= source_fields, (path, source.keys()-source_fields)
+        assert re.fullmatch(r'[a-zA-Z0-9_-]{1,80}', source['id']) and source['id'] not in ids
+        assert source['url'] not in urls, (path, source['id'])
+        urls.add(source['url'])
+        assert type(source['enabled']) is bool and type(source['images']) is bool
+        assert type(source.get('fullContent',False)) is bool
+        assert len(source['name'].encode('utf8')) in range(1,257)
         ids.add(source['id'])
         p=urlsplit(source['url'])
         assert p.scheme=='https' and p.hostname and not p.username and not p.password
         assert source.get('kind','feed')=='feed' and not source.get('parent_id')
+        if path.name == 'game-updates.json':
+            audited = updates[source['id']]
+            assert not source['enabled'] and not source.get('repo')
+            assert source['url'] == audited['url'] and source['language'] == audited['language']
+            assert source['evidence'] == audited['evidence'] and source['rights_policy'] == audited['rights_policy']
+            assert source['images'] == audited['allow_covers'] and source['fullContent'] == audited['fullContent']
+            assert not source['fullContent'] or audited['body'] > 0
+            assert not source['images'] or audited['images'] > 0
+            continue
         assert not source.get('images') or source['id'] in {'windowscentral-xbox', 'windowscentral-steam-deck', 'playstation-blog-ja', 'pcgamer', 'steam-dbd-zh', 'ccplay-android', 'example-gamer520', 'gamer520-switch2', 'nsthwj-games', 'nsthwj-switch', 'nsthwj-pc', 'nsthwj-ps4', '4gamers-zh', 'gamesradar-calendar', '4gamers-game-guides', 'switch-homebrew-guides', 'retroarch-official-guides', 'nswiki-switch-guides', 'mushroom-switch', 'mushroom-pc', 'mushroom-ps4'}
         assert source.get('fullContent',False)==(bool(source.get('repo')) or source['id'] in {'windowscentral-xbox', 'windowscentral-steam-deck', 'playstation-blog-ja', 'pcgamer', 'fzgamer-archive', '4gamers-zh', 'gamesradar-calendar'})
 for path in sorted((root/'feeds').glob('*.json')):

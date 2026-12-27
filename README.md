@@ -2,13 +2,19 @@
 
 Data repository for [BoleNews](https://github.com/shellsec/bolenews). Contains a declarative source catalog, public index metadata, short publisher descriptions/excerpts and the bounded maintenance collector. No application installers, game files, private tokens, article bodies or publisher image copies.
 
+## 游戏更新精选
+
+在「订阅管理 → 添加订阅 → 游戏更新精选」中添加，再按需要开启子源。也可直接添加 [15 项精选订阅 JSON](https://raw.githubusercontent.com/shellsec/bolenews-rss/master/catalogs/game-updates.json)。包含任天堂游戏补丁与欧美促销、繁中游戏新闻、PlayStation 会员与商店、Xbox / PC 工作室动态、Steam Deck、移动游戏。旧版可以用自定义 JSON 入口，合计容量需留出 15 项。原有九个常用目录不增加条目，不改变已有订阅开关。
+
+[查看逐源验收与阅读限制](audits/game-updates-20261227.md)。此目录仅列订阅地址和展示策略。客户端直接读原站，仓库不保存这些源的文章或图片。
+
 ## One subscription
 
 Original catalog: https://raw.githubusercontent.com/shellsec/bolenews-rss/master/sources.json
 
 Accelerated catalog: https://gh-proxy.com/https://raw.githubusercontent.com/shellsec/bolenews-rss/master/sources.json
 
-Use the original URL in BoleNews. Version0.1.2+ recognizes a collection, uses proxy→origin fallback for eligible Raw JSON and loads the declared child feeds. The catalog also lists native RSS/Atom sources; RSS is not replaced. A single content JSON can still be subscribed directly, such as `/master/feeds/ns45.json`. Source and article state remain local.
+Use the original URL in BoleNews. Version0.1.2+ recognizes a collection, uses proxy→origin fallback for eligible Raw JSON and loads the declared child feeds. The catalog also lists native RSS/Atom sources; RSS is not replaced. A single content JSON can still be subscribed directly, such as `/master/feeds/nintendo-tw.json`. Source and article state remain local.
 
 `schema_version:1`, increasing positive `config_version`, and `sources:[...]` describe a catalog. Child URLs are absolute public HTTPS feeds. No executable fields, scripts, installation commands or nested catalogs. Increment config_version when changing source definitions; updating article content alone does not require a catalog-version change. Personal subscriptions/overrides are separate from catalog snapshots.
 

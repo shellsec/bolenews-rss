@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "config_version": 8,
+  "config_version": 9,
   "min_app_version": "0.1.2",
-  "generated_at": "2026-11-14T03:44:33.142427+00:00",
+  "generated_at": "2026-12-27T07:07:52+00:00",
   "sources": [
     {
       "id": "lemuroid",
@@ -153,8 +153,7 @@
         "pc",
         "android"
       ],
-      "rights_policy": "direct_personal_feed_reading; no bundled articles or publisher images",
-      "update_status": "archive; publisher states old site no longer updates"
+      "rights_policy": "direct_personal_feed_reading; no bundled articles or publisher images. archive; publisher states old site no longer updates"
     },
     {
       "id": "gamingonphone",

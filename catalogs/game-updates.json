@@ -1,0 +1,276 @@
+{
+  "schema_version": 1,
+  "config_version": 1,
+  "min_app_version": "0.1.4",
+  "generated_at": "2026-12-27T07:07:52+00:00",
+  "sources": [
+    {
+      "id": "perfectly-nintendo-updates",
+      "name": "Perfectly Nintendo · 游戏更新",
+      "url": "https://www.perfectly-nintendo.com/category/updates/feed/",
+      "category": "hot",
+      "language": "en",
+      "repo": "",
+      "enabled": false,
+      "images": false,
+      "fullContent": false,
+      "builtin": true,
+      "platforms": [],
+      "evidence": "community",
+      "rights_policy": "Direct personal RSS reading only. No bundled publisher text or images. No redistribution permission assumed."
+    },
+    {
+      "id": "nintendolife-sales",
+      "name": "Nintendo Life · eShop 欧美促销",
+      "url": "https://www.nintendolife.com/feeds/latest/tags/sales",
+      "category": "discovery",
+      "language": "en",
+      "repo": "",
+      "enabled": false,
+      "images": true,
+      "fullContent": false,
+      "builtin": true,
+      "platforms": [
+        "switch1",
+        "switch2"
+      ],
+      "evidence": "community",
+      "rights_policy": "Direct personal RSS reading only. No bundled publisher text or images. No redistribution permission assumed."
+    },
+    {
+      "id": "gamereactor-zh",
+      "name": "Gamereactor 中国 · 综合游戏新闻",
+      "url": "https://www.gamereactor.cn/feed/",
+      "category": "hot",
+      "language": "zh-Hant",
+      "repo": "",
+      "enabled": false,
+      "images": false,
+      "fullContent": true,
+      "builtin": true,
+      "platforms": [],
+      "evidence": "community",
+      "rights_policy": "Direct personal RSS reading only. No bundled publisher text or images. No redistribution permission assumed."
+    },
+    {
+      "id": "playstation-plus-zh",
+      "name": "PlayStation Plus · 繁中",
+      "url": "https://blog.zh-hant.playstation.com/category/ps-plus/feed/",
+      "category": "discovery",
+      "language": "zh-Hant",
+      "repo": "",
+      "enabled": false,
+      "images": true,
+      "fullContent": true,
+      "builtin": true,
+      "platforms": [
+        "ps4",
+        "ps5"
+      ],
+      "evidence": "upstream",
+      "rights_policy": "Direct personal RSS reading only. No bundled publisher text or images. No redistribution permission assumed."
+    },
+    {
+      "id": "playstation-store-zh",
+      "name": "PlayStation Store · 繁中",
+      "url": "https://blog.zh-hant.playstation.com/category/ps-store/feed/",
+      "category": "discovery",
+      "language": "zh-Hant",
+      "repo": "",
+      "enabled": false,
+      "images": true,
+      "fullContent": true,
+      "builtin": true,
+      "platforms": [
+        "ps4",
+        "ps5"
+      ],
+      "evidence": "upstream",
+      "rights_policy": "Direct personal RSS reading only. No bundled publisher text or images. No redistribution permission assumed."
+    },
+    {
+      "id": "playstation-ps4-zh",
+      "name": "PlayStation · PS4 繁中",
+      "url": "https://blog.zh-hant.playstation.com/category/ps4/feed/",
+      "category": "hot",
+      "language": "zh-Hant",
+      "repo": "",
+      "enabled": false,
+      "images": true,
+      "fullContent": true,
+      "builtin": true,
+      "platforms": [
+        "ps4"
+      ],
+      "evidence": "upstream",
+      "rights_policy": "Direct personal RSS reading only. No bundled publisher text or images. No redistribution permission assumed."
+    },
+    {
+      "id": "playstation-plus-en",
+      "name": "PlayStation Plus · English",
+      "url": "https://blog.playstation.com/tag/playstation-plus/feed/",
+      "category": "discovery",
+      "language": "en",
+      "repo": "",
+      "enabled": false,
+      "images": true,
+      "fullContent": true,
+      "builtin": true,
+      "platforms": [
+        "ps4",
+        "ps5"
+      ],
+      "evidence": "upstream",
+      "rights_policy": "Direct personal RSS reading only. No bundled publisher text or images. No redistribution permission assumed."
+    },
+    {
+      "id": "msfs-announcements",
+      "name": "Microsoft Flight Simulator · 公告与服务状态",
+      "url": "https://forums.flightsimulator.com/c/official/news-and-announcements/141.rss",
+      "category": "hot",
+      "language": "en",
+      "repo": "",
+      "enabled": false,
+      "images": true,
+      "fullContent": false,
+      "builtin": true,
+      "platforms": [
+        "xbox",
+        "pc"
+      ],
+      "evidence": "upstream",
+      "rights_policy": "Direct personal RSS reading only. No bundled publisher text or images. No redistribution permission assumed."
+    },
+    {
+      "id": "age-of-empires-news",
+      "name": "Age of Empires · 系列动态",
+      "url": "https://www.ageofempires.com/feed/",
+      "category": "hot",
+      "language": "en",
+      "repo": "",
+      "enabled": false,
+      "images": true,
+      "fullContent": true,
+      "builtin": true,
+      "platforms": [
+        "xbox",
+        "pc"
+      ],
+      "evidence": "upstream",
+      "rights_policy": "Direct personal RSS reading only. No bundled publisher text or images. No redistribution permission assumed."
+    },
+    {
+      "id": "steam-deck-news-zh",
+      "name": "Steam Deck / SteamOS · 正式与测试频道",
+      "url": "https://store.steampowered.com/feeds/news/app/1675200/?l=schinese",
+      "category": "hot",
+      "language": "zh-Hans",
+      "repo": "",
+      "enabled": false,
+      "images": false,
+      "fullContent": false,
+      "builtin": true,
+      "platforms": [
+        "pc",
+        "linux"
+      ],
+      "evidence": "upstream",
+      "rights_policy": "Direct personal RSS reading only. No bundled publisher text or images. No redistribution permission assumed."
+    },
+    {
+      "id": "steam-warframe-zh",
+      "name": "Warframe · Steam 动态",
+      "url": "https://store.steampowered.com/feeds/news/app/230410/?l=schinese",
+      "category": "hot",
+      "language": "zh-Hans",
+      "repo": "",
+      "enabled": false,
+      "images": true,
+      "fullContent": false,
+      "builtin": true,
+      "platforms": [
+        "pc"
+      ],
+      "evidence": "upstream",
+      "rights_policy": "Direct personal RSS reading only. No bundled publisher text or images. No redistribution permission assumed."
+    },
+    {
+      "id": "innersloth-among-us",
+      "name": "Among Us · 官方动态",
+      "url": "https://www.innersloth.com/category/among-us/feed/",
+      "category": "hot",
+      "language": "en",
+      "repo": "",
+      "enabled": false,
+      "images": true,
+      "fullContent": true,
+      "builtin": true,
+      "platforms": [
+        "ios",
+        "android",
+        "pc",
+        "switch1",
+        "ps4",
+        "ps5",
+        "xbox"
+      ],
+      "evidence": "upstream",
+      "rights_policy": "Direct personal RSS reading only. No bundled publisher text or images. No redistribution permission assumed."
+    },
+    {
+      "id": "mini-motorways-news",
+      "name": "Mini Motorways · 工作室动态",
+      "url": "https://dinopoloclub.com/category/mini-motorways/feed/",
+      "category": "hot",
+      "language": "en",
+      "repo": "",
+      "enabled": false,
+      "images": true,
+      "fullContent": true,
+      "builtin": true,
+      "platforms": [
+        "ios",
+        "pc",
+        "switch1"
+      ],
+      "evidence": "upstream",
+      "rights_policy": "Direct personal RSS reading only. No bundled publisher text or images. No redistribution permission assumed."
+    },
+    {
+      "id": "google-play-blog",
+      "name": "Google Play · 游戏与商店动态",
+      "url": "https://blog.google/products-and-platforms/platforms/google-play/rss/",
+      "category": "industry",
+      "language": "en",
+      "repo": "",
+      "enabled": false,
+      "images": true,
+      "fullContent": false,
+      "builtin": true,
+      "platforms": [
+        "android"
+      ],
+      "evidence": "upstream",
+      "rights_policy": "Direct personal RSS reading only. No bundled publisher text or images. No redistribution permission assumed."
+    },
+    {
+      "id": "oldschool-runescape",
+      "name": "Old School RuneScape · 游戏动态",
+      "url": "https://secure.runescape.com/m=news/latest_news.rss?oldschool=true",
+      "category": "hot",
+      "language": "en",
+      "repo": "",
+      "enabled": false,
+      "images": true,
+      "fullContent": false,
+      "builtin": true,
+      "platforms": [
+        "android",
+        "ios",
+        "pc"
+      ],
+      "evidence": "upstream",
+      "rights_policy": "Direct personal RSS reading only. No bundled publisher text or images. No redistribution permission assumed."
+    }
+  ]
+}
