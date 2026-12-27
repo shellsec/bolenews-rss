@@ -1,9 +1,32 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-27T13:41:58.471616+00:00",
+  "generated_at": "2026-12-27T18:58:35.146124+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
+    {
+      "id": "e4b97f1294a8784f20929246d73436fc52f13330a1ab8b19c6009c7454e860f2",
+      "title": "黄金太阳高清版|GoldSun HD中文",
+      "original_url": "https://nsthwj.cn/game/switch/139090",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击GoldSun HD进入游戏 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.8.2",
+      "updated_at": "2026-12-28T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-27T18:58:29.798002+00:00"
+    },
     {
       "id": "c72273eb5bc9965f6f1d145937df048496098fba9db6cfaf4de2dc3b659ce4c6",
       "title": "咚奇刚：蕉力全开|Donkey Kong Bananza中文",
@@ -72,6 +95,29 @@
       "updated_at": "2026-12-27T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-27T13:41:50.235305+00:00"
+    },
+    {
+      "id": "66d8744a99a2e2bbba426f365fe2db8d20bc0157e8f25a2af79b3d2fb2f4fb45",
+      "title": "马里奥网球：狂热|Mario Tennis Fever中文",
+      "original_url": "https://nsthwj.cn/game/switch/138701",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "在最新的马力欧网球游戏中踏上球场，体验激烈的对决！ 加入马力欧和朋友们，享受夸张的网球混战！使用上旋球、切削球、高吊球等经典招式，以及灵活脚步和全新的防守动作，超越对手。在连续回合中积累“狂热计量表”，释放强力的狂热击球，并通过装备狂热球拍为击球附加特殊效果！ 使用冰球拍冻结球场，用迷你蘑菇球拍缩小对手，用影子球拍复…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.1.1",
+      "updated_at": "2026-12-27T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-27T18:58:31.255178+00:00"
     },
     {
       "id": "b970beb9de3e7dcc55c57bec75477bea7d12b250fce5b8622b83d662c912a9e8",
@@ -1409,52 +1455,6 @@
       "summary_checked_at": "2026-12-23T17:59:40.268839+00:00"
     },
     {
-      "id": "235703a6fdcdcc7e15515360f69d916f5be4b49e3f34cd0599275a807ec2d908",
-      "title": "朋友恋人 ～Friend to Lover～|フレラバ ～Friend to Lover～中文",
-      "original_url": "https://nsthwj.cn/game/switch/139029",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "春天新学期开始，一直想交女朋友却屡屡失败的男主角青叶恭介，在开学当天和朋友聊起前一天搭讪失败的糗事时，一时兴起在全班面前大声宣布「今年一定要交到女朋友」。在老师和同学的起哄鼓励下，他就此硬着头皮开始行动 —— 故事围绕「**从朋友关系一步步发展成恋人**」的过程展开。 恭介就读城彩学园，母子家庭出身，和母亲同住；功课…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-23T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-23T17:59:41.290801+00:00"
-    },
-    {
-      "id": "b67cc369f131733465832d6a7218b6407928107d3af1d76ad4addd9ee1ea8d1e",
-      "title": "枪手酱|Gunner-chan中文",
-      "original_url": "https://nsthwj.cn/game/switch/139031",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "这是一款以被机器人叛乱占领的基地为舞台展开的 2.5D 俯视角射击动作游戏。 游戏特点 - 每次攻略都会生成不同地图的‌肉鸽游戏。 - 可以在基地里拾取各种枪械。利用它们的特性制定战略。 - 无需装填或补充子弹。即使没有枪也可以使用光束刀进行近距离攻击。 - 不同于双摇杆射击游戏，武器会自动瞄准敌人。 - 无敌冲刺，…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-23T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-24T11:44:56.030896+00:00"
-    },
-    {
       "id": "39ac8aa4cc460244a4c159885005ddadc97297a7c955c5d878a50cefd932033b",
       "title": "空洞骑士：丝之歌|Hollow Knight: Silksong",
       "original_url": "https://nsthwj.cn/game/pc/134391",
@@ -1545,12 +1545,12 @@
       "summary_checked_at": "2026-12-23T10:30:27.035864+00:00"
     },
     {
-      "id": "aaa9bbf7514c627eaca7ece4c35f6cc89747b01b9597c00dad260e1c00f6abfa",
-      "title": "真女神转生5：复仇|Shin Megami Tensei V: Vengeance",
-      "original_url": "https://nsthwj.cn/game/pc/139025",
-      "source_name": "NS头号玩家 PC",
-      "summary": "以荒废的东京为舞台，编织出两个创世的故事。 将超过270种恶魔收为仲魔，挑战紧张刺激的战斗吧！",
-      "summary_origin": "publisher_game_index",
+      "id": "235703a6fdcdcc7e15515360f69d916f5be4b49e3f34cd0599275a807ec2d908",
+      "title": "朋友恋人 ～Friend to Lover～|フレラバ ～Friend to Lover～中文",
+      "original_url": "https://nsthwj.cn/game/switch/139029",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "春天新学期开始，一直想交女朋友却屡屡失败的男主角青叶恭介，在开学当天和朋友聊起前一天搭讪失败的糗事时，一时兴起在全班面前大声宣布「今年一定要交到女朋友」。在老师和同学的起哄鼓励下，他就此硬着头皮开始行动 —— 故事围绕「**从朋友关系一步步发展成恋人**」的过程展开。 恭介就读城彩学园，母子家庭出身，和母亲同住；功课…",
+      "summary_origin": "publisher_description",
       "content": "",
       "image_url": "",
       "published_at": "",
@@ -1558,13 +1558,14 @@
       "language": "zh-Hans",
       "evidence": "community",
       "platform": [
-        "pc"
+        "switch1"
       ],
       "category": "discovery",
       "download_status": "not_verified",
-      "version": "Build.17140961",
+      "version": "最新版本：1.0.0",
       "updated_at": "2026-12-23T00:00:00+08:00",
-      "update_date_precision": "day"
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-23T17:59:41.290801+00:00"
     },
     {
       "id": "b86a029aad9271b2c6aed85fa90f7094ba0f00715747e662c4859495c13c698a",

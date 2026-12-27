@@ -1,9 +1,32 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-27T13:41:47.291359+00:00",
+  "generated_at": "2026-12-27T18:58:28.126335+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
+    {
+      "id": "e4b97f1294a8784f20929246d73436fc52f13330a1ab8b19c6009c7454e860f2",
+      "title": "黄金太阳高清版|GoldSun HD中文",
+      "original_url": "https://nsthwj.cn/game/switch/139090",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击GoldSun HD进入游戏 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.8.2",
+      "updated_at": "2026-12-28T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-27T18:58:29.798002+00:00"
+    },
     {
       "id": "c72273eb5bc9965f6f1d145937df048496098fba9db6cfaf4de2dc3b659ce4c6",
       "title": "咚奇刚：蕉力全开|Donkey Kong Bananza中文",
@@ -72,6 +95,29 @@
       "updated_at": "2026-12-27T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-27T13:41:50.235305+00:00"
+    },
+    {
+      "id": "66d8744a99a2e2bbba426f365fe2db8d20bc0157e8f25a2af79b3d2fb2f4fb45",
+      "title": "马里奥网球：狂热|Mario Tennis Fever中文",
+      "original_url": "https://nsthwj.cn/game/switch/138701",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "在最新的马力欧网球游戏中踏上球场，体验激烈的对决！ 加入马力欧和朋友们，享受夸张的网球混战！使用上旋球、切削球、高吊球等经典招式，以及灵活脚步和全新的防守动作，超越对手。在连续回合中积累“狂热计量表”，释放强力的狂热击球，并通过装备狂热球拍为击球附加特殊效果！ 使用冰球拍冻结球场，用迷你蘑菇球拍缩小对手，用影子球拍复…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.1.1",
+      "updated_at": "2026-12-27T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-27T18:58:31.255178+00:00"
     },
     {
       "id": "77cfba1e9608a7d777363cdf22b43b4f7048b6500577b6f45e819442906becda",
@@ -2260,52 +2306,6 @@
       "updated_at": "2026-12-12T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-12T19:56:18.502086+00:00"
-    },
-    {
-      "id": "fe782d49064338fd764cc2878438900e30959682be691fab212ceb412ccd2476",
-      "title": "[绅士游戏]这个面试有点硬|The Hardest Interview中文",
-      "original_url": "https://nsthwj.cn/game/switch/138779",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "这个面试有点硬版本大全:是一款完成十分独特的互动模拟养成类手机游戏，真人演绎模式，轻松的游戏氛围，以逼真视角去开启全新的趣味冒险，随时加入其中，让你可以更好的去感受各种面试过程，和美女亲密交互，解锁超多的游戏趣味内容，丰富你的游戏日常，开启全新的面试过程，感受最令人难忘的游戏时刻，十分独特的玩法吸引大家的加入！",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.2.1",
-      "updated_at": "2026-12-12T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-12T19:56:19.997412+00:00"
-    },
-    {
-      "id": "3dacee863f24551c43d336cbb0aa202fdaaa99421f9ffdfcd858c15338d149be",
-      "title": "[SS土星移植]阿尔卡纳风暴|Arcana Strikes中文",
-      "original_url": "https://nsthwj.cn/game/switch/138778",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "由六个国家与中央的巨柱构成的梦幻世界——阿卡纳世界……在那里，以精美卡牌为舞台的战斗正激烈展开！ “战术卡牌游戏” 尽情体验作为卡牌游戏的深邃策略性。 掌握卡牌特性，在战斗中取得胜利！ 知名设计师阵容的梦幻联袂！ 获取稀有卡牌！ 成长、培养、自定义以及收藏 约 300 种卡牌正等待着你！",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-12T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-12T19:56:21.659322+00:00"
     }
   ]
 }

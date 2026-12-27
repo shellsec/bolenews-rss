@@ -1,9 +1,22 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-27T13:41:11.761445+00:00",
+  "generated_at": "2026-12-27T18:57:59.678768+00:00",
   "source_url": "https://gnn.gamer.com.tw/rss.xml",
   "items": [
+    {
+      "title": "第四種子的逆襲！《傳說對決》AIC 2026 總決賽 TEN 4：0 橫掃 ANK 泰國主場封王",
+      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=317500",
+      "published_at": "2026-12-27T14:23:17Z",
+      "source_name": "巴哈姆特 GNN",
+      "language": "zh-Hant",
+      "summary": "《Garena 傳說對決》2026 國際錦標賽（AIC 2026）今日（12 月 27 日）於泰國曼谷 IMPACT Arena 迎來冠軍賽，由 GCS 最後希望 ANK Gaming（ANK）迎戰 Tenacity（TEN）。ANK 昨日以 4：3 擊敗 FPT Polytechnic（FPL）率先晉級；TEN....",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "evidence": "community",
+      "summary_origin": "publisher_feed_excerpt"
+    },
     {
       "title": "米津玄師世巡台北站圓滿落幕 鯊魚車隨著〈IRIS OUT〉驚喜現身",
       "original_url": "https://gnn.gamer.com.tw/detail.php?sn=317499",
@@ -1302,19 +1315,6 @@
       "source_name": "巴哈姆特 GNN",
       "language": "zh-Hant",
       "summary": "由獨立遊戲工作室 Genman Games 製作、獲日本講談社「Game Lab 月度獎（KODANSHA Game Lab. Monthly Awards）」的恐怖 Roguelite 遊戲《致命五指刀》正式版將於台灣時間 2027 年 1 月 5 日上市。 ....",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "evidence": "community",
-      "summary_origin": "publisher_feed_excerpt"
-    },
-    {
-      "title": "幻想鄉爆發「肌肉異變」！《東方肉彈幕》推出免費試玩版 靈夢、魔理沙要靠拳頭找出異變真相？！",
-      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=317297",
-      "published_at": "2026-12-22T11:27:49Z",
-      "source_name": "巴哈姆特 GNN",
-      "language": "zh-Hant",
-      "summary": "日本同人遊戲社團領域 ZERO 今（22）日宣布，旗下研發中 3D 對戰動作遊戲《東方肉彈幕》試玩版今起在官方網站開放下載體驗，官方網站支援中文。 《東方肉彈幕》是以《東方 Project》為主題、描述肌肉變得非常發達的博麗靈夢與霧雨魔理沙等人展開激戰的遊戲作品....",
       "content": "",
       "image_url": "",
       "content_scope": "summary",
