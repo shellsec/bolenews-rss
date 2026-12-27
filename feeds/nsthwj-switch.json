@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-27T06:05:21.244998+00:00",
+  "generated_at": "2026-12-27T13:41:47.291359+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -26,6 +26,52 @@
       "updated_at": "2026-12-27T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-26T20:13:39.851667+00:00"
+    },
+    {
+      "id": "f12737adc28f4705ec30658e137f3525d235558c3fbe709c4b2e0ac8554fb90d",
+      "title": "宝可梦Pokopia|Pokémon Pokopia中文",
+      "original_url": "https://nsthwj.cn/game/switch/138670",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "宝可梦首款慢生活沙盒游戏！ 一只变身成人类模样的百变怪，从零开始打造与宝可梦们的新生活 本作的主人公是变身成人类模样的百变怪。以木头和石头等为材料制作道具，收集树果与宝可梦们互相分享，打造出宜居的场所吧。 变身成人类的百变怪能学会遇到的宝可梦们的招式，让能做的事情不断变多。 观察妙蛙种子能够学会“树叶”，可以用来增添…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：3.00",
+      "updated_at": "2026-12-27T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-27T13:41:49.008150+00:00"
+    },
+    {
+      "id": "b1043f33d09508bb1bc400fc82081bafdec4f090938256973abc01e4d589e403",
+      "title": "超凡蜘蛛侠2|神奇蜘蛛侠2|The Amazing Spider-Man 2中文",
+      "original_url": "https://nsthwj.cn/game/switch/139076",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-27T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-27T13:41:50.235305+00:00"
     },
     {
       "id": "77cfba1e9608a7d777363cdf22b43b4f7048b6500577b6f45e819442906becda",
@@ -1825,29 +1871,6 @@
       "summary_checked_at": "2026-12-14T01:09:38.793582+00:00"
     },
     {
-      "id": "f12737adc28f4705ec30658e137f3525d235558c3fbe709c4b2e0ac8554fb90d",
-      "title": "宝可梦Pokopia|Pokémon Pokopia中文",
-      "original_url": "https://nsthwj.cn/game/switch/138670",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：3.00",
-      "updated_at": "2026-12-14T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-14T15:53:01.773711+00:00"
-    },
-    {
       "id": "5ac311b5f9fc6676b1cebaa1f1136008a002c383cce7ad6391d8d02f455c0e1a",
       "title": "Wii运动合集|Sports Collection Launcher",
       "original_url": "https://nsthwj.cn/game/switch/138801",
@@ -2283,29 +2306,6 @@
       "updated_at": "2026-12-12T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-12T19:56:21.659322+00:00"
-    },
-    {
-      "id": "41a7c56d6951b80350f61fec3da25b390fba606e3b0f03a2b05dc10914ac37ec",
-      "title": "三国志曹操传|Sangokushi Sousouden中文",
-      "original_url": "https://nsthwj.cn/game/switch/138777",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "《三国志曹操传》是由日本光荣株式会社开发制作的一款战棋类游戏，是《三国志》英杰传系列的第五款，于 1998 年 12 月发行。 该作以公元 2 世纪到 3 世纪中国的魏、蜀、吴三国时代为背景，展开战场地图，玩家需要在一个接一个出现的战场上达成规定的胜利条件。",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-12T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-12T19:56:23.230538+00:00"
     }
   ]
 }
