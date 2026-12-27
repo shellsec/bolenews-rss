@@ -1,9 +1,22 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-27T18:58:00.221272+00:00",
+  "generated_at": "2026-12-27T22:59:17.042686+00:00",
   "source_url": "https://www.4gamers.com.tw/rss/latest-news",
   "items": [
+    {
+      "title": "EGS一日限免《紀念碑谷3》視錯覺解謎名作系列24小時限時免費",
+      "original_url": "https://www.4gamers.com.tw/news/detail/84227/monument-valley-3-is-free-to-keep-on-epic-games-store-for-24hr",
+      "published_at": "2026-12-27T19:02:34Z",
+      "source_name": "4Gamers 中文遊戲攻略",
+      "language": "zh-Hant",
+      "summary": "Epic Games Store 聖誕節慶每日神秘限免遊戲，今（28）日送出由英國獨立團隊 ustwo games 開發的視覺錯覺解謎冒險遊戲《紀念碑谷 3》（Monument Valley 3），限時免費期限只有 24 小時，領取後即可永久保存至 EGS 收藏庫。",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "evidence": "community",
+      "summary_origin": "publisher_feed_excerpt"
+    },
     {
       "title": "消除記憶就能幸福嗎？民俗敘事解謎《忘川閣》G-EIGHT試玩探索孟婆湯背後的秘密",
       "original_url": "https://www.4gamers.com.tw/news/detail/83750/same-time-games-reincarnation-demo",
