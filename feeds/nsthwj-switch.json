@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-27T22:59:43.136588+00:00",
+  "generated_at": "2026-12-28T02:58:28.290942+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -26,6 +26,29 @@
       "updated_at": "2026-12-28T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-27T18:58:29.798002+00:00"
+    },
+    {
+      "id": "75301d1b378aad03dc827e3d0761388b4e102c78b5fbd99527a54f71623518da",
+      "title": "尖塔奇兵2|杀戮尖塔2|Slay the Spire II中文",
+      "original_url": "https://nsthwj.cn/game/switch/139091",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "标志性 Rogue-like 卡牌构筑游戏回归啦！在《杀戮尖塔 2》中创建独特的卡组，遭遇各种奇异的生物，发掘含有无尽力量的遗物吧！ 尖塔，苏醒了 究极的牌组构建式类 Rogue 游戏现已归来！ 尖塔已经沉睡千年之久，其中的秘密与恐怖早已被埋葬与遗忘。如今它再次开启，比此前更加饥饿与危险，吞噬一切敢于攀升之人。 新的…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.1.1-R5",
+      "updated_at": "2026-12-28T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-28T02:58:30.237778+00:00"
     },
     {
       "id": "c72273eb5bc9965f6f1d145937df048496098fba9db6cfaf4de2dc3b659ce4c6",
@@ -2283,29 +2306,6 @@
       "updated_at": "2026-12-13T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-14T01:09:44.707329+00:00"
-    },
-    {
-      "id": "150287878b0432c18dc88a96c828aa540838118bbdfbe914e4a71d7d025079cf",
-      "title": "食魂徒：青之圣殇|Shikhondo: Blue Pieta中文",
-      "original_url": "https://nsthwj.cn/game/switch/138781",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "妖怪猎杀再次开始！这款横版弹幕射击游戏的故事发生在海外异国都市，将带你体验两位主角的冒险之旅！在枪林弹雨中，战胜燃烧着蓝火的怜子吧！ ❋ 食魂徒的第二幕在新舞台上展开 城市的黑暗面与传说中的奇幻生物化身为新的强大对手！ 两位主角之间展开的激烈战斗，以独特的风格呈现，由一流声优阵容倾情演绎！ ❋ 追击潜伏在繁华都市中的…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-12T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-12T19:56:18.502086+00:00"
     }
   ]
 }

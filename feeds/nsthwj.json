@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-27T22:59:52.797587+00:00",
+  "generated_at": "2026-12-28T02:58:33.124974+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -26,6 +26,29 @@
       "updated_at": "2026-12-28T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-27T18:58:29.798002+00:00"
+    },
+    {
+      "id": "75301d1b378aad03dc827e3d0761388b4e102c78b5fbd99527a54f71623518da",
+      "title": "尖塔奇兵2|杀戮尖塔2|Slay the Spire II中文",
+      "original_url": "https://nsthwj.cn/game/switch/139091",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "标志性 Rogue-like 卡牌构筑游戏回归啦！在《杀戮尖塔 2》中创建独特的卡组，遭遇各种奇异的生物，发掘含有无尽力量的遗物吧！ 尖塔，苏醒了 究极的牌组构建式类 Rogue 游戏现已归来！ 尖塔已经沉睡千年之久，其中的秘密与恐怖早已被埋葬与遗忘。如今它再次开启，比此前更加饥饿与危险，吞噬一切敢于攀升之人。 新的…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.1.1-R5",
+      "updated_at": "2026-12-28T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-28T02:58:30.237778+00:00"
     },
     {
       "id": "c72273eb5bc9965f6f1d145937df048496098fba9db6cfaf4de2dc3b659ce4c6",
@@ -1432,29 +1455,6 @@
       "summary_checked_at": "2026-12-23T17:59:38.749946+00:00"
     },
     {
-      "id": "a837526680ea0d962c042247387c591269285cef80069dd6d31aec498bb9a938",
-      "title": "致亲爱的我|Dear me, I was...中文",
-      "original_url": "https://nsthwj.cn/game/switch/139030",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "《致亲爱的我》将透过鲜明的水彩风画面，编织出一段视觉与情感兼具的动人故事。栩栩如生的角色们将深深触动玩家的心灵。 在这段旅程中，玩家将追随一位女性的生命轨迹。她的日常平凡而细腻，透过她的视角，故事描绘出喜悦、哀伤与成长的点滴。请见证她在与他人相遇、相知的过程中，亲手编织出属于她自己的生命故事。",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.1",
-      "updated_at": "2026-12-23T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-23T17:59:40.268839+00:00"
-    },
-    {
       "id": "39ac8aa4cc460244a4c159885005ddadc97297a7c955c5d878a50cefd932033b",
       "title": "空洞骑士：丝之歌|Hollow Knight: Silksong",
       "original_url": "https://nsthwj.cn/game/pc/134391",
@@ -1545,11 +1545,11 @@
       "summary_checked_at": "2026-12-23T10:30:27.035864+00:00"
     },
     {
-      "id": "235703a6fdcdcc7e15515360f69d916f5be4b49e3f34cd0599275a807ec2d908",
-      "title": "朋友恋人 ～Friend to Lover～|フレラバ ～Friend to Lover～中文",
-      "original_url": "https://nsthwj.cn/game/switch/139029",
+      "id": "a837526680ea0d962c042247387c591269285cef80069dd6d31aec498bb9a938",
+      "title": "致亲爱的我|Dear me, I was...中文",
+      "original_url": "https://nsthwj.cn/game/switch/139030",
       "source_name": "NS头号玩家 SWITCH",
-      "summary": "春天新学期开始，一直想交女朋友却屡屡失败的男主角青叶恭介，在开学当天和朋友聊起前一天搭讪失败的糗事时，一时兴起在全班面前大声宣布「今年一定要交到女朋友」。在老师和同学的起哄鼓励下，他就此硬着头皮开始行动 —— 故事围绕「**从朋友关系一步步发展成恋人**」的过程展开。 恭介就读城彩学园，母子家庭出身，和母亲同住；功课…",
+      "summary": "《致亲爱的我》将透过鲜明的水彩风画面，编织出一段视觉与情感兼具的动人故事。栩栩如生的角色们将深深触动玩家的心灵。 在这段旅程中，玩家将追随一位女性的生命轨迹。她的日常平凡而细腻，透过她的视角，故事描绘出喜悦、哀伤与成长的点滴。请见证她在与他人相遇、相知的过程中，亲手编织出属于她自己的生命故事。",
       "summary_origin": "publisher_description",
       "content": "",
       "image_url": "",
@@ -1562,10 +1562,10 @@
       ],
       "category": "discovery",
       "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
+      "version": "最新版本：1.0.1",
       "updated_at": "2026-12-23T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-23T17:59:41.290801+00:00"
+      "summary_checked_at": "2026-12-23T17:59:40.268839+00:00"
     },
     {
       "id": "b86a029aad9271b2c6aed85fa90f7094ba0f00715747e662c4859495c13c698a",

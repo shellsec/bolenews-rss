@@ -1,9 +1,41 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-27T22:59:19.283150+00:00",
+  "generated_at": "2026-12-28T02:58:04.961715+00:00",
   "source_url": "https://vip.gamers520.com/wp-json/wp/v2/posts?categories=2&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "杀戮尖塔2|官方中文|移植版|",
+      "original_url": "https://vip.gamers520.com/153239.html",
+      "published_at": "2026-12-27T22:00:27Z",
+      "summary": "Slay the Spire 2 标志性Rogue-like卡牌构筑游戏回归啦！在《杀戮尖塔2》中创建独特的卡组，遭遇各种奇异的生物，发掘含有无尽力量的遗物吧！ 关于此游戏 高塔苏醒了 究极的卡牌肉鸽 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-28T01:21:57Z",
+      "platform": [
+        "switch1"
+      ]
+    },
+    {
+      "title": "吞食天地|官方中文|移植版|",
+      "original_url": "https://vip.gamers520.com/153241.html",
+      "published_at": "2026-12-27T22:02:13Z",
+      "summary": "它以 FC 经典《吞食天地》为蓝本，用 HD-2D 像素美学重现从楼桑村起兵、讨伐黄巾，到北伐决战司马懿的八章故事。 游戏保留了初代的主线、招降与八章战役，并融入二代的军师、计策和阵法系统：41 种可 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-28T01:21:48Z",
+      "platform": [
+        "switch1"
+      ]
+    },
     {
       "title": "耶稣的神迹 Miracles of Jesus|官方中文|NSP|",
       "original_url": "https://vip.gamers520.com/153176.html",
@@ -190,7 +222,7 @@
       "platform": [
         "switch1"
       ],
-      "summary_checked_at": "2026-12-27T22:59:21.939592+00:00"
+      "summary_checked_at": "2026-12-28T02:58:07.850027+00:00"
     },
     {
       "title": "猎厨狂欢 美食探险之旅 SEDAP A Culinary|官方中文|本体+1.1.4升补|NSZ|",
@@ -210,7 +242,7 @@
         "game_update"
       ],
       "version": "1.1.4",
-      "summary_checked_at": "2026-12-27T22:59:22.579609+00:00"
+      "summary_checked_at": "2026-12-28T02:58:08.517526+00:00"
     },
     {
       "title": "网球王子 心跳求生 Tie break ♡ game.The Prince of Tennis: Doki Doki Survival – Eternal Passion! Tie Break Game|官方中文|本体+1.2.1升补|NSP|",
@@ -590,7 +622,7 @@
         "game_update"
       ],
       "version": "1.7.17",
-      "summary_checked_at": "2026-12-27T22:59:23.209099+00:00"
+      "summary_checked_at": "2026-12-28T02:58:09.193243+00:00"
     },
     {
       "title": "百万世界.Million Depth|官方中文|本体+3.1.5升补|NSP|",
@@ -758,7 +790,7 @@
         "game_update"
       ],
       "version": "1.26.71",
-      "summary_checked_at": "2026-12-27T22:59:26.477832+00:00"
+      "summary_checked_at": "2026-12-28T02:58:12.411089+00:00"
     },
     {
       "title": "凯蒂猫 派对乐园 Hello Kitty: Party Land|官方中文|NSP|",
@@ -834,7 +866,7 @@
         "game_update"
       ],
       "version": "1.0.5",
-      "summary_checked_at": "2026-12-27T22:59:25.169638+00:00"
+      "summary_checked_at": "2026-12-28T02:58:11.132637+00:00"
     },
     {
       "title": "又一个僵尸幸存者|官方中文|NSP|",
@@ -1230,7 +1262,7 @@
         "game_update"
       ],
       "version": "1.0.3",
-      "summary_checked_at": "2026-12-27T22:59:24.553348+00:00"
+      "summary_checked_at": "2026-12-28T02:58:10.495620+00:00"
     },
     {
       "title": "生化奇兵2 重制版|官方中文|本体+1.0.3升补|NSP|",
@@ -1250,7 +1282,7 @@
         "game_update"
       ],
       "version": "1.0.3",
-      "summary_checked_at": "2026-12-27T22:59:25.823349+00:00"
+      "summary_checked_at": "2026-12-28T02:58:11.769938+00:00"
     },
     {
       "title": "生化奇兵 重制版 BioShock Remastered|官方中文|本体+1.0.3升补+1DLC|NSP|",
@@ -1686,7 +1718,7 @@
       "platform": [
         "switch1"
       ],
-      "summary_checked_at": "2026-12-27T22:59:23.854251+00:00"
+      "summary_checked_at": "2026-12-28T02:58:09.830870+00:00"
     },
     {
       "title": "星之侵略者 StarVaders|官方中文|本体+1.0.3升补|NSP|",
@@ -1797,46 +1829,6 @@
         "game_update"
       ],
       "version": "1.0.1"
-    },
-    {
-      "title": "大战略 SSB 2 Daisenryaku SSB 2|官方中文|本体+1.0.15升补|XCI|",
-      "original_url": "https://vip.gamers520.com/110032.html",
-      "published_at": "2026-12-02T22:00:51Z",
-      "summary": "驾驭超过 300 种现代武器，从喷气式飞机到坦克， 运用你的策略击败敌军。从小型岛屿到庞大的全面战争地图， 回合制战斗让新手和老手都能按照自己的节奏进行游戏。",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-12-03T03:30:13Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.0.15"
-    },
-    {
-      "title": "我的世界 地下城2|豪华中文|本体+1.2.2.0升补+1DLC|NSP|",
-      "original_url": "https://vip.gamers520.com/122991.html",
-      "published_at": "2026-12-02T22:02:22Z",
-      "summary": "Minecraft Dungeons II 放下镐，拿起剑，奔赴 Minecraft Dungeons II 这场惊心动魄的全新冒险！踏足未曾探索的土地与神秘之境，踏上阻止全新邪恶势力的征程，它将在不 …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-12-03T03:30:11Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.2.2.0"
     }
   ]
 }
