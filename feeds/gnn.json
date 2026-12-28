@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-28T11:56:08.539364+00:00",
+  "generated_at": "2026-12-28T22:45:45.942332+00:00",
   "source_url": "https://gnn.gamer.com.tw/rss.xml",
   "items": [
     {
@@ -78,10 +78,10 @@
       "summary": "CTW 宣布，學園放置 RPG《神契學園》上線。在遊戲中將有超過 50 位在世界各地神話中留名的英靈陸續登場，玩家將與英靈們締約，登上學園的頂點。 【以下內容為廠商提供資料原文】 與神話英靈締約的學園放置 RPG 《神契學園》是一款收集並培養冠有神話諸神之名的美女「英靈」的學園放置 RPG。宙斯、雅典娜、伊絲塔等，超過 50 位在世界",
       "content": "",
       "image_url": "",
-      "content_scope": "summary",
+      "content_scope": "metadata",
       "evidence": "community",
-      "summary_checked_at": "2026-12-28T11:56:09.245774+00:00",
-      "summary_origin": "publisher_description"
+      "summary_origin": "publisher_description",
+      "summary_checked_at": "2026-12-28T11:56:09.245774+00:00"
     },
     {
       "title": "《恐應研式 恐懼診斷》明年 1 月新增線上多人模式 1 人當受試者、其他人當工作人員",
@@ -131,10 +131,10 @@
       "summary": "莉莉絲遊戲旗下貓爪拿鐵工作室（Cat Paw Latte Studio）近日釋出《WonderPaws 奇遇動物城》首測 PV，並宣布首次對外測試「兔然測試」開放報名。本次測試在 Steam 平台進行，名額有限，測試結束後將刪除檔案；有興趣的玩家可至官網登記，報名至 2027 年 1 月 15 日止。 《WonderPaws 奇遇動物城》是一款以動物都會為舞台的模擬生活遊戲。玩家扮演初",
       "content": "",
       "image_url": "",
-      "content_scope": "summary",
+      "content_scope": "metadata",
       "evidence": "community",
-      "summary_checked_at": "2026-12-28T11:56:09.917203+00:00",
-      "summary_origin": "publisher_description"
+      "summary_origin": "publisher_description",
+      "summary_checked_at": "2026-12-28T11:56:09.917203+00:00"
     },
     {
       "title": "短篇冒險新作《與月漫步於鏡夜》預計明年 1 月推出 陪伴一名忘了如何行走的憂鬱少女",
@@ -275,10 +275,10 @@
       "summary": "信仰之躍，落點火炬世界！星重力數位科技日前公開 ARPG《火炬之光：無限》與《刺客教條》合作賽季預告影片，並預告新賽季將於 2027 年 1 月 15 日上午 10:00 全球同步上線。官方預定於 2027 年 1 月 8 日（五）20:00 舉行賽季前瞻發表會，屆時將搶先揭曉本次內容及最新賽季資訊。 「萬物皆虛，萬事皆允。」隱身於人群之中，穿梭於屋頂之間",
       "content": "",
       "image_url": "",
-      "content_scope": "summary",
+      "content_scope": "metadata",
       "evidence": "community",
-      "summary_checked_at": "2026-12-28T11:56:10.576976+00:00",
-      "summary_origin": "publisher_description"
+      "summary_origin": "publisher_description",
+      "summary_checked_at": "2026-12-28T11:56:10.576976+00:00"
     },
     {
       "title": "「Bushiroad 新春大發表會 2027」1/8 登場 將以日英中多國語言同步直播帶來豐富內容",

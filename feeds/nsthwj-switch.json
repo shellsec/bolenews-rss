@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-28T11:56:52.211402+00:00",
+  "generated_at": "2026-12-28T22:46:13.937444+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -118,6 +118,98 @@
       "updated_at": "2026-12-28T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-28T11:57:27.133881+00:00"
+    },
+    {
+      "id": "a285d2ae3b920f01fdd88e6398069207e5163b97460a220aabff403beff4e1ba",
+      "title": "嗜血者|巫魔人|The Slormancer中文",
+      "original_url": "https://nsthwj.cn/game/switch/139105",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "在这款怪诞的史诗级 ARPG 游戏中，你将与来自过去的邪恶的魂巫及其众多仆从作战！在这里，你可以体验到眩目的战利品、无数的收藏品、海量的游戏内容，疯狂的游戏玩法和经典的像素艺术！ 《Slormancer》是一款史诗级的 2D-ARPG 地牢探索游戏，玩家将作为流浪者，与 Slormancer 和他手下成群的敌人作战！…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.4",
+      "updated_at": "2026-12-28T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-28T22:46:16.317220+00:00"
+    },
+    {
+      "id": "90fcbf8c9fafbd348323775ec3d94c6f52e1703761cfc8b8a9024f86b938be55",
+      "title": "足球传奇2026|Football Legends 2026中文",
+      "original_url": "https://nsthwj.cn/game/switch/139104",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "拿起你的手柄，从开场哨声起就感受球场激情！ 《足球传奇2026》带来动感十足的玩法、精彩绝伦的进球，以及纯粹的街机足球乐趣。 它是随时随地快速一局，或与亲朋好友展开刺激足球对战的完美选择。 核心特色： * 3种充满动作的模式：通过快速比赛（随机队伍）直接投入战斗，在单场比赛中打造你梦寐以求的对决，或在锦标赛模式中捧起…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.1.0",
+      "updated_at": "2026-12-28T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-28T22:46:17.821124+00:00"
+    },
+    {
+      "id": "992294f958e16240452da59e2f32191ce08421bbf1f22eb716197534f3842f36",
+      "title": "大秽|Ooe中文",
+      "original_url": "https://nsthwj.cn/game/switch/139103",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "日本，1955年。当主要人物被困在遥远海域的一座荒岛上时，无数事件与指控接连上演。 故事设定于昭和时代遥远海域一座荒凉的渔村，九名罪犯与一名侦探齐聚于此，展开悬疑恐怖故事。 ■剧情简介 一名女演员逝世两周年追悼会定于东京八丈岛之外的偏远大江之岛举行。 受雇于侦探事务所的大崎收到了一份不同寻常的请求，要求他以客户代表的…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-28T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-28T22:46:19.529908+00:00"
+    },
+    {
+      "id": "12c421ca160be4f51384754cacb2a53901df76c84aea5d719555fde0949d23c0",
+      "title": "宠物美容师：狗狗水疗馆|Pet Groomer: Puppy Spa中文",
+      "original_url": "https://nsthwj.cn/game/switch/139102",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "欢迎来到宠物美容师·小狗水疗中心（Pet Groomer: Puppy Spa）！终极狗狗沙龙！ 你超爱小狗，梦想经营属于自己的宠物水疗店吗？拿起Joy-Con™，努力成为镇上最棒的狗狗造型师吧！毛茸茸又可爱的小伙伴正等着你，迎接它们的泡泡浴、时尚发型，以及超级可爱的装扮哦！ 游戏内容： * 用温柔的泡沫清洗毛茸茸的…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.1.0",
+      "updated_at": "2026-12-28T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-28T22:46:20.737010+00:00"
     },
     {
       "id": "c72273eb5bc9965f6f1d145937df048496098fba9db6cfaf4de2dc3b659ce4c6",
@@ -2214,98 +2306,6 @@
       "updated_at": "2026-12-13T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-13T08:45:57.427126+00:00"
-    },
-    {
-      "id": "3d73400e89189b80fe143e2f80a9152305b8b331f9ea085ab5a9a9ce43160b12",
-      "title": "雨袭|大雨滂沱|Rainswept中文",
-      "original_url": "https://nsthwj.cn/game/switch/3868",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "一款别具艺术风格的第三人称冒险解谜游戏。它有关于爱情、亲情和一些没有解开的创伤，玩家需要帮助侦探了解小镇上一对看似自杀的夫妇身后留下的疑点。 优秀的文本和独到的艺术手法将为我们带来一段暗藏玄机的冒险故事。",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.5",
-      "updated_at": "2026-12-13T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-13T08:45:58.445797+00:00"
-    },
-    {
-      "id": "58609a41222e7885e64814943f27b935528cba036154f36ac950be00c72376c3",
-      "title": "黑桃国的爱丽丝：奇妙黑世界|Spade no Kuni no Alice: Wonderful Black World中文",
-      "original_url": "https://nsthwj.cn/game/switch/10346",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "虽然是一个童话般的世界，却有帽子店成为黑帮、枪战也不稀奇的奇妙世界。本作的舞台是拥有白色领土、黑色领土、帽子店宅邸和车站四个领地的”红桃之国”。然而这个国家正处于战火纷飞之中，无论去哪里都很危险。在这种情况下，现实主义又没有幻想倾向的主人公爱丽丝，在湖中溺水时被救了出来，而此时她已经失去了所有的记忆。无法回忆起第一次…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-13T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-13T08:45:59.539132+00:00"
-    },
-    {
-      "id": "ed9002e07d150d7e6d3300d68368eb92f026834cdaad8d697c4fd64031080552",
-      "title": "世界终焉的物语|炼金术师之弧|Arc of Alchemist中文",
-      "original_url": "https://nsthwj.cn/game/switch/711",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "《炼金术师之弧》是一款以“沙漠”为主题的RPG，游戏舞台设定在一个具有科幻氛围的废墟世界当中。游戏中，世界被沙漠覆盖，每个人都只能在恶劣的环境中艰难存活。游戏的人设由《最终幻想》的御用画师“天野喜孝”担当，剧本由曾负责过《闪乱神乐》系列、《428被封锁的涩谷》的北岛行德负责。 Quinn Bravesford和她的小…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.1",
-      "updated_at": "2026-12-13T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-13T08:46:00.861264+00:00"
-    },
-    {
-      "id": "6cce6240fd43edc0aea59a577dbf243de9694558964e4979f5654534339984c3",
-      "title": "洗碗机：死亡武士|The Dishwasher: Dead Samurai",
-      "original_url": "https://nsthwj.cn/game/switch/138791",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 nsp前端拖入5盘安装 2.回到桌面打开游戏选择游戏按 A 键打开 3.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.1.0",
-      "updated_at": "2026-12-13T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-14T01:09:41.173494+00:00"
     }
   ]
 }
