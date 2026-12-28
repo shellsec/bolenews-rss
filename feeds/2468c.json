@@ -1,9 +1,78 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-28T02:57:59.728680+00:00",
+  "generated_at": "2026-12-28T11:56:06.219164+00:00",
   "source_url": "https://2468c.com/wp-json/wp/v2/posts?categories=53,65,111,112,141,146,147&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "使命召唤：现代战争 4 Call of Duty Modern Warfare 4",
+      "original_url": "https://2468c.com/122866.html",
+      "published_at": "2026-12-28T03:50:46Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-28T03:51:25Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5",
+      "summary_checked_at": "2026-12-28T11:56:08.320832+00:00"
+    },
+    {
+      "title": "代号三国：龙起 The Three Kingdoms: Rebirth",
+      "original_url": "https://2468c.com/122921.html",
+      "published_at": "2026-12-28T03:48:45Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-28T03:48:45Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "暗黑地牢 2 Darkest Dungeon 2",
+      "original_url": "https://2468c.com/105713.html",
+      "published_at": "2026-12-28T03:36:46Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-28T03:37:33Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "真・三国无双：起源 Dynasty Warriors: Origins",
+      "original_url": "https://2468c.com/120665.html",
+      "published_at": "2026-12-28T03:30:15Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-28T03:31:14Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
     {
       "title": "绝地潜兵 2 Helldivers 2",
       "original_url": "https://2468c.com/122900.html",
@@ -553,23 +622,6 @@
       "category": "hot",
       "source_name": "奥德彪计划 PS4 / PS5",
       "summary_checked_at": "2026-12-23T23:16:46.781572+00:00"
-    },
-    {
-      "title": "使命召唤：现代战争 4 Call of Duty Modern Warfare 4",
-      "original_url": "https://2468c.com/122866.html",
-      "published_at": "2026-12-23T00:32:46Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-23T00:32:46Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
     },
     {
       "title": "超级炸弹人合辑 Super Bomberman Collection",
@@ -1696,59 +1748,6 @@
       ],
       "category": "hot",
       "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "失落天堂 Paradise Lost",
-      "original_url": "https://2468c.com/122745.html",
-      "published_at": "2026-12-18T01:29:51Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-18T01:29:51Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "Legacy of Kain Defiance Remastered Deluxe Edition 凯恩的遗产：挑战 – 重制豪华版",
-      "original_url": "https://2468c.com/122731.html",
-      "published_at": "2026-12-17T02:05:33Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-17T02:05:33Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-12-17T06:19:17.518918+00:00"
-    },
-    {
-      "title": "生化奇兵：传承版 Bioshock Legacy Edition",
-      "original_url": "https://2468c.com/122741.html",
-      "published_at": "2026-12-17T02:05:32Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-17T02:05:32Z",
-      "platform": [
-        "ps4"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-12-17T13:31:33.786431+00:00"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-27T22:59:46.451699+00:00",
+  "generated_at": "2026-12-28T11:57:33.154133+00:00",
   "source_url": "https://nsthwj.cn/pc",
   "items": [
     {
@@ -23,7 +23,161 @@
       "category": "discovery",
       "download_status": "not_verified",
       "version": "v0.7.6",
-      "updated_at": "2026-12-27T00:00:00+08:00",
+      "updated_at": "2026-12-28T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "431655f426af1a7563e9b294cded9c56b05cd093a197499b64b07f7395f67f47",
+      "title": "超级马力欧：奥德赛|Super Mario Odyssey",
+      "original_url": "https://nsthwj.cn/game/pc/139100",
+      "source_name": "NS头号玩家 PC",
+      "summary": "任天堂 3D 平台冒险满分神作《超级马力欧：奥德赛》PC 原生静态重编译版（v1.3.3），无需模拟器，默认官方简体中文与 F1 中文移植菜单，支持 DLSS/FSR/XeSS。与帽子搭档凯皮环游箱庭王国，体验创意无限的附身冒险。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Super Odyssey PC Recomp v1.3.3（对应原版v1.4.1）",
+      "updated_at": "2026-12-28T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "82665acf23a326fabfdfdd0123c7e2e9e9e0cbc4648ef21840f36ce577249c42",
+      "title": "塞尔达传说：智慧的再现|The Legend of Zelda: Echoes of Wisdom",
+      "original_url": "https://nsthwj.cn/game/pc/139099",
+      "source_name": "NS头号玩家 PC",
+      "summary": "任天堂正统新作《塞尔达传说：智慧的再现》PC 原生静态重编译版（EoWRecomp v0.6.0），无需模拟器，默认官方简体中文与 F1 中文移植菜单。化身塞尔达公主运用托力之杖复制万物，自由解谜探索海拉鲁拯救林克。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "EoWRecomp v0.6.0（对应原版v1.0.0）",
+      "updated_at": "2026-12-28T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "2a245be40e4081e7f8e673a4db561de0e74b5eec90248f6c0feb32fdc86dc1dc",
+      "title": "降世神通：传奇|Avatar Legends: The Fighting Game",
+      "original_url": "https://nsthwj.cn/game/pc/139098",
+      "source_name": "NS头号玩家 PC",
+      "summary": "Avatar Legends: The Fighting Game is a fast-paced 1v1 fighter where you battle as your favorite characters from the Avatar franchise. Featuring hand-drawn 2D animation true to the series’ roots, proprietary rollback netcode, and full cross-…",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.26987795",
+      "updated_at": "2026-12-28T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "e8f1155945605afca4a4f1f947556fe5fcaedcab0c67ebbe35e7baf47b5e133b",
+      "title": "哥斯拉：摧毁所有怪兽搏击重制版|Godzilla: Destroy All Monsters Melee Remastered",
+      "original_url": "https://nsthwj.cn/game/pc/139097",
+      "source_name": "NS头号玩家 PC",
+      "summary": "全面重制的终极哥斯拉竞技场格斗游戏重磅回归！选择怪兽，穿梭于在游戏中重现的城市与其他场景，用一系列残酷攻击展开激战。与朋友或敌人在本地合作模式中一决高下，或通过全新在线多人模式角逐厮杀。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27610141",
+      "updated_at": "2026-12-28T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "453f2d58018bfac9408dcd09e5d0dcdecbea369a08efa5fbe4e69690ae565bd0",
+      "title": "影廊2：雨之四葩|Shadow Corridor 2",
+      "original_url": "https://nsthwj.cn/game/pc/139096",
+      "source_name": "NS头号玩家 PC",
+      "summary": "在伸手不见五指的黑暗中不断地迷路！但却超级有趣！每次打开游戏，黑暗中的漫长回廊都会发生变化。面对恐怖的徘徊者，你只能逃走并躲避。使用有趣的道具，组合拥有特殊力量的卡牌，逃离黑暗，向出口前进吧！",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27531807",
+      "updated_at": "2026-12-28T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "2e3d9e3db0869c0b025f83cfe39689e11b935275d0c83a057dd3d474ee3c3fce",
+      "title": "梅尔沃放置2：符文世界冒险|Melvor Idle 2: A RuneScape Adventure",
+      "original_url": "https://nsthwj.cn/game/pc/139095",
+      "source_name": "NS头号玩家 PC",
+      "summary": "踏入《梅尔沃放置2》，开启一段符文世界的放置之旅。精研经典技能、迎战强敌、完成任务，并逐步揭开世界尘封的历史；在轻松自在的节奏中，走出属于你的成长之路。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27559172",
+      "updated_at": "2026-12-28T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "b9cfd3822f31df97a47e6a10515722c5212fa390330ad0d12e9ec075d9dcf238",
+      "title": "极简塔防|Minimalist Tower Defense",
+      "original_url": "https://nsthwj.cn/game/pc/139094",
+      "source_name": "NS头号玩家 PC",
+      "summary": "在天黑之前，收集资源，建造防线 然后...面对数以万计的敌人",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "v1.2.21",
+      "updated_at": "2026-12-28T00:00:00+08:00",
       "update_date_precision": "day"
     },
     {
@@ -1621,7 +1775,7 @@
       "version": "Build.23856004",
       "updated_at": "2026-12-18T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-27T22:59:51.408446+00:00"
+      "summary_checked_at": "2026-12-28T11:57:36.992260+00:00"
     },
     {
       "id": "7d80afb7537767195c9e70ce022cce90435001d724568274774b41dfc27e6c05",
@@ -2061,160 +2215,6 @@
       "download_status": "not_verified",
       "version": "Build.23142667",
       "updated_at": "2026-12-15T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "cb604075c4e6b529271895469bbcb3a92b3cf06ab38485e342afaadd26b75734",
-      "title": "任务栏僵尸|Task Bar Deads",
-      "original_url": "https://nsthwj.cn/game/pc/138808",
-      "source_name": "NS头号玩家 PC",
-      "summary": "一款住在 Windows 任务栏里的迷你丧尸生存游戏。你工作时，像素幸存者会持续与丧尸战斗、收集战利品并不断变强。锻造装备、搭配技能，挑战巨型首领！",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27333938",
-      "updated_at": "2026-12-15T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "ce27dfb707370e651dfd2e68235123df46e2ace181dbd2ec239f273e88dccd92",
-      "title": "龙与咖啡厅|Dragon's Brew",
-      "original_url": "https://nsthwj.cn/game/pc/138807",
-      "source_name": "NS头号玩家 PC",
-      "summary": "开始经营你梦想中的桌游咖啡厅吧！烹饪食物、调制饮品、配送订单、收集桌游，打造你的专属小店！",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27286866",
-      "updated_at": "2026-12-15T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "9d3c4e8f59948276985639754825f503910f17a0872fab1aec6453693b2a2d30",
-      "title": "工厂时代|Factory Time",
-      "original_url": "https://nsthwj.cn/game/pc/138806",
-      "source_name": "NS头号玩家 PC",
-      "summary": "一款设定在宇宙尽头的工厂自动化增量游戏。从手工制作开始，自动化生产，并建造 Chronoforge 逃离终局。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27316784",
-      "updated_at": "2026-12-15T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "27d8fc0d9a67554e07926aa0746153acf7f1620d542c0b454169f2b5c8ec007e",
-      "title": "单板滑雪|Shredders",
-      "original_url": "https://nsthwj.cn/game/pc/138798",
-      "source_name": "NS头号玩家 PC",
-      "summary": "闯入今年的单板滑雪活动，朝着通过外卡获得独家邀请赛的资格而努力。为了证明你有能力接受挑战，掌握公园滑雪、平花动作、轨道滑行以及跳台滑雪等技术，在单板滑雪的世界中为自己赢得一席之地。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v20251201",
-      "updated_at": "2026-12-14T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "88f2c0914f352f386cc6211d9a55e05ba15e2164301a1be6acc5ab8be40776e8",
-      "title": "机动战队VS|Iron Saga VS",
-      "original_url": "https://nsthwj.cn/game/pc/138797",
-      "source_name": "NS头号玩家 PC",
-      "summary": "由Game Duchy出品、机动战队系列新作《机动战队VS》现已全球上线！ 游戏中，玩家将操控各类炫酷机体进行作战，与其他爱好者同台竞技。 除原创机体外，更有《魔神Z》等知名IP参战！",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v1.6.0",
-      "updated_at": "2026-12-14T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "f0922fef532045382a2d8281d8820336296b5a76a4df99743fba67aebbb1b9dc",
-      "title": "雪球大乱斗|SNOWBALLZ",
-      "original_url": "https://nsthwj.cn/game/pc/138796",
-      "source_name": "NS头号玩家 PC",
-      "summary": "叫上朋友在线打雪仗，满场嚷嚷，越玩越离谱！团好雪球，扔出去，闪开飞来的那颗，再把好友从屋顶砸到积雪的街上。死亡竞赛、团队死斗、Hold the Fort随你挑。朋友都没上线？先跟机器人热热身。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27314768",
-      "updated_at": "2026-12-14T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "fce783a327f93c6dabbdfd4bdfa6a2ab31018c03a68463b4c4abffee19b4b33b",
-      "title": "复古浪潮2|Retrowave 2",
-      "original_url": "https://nsthwj.cn/game/pc/138795",
-      "source_name": "NS头号玩家 PC",
-      "summary": "霓虹灯、棕榈树、合成波、80 年代的超级跑车在无尽的高速公路上飞驰……欢迎来到 Retrowave 的世界！",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.24802567",
-      "updated_at": "2026-12-14T00:00:00+08:00",
       "update_date_precision": "day"
     }
   ]

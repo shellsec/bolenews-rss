@@ -1,22 +1,6 @@
 {
   "source": "a9vg",
-  "attempted_at": "2026-12-28T02:58:15.449176+00:00",
-  "status": "ok",
-  "summary_count": 74,
-  "summary_attempts": 12,
-  "summary_missing": 26,
-  "summary_errors": [
-    "Cross-site or non-HTTPS redirect rejected",
-    "Cross-site or non-HTTPS redirect rejected",
-    "Cross-site or non-HTTPS redirect rejected",
-    "Cross-site or non-HTTPS redirect rejected",
-    "Cross-site or non-HTTPS redirect rejected"
-  ],
-  "count": 100,
-  "fetched_count": 41,
-  "retained_count": 86,
-  "input_urls": [
-    "https://www.a9vg.com/"
-  ],
-  "dropped_by_limit": 27
+  "attempted_at": "2026-12-28T11:56:23.235047+00:00",
+  "status": "unavailable",
+  "error": "IncompleteRead(194767 bytes read)"
 }
