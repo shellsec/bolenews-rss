@@ -1,9 +1,163 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-28T22:45:43.572537+00:00",
+  "generated_at": "2026-12-29T04:43:52.959421+00:00",
   "source_url": "https://2468c.com/wp-json/wp/v2/posts?categories=53,65,111,112,141,146,147&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "进击的巨人 3 Attack on Titan 3",
+      "original_url": "https://2468c.com/122937.html",
+      "published_at": "2026-12-29T01:22:43Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-29T01:22:43Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5",
+      "summary_checked_at": "2026-12-29T04:43:54.641021+00:00"
+    },
+    {
+      "title": "巫师 3：狂猎 – 重制版 The Witcher 3 Wild Hunt Remastered",
+      "original_url": "https://2468c.com/122925.html",
+      "published_at": "2026-12-29T01:18:03Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-29T01:18:03Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "绿色地狱 Green Hell",
+      "original_url": "https://2468c.com/122927.html",
+      "published_at": "2026-12-29T01:18:03Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-29T01:18:03Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "深渊尽头 End of Abyss",
+      "original_url": "https://2468c.com/122929.html",
+      "published_at": "2026-12-29T01:18:03Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-29T01:18:03Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "马力欧网球：狂热 Mario Tennis Fever",
+      "original_url": "https://2468c.com/122931.html",
+      "published_at": "2026-12-29T01:18:03Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-29T01:18:03Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "天国：拯救2 黄金版.Kingdom Come: Deliverance II Gold Edition",
+      "original_url": "https://2468c.com/108519.html",
+      "published_at": "2026-12-29T01:16:45Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-29T01:17:27Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "吸血鬼：避世血族 2 Vampire: The Masquerade – Bloodlines 2",
+      "original_url": "https://2468c.com/110221.html",
+      "published_at": "2026-12-29T01:10:24Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-29T01:12:04Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "失落迷城：群星的诅咒 Asterigos: Curse of the Stars",
+      "original_url": "https://2468c.com/107384.html",
+      "published_at": "2026-12-29T01:06:06Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-29T01:07:52Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "蚂蚁雄兵 Empire of The Ants",
+      "original_url": "https://2468c.com/103420.html",
+      "published_at": "2026-12-29T01:03:43Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-29T01:04:22Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
     {
       "title": "使命召唤：现代战争 4 Call of Duty Modern Warfare 4",
       "original_url": "https://2468c.com/122866.html",
@@ -1586,164 +1740,6 @@
       "language": "zh-Hans",
       "evidence": "community",
       "updated_at": "2026-12-19T02:43:58Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "网络奇兵：重制版 System Shock",
-      "original_url": "https://2468c.com/105657.html",
-      "published_at": "2026-12-19T02:08:15Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-19T02:12:36Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "蔑视.Scorn",
-      "original_url": "https://2468c.com/101032.html",
-      "published_at": "2026-12-19T02:02:34Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-19T02:05:10Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "斯盖尔仪式 Sker Ritual",
-      "original_url": "https://2468c.com/106052.html",
-      "published_at": "2026-12-19T01:58:20Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-19T01:59:26Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "超级马里奥 奥德赛 Super Mario Odyssey",
-      "original_url": "https://2468c.com/122754.html",
-      "published_at": "2026-12-18T02:54:16Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-18T02:54:16Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-12-18T09:52:16.428871+00:00"
-    },
-    {
-      "title": "超级疯狂节奏城堡.Super Crazy Rhythm Castle",
-      "original_url": "https://2468c.com/107551.html",
-      "published_at": "2026-12-18T01:25:29Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-18T01:58:01Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-12-18T02:31:20.095004+00:00"
-    },
-    {
-      "title": "法外枭雄：滚石城. Crime Boss Rockay City",
-      "original_url": "https://2468c.com/100619.html",
-      "published_at": "2026-12-18T01:50:57Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-18T01:51:49Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-12-18T16:23:01.007861+00:00"
-    },
-    {
-      "title": "系统之魂 System of Souls",
-      "original_url": "https://2468c.com/105999.html",
-      "published_at": "2026-12-18T01:35:53Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-18T01:47:58Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-12-18T20:41:54.404982+00:00"
-    },
-    {
-      "title": "铁血联盟3.Jagged Alliance 3",
-      "original_url": "https://2468c.com/113413.html",
-      "published_at": "2026-12-18T01:42:51Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-18T01:43:32Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-12-19T00:42:53.121233+00:00"
-    },
-    {
-      "title": "八方旅人2.Octopath Traveler II",
-      "original_url": "https://2468c.com/100256.html",
-      "published_at": "2026-12-18T01:32:28Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-18T01:34:15Z",
       "platform": [
         "ps5"
       ],

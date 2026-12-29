@@ -1,9 +1,58 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-28T22:45:49.106789+00:00",
+  "generated_at": "2026-12-29T04:43:57.840154+00:00",
   "source_url": "https://vip.gamers520.com/wp-json/wp/v2/posts?categories=2&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "吞食天地Ⅱ 诸葛孔明传 重制版 HD-2D|豪华中文|V1.0.4-卧龙天命-英杰风云|移植版|",
+      "original_url": "https://vip.gamers520.com/153270.html",
+      "published_at": "2026-12-28T22:00:36Z",
+      "summary": "它并不是简单地把 FC 游戏搬到电脑上运行，而是对原版进行 HD-2D 风格的重新呈现，同时保留原作的经典剧情、地图探索、武将招募和回合制战斗玩法。 最重要的是:这是完整游戏版本。 1. …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-29T01:27:24Z",
+      "platform": [
+        "switch1"
+      ],
+      "version": "v1.0.4"
+    },
+    {
+      "title": "鬼武者3|官方中文|移植版|",
+      "original_url": "https://vip.gamers520.com/153274.html",
+      "published_at": "2026-12-28T21:50:35Z",
+      "summary": "《鬼武者3》是由CAPCOM公司发行的动作游戏，故事背景主要为以幻魔王身份复活的织田信长， 利用数量众多的幻魔迅速扩张自己的军事实力，并进行着不可告人的阴谋， 明智左马介和杰克·布朗两位鬼武者一起打倒 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-29T01:27:21Z",
+      "platform": [
+        "switch1"
+      ]
+    },
+    {
+      "title": "最后生还者|官方中文|移植版|",
+      "original_url": "https://vip.gamers520.com/153272.html",
+      "published_at": "2026-12-28T21:50:13Z",
+      "summary": "美国末日 进入《The Last of Us™》，在这款荣获 200 余项 TGA 大奖的游戏中.体验那段动人心弦的故事，见证角色们的命运。 The Last of Us™ Part I 预购奖励 预 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2026-12-29T01:27:06Z",
+      "platform": [
+        "switch1"
+      ]
+    },
     {
       "title": "杀戮尖塔2|官方中文|移植版|",
       "original_url": "https://vip.gamers520.com/153239.html",
@@ -222,7 +271,7 @@
       "platform": [
         "switch1"
       ],
-      "summary_checked_at": "2026-12-28T22:45:51.924961+00:00"
+      "summary_checked_at": "2026-12-29T04:44:00.095020+00:00"
     },
     {
       "title": "猎厨狂欢 美食探险之旅 SEDAP A Culinary|官方中文|本体+1.1.4升补|NSZ|",
@@ -242,7 +291,7 @@
         "game_update"
       ],
       "version": "1.1.4",
-      "summary_checked_at": "2026-12-28T22:45:52.584621+00:00"
+      "summary_checked_at": "2026-12-29T04:44:00.522783+00:00"
     },
     {
       "title": "网球王子 心跳求生 Tie break ♡ game.The Prince of Tennis: Doki Doki Survival – Eternal Passion! Tie Break Game|官方中文|本体+1.2.1升补|NSP|",
@@ -622,7 +671,7 @@
         "game_update"
       ],
       "version": "1.7.17",
-      "summary_checked_at": "2026-12-28T22:45:53.213986+00:00"
+      "summary_checked_at": "2026-12-29T04:44:00.925760+00:00"
     },
     {
       "title": "百万世界.Million Depth|官方中文|本体+3.1.5升补|NSP|",
@@ -790,7 +839,7 @@
         "game_update"
       ],
       "version": "1.26.71",
-      "summary_checked_at": "2026-12-28T22:45:56.411739+00:00"
+      "summary_checked_at": "2026-12-29T04:44:03.039584+00:00"
     },
     {
       "title": "凯蒂猫 派对乐园 Hello Kitty: Party Land|官方中文|NSP|",
@@ -866,7 +915,7 @@
         "game_update"
       ],
       "version": "1.0.5",
-      "summary_checked_at": "2026-12-28T22:45:55.176357+00:00"
+      "summary_checked_at": "2026-12-29T04:44:02.185390+00:00"
     },
     {
       "title": "又一个僵尸幸存者|官方中文|NSP|",
@@ -1262,7 +1311,7 @@
         "game_update"
       ],
       "version": "1.0.3",
-      "summary_checked_at": "2026-12-28T22:45:54.526894+00:00"
+      "summary_checked_at": "2026-12-29T04:44:01.761287+00:00"
     },
     {
       "title": "生化奇兵2 重制版|官方中文|本体+1.0.3升补|NSP|",
@@ -1282,7 +1331,7 @@
         "game_update"
       ],
       "version": "1.0.3",
-      "summary_checked_at": "2026-12-28T22:45:55.787314+00:00"
+      "summary_checked_at": "2026-12-29T04:44:02.604930+00:00"
     },
     {
       "title": "生化奇兵 重制版 BioShock Remastered|官方中文|本体+1.0.3升补+1DLC|NSP|",
@@ -1718,7 +1767,7 @@
       "platform": [
         "switch1"
       ],
-      "summary_checked_at": "2026-12-28T22:45:53.869135+00:00"
+      "summary_checked_at": "2026-12-29T04:44:01.338108+00:00"
     },
     {
       "title": "星之侵略者 StarVaders|官方中文|本体+1.0.3升补|NSP|",
@@ -1771,64 +1820,6 @@
       "platform": [
         "switch1"
       ]
-    },
-    {
-      "title": "Switch 23.5.0固件+1.12.2整合包系统稳定版",
-      "original_url": "https://vip.gamers520.com/122908.html",
-      "published_at": "2026-12-03T22:30:19Z",
-      "summary": "Switch 23.5.0固件+1.12.2心悦整合包=最新配套完美使用",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-12-04T01:27:53Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "firmware_update"
-      ]
-    },
-    {
-      "title": "Switch Firmware 历代固件+23.5.0",
-      "original_url": "https://vip.gamers520.com/61541.html",
-      "published_at": "2026-12-03T22:00:49Z",
-      "summary": "大气层整合包:点我 解压密码:laoquzhang.com Switch Firmware固件最新版、NS 历史版本获取列表： — Switch Firmware 23.5.0 百度:ht …",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-12-04T01:25:20Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "firmware_update"
-      ]
-    },
-    {
-      "title": "勇者斗恶龙怪物仙境4|豪华中文|本体+1.0.1升补+20DLC|NSP|",
-      "original_url": "https://vip.gamers520.com/127274.html",
-      "published_at": "2026-12-03T01:01:08Z",
-      "summary": "介绍为PC版和Switch是一模一样滴 DRAGON QUEST MONSTERS: The Withered World HYPERVISOR",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "summary_origin": "publisher_excerpt",
-      "updated_at": "2026-12-03T15:03:41Z",
-      "platform": [
-        "switch1"
-      ],
-      "tags": [
-        "game_update"
-      ],
-      "version": "1.0.1"
     }
   ]
 }

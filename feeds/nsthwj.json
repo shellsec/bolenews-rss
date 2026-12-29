@@ -1,9 +1,101 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-28T22:46:24.600435+00:00",
+  "generated_at": "2026-12-29T04:44:34.959378+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
+    {
+      "id": "ffe2508ba7eb435544ed50ac8d6644d3dca93ae98a755f4adb6b799e7328f8d0",
+      "title": "星际火狐|Star Fox中文",
+      "original_url": "https://nsthwj.cn/game/switch/139109",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后将两个文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.1.7",
+      "updated_at": "2026-12-29T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-29T04:44:28.071305+00:00"
+    },
+    {
+      "id": "b1b9af6545a9d7f201ef759cb386f489130887da260210f27142152b73a149fe",
+      "title": "鬼武者3|Onimusha 3",
+      "original_url": "https://nsthwj.cn/game/switch/139108",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 nsp前端拖入5盘安装 2.回到桌面打开游戏选择游戏按 A 键打开 3.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.1.0",
+      "updated_at": "2026-12-29T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-29T04:44:29.079790+00:00"
+    },
+    {
+      "id": "70c49174177cfa2b02a4f0e530457639c04f17e8c8ae7e6b9ef8dcf696463292",
+      "title": "三国志11|Romance of the Three Kingdoms XI中文",
+      "original_url": "https://nsthwj.cn/game/switch/139107",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "在《三国志》最惊艳的版本中，重新探索一个拥有波澜壮阔历史的古老文明。故事背景设定于中国汉朝末期以及公元2至3世纪，《RTKXI》呈现了该系列历史上视觉冲击力最强的演变形态。它模糊了电子游戏与艺术之间的界限，呈现出令人联想到中国传统水墨画的视觉效果，同时以实时3D动画呈现辩论与决斗。 你需要深入钻研，证明自己精通兵法与…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-29T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-29T04:44:30.095887+00:00"
+    },
+    {
+      "id": "533a23ebd5d8a94be818eb087fb274a8c44443f51397b134c28d6ea037cb02e7",
+      "title": "死亡求生|Dead Seek中文",
+      "original_url": "https://nsthwj.cn/game/switch/139106",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "没有救援队。没有药品。你唯一的目标就是从无尽的冷酷僵尸潮中存活下来。仅凭最基本的物品起步，随着每日成群的尸潮不断聚集，你必须迅速思考、更快行动。战场上的每一秒都在考验你的反应能力，合理使用弹药、保持距离、时刻让武器处于待命状态，才是生存的唯一关键。 这场挣扎简单却残酷：熬过这一天，才能迎来下一天。每天结束时，环境都会…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-29T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-29T04:44:31.448020+00:00"
+    },
     {
       "id": "e4b97f1294a8784f20929246d73436fc52f13330a1ab8b19c6009c7454e860f2",
       "title": "黄金太阳高清版|GoldSun HD中文",
@@ -1314,52 +1406,6 @@
       "summary_checked_at": "2026-12-24T18:59:41.191933+00:00"
     },
     {
-      "id": "fb3ee1fcbc72bc3aa4c163ea6280aec438acdd6cab71db9d47019eeb87a38a76",
-      "title": "天命奇御|Fate Seeker中文",
-      "original_url": "https://nsthwj.cn/game/switch/139046",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-24T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-24T18:59:42.313351+00:00"
-    },
-    {
-      "id": "79c800b8458ab64b3e40710ad4c122316c3e6b4f7fa8a76fc26afb763129c4f2",
-      "title": "潜伏之赤途|Qianfu zhi Chitu中文",
-      "original_url": "https://nsthwj.cn/game/switch/139045",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "这是一款谍战题材游戏，以抗战期间的上海滩为背景，玩家扮演一位潜伏日军情报机关的地下党，角色名为方别，进行暗杀、窃取情报等一系列活动。游戏中玩家扮演的方别，两年前还是上海一个慷慨激昂的爱国学生，在街上奔走疾呼“抗日救亡”，并秘密加入中国共产党，后因故被捕入狱。游戏中的人物设定较为鲜明。",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.4.0",
-      "updated_at": "2026-12-24T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-24T18:59:43.330347+00:00"
-    },
-    {
       "id": "f8768fd2581ed505191a032948065704ee682296e91f5a29f3cf0c434c6f393c",
       "title": "异度神剑3|Xenoblade Chronicles 3",
       "original_url": "https://nsthwj.cn/game/pc/139042",
@@ -1497,12 +1543,12 @@
       "summary_checked_at": "2026-12-24T18:59:49.525389+00:00"
     },
     {
-      "id": "70fd8a073f2e7be35a0420d25155339c17a17d8e244d968a5943609acd30a3b1",
-      "title": "遗失的钱包|Lost Wallet",
-      "original_url": "https://nsthwj.cn/game/pc/139038",
-      "source_name": "NS头号玩家 PC",
-      "summary": "一款支持 1 至 4 人合作的工厂游戏。从 3 亿到 10 亿块硬盘，只有一块里藏着 8,000 个比特币。建造提取机、扫描仪、分拣机和熔炼炉，回收空硬盘，一路挖穿硬盘山，直到找到它。",
-      "summary_origin": "publisher_game_index",
+      "id": "fb3ee1fcbc72bc3aa4c163ea6280aec438acdd6cab71db9d47019eeb87a38a76",
+      "title": "天命奇御|Fate Seeker中文",
+      "original_url": "https://nsthwj.cn/game/switch/139046",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
+      "summary_origin": "publisher_description",
       "content": "",
       "image_url": "",
       "published_at": "",
@@ -1510,59 +1556,14 @@
       "language": "zh-Hans",
       "evidence": "community",
       "platform": [
-        "pc"
+        "switch1"
       ],
       "category": "discovery",
       "download_status": "not_verified",
-      "version": "Build.27513254",
+      "version": "最新版本：1.0.0",
       "updated_at": "2026-12-24T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "d04c3fe00c44e6d5c800c28623e0e69421c3702f89c048b53eddb7b8f1ad87e2",
-      "title": "塞尔达传说：众神的三角力量2|The Legend of Zelda: A Link Between Worlds中文",
-      "original_url": "https://nsthwj.cn/game/switch/139014",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 A Link Between Worlds 进入游戏 4.完美运行 [提示：长按L3+R3打开菜单]",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.1.0",
-      "updated_at": "2026-12-23T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-22T22:13:11.477618+00:00"
-    },
-    {
-      "id": "a7e0ddbe9614367a46da3949b179d9a3aeeb2b02af5de1ca4050bd2af268e791",
-      "title": "虐杀原形|Prototype中文",
-      "original_url": "https://nsthwj.cn/game/switch/137403",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "你是个原型体，艾力克斯莫赫，一个没有记忆但却拥有能随意改变自身外形能力的人，用自己的方式回到一切阴谋的起点——你诞生的地方；让那些始作俑者受到应有的惩罚。 ◎ 快速且致命的变身能力:通过改变双手来解决各种难题。从尖爪到利刃、从巨锤到长鞭，根据当时的情况选择适合自己的武器。也可改变成护盾或是铠甲来保护自己，或是运用超人…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0.8",
-      "updated_at": "2026-12-23T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-22T22:13:12.675749+00:00"
+      "summary_checked_at": "2026-12-24T18:59:42.313351+00:00"
     },
     {
       "id": "b86a029aad9271b2c6aed85fa90f7094ba0f00715747e662c4859495c13c698a",

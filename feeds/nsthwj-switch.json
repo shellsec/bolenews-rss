@@ -1,9 +1,101 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-28T22:46:13.937444+00:00",
+  "generated_at": "2026-12-29T04:44:26.107405+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
+    {
+      "id": "ffe2508ba7eb435544ed50ac8d6644d3dca93ae98a755f4adb6b799e7328f8d0",
+      "title": "星际火狐|Star Fox中文",
+      "original_url": "https://nsthwj.cn/game/switch/139109",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后将两个文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.1.7",
+      "updated_at": "2026-12-29T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-29T04:44:28.071305+00:00"
+    },
+    {
+      "id": "b1b9af6545a9d7f201ef759cb386f489130887da260210f27142152b73a149fe",
+      "title": "鬼武者3|Onimusha 3",
+      "original_url": "https://nsthwj.cn/game/switch/139108",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 nsp前端拖入5盘安装 2.回到桌面打开游戏选择游戏按 A 键打开 3.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.1.0",
+      "updated_at": "2026-12-29T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-29T04:44:29.079790+00:00"
+    },
+    {
+      "id": "70c49174177cfa2b02a4f0e530457639c04f17e8c8ae7e6b9ef8dcf696463292",
+      "title": "三国志11|Romance of the Three Kingdoms XI中文",
+      "original_url": "https://nsthwj.cn/game/switch/139107",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "在《三国志》最惊艳的版本中，重新探索一个拥有波澜壮阔历史的古老文明。故事背景设定于中国汉朝末期以及公元2至3世纪，《RTKXI》呈现了该系列历史上视觉冲击力最强的演变形态。它模糊了电子游戏与艺术之间的界限，呈现出令人联想到中国传统水墨画的视觉效果，同时以实时3D动画呈现辩论与决斗。 你需要深入钻研，证明自己精通兵法与…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-29T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-29T04:44:30.095887+00:00"
+    },
+    {
+      "id": "533a23ebd5d8a94be818eb087fb274a8c44443f51397b134c28d6ea037cb02e7",
+      "title": "死亡求生|Dead Seek中文",
+      "original_url": "https://nsthwj.cn/game/switch/139106",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "没有救援队。没有药品。你唯一的目标就是从无尽的冷酷僵尸潮中存活下来。仅凭最基本的物品起步，随着每日成群的尸潮不断聚集，你必须迅速思考、更快行动。战场上的每一秒都在考验你的反应能力，合理使用弹药、保持距离、时刻让武器处于待命状态，才是生存的唯一关键。 这场挣扎简单却残酷：熬过这一天，才能迎来下一天。每天结束时，环境都会…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-29T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-29T04:44:31.448020+00:00"
+    },
     {
       "id": "e4b97f1294a8784f20929246d73436fc52f13330a1ab8b19c6009c7454e860f2",
       "title": "黄金太阳高清版|GoldSun HD中文",
@@ -2214,98 +2306,6 @@
       "updated_at": "2026-12-13T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-14T01:09:39.980615+00:00"
-    },
-    {
-      "id": "6480ab9f747f58e8e03905ec6564e3559e6b54c52acfc6d81ccafd21c7d48699",
-      "title": "兄弟战争：珍爱宝贝|Brothers Conflict: Precious Baby中文",
-      "original_url": "https://nsthwj.cn/game/switch/3769",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "我和兄弟谈恋爱了。 由于父亲的再婚，主人公多了许多兄弟姐妹。 姓氏变成了“朝日奈”。 将与兄弟们一起住在公寓里。 然而，闯入这个全是男人的家的主人公的存在， 这将会给原本平静的朝日奈家带来麻烦和动荡。 那些逐渐对主人公产生了感情的兄弟们， 开始将彼此视为竞争对手了……。 发生在同一个屋檐下的种种事情/在同一屋檐下发生…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-13T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-13T08:45:53.645941+00:00"
-    },
-    {
-      "id": "9be8eb3b22c1e0968afb3025cba61c18a8ff351eaf762c57b02cc22b99e20595",
-      "title": "地牢战争|Dungeon Warfare中文",
-      "original_url": "https://nsthwj.cn/game/switch/10085",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "地牢战争（Dungeon Warfare）是一款极具挑战性的塔防游戏，你将成为一个地牢城主，打倒贪婪的冒险者从而保卫地牢。 当你成功地从讨厌的侵略者手中净化世界各地的地牢后，你将获得强大的陷阱和宏伟的事业。 杀死侵略者，获得经验并永久提升你的陷阱强度。",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.01",
-      "updated_at": "2026-12-13T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-13T08:45:55.022491+00:00"
-    },
-    {
-      "id": "2fcf5900091376c2db1d014aed13012e5e0aa8fb8dc9fecb8ee5e0dcbcee4f30",
-      "title": "安吉洛和德蒙：一个地狱般的任务|Angelo and Deemon: One Hell of a Quest中文",
-      "original_url": "https://nsthwj.cn/game/switch/5514",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "《安吉洛和德蒙：一个地狱般的任务》一次雷击引发了一系列令人惊叹的事件，一位博主跟随死神来到地狱。 Angelo 的频道深受点赞和观看量不足的困扰。他需要他们。不惜一切代价。决定用死神来记录他的另一个世界的旅程，他希望他能创造出有史以来最流行、最喜欢、最炒作的视频。 对安杰洛来说不幸的是，那个世界就是地狱。而且这里住着…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-13T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-13T08:45:56.402818+00:00"
-    },
-    {
-      "id": "8e17720f1fa130085c84767671d45e4cefbf1138e86846e5a896be4f08d81b09",
-      "title": "霰弹枪国王：终局将死|Shotgun King: The Final Checkmate中文",
-      "original_url": "https://nsthwj.cn/game/switch/8483",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "《霰弹枪国王：终局将死》独特的回合制策略roguelike 国际象棋，但你用皇家猎枪取代了你的整个军队。一个独特的策略roguelike基于永恒的经典支票簿。 你是黑国王，但你所有的军队都向白人靠拢了，只剩下你的皇家猎枪和受伤的骄傲。 是时候教那些白人害怕霰弹枪王了。 主要功能： -明智地选择：每回合，你可以移动你的…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.5",
-      "updated_at": "2026-12-13T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-13T08:45:57.427126+00:00"
     }
   ]
 }
