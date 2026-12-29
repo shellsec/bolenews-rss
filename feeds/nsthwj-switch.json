@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-29T04:44:26.107405+00:00",
+  "generated_at": "2026-12-29T13:45:31.346236+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -95,6 +95,29 @@
       "updated_at": "2026-12-29T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-29T04:44:31.448020+00:00"
+    },
+    {
+      "id": "d792378358ebdd3abdbfd7b4207561b2e5539209f01429342503ec4e177f6db0",
+      "title": "极限竞速：地平线2|Forza Horizon 2中文",
+      "original_url": "https://nsthwj.cn/game/switch/139110",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 FH2 Recompiled 进入游戏 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.1.0",
+      "updated_at": "2026-12-29T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-29T13:45:32.782092+00:00"
     },
     {
       "id": "e4b97f1294a8784f20929246d73436fc52f13330a1ab8b19c6009c7454e860f2",
@@ -2283,29 +2306,6 @@
       "updated_at": "2026-12-14T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-15T12:52:56.351327+00:00"
-    },
-    {
-      "id": "32ec2b42f2be74e42a3e2a8900b644cf5ae06396831e634f69a0faa3442d4322",
-      "title": "战神3|God of War III中文",
-      "original_url": "https://nsthwj.cn/game/switch/138780",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.进游戏后先设置中文 5.成功运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.1.0",
-      "updated_at": "2026-12-13T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-14T01:09:39.980615+00:00"
     }
   ]
 }

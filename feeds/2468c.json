@@ -1,9 +1,27 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-29T04:43:52.959421+00:00",
+  "generated_at": "2026-12-29T13:44:43.202219+00:00",
   "source_url": "https://2468c.com/wp-json/wp/v2/posts?categories=53,65,111,112,141,146,147&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "真・三国无双：起源 Dynasty Warriors: Origins",
+      "original_url": "https://2468c.com/120665.html",
+      "published_at": "2026-12-28T03:30:15Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-29T05:07:25Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5",
+      "summary_checked_at": "2026-12-29T13:44:45.059176+00:00"
+    },
     {
       "title": "进击的巨人 3 Attack on Titan 3",
       "original_url": "https://2468c.com/122937.html",
@@ -205,23 +223,6 @@
       "language": "zh-Hans",
       "evidence": "community",
       "updated_at": "2026-12-28T03:37:33Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "真・三国无双：起源 Dynasty Warriors: Origins",
-      "original_url": "https://2468c.com/120665.html",
-      "published_at": "2026-12-28T03:30:15Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-28T03:31:14Z",
       "platform": [
         "ps5"
       ],

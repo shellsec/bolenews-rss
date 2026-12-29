@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-29T04:44:32.198293+00:00",
+  "generated_at": "2026-12-29T13:45:33.439255+00:00",
   "source_url": "https://nsthwj.cn/pc",
   "items": [
     {
@@ -23,7 +23,161 @@
       "category": "discovery",
       "download_status": "not_verified",
       "version": "v0.7.6",
-      "updated_at": "2026-12-28T00:00:00+08:00",
+      "updated_at": "2026-12-29T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "7ba5a51d128c105d3f533f9c8d083adcfdd3334c01b135cf0b2355476aff2a7c",
+      "title": "宝可梦传说：阿尔宙斯|Pokémon Legends: Arceus",
+      "original_url": "https://nsthwj.cn/game/pc/139117",
+      "source_name": "NS头号玩家 PC",
+      "summary": "宝可梦系列口碑巅峰革新之作《宝可梦传说：阿尔宙斯》PC 原生静态重编译版（v0.26.7），无需模拟器，默认官方简体中文与 FSR1 画质增强。穿越远古洗翠地区，体验无缝潜行投球捕捉与海陆空骑乘探索。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "PokeL-ARecomp v0.26.7（对应原版v1.1.1）",
+      "updated_at": "2026-12-29T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "4c78f3001aa46817ab916f3b1969a8682fe566b9fb8439779645f840f1f7fd72",
+      "title": "星之卡比：探索发现|Kirby and the Forgotten Land",
+      "original_url": "https://nsthwj.cn/game/pc/139116",
+      "source_name": "NS头号玩家 PC",
+      "summary": "任天堂 TGA 最佳家庭游戏《星之卡比：探索发现》PC 原生静态重编译版（v0.3.3），无需模拟器，启动器与游戏均默认官方简体中文。操控卡比畅游 3D 废土新世界，体验超欢乐的塞满嘴变形与能力进化大冒险。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Forgotten Land Recomp v0.3.3（对应原版v1.0.0）",
+      "updated_at": "2026-12-29T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "81b0159243c2031e90b0a84cb454d07a79732b017650ffa6b25184e365b5ed14",
+      "title": "尤卡莱莉与无妄巢穴|Yooka-Laylee and the Impossible Lair: Definitive Edition",
+      "original_url": "https://nsthwj.cn/game/pc/139115",
+      "source_name": "NS头号玩家 PC",
+      "summary": "畅玩备受赞誉的平台跳跃冒险游戏，尽情地奔跑、跳跃和翻滚吧！探索充满谜题的 3D 大地图，改变关卡并营救蜜蜂，增加通关终极平台跳跃考验“无妄巢穴”的胜算……或者，也许你从一开始就敢直接去挑战它？！",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27315956",
+      "updated_at": "2026-12-29T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "712b96895bd3bb10fd35100ba2cdd3fac41b3d309563deb5f43f21a79afcb09e",
+      "title": "东方幕华祭 永夜篇|Touhou Makuka Sai ~ Fantastic Danmaku Festival Part III",
+      "original_url": "https://nsthwj.cn/game/pc/139114",
+      "source_name": "NS头号玩家 PC",
+      "summary": "「東方幕華祭永夜篇」是一款带有个性华丽演出风格的弹幕射击游戏，東方幕華祭系列的第三作。异常的月像似乎隐藏着新的阴谋，在停滞的夜晚朝向深邃的世界突进吧！",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "v1.02",
+      "updated_at": "2026-12-29T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "015ef90c02211f6d3f2d7ca8328da8677de27d30991f0c50591cb2399b1b7acb",
+      "title": "恶魔回廊|KORRIDOR",
+      "original_url": "https://nsthwj.cn/game/pc/139113",
+      "source_name": "NS头号玩家 PC",
+      "summary": "在这款毫不留情的闸门射击中，挡下潮水般的恶魔大军！砍怪、捡强化、堆出强得离谱的构筑，在重金属的轰鸣中把首领碾成碎片。地下墓穴里，还有无数敌人与秘密等着你……",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27661397",
+      "updated_at": "2026-12-29T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "10ab4a967e6d728b6acf0879d3aa3ff251e1f228fb2db00dfec05800d0cea184",
+      "title": "梦游先生|Mr. Sleepy Man",
+      "original_url": "https://nsthwj.cn/game/pc/139112",
+      "source_name": "NS头号玩家 PC",
+      "summary": "Mr. Sleepy Man is up way past his bedtime and out of control! Make a mess of everything you find and turn Bedtime Town against you! This sandbox adventure is filled with comical hijinks, outrageous characters, and platforming action!",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.24616792",
+      "updated_at": "2026-12-29T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "9f0540b4055cd6b9b526aa2b5bbecf54a647ed60bbece15b79b16239518479dc",
+      "title": "深矿防线|Hold The Mine",
+      "original_url": "https://nsthwj.cn/game/pc/139111",
+      "source_name": "NS头号玩家 PC",
+      "summary": "在这款新颖的Roguelike生存游戏中，你将探索并守卫你的矿洞，抵御一波波怪物袭击。收集管理资源，发掘具有独特效果的设施，与超凡英雄并肩作战，在怪物狂潮中死守阵地直至黎明！",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27435278",
+      "updated_at": "2026-12-29T00:00:00+08:00",
       "update_date_precision": "day"
     },
     {
@@ -1775,7 +1929,7 @@
       "version": "Build.23856004",
       "updated_at": "2026-12-18T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-29T04:44:33.881820+00:00"
+      "summary_checked_at": "2026-12-29T13:45:35.003681+00:00"
     },
     {
       "id": "7d80afb7537767195c9e70ce022cce90435001d724568274774b41dfc27e6c05",
@@ -2061,160 +2215,6 @@
       "download_status": "not_verified",
       "version": "Build.19131257",
       "updated_at": "2026-12-16T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "d5722ad232cbf25a8642e1c39bfb2781ea9642283c1cdf8750bb9ea4d9daaabf",
-      "title": "整理花店：圣诞节|Tidy Up the Flower Shop: Christmas",
-      "original_url": "https://nsthwj.cn/game/pc/138821",
-      "source_name": "NS头号玩家 PC",
-      "summary": "回到花店，来一场圣诞大整理。将16种节日花卉分类归位，摆放礼物，装饰圣诞树，再寻找那些被留下的纸条。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27153195",
-      "updated_at": "2026-12-16T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "5f46e432e04e5f8adff9804bf83516e1eb194a17f8156e2c3e657596d2de0130",
-      "title": "超级卡牌开箱|Unbox Super Card",
-      "original_url": "https://nsthwj.cn/game/pc/138819",
-      "source_name": "NS头号玩家 PC",
-      "summary": "Buy CardBoxes, reveal valuable cards, build your automated opening factory, and Prestige to grow your fortune even faster. Complete every collection and become the ultimate card collector.",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27159495",
-      "updated_at": "2026-12-16T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "8ca8de904e7416cb0b7678537d5769d5f12214f624b57856b3b702188ed37acd",
-      "title": "怪物能量超级越野赛车25|Monster Energy Supercross 25",
-      "original_url": "https://nsthwj.cn/game/pc/138813",
-      "source_name": "NS头号玩家 PC",
-      "summary": "准备迎接即将展开的2025赛季带来的全新开始，体验官方车手和赛道，感受基于虚幻引擎5的全新游戏玩法，还有更多精彩内容等你来探索！",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v1585442",
-      "updated_at": "2026-12-15T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "e5abe7aba15fcb80f02ce9c6bdddcaa2b8fcf2535c9dc8433c21d44f960353cc",
-      "title": "阅后即焚: 碎纸机公司|PAPERWORKS",
-      "original_url": "https://nsthwj.cn/game/pc/138812",
-      "source_name": "NS头号玩家 PC",
-      "summary": "扫描书籍、粉碎原稿，将人类的知识付之一炬，换取金钱。在这款第一人称增量游戏中，升级机器，让工作自动运转——但办公室为何空无一人？终端另一头，又是谁在下达指令？在人类文明化为灰烬之前，揭开这场阴谋。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27296029",
-      "updated_at": "2026-12-15T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "efc1598680ec0fe3f7ce87c782ea910043ecce6964392fff3d8b306764cc8b3e",
-      "title": "狂飙浪客|Driving Rogue",
-      "original_url": "https://nsthwj.cn/game/pc/138811",
-      "source_name": "NS头号玩家 PC",
-      "summary": "Own the streets, one reckless run at a time. Drift through traffic, chase impossible gaps, and push your luck to keep the combo alive. Turn your ride into a high-speed monster, tear up the road solo or with friends in co-op, and make your n…",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.25906579",
-      "updated_at": "2026-12-15T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "d06347b68cfd0fdffbb4a5e5f2cedbd860250ff836f2a95c370f6764b903fe5c",
-      "title": "美丽旧世界：纸牌塔|Brave Old World: Tower of Cards",
-      "original_url": "https://nsthwj.cn/game/pc/138810",
-      "source_name": "NS头号玩家 PC",
-      "summary": "一款角色扮演的文字冒险类游戏。玩家通过鼠标与键盘操控数位主角，在人类登陆200年后的新世界中，发掘一段阴暗，高亢，记录了腐朽与新生的宏大故事。 本作有沉浸式的叙事、丰富的玩法与多变的美术风格，只为给您带来一段难忘的时光！",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27311578",
-      "updated_at": "2026-12-15T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "d9ce33cd75f156b5cb33d64fb00cc9cf1f52d60529c3d99332e37a82740cae6c",
-      "title": "飞空艇探险物语|Skyship Quest Story",
-      "original_url": "https://nsthwj.cn/game/pc/138809",
-      "source_name": "NS头号玩家 PC",
-      "summary": "驾驶在空中飞行的船来一场大冒险！充满浪漫色彩的模拟角色扮演游戏",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.23142667",
-      "updated_at": "2026-12-15T00:00:00+08:00",
       "update_date_precision": "day"
     }
   ]

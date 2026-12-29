@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-29T04:44:34.959378+00:00",
+  "generated_at": "2026-12-29T13:45:35.683341+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -95,6 +95,205 @@
       "updated_at": "2026-12-29T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-29T04:44:31.448020+00:00"
+    },
+    {
+      "id": "d792378358ebdd3abdbfd7b4207561b2e5539209f01429342503ec4e177f6db0",
+      "title": "极限竞速：地平线2|Forza Horizon 2中文",
+      "original_url": "https://nsthwj.cn/game/switch/139110",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 FH2 Recompiled 进入游戏 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.1.0",
+      "updated_at": "2026-12-29T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-29T13:45:32.782092+00:00"
+    },
+    {
+      "id": "b970beb9de3e7dcc55c57bec75477bea7d12b250fce5b8622b83d662c912a9e8",
+      "title": "侠盗猎车手6（12.17更新·VODKA v0.7.6+LarpCity双引擎）|Grand Theft Auto VI",
+      "original_url": "https://nsthwj.cn/game/pc/138446",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《侠盗猎车手6（抢先体验版）》（Grand Theft Auto VI）2026-12-17 双引擎重磅升级！Xbox Series X|S v1.0.2.1 本体（官方简中）+ 官方 VODKA v0.7.6 中文可视化图形启动器（N卡主力，预置全套 8 个 SHA-256 离线运行库）+ 官方 LarpCity v1.3.0 正式稳定版（A卡主力/N卡备选）！同台 RTX 5080 实测 VODKA v0.7.6 户外稳锁 60 FPS、1% Low 飙至 48 FPS、…",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "v0.7.6",
+      "updated_at": "2026-12-29T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "7ba5a51d128c105d3f533f9c8d083adcfdd3334c01b135cf0b2355476aff2a7c",
+      "title": "宝可梦传说：阿尔宙斯|Pokémon Legends: Arceus",
+      "original_url": "https://nsthwj.cn/game/pc/139117",
+      "source_name": "NS头号玩家 PC",
+      "summary": "宝可梦系列口碑巅峰革新之作《宝可梦传说：阿尔宙斯》PC 原生静态重编译版（v0.26.7），无需模拟器，默认官方简体中文与 FSR1 画质增强。穿越远古洗翠地区，体验无缝潜行投球捕捉与海陆空骑乘探索。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "PokeL-ARecomp v0.26.7（对应原版v1.1.1）",
+      "updated_at": "2026-12-29T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "4c78f3001aa46817ab916f3b1969a8682fe566b9fb8439779645f840f1f7fd72",
+      "title": "星之卡比：探索发现|Kirby and the Forgotten Land",
+      "original_url": "https://nsthwj.cn/game/pc/139116",
+      "source_name": "NS头号玩家 PC",
+      "summary": "任天堂 TGA 最佳家庭游戏《星之卡比：探索发现》PC 原生静态重编译版（v0.3.3），无需模拟器，启动器与游戏均默认官方简体中文。操控卡比畅游 3D 废土新世界，体验超欢乐的塞满嘴变形与能力进化大冒险。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Forgotten Land Recomp v0.3.3（对应原版v1.0.0）",
+      "updated_at": "2026-12-29T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "81b0159243c2031e90b0a84cb454d07a79732b017650ffa6b25184e365b5ed14",
+      "title": "尤卡莱莉与无妄巢穴|Yooka-Laylee and the Impossible Lair: Definitive Edition",
+      "original_url": "https://nsthwj.cn/game/pc/139115",
+      "source_name": "NS头号玩家 PC",
+      "summary": "畅玩备受赞誉的平台跳跃冒险游戏，尽情地奔跑、跳跃和翻滚吧！探索充满谜题的 3D 大地图，改变关卡并营救蜜蜂，增加通关终极平台跳跃考验“无妄巢穴”的胜算……或者，也许你从一开始就敢直接去挑战它？！",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27315956",
+      "updated_at": "2026-12-29T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "712b96895bd3bb10fd35100ba2cdd3fac41b3d309563deb5f43f21a79afcb09e",
+      "title": "东方幕华祭 永夜篇|Touhou Makuka Sai ~ Fantastic Danmaku Festival Part III",
+      "original_url": "https://nsthwj.cn/game/pc/139114",
+      "source_name": "NS头号玩家 PC",
+      "summary": "「東方幕華祭永夜篇」是一款带有个性华丽演出风格的弹幕射击游戏，東方幕華祭系列的第三作。异常的月像似乎隐藏着新的阴谋，在停滞的夜晚朝向深邃的世界突进吧！",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "v1.02",
+      "updated_at": "2026-12-29T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "015ef90c02211f6d3f2d7ca8328da8677de27d30991f0c50591cb2399b1b7acb",
+      "title": "恶魔回廊|KORRIDOR",
+      "original_url": "https://nsthwj.cn/game/pc/139113",
+      "source_name": "NS头号玩家 PC",
+      "summary": "在这款毫不留情的闸门射击中，挡下潮水般的恶魔大军！砍怪、捡强化、堆出强得离谱的构筑，在重金属的轰鸣中把首领碾成碎片。地下墓穴里，还有无数敌人与秘密等着你……",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27661397",
+      "updated_at": "2026-12-29T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "10ab4a967e6d728b6acf0879d3aa3ff251e1f228fb2db00dfec05800d0cea184",
+      "title": "梦游先生|Mr. Sleepy Man",
+      "original_url": "https://nsthwj.cn/game/pc/139112",
+      "source_name": "NS头号玩家 PC",
+      "summary": "Mr. Sleepy Man is up way past his bedtime and out of control! Make a mess of everything you find and turn Bedtime Town against you! This sandbox adventure is filled with comical hijinks, outrageous characters, and platforming action!",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.24616792",
+      "updated_at": "2026-12-29T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "9f0540b4055cd6b9b526aa2b5bbecf54a647ed60bbece15b79b16239518479dc",
+      "title": "深矿防线|Hold The Mine",
+      "original_url": "https://nsthwj.cn/game/pc/139111",
+      "source_name": "NS头号玩家 PC",
+      "summary": "在这款新颖的Roguelike生存游戏中，你将探索并守卫你的矿洞，抵御一波波怪物袭击。收集管理资源，发掘具有独特效果的设施，与超凡英雄并肩作战，在怪物狂潮中死守阵地直至黎明！",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27435278",
+      "updated_at": "2026-12-29T00:00:00+08:00",
+      "update_date_precision": "day"
     },
     {
       "id": "e4b97f1294a8784f20929246d73436fc52f13330a1ab8b19c6009c7454e860f2",
@@ -302,28 +501,6 @@
       "updated_at": "2026-12-28T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-28T22:46:20.737010+00:00"
-    },
-    {
-      "id": "b970beb9de3e7dcc55c57bec75477bea7d12b250fce5b8622b83d662c912a9e8",
-      "title": "侠盗猎车手6（12.17更新·VODKA v0.7.6+LarpCity双引擎）|Grand Theft Auto VI",
-      "original_url": "https://nsthwj.cn/game/pc/138446",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《侠盗猎车手6（抢先体验版）》（Grand Theft Auto VI）2026-12-17 双引擎重磅升级！Xbox Series X|S v1.0.2.1 本体（官方简中）+ 官方 VODKA v0.7.6 中文可视化图形启动器（N卡主力，预置全套 8 个 SHA-256 离线运行库）+ 官方 LarpCity v1.3.0 正式稳定版（A卡主力/N卡备选）！同台 RTX 5080 实测 VODKA v0.7.6 户外稳锁 60 FPS、1% Low 飙至 48 FPS、…",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v0.7.6",
-      "updated_at": "2026-12-28T00:00:00+08:00",
-      "update_date_precision": "day"
     },
     {
       "id": "431655f426af1a7563e9b294cded9c56b05cd093a197499b64b07f7395f67f47",
@@ -1224,50 +1401,6 @@
       "update_date_precision": "day"
     },
     {
-      "id": "e65a7043f909a7b4c2b6020f9e59c020236bbc3a8edd6c3616ac80d85720ca18",
-      "title": "惊悚乐园：平田的世界|LIMINAL: Within",
-      "original_url": "https://nsthwj.cn/game/pc/139053",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《平田的世界》是一款超现实悬疑推理游戏。20 世纪 90 年代海滨小镇上，一场谋杀与一款游戏，将一位逝去女演员和三个还活着的男人的命运纠缠在一起。你将穿行于像素RPG冒险与互动动画之间，追查“游戏杀人”的真相，揭开案件背后即将毁灭一切的秘密。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Steam完整版",
-      "updated_at": "2026-12-25T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "c92e419606b0d95fdc33bb661f363aeb7f54fc45d7e53358cd05a223cbf9d74d",
-      "title": "定海|Dinghai: The Ocean Pillar",
-      "original_url": "https://nsthwj.cn/game/pc/139052",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《定海》是一款以《山海经》与《大禹治水》传说为背景的 ARPG + Roguelike 游戏。持双武器穿梭于层层轮回之间，每一趟冒险，都将带你更深入命运的核心。重重答案，等你亲手揭开。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Steam完整版",
-      "updated_at": "2026-12-25T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
       "id": "c389b307febea69f8b7b9a2cfbf83470d4efd1828513388b61b9625272b449d8",
       "title": "无敌号|The Invincible中文",
       "original_url": "https://nsthwj.cn/game/switch/139035",
@@ -1383,120 +1516,6 @@
       "summary_checked_at": "2026-12-24T18:59:39.825370+00:00"
     },
     {
-      "id": "96933de46da7357b8b43dfff5a4993547980aff1a5ea0cced3657015bf660784",
-      "title": "变形金刚3：月黑之时|Transformers: Dark of the Moon中文",
-      "original_url": "https://nsthwj.cn/game/switch/139044",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "游戏是 2011 年同名电影的前传，时间设定在《变形金刚 2：卷土重来》约三年后。地球仍被汽车人与霸天虎的战争吞噬：以擎天柱为首的汽车人与人类 NEST 部队合作，调查并阻止霸天虎在世界各地的活动；而威震天率领的霸天虎正在秘密筹备「支柱行动（Operation: Pillar）」，企图借此彻底击败汽车人、复兴母星赛博…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.1",
-      "updated_at": "2026-12-24T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-24T18:59:41.191933+00:00"
-    },
-    {
-      "id": "f8768fd2581ed505191a032948065704ee682296e91f5a29f3cf0c434c6f393c",
-      "title": "异度神剑3|Xenoblade Chronicles 3",
-      "original_url": "https://nsthwj.cn/game/pc/139042",
-      "source_name": "NS头号玩家 PC",
-      "summary": "异度神剑3|Xenoblade Chronicles 3游戏资料",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "XC3 Recomp v0.2.20（含崭新的未来全 DLC）",
-      "updated_at": "2026-12-24T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-24T11:44:58.696580+00:00"
-    },
-    {
-      "id": "9811922a8d9c1cfe7523df1339e37479138b3c08b1a16d1b73824dec1ad32ff5",
-      "title": "超级马力欧银河|Super Mario Galaxy",
-      "original_url": "https://nsthwj.cn/game/pc/139041",
-      "source_name": "NS头号玩家 PC",
-      "summary": "超级马力欧银河|Super Mario Galaxy游戏资料",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "SuperNova1 v0.0.3（PC 原生重编译 + 6项 ）",
-      "updated_at": "2026-12-24T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-24T11:44:59.670061+00:00"
-    },
-    {
-      "id": "3c329a2ecebeccf30293c4aef380e31dc30495b9f3fa8b926263e9a5c46e7ed7",
-      "title": "耀西与不可思议的图鉴|Yoshi and the Mysterious Book",
-      "original_url": "https://nsthwj.cn/game/pc/139040",
-      "source_name": "NS头号玩家 PC",
-      "summary": "耀西与不可思议的图鉴|Yoshi and the Mysterious Book游戏资料",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "SteelTemple YATMB v0.5.0（游戏 v1.0.2）",
-      "updated_at": "2026-12-24T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-24T11:45:00.628873+00:00"
-    },
-    {
-      "id": "a9d03f4e8c0936a5700e0e324fd405a329c6ef34e05e0e8359f5b2a7d961293f",
-      "title": "板式网球经理27|Padel Manager 27",
-      "original_url": "https://nsthwj.cn/game/pc/139039",
-      "source_name": "NS头号玩家 PC",
-      "summary": "写实的帕德尔游戏：创办你的学院并带它登上世界之巅，或在「我要成为第一」中创建自己的球员，一路登上第一。签下并搭配球员，在替补席上指挥每一分，或亲自上场，单人或在线均可。现已开启抢先体验。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27513950",
-      "updated_at": "2026-12-24T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
       "id": "5f688a3c077262db14d4c50a853c3c8b1cec6591103a12f9ccdf985df5c8b6d4",
       "title": "马克思佩恩3|Max Payne 3中文",
       "original_url": "https://nsthwj.cn/game/ps4/139043",
@@ -1541,29 +1560,6 @@
       "updated_at": "2026-12-24T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-24T18:59:49.525389+00:00"
-    },
-    {
-      "id": "fb3ee1fcbc72bc3aa4c163ea6280aec438acdd6cab71db9d47019eeb87a38a76",
-      "title": "天命奇御|Fate Seeker中文",
-      "original_url": "https://nsthwj.cn/game/switch/139046",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-24T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-24T18:59:42.313351+00:00"
     },
     {
       "id": "b86a029aad9271b2c6aed85fa90f7094ba0f00715747e662c4859495c13c698a",

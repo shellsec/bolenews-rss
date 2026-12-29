@@ -1,11 +1,11 @@
 {
   "source": "ccplay-android",
-  "attempted_at": "2026-12-29T04:45:30.974651+00:00",
+  "attempted_at": "2026-12-29T13:46:33.600542+00:00",
   "status": "ok",
   "robots_status": 404,
-  "count": 28,
-  "fetched_count": 13,
-  "retained_count": 15,
+  "count": 29,
+  "fetched_count": 12,
+  "retained_count": 17,
   "input_urls": [
     "https://g.ccplay.cc/"
   ],

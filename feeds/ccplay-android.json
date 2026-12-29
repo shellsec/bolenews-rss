@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-29T04:45:30.974651+00:00",
+  "generated_at": "2026-12-29T13:46:33.600542+00:00",
   "source_url": "https://g.ccplay.cc/",
   "items": [
     {
@@ -70,6 +70,25 @@
       "version": "19.7.7",
       "summary": "圣诞的钟声敲响波拉哩~上线领超大、圣诞装扮！圣诞锦鲤抽88888金蘑菇，最高拿塔坦杯孢子！巅峰挑战赛抽欧皇，数万金蘑菇等你！冰雪大乱斗焕新返场，对局赢超大钥匙，登顶龙晶塔直送藏宝图！ 【玩法更新】 1.冰雪大乱斗12.25-1.14返场，新增圣诞雪球，对局末得分翻倍 2.夺宝大逃杀、团战、迷雾团战改为限时轮换 3.巅峰赛新赛季开启，新增巅峰特签、徽记 4.本赛季12.25提前结算，记得领奖励 【福利更新】 1.圣诞集袜，领超大、套装、超大钥匙 2.对局任务拿圣诞头像、留言框、…",
       "image_url": "https://ws-resource.ccplay.cc/media/images/author/2026/12/25/0951-02-177/icon.png-icon.xhuge",
+      "content": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "source_name": "虫虫助手 · Android",
+      "platform": [
+        "android"
+      ],
+      "category": "discovery"
+    },
+    {
+      "title": "蛋仔派对官服-深渊大冒险",
+      "original_url": "https://g.ccplay.cc/package/254910.html",
+      "published_at": "",
+      "updated_at": "2026-12-24T00:00:00+08:00",
+      "update_date_precision": "day",
+      "version": "1.0.313",
+      "summary": "2026乐园嘉年华开启！这次的主线任务——深渊大冒险！ 听说，工匠蛋们没能实现的脑洞，偷偷溜进海底，变成了上百种深渊怪物？！ 好好好，这下有得捞了！打卡百张乐园好图，潜入深海，把TA们一只只捞回来！这「深渊之主」，皮蛋当定了！",
+      "image_url": "https://ws-resource.ccplay.cc/media/images/author/2026/11/20/1019-18-032/icon.png-icon.xhuge",
       "content": "",
       "content_scope": "summary",
       "language": "zh-Hans",
