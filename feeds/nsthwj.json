@@ -1,9 +1,32 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-29T13:45:35.683341+00:00",
+  "generated_at": "2026-12-29T21:23:23.435171+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
+    {
+      "id": "721023aee0a471f6e6219233f46a9a65e9dec3b3e61754eb6b1830d4d0582cb2",
+      "title": "吞食天地2：诸葛孔明传HD-2D|天地を喰らう II 諸葛孔明伝HD2D中文",
+      "original_url": "https://nsthwj.cn/game/switch/139120",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 吞食天地II：诸葛孔明传 进入游戏 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.4",
+      "updated_at": "2026-12-30T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-29T21:23:17.026301+00:00"
+    },
     {
       "id": "ffe2508ba7eb435544ed50ac8d6644d3dca93ae98a755f4adb6b799e7328f8d0",
       "title": "星际火狐|Star Fox中文",
@@ -118,6 +141,52 @@
       "updated_at": "2026-12-29T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-29T13:45:32.782092+00:00"
+    },
+    {
+      "id": "5ada45ea6bc1e5c9087b52979908989b3b94e3f5483d593afc0c3f12e25b6ccb",
+      "title": "变形金刚2：卷土重来|Transformers: Revenge of the Fallen中文",
+      "original_url": "https://nsthwj.cn/game/switch/139119",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "游戏剧情通过过场动画来呈现，同时玩家也可以轻松地在不同角色之间切换。汽车人阵营中的可操控角色包括：擎天柱、铁皮、喷火战机、大黄蜂。而霸天虎阵营则包括：星啸天、赛德韦斯（新角色）以及威震天。 虽然游戏不允许玩家随时进行形态变换，但仍然设计了以形态变换为形式的特殊攻击手段——在机器人模式下使用；还有固定的特殊游戏模式，比…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-29T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-29T21:23:18.124644+00:00"
+    },
+    {
+      "id": "19c4e3f82dd5e9d2af68a630e58e225f01354b02682d5cbf8b829085f8d16299",
+      "title": "铁甲飞龙奥尔塔|Panzer Dragoon Orta中文",
+      "original_url": "https://nsthwj.cn/game/switch/139118",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 Orta Recomp 进入游戏 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-29T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-29T21:23:19.225845+00:00"
     },
     {
       "id": "b970beb9de3e7dcc55c57bec75477bea7d12b250fce5b8622b83d662c912a9e8",
@@ -1445,75 +1514,6 @@
       "updated_at": "2026-12-24T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-24T11:44:55.095201+00:00"
-    },
-    {
-      "id": "16eb527d461d91d9f99b9c10b1ac6ef08a539aa06f63e5f4b80a68df2e62f35b",
-      "title": "女神异闻录3：重制版|Persona 3 Reload中文",
-      "original_url": "https://nsthwj.cn/game/switch/138876",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.1.6",
-      "updated_at": "2026-12-24T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-24T18:59:37.153569+00:00"
-    },
-    {
-      "id": "885cd901e733f352ccf2f6450bb5d6f9ed8a42ee4cad693e3607572516446ba0",
-      "title": "火焰纹章：万缕千丝|Fire Emblem: Fortune's Weave中文",
-      "original_url": "https://nsthwj.cn/game/switch/138761",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.1.6",
-      "updated_at": "2026-12-24T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-24T18:59:38.513835+00:00"
-    },
-    {
-      "id": "f65646ad9cf9b30edd6878f01a03233406ab60ec43c7585fc77f7bd4023b0bb8",
-      "title": "酒鬼女神的酒诡|Drunken Goddess Reflux中文",
-      "original_url": "https://nsthwj.cn/game/switch/139047",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 nsp前端拖入5盘安装 2.回到桌面打开游戏选择游戏按 A 键打开 3.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.3",
-      "updated_at": "2026-12-24T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-24T18:59:39.825370+00:00"
     },
     {
       "id": "5f688a3c077262db14d4c50a853c3c8b1cec6591103a12f9ccdf985df5c8b6d4",

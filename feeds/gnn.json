@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-29T13:44:45.195136+00:00",
+  "generated_at": "2026-12-29T21:22:42.660699+00:00",
   "source_url": "https://gnn.gamer.com.tw/rss.xml",
   "items": [
     {
-      "title": "《Fate/EXTRA Record》公開競技區介紹影片 搶先一覽付費 DLC 髮型及服裝",
+      "title": "《Fate/EXTRA Record》公開競技區介紹影片 搶先一窺付費 DLC 髮型及服裝",
       "original_url": "https://gnn.gamer.com.tw/detail.php?sn=317667",
       "published_at": "2026-12-29T11:08:21Z",
       "source_name": "巴哈姆特 GNN",
@@ -159,10 +159,10 @@
       "summary": "韓國遊戲團隊 MEGA MACARON 公開像素風格的放置型軍隊養成遊戲《再派見習騎士來！（Send More Squires）》新預告影片，並宣布遊戲將於 2027 年 1 月 27 日在 Steam 平台推出。目前遊戲免費試玩版已開放體驗，且存檔可以直接延續到正式版。 《再派見習騎士來！》是一款放置型軍隊養成遊戲，玩家的目標是在城堡裡訓練見習騎士，把他們送出城門",
       "content": "",
       "image_url": "",
-      "content_scope": "summary",
+      "content_scope": "metadata",
       "evidence": "community",
-      "summary_checked_at": "2026-12-29T13:44:46.012210+00:00",
-      "summary_origin": "publisher_description"
+      "summary_origin": "publisher_description",
+      "summary_checked_at": "2026-12-29T13:44:46.012210+00:00"
     },
     {
       "title": "誰在用原聲模仿？4–6 人線上派對遊戲《變聲狼人殺》推出",
@@ -199,10 +199,10 @@
       "summary": "由韓國研發商珍艾碧絲製作與發行的《黑色沙漠 MOBILE》於今（29 日）推出全新全新地區「烏魯基塔」與最高階新星等級「遠古裝備／真 : 遠古裝備」，冒險家可前往新地區挑戰強大敵人，並蒐集新星等級裝備製作及強化突破材料。全新 PvE 玩法「黑沙殘影」同步更新，還有一系列聖誕節與新年活動與冒險家共度佳節。 【以下內容為廠商提",
       "content": "",
       "image_url": "",
-      "content_scope": "summary",
+      "content_scope": "metadata",
       "evidence": "community",
-      "summary_checked_at": "2026-12-29T13:44:46.551704+00:00",
-      "summary_origin": "publisher_description"
+      "summary_origin": "publisher_description",
+      "summary_checked_at": "2026-12-29T13:44:46.551704+00:00"
     },
     {
       "title": "《光是轉生還無法填滿心中空洞》（1）4 月在台發售 即日起開放特裝版事前預購",
