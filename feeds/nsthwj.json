@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-30T09:37:11.719800+00:00",
+  "generated_at": "2026-12-30T17:49:45.929038+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -72,6 +72,75 @@
       "updated_at": "2026-12-30T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-30T09:37:06.254424+00:00"
+    },
+    {
+      "id": "24cb11c46710116511f2936cce6f6a520c191981b1710e262bf4e63a01b81dc5",
+      "title": "索尼克：萌猫公园|Sonic Pico Park中文",
+      "original_url": "https://nsthwj.cn/game/switch/139141",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "《索尼克》降临《PICO PARK》！ 《PICO PARK》系列是一款多人合作动作解谜游戏，而本次最新作《SONIC PICO PARK》将与SEGA经典作品《刺猬索尼克》展开联动！ 《SONIC PICO PARK》是一款需要玩家彼此合作、共同闯关的2D动作解谜游戏！ 游戏规则非常简单，只要所有玩家都成功到达画面…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.1a",
+      "updated_at": "2026-12-30T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-30T17:49:41.367804+00:00"
+    },
+    {
+      "id": "85233d045a043e4e1f9469912da3af55763fbd419eb3d3ac32750707ab537c77",
+      "title": "极速跑者2：速度之王|SpeedRunners 2: King of Speed中文",
+      "original_url": "https://nsthwj.cn/game/switch/139139",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "《极速跑者》的原创多玩家游玩形式堪称永不过时之经典，被广大玩家冠以“2D 平台游戏中的《马里奥赛车》”的美名。在续作中，我们的目标是将这一独特的“《极速跑者》感受”带入新纪元，既不破坏其运动系统的深度与流畅度，同时又要保证其易于上手。在此基础上，《速度之王》还引入了充满活力的高清晰度图形以及更加优化的网络参数。 作为…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.2.0",
+      "updated_at": "2026-12-30T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-30T17:49:42.274751+00:00"
+    },
+    {
+      "id": "b30d2b9fd6765a6fea6b8801243f6a1efe55af45dd5423a4c8d6da6fd4e3438f",
+      "title": "勾指婚约洛丽塔|ゆびきり婚約ロリイタ中文",
+      "original_url": "https://nsthwj.cn/game/switch/139134",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "本作是由日本同人社团“夜のひつじ（夜羊社）”制作的短篇视觉小说，由 porori 担任剧本、うさ城まに 担任原画。 故事讲述了主人公启人在一次亲族聚会上结识了少女铃佳，短暂相处后两人拉勾许下了一个纯真的约定。三年后，铃佳带着当年那份记忆再次出现在启人面前，两人由此展开了一段相互陪伴与彼此抚慰的日常物语。",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-30T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-30T17:49:43.219043+00:00"
     },
     {
       "id": "b970beb9de3e7dcc55c57bec75477bea7d12b250fce5b8622b83d662c912a9e8",
@@ -246,6 +315,28 @@
       "category": "discovery",
       "download_status": "not_verified",
       "version": "v2.5.5.546",
+      "updated_at": "2026-12-30T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "3acbbe08dcd5a669624066d31a86e849a42b6ed5618f8b0d6e000213a2c80225",
+      "title": "女王的游戏：盛世天下 媚娘篇|Road to Empress I",
+      "original_url": "https://nsthwj.cn/game/pc/137979",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《隐形守护者》团队的真人互动宫廷权谋游戏：你扮演初入宫廷的媚娘，每一个选择都决定所有人的命运，在多线分支和超高死亡率中活下去，走向权力巅峰。离线版：剧情视频已全部内置，无需联网登录。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build 22921822（离线版）",
       "updated_at": "2026-12-30T00:00:00+08:00",
       "update_date_precision": "day"
     },
@@ -1375,28 +1466,6 @@
       "update_date_precision": "day"
     },
     {
-      "id": "fc5775bfc56313d9d3f21b01fb0537a809412395c14677052390fdf3f6cd9204",
-      "title": "最终幻想13：雷霆归来|Lightning Returns: Final Fantasy XIII",
-      "original_url": "https://nsthwj.cn/game/pc/139068",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《最终幻想13：雷霆归来》（Lightning Returns: Final Fantasy XIII）是《最终幻想13》三部曲的史诗终章。世界仅剩十三天即将走向终结，苏醒的解放者“雷霆”将在自由穿梭的四片开放大陆中，通过高度自由的装扮切换与即时动作战斗系统拯救人类灵魂。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "3DM简中整合版",
-      "updated_at": "2026-12-26T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
       "id": "fb728e1426372a9029655f6ac5255f755ec777a2a134fd7ba8c1606e31495abe",
       "title": "亚力梦|Yarimon中文",
       "original_url": "https://nsthwj.cn/game/switch/139051",
@@ -1441,78 +1510,6 @@
       "updated_at": "2026-12-25T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-25T06:32:33.029227+00:00"
-    },
-    {
-      "id": "f42929a5b7e35004ab85f188da767ae0e61aa9e64a36c7608b34ce23b4b5b90d",
-      "title": "★[系统升级]大气层整合包1.12.3+Hekate6.5.6(含23.6.0固件包)",
-      "original_url": "https://nsthwj.cn/game/switch/3220",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "四、升级系统固件 复制好后将SD卡插回switch，并引导开机。 1.进入到hekate界面主程序后触屏点击左侧的 【启动菜单】 按钮 2.触屏点击 【虚拟系统】 进入大气层系统 国行版的机器请注意！！！！！ 系统为19.0.1版本以下的国行机器到这一步骤需要将机器转换为国际版之后再升级固件！否则系统会报错！！！ 国…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "1.12.3",
-      "updated_at": "2026-12-25T00:00:00+08:00",
-      "update_date_precision": "day",
-      "tags": [
-        "firmware_update"
-      ],
-      "summary_checked_at": "2026-12-25T14:56:23.210603+00:00"
-    },
-    {
-      "id": "ce7c8aa83c56c27022cbc2461da72a96523831528be2b36a195909e0c941d1fa",
-      "title": "职业方程式赛车2027|Formula Racing Pro 2027中文",
-      "original_url": "https://nsthwj.cn/game/switch/139060",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "准备好迎接《Formula Racing Pro 2027》中终极赛车进化吧！ 坐进驾驶舱，将6辆尖端开放式赛车推向极限，并在12条专为考验纯粹车技而打造的高速赛道上证明你的驾驶统治力。 体验在动态变化环境下的竞速。 在灼热的白昼中奋力突围，在壮丽的日落下攻克弯道，或在激烈的夜间比赛中于聚光灯下驾驭赛道。 随着天气动…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-25T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-25T14:56:24.253182+00:00"
-    },
-    {
-      "id": "5b8bc78c4ef11c491f3d057e5513fec2564db572f531f110159702b49bd5f04c",
-      "title": "超凡蜘蛛侠2|神奇蜘蛛侠|The Amazing Spider-Man中文",
-      "original_url": "https://nsthwj.cn/game/switch/139059",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-25T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-26T20:13:41.796308+00:00"
     },
     {
       "id": "5f688a3c077262db14d4c50a853c3c8b1cec6591103a12f9ccdf985df5c8b6d4",

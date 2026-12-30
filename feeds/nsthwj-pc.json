@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-30T09:37:08.867995+00:00",
+  "generated_at": "2026-12-30T17:49:43.876179+00:00",
   "source_url": "https://nsthwj.cn/pc",
   "items": [
     {
@@ -177,6 +177,28 @@
       "category": "discovery",
       "download_status": "not_verified",
       "version": "v2.5.5.546",
+      "updated_at": "2026-12-30T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "3acbbe08dcd5a669624066d31a86e849a42b6ed5618f8b0d6e000213a2c80225",
+      "title": "女王的游戏：盛世天下 媚娘篇|Road to Empress I",
+      "original_url": "https://nsthwj.cn/game/pc/137979",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《隐形守护者》团队的真人互动宫廷权谋游戏：你扮演初入宫廷的媚娘，每一个选择都决定所有人的命运，在多线分支和超高死亡率中活下去，走向权力巅峰。离线版：剧情视频已全部内置，无需联网登录。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build 22921822（离线版）",
       "updated_at": "2026-12-30T00:00:00+08:00",
       "update_date_precision": "day"
     },
@@ -2083,7 +2105,7 @@
       "version": "Build.23856004",
       "updated_at": "2026-12-18T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-30T09:37:10.929056+00:00"
+      "summary_checked_at": "2026-12-30T17:49:45.343383+00:00"
     },
     {
       "id": "7d80afb7537767195c9e70ce022cce90435001d724568274774b41dfc27e6c05",
@@ -2192,28 +2214,6 @@
       "category": "discovery",
       "download_status": "not_verified",
       "version": "Build.27354646",
-      "updated_at": "2026-12-17T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "9de156c2f433874735071313ee75b43d4b9436d87f81d3ab28bf8eac7c8ab6a7",
-      "title": "无相刀|Mystic Cleaver",
-      "original_url": "https://nsthwj.cn/game/pc/138829",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《无相刀》是一款以极致操作为核心的国风动作游戏，回归刀锋对决的纯粹本质。手持长刀，于肃杀江湖中迎战尸潮，以精准闪避与轻重连击斩开生路，在刀光血影间淬炼“人刀合一”的凌厉快感。独特的褪色水墨风格将冷冽兵锋与黑血飞溅凝为暴力画卷，辅以逐帧调校的丝滑动画，让每一次斩杀迸发张力。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27356260",
       "updated_at": "2026-12-17T00:00:00+08:00",
       "update_date_precision": "day"
     }

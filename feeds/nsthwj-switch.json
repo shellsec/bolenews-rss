@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-30T09:37:03.449899+00:00",
+  "generated_at": "2026-12-30T17:49:39.912220+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -72,6 +72,75 @@
       "updated_at": "2026-12-30T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-30T09:37:06.254424+00:00"
+    },
+    {
+      "id": "24cb11c46710116511f2936cce6f6a520c191981b1710e262bf4e63a01b81dc5",
+      "title": "索尼克：萌猫公园|Sonic Pico Park中文",
+      "original_url": "https://nsthwj.cn/game/switch/139141",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "《索尼克》降临《PICO PARK》！ 《PICO PARK》系列是一款多人合作动作解谜游戏，而本次最新作《SONIC PICO PARK》将与SEGA经典作品《刺猬索尼克》展开联动！ 《SONIC PICO PARK》是一款需要玩家彼此合作、共同闯关的2D动作解谜游戏！ 游戏规则非常简单，只要所有玩家都成功到达画面…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.1a",
+      "updated_at": "2026-12-30T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-30T17:49:41.367804+00:00"
+    },
+    {
+      "id": "85233d045a043e4e1f9469912da3af55763fbd419eb3d3ac32750707ab537c77",
+      "title": "极速跑者2：速度之王|SpeedRunners 2: King of Speed中文",
+      "original_url": "https://nsthwj.cn/game/switch/139139",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "《极速跑者》的原创多玩家游玩形式堪称永不过时之经典，被广大玩家冠以“2D 平台游戏中的《马里奥赛车》”的美名。在续作中，我们的目标是将这一独特的“《极速跑者》感受”带入新纪元，既不破坏其运动系统的深度与流畅度，同时又要保证其易于上手。在此基础上，《速度之王》还引入了充满活力的高清晰度图形以及更加优化的网络参数。 作为…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.2.0",
+      "updated_at": "2026-12-30T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-30T17:49:42.274751+00:00"
+    },
+    {
+      "id": "b30d2b9fd6765a6fea6b8801243f6a1efe55af45dd5423a4c8d6da6fd4e3438f",
+      "title": "勾指婚约洛丽塔|ゆびきり婚約ロリイタ中文",
+      "original_url": "https://nsthwj.cn/game/switch/139134",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "本作是由日本同人社团“夜のひつじ（夜羊社）”制作的短篇视觉小说，由 porori 担任剧本、うさ城まに 担任原画。 故事讲述了主人公启人在一次亲族聚会上结识了少女铃佳，短暂相处后两人拉勾许下了一个纯真的约定。三年后，铃佳带着当年那份记忆再次出现在启人面前，两人由此展开了一段相互陪伴与彼此抚慰的日常物语。",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-30T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-30T17:49:43.219043+00:00"
     },
     {
       "id": "ffe2508ba7eb435544ed50ac8d6644d3dca93ae98a755f4adb6b799e7328f8d0",
@@ -2237,75 +2306,6 @@
       "updated_at": "2026-12-14T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-14T01:09:34.122999+00:00"
-    },
-    {
-      "id": "3f2166bdc3c91c95396b6d24e522b4c9666caa19143b42238594030ddc32db93",
-      "title": "帕夏时代|柏查的根源|Roots of Pacha中文",
-      "original_url": "https://nsthwj.cn/game/switch/9031",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "你在荒野中游荡得够久了。现在，是时候安顿下来并建造一座能够屹立世代的村庄了。和你的好友们一起，共同建设繁荣的社区，一起发展出能够改变古代世界的科学技术。选育庄稼，驯化动物，成为最初的农民，参与各种节日，找到你的伴侣并将这一切传承下去。 发现、采集并培育蔬菜和药草。探索附近的荒野，找到动物来进行驯化和饲养；去各种深浅的…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.3.2.0",
-      "updated_at": "2026-12-14T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-14T01:09:35.300265+00:00"
-    },
-    {
-      "id": "3c8453cd5601d52d2ebbb51256e9da609262162c207f6fade468a42f1bbab039",
-      "title": "无尽幻樱阁|Eternal Palace Sakura中文",
-      "original_url": "https://nsthwj.cn/game/switch/137872",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "磨利刀锋，踏入樱花飞舞的永恒迷宫——“无尽幻樱阁”吧！这里是无法安息的怪物四处徘徊的梦幻迷宫。在不断变化的领域中杀出重围，用奖励道具强化自己！以华丽的战斗与机智策略挑战“高难度内容”的 Roguelite 3D 动作游戏！ 《无尽幻樱阁》是一款 3D 动作 Roguelite 游戏。玩家可以探索樱花飞舞的迷宫、强化角…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.1",
-      "updated_at": "2026-12-14T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-14T01:09:36.462816+00:00"
-    },
-    {
-      "id": "b1df9b8e5424d60b6d8f5c18c9cfaa34a86ce7f94eb2926c12cb6e3501e32a14",
-      "title": "99条命|99Vidas",
-      "original_url": "https://nsthwj.cn/game/switch/4616",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "《快打旋风》，《双截龙》，《忍者蛙》，《怒之铁拳》……这些游戏的共同点是什么？它们都是格斗游戏的代表，80 到 90 年代的典型风格。开发商 QUByte Interactive 从这些经典的游戏风格中吸取灵感，创造了这款《99 条命》。 《99 条命》中背景架设在现代世界中，是对于经典与新兴游戏产业的致敬。带你回到…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.4",
-      "updated_at": "2026-12-14T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-14T01:09:37.635814+00:00"
     }
   ]
 }

@@ -1,9 +1,22 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-30T09:36:29.028845+00:00",
+  "generated_at": "2026-12-30T17:49:16.371117+00:00",
   "source_url": "https://www.4gamers.com.tw/rss/latest-news",
   "items": [
+    {
+      "title": "GOG限免：手繪風點擊冒險《安娜的冒險》72小時免費領取 好評暗黑童話解謎",
+      "original_url": "https://www.4gamers.com.tw/news/detail/84307/gog-free-anna-quest-point-and-click-adventure-game-72-hour-giveaway",
+      "published_at": "2026-12-30T16:09:33Z",
+      "source_name": "4Gamers 中文遊戲攻略",
+      "language": "zh-Hant",
+      "summary": "GOG 冬季特賣期間推出限時免費活動，由 Daedalic Entertainment 開發的點擊冒險遊戲《Anna's Quest》（暫譯，安娜的冒險）開放 72 小時內免費領取，截至台灣時間 2027 年 1 月 2 日晚間 10 點。只要在期限內將遊戲加入帳號收藏庫，活動結束後仍可永久保留，隨時下載遊玩。",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "evidence": "community",
+      "summary_origin": "publisher_feed_excerpt"
+    },
     {
       "title": "EGS一日限免《紀念碑谷3》視錯覺解謎名作系列24小時限時免費",
       "original_url": "https://www.4gamers.com.tw/news/detail/84227/monument-valley-3-is-free-to-keep-on-epic-games-store-for-24hr",
