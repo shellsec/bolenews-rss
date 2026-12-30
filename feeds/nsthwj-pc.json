@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-30T02:02:30.826682+00:00",
+  "generated_at": "2026-12-30T09:37:08.867995+00:00",
   "source_url": "https://nsthwj.cn/pc",
   "items": [
     {
@@ -23,7 +23,161 @@
       "category": "discovery",
       "download_status": "not_verified",
       "version": "v0.7.6",
-      "updated_at": "2026-12-29T00:00:00+08:00",
+      "updated_at": "2026-12-30T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "9e6c86c6e55dd9de980e71569eb81bac14602a3fa784ff5b7b3334a4ebf48a98",
+      "title": "宝可梦：朱 / 紫|Pokémon Scarlet and Violet",
+      "original_url": "https://nsthwj.cn/game/pc/139133",
+      "source_name": "NS头号玩家 PC",
+      "summary": "宝可梦第九世代无缝开放世界正统作《宝可梦：朱 / 紫》双版本完整合集 PC 原生静态重编译版（KarPur v0.3.8，含 v4.0.0+零之秘宝全 DLC），无需模拟器，默认官方简体中文与 60 FPS，支持朱/紫双版本一键自由切换。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "KarPur v0.3.8（朱/紫双版本+v4.0.0+零之秘宝DLC）",
+      "updated_at": "2026-12-30T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "a51ee04b9c071075dfb32678718686999675be93d4fd6609cd5146711e641352",
+      "title": "猎天使魔女2|Bayonetta 2",
+      "original_url": "https://nsthwj.cn/game/pc/139132",
+      "source_name": "NS头号玩家 PC",
+      "summary": "白金工作室动作神作《猎天使魔女2》PC 原生静态重编译版（B2recomp v0.3.3），无需模拟器，默认官方简体中文与 60 FPS 流畅战斗。畅享华丽连招、魔女时间与魔力解放的顶级动作体验。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "B2recomp v0.3.3（对应原版1.2.0）",
+      "updated_at": "2026-12-30T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "7c9a13b457c81a5e6c1b019190e19591c6556b5362a3139fa3c76eba474af90a",
+      "title": "美女，请别影响我成仙|Ladies, Don't Tempt My Immortality",
+      "original_url": "https://nsthwj.cn/game/pc/139131",
+      "source_name": "NS头号玩家 PC",
+      "summary": "修仙，还是羞仙？化身千年难遇纯阳灵根拥有者林凡，成为鹤幻宗唯一男修。本该御剑飞升的你，却要面对与宗门各位师姐师妹的情感渡劫！经典国风古装真人互动影游，既要突破境界成仙，又要守护纯阳把根留住。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "完整官中版",
+      "updated_at": "2026-12-30T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "7f140530b14b6a93e28c9704b39972ce72887932b576ab853e299fb1a60bcbca",
+      "title": "榜一模拟器|Whale Simulator",
+      "original_url": "https://nsthwj.cn/game/pc/139130",
+      "source_name": "NS头号玩家 PC",
+      "summary": "10 位常驻主播、1,600 多段舞蹈视频，累计超 10 小时实拍内容。走进团播直播间，用游戏内喵币狂刷嘉年华与大火箭冲上送礼榜第一！白天开店谈生意，晚上为心仪主播守擂，下播后打牌、换装、杭州街头吃夜宵，体验 60 章个人故事。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "完整官中版",
+      "updated_at": "2026-12-30T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "52c487aacce2661215fbe56421586a2b3d2089f2d73ccd3fb7bb17bc32ac867c",
+      "title": "蜜蜂岛|Bee Island",
+      "original_url": "https://nsthwj.cn/game/pc/139129",
+      "source_name": "NS头号玩家 PC",
+      "summary": "控制蜂巢并保护它免受敌人的侵害。 建造工厂和防御工事。 研究科技，必要时使用核武器，但不要让敌人伤害女王！",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27443208",
+      "updated_at": "2026-12-30T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "69b69d610a0dd485e911b7ab8d421029a04499f9310842ae77a0c6384d0125aa",
+      "title": "猫咪收容所物语|A Shelter Full of Cats",
+      "original_url": "https://nsthwj.cn/game/pc/139128",
+      "source_name": "NS头号玩家 PC",
+      "summary": "每个人都能成为英雄！帮助一位猫咪救助者照顾她救助的猫咪，并为它们寻找领养家庭助力！每只猫咪都值得被爱。❤️",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27475237",
+      "updated_at": "2026-12-30T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "619036e6433b73e444811d227fcc6a7c7973611210392e022fd8a67b2d1216ea",
+      "title": "暗杀神：牌组构筑游戏|Ascension: Deckbuilding Game",
+      "original_url": "https://nsthwj.cn/game/pc/139127",
+      "source_name": "NS头号玩家 PC",
+      "summary": "Ascension: Deckbuilding Game is now available for your PC and Mac, complete with 9 full expansion decks! Play alone or with friends to battle against the Fallen One for honor and victory. Conceived and designed by Justin Gary, Ascension wil…",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "v2.5.5.546",
+      "updated_at": "2026-12-30T00:00:00+08:00",
       "update_date_precision": "day"
     },
     {
@@ -1929,7 +2083,7 @@
       "version": "Build.23856004",
       "updated_at": "2026-12-18T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-30T02:02:32.294746+00:00"
+      "summary_checked_at": "2026-12-30T09:37:10.929056+00:00"
     },
     {
       "id": "7d80afb7537767195c9e70ce022cce90435001d724568274774b41dfc27e6c05",
@@ -2061,160 +2215,6 @@
       "download_status": "not_verified",
       "version": "Build.27356260",
       "updated_at": "2026-12-17T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "6079f92f09a8b3458df019fc42bdaeac732407a43dd3091d2692c897c586b164",
-      "title": "双影奇境|Split Fiction",
-      "original_url": "https://nsthwj.cn/game/pc/134365",
-      "source_name": "NS头号玩家 PC",
-      "summary": "2. 主程序位于解压目录下的 Split\\Binaries\\Win64\\SplitFiction.exe，若杀软/Windows 安全中心拦截了同目录的 steam_api64.dll 或 steam_emu.ini，请还原并将游戏目录加入排除项。 深入《双影奇境》的多重世界，体验惊心动魄的时刻，完成突破边界的合作冒险。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v05272025",
-      "updated_at": "2026-12-16T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "f9257b6655345af69c553c565bfc399eb782b7ef8d876649b625e2dfcbaad93b",
-      "title": "骑马与砍杀2：霸主|Mount & Blade II: Bannerlord",
-      "original_url": "https://nsthwj.cn/game/pc/134159",
-      "source_name": "NS头号玩家 PC",
-      "summary": "一个策略/动作类角色扮演游戏。创建一个角色，投身中世纪战场，从事外交、锻造、贸易和征服新的土地。集结你的军团奔赴战场，在大规模实时战斗中体验深奥但又直观的基于技能的战斗系统，与你忠诚的战士们并肩作战、取得胜利。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v1.5.7",
-      "updated_at": "2026-12-16T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "28fa610e400d3659e1c5c85e8dcc8c11ee46808447d9a4d0c552e6f1b94a2fda",
-      "title": "末世神枪|Guns of Eschaton",
-      "original_url": "https://nsthwj.cn/game/pc/138825",
-      "source_name": "NS头号玩家 PC",
-      "summary": "这款类魂FPS游戏，带你步入传奇美术总监维克多·安东诺夫塑造的末日西部：这片血染黄沙的诡秘蛮荒之地。洞悉猎杀你的怪物，精打细算每一发子弹，用火药与祷文锻造独属于你的战斗风格。无论是单枪匹马还是并肩作战，向西而行吧，枪客，与这片沉沦的国度共赴终局。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27203630",
-      "updated_at": "2026-12-16T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "a46f6349dfe5ef19e02e3c9fb923e423aa7c57f4ba41b72068592e193b8cdc9b",
-      "title": "索尼克 未知边境|Sonic Frontiers",
-      "original_url": "https://nsthwj.cn/game/pc/138824",
-      "source_name": "NS头号玩家 PC",
-      "summary": "在《索尼克 未知边境》中，可以用索尼克系列中独有的超音速动作自由驰骋在广阔的岛屿上，体验无尽纵横的全新动作冒险。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.16857613",
-      "updated_at": "2026-12-16T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "7561b16751321314e19b96db7622b3a263270f396b92f95db15d6155d89f3890",
-      "title": "安息有序：墓园整理|Rest in Order: Cozy Tomb Tidy Up",
-      "original_url": "https://nsthwj.cn/game/pc/138823",
-      "source_name": "NS头号玩家 PC",
-      "summary": "一款发生在法老陵墓中的温馨3D恐怖整理游戏。在学者们到来之前清理每一间墓室，同时你的配音考古学家会对一切大吐苦水。利用诸神的馈赠，发现隐藏的秘密；如果亡灵靠得太近，就切换到温馨模式。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27315366",
-      "updated_at": "2026-12-16T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "70e5e9b750f2c206ed5cff77510a0fc3c578107a80b282455549563fe3ed565f",
-      "title": "炒股养家|StockTrainer",
-      "original_url": "https://nsthwj.cn/game/pc/138820",
-      "source_name": "NS头号玩家 PC",
-      "summary": "Stock Trainer是一款模拟A股投资的策略训练游戏。让在你赔掉生活费之前，先来过把瘾。练K线、了解T+1、体验山顶站岗、感受精准卖在最低点—零成本体验这场东方神秘大冒险。真正的A股是一场硬仗，上战场之前，你值得先打一局训练赛。至少在这里，关灯吃的面不用真付钱。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27341910",
-      "updated_at": "2026-12-16T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "f3db5b83e3b3bbccf1ee142954a6febc06e26ec302eeae7155d4ab8969812fdb",
-      "title": "与君盟|My Vow to My Liege",
-      "original_url": "https://nsthwj.cn/game/pc/138822",
-      "source_name": "NS头号玩家 PC",
-      "summary": "在乙女游戏《与君盟》中，玩家将女扮男装成为吴王“夫差”，可攻略性转西施，宿敌勾践，忠臣伍子胥，无口近卫晨风。乱世之中，君与国，孰轻孰重？",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.19131257",
-      "updated_at": "2026-12-16T00:00:00+08:00",
       "update_date_precision": "day"
     }
   ]

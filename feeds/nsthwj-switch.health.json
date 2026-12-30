@@ -1,9 +1,9 @@
 {
   "source": "nsthwj-switch",
-  "attempted_at": "2026-12-30T02:02:29.561799+00:00",
+  "attempted_at": "2026-12-30T09:37:03.449899+00:00",
   "status": "ok",
   "summary_count": 100,
-  "summary_attempts": 0,
+  "summary_attempts": 3,
   "summary_missing": 0,
   "summary_errors": [],
   "download_items": 0,
@@ -14,5 +14,5 @@
   "input_urls": [
     "https://nsthwj.cn/"
   ],
-  "dropped_by_limit": 0
+  "dropped_by_limit": 2
 }

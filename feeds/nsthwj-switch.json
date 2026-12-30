@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-30T02:02:29.561799+00:00",
+  "generated_at": "2026-12-30T09:37:03.449899+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -26,6 +26,52 @@
       "updated_at": "2026-12-30T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-29T21:23:17.026301+00:00"
+    },
+    {
+      "id": "7ef78bcf88df916ec14376d36ce15f140d5b8998bb70e3717d15c24bcd5e09e3",
+      "title": "NBA街头篮球3|NBA Street Vol. 3",
+      "original_url": "https://nsthwj.cn/game/switch/139126",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 A Link Between Worlds 进入游戏 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-30T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-30T09:37:05.210274+00:00"
+    },
+    {
+      "id": "95c4ee45e771f90b8a1441539c9ab0c73ea3dce9bfdd3bd322ab8e2dedc61be4",
+      "title": "布鲁伊的欢乐快照|Bluey's Happy Snaps中文",
+      "original_url": "https://nsthwj.cn/game/switch/139125",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "以全新方式探索布鲁伊的世界 游戏时间到！在这款主打拍照的游戏中，与布鲁伊和宾果一起探索世界、尽情玩耍，拍下你最喜欢的瞬间。寻找动画中熟悉的场景，创建专属剪贴簿，将游戏中的美好回忆变成现实中的欢乐时光！ 说“茄子”！ 布鲁伊和宾果找到了爸爸的老相机（当年他还挺酷）。带着相机环游布鲁伊的世界，拍下她们玩的游戏和发现的野生…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.6",
+      "updated_at": "2026-12-30T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-30T09:37:06.254424+00:00"
     },
     {
       "id": "ffe2508ba7eb435544ed50ac8d6644d3dca93ae98a755f4adb6b799e7328f8d0",
@@ -282,7 +328,7 @@
     },
     {
       "id": "4b48bcfeb6e2047714c6a1693db118d4b1f1fb28e8593f71f1f00d591b03f308",
-      "title": "美国末日|最后生还者|The Last of Us",
+      "title": "美国末日|最后生还者|The Last of Us中文",
       "original_url": "https://nsthwj.cn/game/switch/139092",
       "source_name": "NS头号玩家 SWITCH",
       "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
@@ -301,7 +347,7 @@
       "version": "最新版本：0.1.0",
       "updated_at": "2026-12-28T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-28T11:57:27.133881+00:00"
+      "summary_checked_at": "2026-12-30T09:37:07.686236+00:00"
     },
     {
       "id": "a285d2ae3b920f01fdd88e6398069207e5163b97460a220aabff403beff4e1ba",
@@ -2260,52 +2306,6 @@
       "updated_at": "2026-12-14T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-14T01:09:37.635814+00:00"
-    },
-    {
-      "id": "2ad7640bcb9ecddcc1dd9d64e21a1dcfd071c9857dc86cd3baa030efa0a3dd25",
-      "title": "双人成行|It Takes Two中文国语版",
-      "original_url": "https://nsthwj.cn/game/switch/7054",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "加入“双人成行”，踏入生命中最疯狂的旅程，这是一款别开生面的平台冒险游戏，纯粹为合作而设计。通过“远程同乐”邀请好友免费畅玩，共同体验各种搞笑又颠覆想象的游戏挑战。 扮演相互看不顺眼的 Cody 和 May 夫妇，这两个人被魔咒变成了玩偶。他们一起被困在一个奇幻世界里，每个角落都隐藏着意想不到的东西，他们不得不一起克…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.5",
-      "updated_at": "2026-12-14T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-14T01:09:38.793582+00:00"
-    },
-    {
-      "id": "5ac311b5f9fc6676b1cebaa1f1136008a002c383cce7ad6391d8d02f455c0e1a",
-      "title": "Wii运动合集|Sports Collection Launcher",
-      "original_url": "https://nsthwj.cn/game/switch/138801",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 Sports Collection Launcher 进入游戏 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-14T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-14T15:53:03.045791+00:00"
     }
   ]
 }

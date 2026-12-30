@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-30T02:02:32.972069+00:00",
+  "generated_at": "2026-12-30T09:37:11.719800+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -26,6 +26,228 @@
       "updated_at": "2026-12-30T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-29T21:23:17.026301+00:00"
+    },
+    {
+      "id": "7ef78bcf88df916ec14376d36ce15f140d5b8998bb70e3717d15c24bcd5e09e3",
+      "title": "NBA街头篮球3|NBA Street Vol. 3",
+      "original_url": "https://nsthwj.cn/game/switch/139126",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 A Link Between Worlds 进入游戏 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2026-12-30T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-30T09:37:05.210274+00:00"
+    },
+    {
+      "id": "95c4ee45e771f90b8a1441539c9ab0c73ea3dce9bfdd3bd322ab8e2dedc61be4",
+      "title": "布鲁伊的欢乐快照|Bluey's Happy Snaps中文",
+      "original_url": "https://nsthwj.cn/game/switch/139125",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "以全新方式探索布鲁伊的世界 游戏时间到！在这款主打拍照的游戏中，与布鲁伊和宾果一起探索世界、尽情玩耍，拍下你最喜欢的瞬间。寻找动画中熟悉的场景，创建专属剪贴簿，将游戏中的美好回忆变成现实中的欢乐时光！ 说“茄子”！ 布鲁伊和宾果找到了爸爸的老相机（当年他还挺酷）。带着相机环游布鲁伊的世界，拍下她们玩的游戏和发现的野生…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.6",
+      "updated_at": "2026-12-30T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-30T09:37:06.254424+00:00"
+    },
+    {
+      "id": "b970beb9de3e7dcc55c57bec75477bea7d12b250fce5b8622b83d662c912a9e8",
+      "title": "侠盗猎车手6（12.17更新·VODKA v0.7.6+LarpCity双引擎）|Grand Theft Auto VI",
+      "original_url": "https://nsthwj.cn/game/pc/138446",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《侠盗猎车手6（抢先体验版）》（Grand Theft Auto VI）2026-12-17 双引擎重磅升级！Xbox Series X|S v1.0.2.1 本体（官方简中）+ 官方 VODKA v0.7.6 中文可视化图形启动器（N卡主力，预置全套 8 个 SHA-256 离线运行库）+ 官方 LarpCity v1.3.0 正式稳定版（A卡主力/N卡备选）！同台 RTX 5080 实测 VODKA v0.7.6 户外稳锁 60 FPS、1% Low 飙至 48 FPS、…",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "v0.7.6",
+      "updated_at": "2026-12-30T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "9e6c86c6e55dd9de980e71569eb81bac14602a3fa784ff5b7b3334a4ebf48a98",
+      "title": "宝可梦：朱 / 紫|Pokémon Scarlet and Violet",
+      "original_url": "https://nsthwj.cn/game/pc/139133",
+      "source_name": "NS头号玩家 PC",
+      "summary": "宝可梦第九世代无缝开放世界正统作《宝可梦：朱 / 紫》双版本完整合集 PC 原生静态重编译版（KarPur v0.3.8，含 v4.0.0+零之秘宝全 DLC），无需模拟器，默认官方简体中文与 60 FPS，支持朱/紫双版本一键自由切换。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "KarPur v0.3.8（朱/紫双版本+v4.0.0+零之秘宝DLC）",
+      "updated_at": "2026-12-30T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "a51ee04b9c071075dfb32678718686999675be93d4fd6609cd5146711e641352",
+      "title": "猎天使魔女2|Bayonetta 2",
+      "original_url": "https://nsthwj.cn/game/pc/139132",
+      "source_name": "NS头号玩家 PC",
+      "summary": "白金工作室动作神作《猎天使魔女2》PC 原生静态重编译版（B2recomp v0.3.3），无需模拟器，默认官方简体中文与 60 FPS 流畅战斗。畅享华丽连招、魔女时间与魔力解放的顶级动作体验。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "B2recomp v0.3.3（对应原版1.2.0）",
+      "updated_at": "2026-12-30T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "7c9a13b457c81a5e6c1b019190e19591c6556b5362a3139fa3c76eba474af90a",
+      "title": "美女，请别影响我成仙|Ladies, Don't Tempt My Immortality",
+      "original_url": "https://nsthwj.cn/game/pc/139131",
+      "source_name": "NS头号玩家 PC",
+      "summary": "修仙，还是羞仙？化身千年难遇纯阳灵根拥有者林凡，成为鹤幻宗唯一男修。本该御剑飞升的你，却要面对与宗门各位师姐师妹的情感渡劫！经典国风古装真人互动影游，既要突破境界成仙，又要守护纯阳把根留住。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "完整官中版",
+      "updated_at": "2026-12-30T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "7f140530b14b6a93e28c9704b39972ce72887932b576ab853e299fb1a60bcbca",
+      "title": "榜一模拟器|Whale Simulator",
+      "original_url": "https://nsthwj.cn/game/pc/139130",
+      "source_name": "NS头号玩家 PC",
+      "summary": "10 位常驻主播、1,600 多段舞蹈视频，累计超 10 小时实拍内容。走进团播直播间，用游戏内喵币狂刷嘉年华与大火箭冲上送礼榜第一！白天开店谈生意，晚上为心仪主播守擂，下播后打牌、换装、杭州街头吃夜宵，体验 60 章个人故事。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "完整官中版",
+      "updated_at": "2026-12-30T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "52c487aacce2661215fbe56421586a2b3d2089f2d73ccd3fb7bb17bc32ac867c",
+      "title": "蜜蜂岛|Bee Island",
+      "original_url": "https://nsthwj.cn/game/pc/139129",
+      "source_name": "NS头号玩家 PC",
+      "summary": "控制蜂巢并保护它免受敌人的侵害。 建造工厂和防御工事。 研究科技，必要时使用核武器，但不要让敌人伤害女王！",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27443208",
+      "updated_at": "2026-12-30T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "69b69d610a0dd485e911b7ab8d421029a04499f9310842ae77a0c6384d0125aa",
+      "title": "猫咪收容所物语|A Shelter Full of Cats",
+      "original_url": "https://nsthwj.cn/game/pc/139128",
+      "source_name": "NS头号玩家 PC",
+      "summary": "每个人都能成为英雄！帮助一位猫咪救助者照顾她救助的猫咪，并为它们寻找领养家庭助力！每只猫咪都值得被爱。❤️",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27475237",
+      "updated_at": "2026-12-30T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "619036e6433b73e444811d227fcc6a7c7973611210392e022fd8a67b2d1216ea",
+      "title": "暗杀神：牌组构筑游戏|Ascension: Deckbuilding Game",
+      "original_url": "https://nsthwj.cn/game/pc/139127",
+      "source_name": "NS头号玩家 PC",
+      "summary": "Ascension: Deckbuilding Game is now available for your PC and Mac, complete with 9 full expansion decks! Play alone or with friends to battle against the Fallen One for honor and victory. Conceived and designed by Justin Gary, Ascension wil…",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "v2.5.5.546",
+      "updated_at": "2026-12-30T00:00:00+08:00",
+      "update_date_precision": "day"
     },
     {
       "id": "ffe2508ba7eb435544ed50ac8d6644d3dca93ae98a755f4adb6b799e7328f8d0",
@@ -187,28 +409,6 @@
       "updated_at": "2026-12-29T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-29T21:23:19.225845+00:00"
-    },
-    {
-      "id": "b970beb9de3e7dcc55c57bec75477bea7d12b250fce5b8622b83d662c912a9e8",
-      "title": "侠盗猎车手6（12.17更新·VODKA v0.7.6+LarpCity双引擎）|Grand Theft Auto VI",
-      "original_url": "https://nsthwj.cn/game/pc/138446",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《侠盗猎车手6（抢先体验版）》（Grand Theft Auto VI）2026-12-17 双引擎重磅升级！Xbox Series X|S v1.0.2.1 本体（官方简中）+ 官方 VODKA v0.7.6 中文可视化图形启动器（N卡主力，预置全套 8 个 SHA-256 离线运行库）+ 官方 LarpCity v1.3.0 正式稳定版（A卡主力/N卡备选）！同台 RTX 5080 实测 VODKA v0.7.6 户外稳锁 60 FPS、1% Low 飙至 48 FPS、…",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v0.7.6",
-      "updated_at": "2026-12-29T00:00:00+08:00",
-      "update_date_precision": "day"
     },
     {
       "id": "7ba5a51d128c105d3f533f9c8d083adcfdd3334c01b135cf0b2355476aff2a7c",
@@ -458,7 +658,7 @@
     },
     {
       "id": "4b48bcfeb6e2047714c6a1693db118d4b1f1fb28e8593f71f1f00d591b03f308",
-      "title": "美国末日|最后生还者|The Last of Us",
+      "title": "美国末日|最后生还者|The Last of Us中文",
       "original_url": "https://nsthwj.cn/game/switch/139092",
       "source_name": "NS头号玩家 SWITCH",
       "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
@@ -477,7 +677,7 @@
       "version": "最新版本：0.1.0",
       "updated_at": "2026-12-28T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-28T11:57:27.133881+00:00"
+      "summary_checked_at": "2026-12-30T09:37:07.686236+00:00"
     },
     {
       "id": "a285d2ae3b920f01fdd88e6398069207e5163b97460a220aabff403beff4e1ba",
@@ -1197,50 +1397,6 @@
       "update_date_precision": "day"
     },
     {
-      "id": "65b6d552f1232cf72d06250be0045349298903aed4d569a047452f6d2473dc88",
-      "title": "勇者斗恶龙4：被引导的人们|Dragon Quest IV: Chapters of the Chosen",
-      "original_url": "https://nsthwj.cn/game/pc/139067",
-      "source_name": "NS头号玩家 PC",
-      "summary": "国民级经典 RPG《勇者斗恶龙4：被引导的人们》PC 原生重编译版（DQIV-Recompiled v1.4A），无需模拟器，默认简体中文，支持宽屏、最高 4 倍战斗速度、随时快速存档与完整队伍对话。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "DQIV-Recompiled v1.4A（PC原生重编译）",
-      "updated_at": "2026-12-26T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "1e1eaa819a25bfd14b124bfd5586215065303195a3d1b1ed0fbd315c5537ddad",
-      "title": "旅途守望者|Waywardens",
-      "original_url": "https://nsthwj.cn/game/pc/139066",
-      "source_name": "NS头号玩家 PC",
-      "summary": "在这款黑暗奇幻战术肉鸽卡牌游戏中，率领三名英雄共用一副牌组。每张牌既能发动行动，也能用于国际象棋式的移动。看穿敌人的攻击，打乱他们的阵形，将一手险牌化为制胜之计。组建你的队伍，踏上危机四伏的旅途。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27380937",
-      "updated_at": "2026-12-26T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
       "id": "fb728e1426372a9029655f6ac5255f755ec777a2a134fd7ba8c1606e31495abe",
       "title": "亚力梦|Yarimon中文",
       "original_url": "https://nsthwj.cn/game/switch/139051",
@@ -1357,163 +1513,6 @@
       "updated_at": "2026-12-25T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-26T20:13:41.796308+00:00"
-    },
-    {
-      "id": "e2f75c413d1a566733ab0ee75d76839fa06a61388c4ca308c5550066523b9f2e",
-      "title": "进击的巨人3|Attack on Titan 3",
-      "original_url": "https://nsthwj.cn/game/pc/139058",
-      "source_name": "NS头号玩家 PC",
-      "summary": "作为《进击的巨人》系列集大成之作，本作带来从开篇到结局的完整故事体验。立体机动动作系统再度进化，带来系列最高水准的爽快感与华丽动作表现，尽享酣畅淋漓的动作体验。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Steam完整版",
-      "updated_at": "2026-12-25T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "0f1d28472528202246cf581bdf12653323cc729dcb6d44353d7fa69a84e54945",
-      "title": "塞尔达无双：封印战记|Hyrule Warriors: Age of Imprisonment",
-      "original_url": "https://nsthwj.cn/game/pc/139057",
-      "source_name": "NS头号玩家 PC",
-      "summary": "Switch 2 独占塞尔达正史无双大作《塞尔达无双：封印战记》PC 原生静态重编译版（Age of Decomp v0.3.6），无需模拟器，默认官方简体中文与简中移植设置菜单，亲历《王国之泪》太古封印战争史诗战役。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Age of Decomp v0.3.6（v1.0.3）",
-      "updated_at": "2026-12-25T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "1afa416236645e8929d5b39e8f1c02eb438f882e8b161b8cf179e4316a89e35c",
-      "title": "超级马力欧银河2|Super Mario Galaxy 2",
-      "original_url": "https://nsthwj.cn/game/pc/139056",
-      "source_name": "NS头号玩家 PC",
-      "summary": "超级马力欧银河2|Super Mario Galaxy 2游戏资料",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "SuperNova2 v0.0.3（ ）",
-      "updated_at": "2026-12-25T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-25T06:32:35.869364+00:00"
-    },
-    {
-      "id": "13ed7f9d2a8b089ef58203f9167ddd48705fd7b18998cdc42e72e71ccd5d01cb",
-      "title": "哦莫！美女们的闪婚修罗场|Too Hot to Be True",
-      "original_url": "https://nsthwj.cn/game/pc/139055",
-      "source_name": "NS头号玩家 PC",
-      "summary": "“随便谁都好，快来和我结婚吧~~~~！” 来自催婚父母的最后通牒： 下周之前，必须给我带个准新娘回来！ 你经营的海边民宿， 在这时候住进来了五位美女？！ 一直陪在身边的青梅竹马、 氛围感拉满的撩人 OL、 还有……吸引所有目光的自由派海归美女！ 时间只剩下一周。 在比海浪还摇摆不定的修罗场里， 你最终会和谁步入婚姻呢？",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Steam完整版",
-      "updated_at": "2026-12-25T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "b7c925608d3739da1cd7198e8c06df4e27603e6fe8db5d397fe42e42557f5e3f",
-      "title": "最终幻想13-2|Final Fantasy XIII-2",
-      "original_url": "https://nsthwj.cn/game/pc/139054",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《最终幻想13-2》（Final Fantasy XIII-2）是 Square Enix 打造的经典日式 RPG《最终幻想13》正统续作。玩家将携手塞拉与诺艾尔穿越多个时空维度，改写历史、驯服超过 150 种怪物并肩作战，在多分支剧情与动态即时战斗中追寻雷霆的踪迹。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "3DM简中整合版",
-      "updated_at": "2026-12-25T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "c389b307febea69f8b7b9a2cfbf83470d4efd1828513388b61b9625272b449d8",
-      "title": "无敌号|The Invincible中文",
-      "original_url": "https://nsthwj.cn/game/switch/139035",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "玩家将扮演才华过人而且心灵手巧的天体生物学家明思娜。因为深陷太空竞赛之中，你和你的船员们降落在了瑞吉斯 3 号这颗神秘星球的表面。原本的科研探索之旅迅速沦为了寻找失踪同伴的搜救任务。寻找生死未卜的船员，你所做的每一次决定都将带来前所未有的危险。 置身于光怪陆离的异域星球，在这段跨越星辰的哲学叩问中见证难以想象的科学奇…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-24T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-24T11:44:54.130127+00:00"
-    },
-    {
-      "id": "3f7ce7f1d43e65882a9c3e9538b6f1043ab32e15db81a7bba2684a1b365fb670",
-      "title": "银色遥远|銀色、遥か中文",
-      "original_url": "https://nsthwj.cn/game/switch/139034",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：v16",
-      "updated_at": "2026-12-24T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-24T11:44:55.095201+00:00"
     },
     {
       "id": "5f688a3c077262db14d4c50a853c3c8b1cec6591103a12f9ccdf985df5c8b6d4",
