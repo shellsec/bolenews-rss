@@ -1,9 +1,32 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-31T06:54:57.818923+00:00",
+  "generated_at": "2026-12-31T15:30:06.784376+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
+    {
+      "id": "c6edba5d11c62df839f8f9ed21fa13680457c25da29c775de0872979d1642a6b",
+      "title": "假面骑士：超巅峰英雄|Kamen Rider: Super Climax Heroes",
+      "original_url": "https://nsthwj.cn/game/switch/139156",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0",
+      "updated_at": "2026-12-31T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-31T15:30:08.531954+00:00"
+    },
     {
       "id": "721023aee0a471f6e6219233f46a9a65e9dec3b3e61754eb6b1830d4d0582cb2",
       "title": "吞食天地2：诸葛孔明传HD-2D|天地を喰らう II 諸葛孔明伝HD2D中文",
@@ -2283,29 +2306,6 @@
       "updated_at": "2026-12-14T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-14T01:09:32.932139+00:00"
-    },
-    {
-      "id": "ed489841f82df7f90d95e250169630dddd2f8c19afcbbe346192342e1302f98a",
-      "title": "极品飞车17：最高通缉|Need for Speed: Most Wanted中文",
-      "original_url": "https://nsthwj.cn/game/switch/138789",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.1.0",
-      "updated_at": "2026-12-14T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-14T01:09:34.122999+00:00"
     }
   ]
 }

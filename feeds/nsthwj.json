@@ -1,9 +1,32 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-31T06:55:02.932194+00:00",
+  "generated_at": "2026-12-31T15:30:10.366772+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
+    {
+      "id": "c6edba5d11c62df839f8f9ed21fa13680457c25da29c775de0872979d1642a6b",
+      "title": "假面骑士：超巅峰英雄|Kamen Rider: Super Climax Heroes",
+      "original_url": "https://nsthwj.cn/game/switch/139156",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0",
+      "updated_at": "2026-12-31T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-31T15:30:08.531954+00:00"
+    },
     {
       "id": "b970beb9de3e7dcc55c57bec75477bea7d12b250fce5b8622b83d662c912a9e8",
       "title": "侠盗猎车手6（12.17更新·VODKA v0.7.6+LarpCity双引擎）|Grand Theft Auto VI",
@@ -1488,29 +1511,6 @@
       "updated_at": "2026-12-25T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-25T06:32:31.886820+00:00"
-    },
-    {
-      "id": "71f6b1d46c7bc70d35da25dd68bf33961f004376ded6d864bcd00dc5ea6ca8fa",
-      "title": "细胞分裂5：断罪|Tom Clancy's Splinter Cell: Conviction中文",
-      "original_url": "https://nsthwj.cn/game/switch/139048",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.1.0",
-      "updated_at": "2026-12-25T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-25T06:32:33.029227+00:00"
     },
     {
       "id": "5f688a3c077262db14d4c50a853c3c8b1cec6591103a12f9ccdf985df5c8b6d4",
