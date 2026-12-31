@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-31T15:30:10.366772+00:00",
+  "generated_at": "2026-12-31T21:59:25.077087+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -26,6 +26,29 @@
       "updated_at": "2026-12-31T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-31T15:30:08.531954+00:00"
+    },
+    {
+      "id": "1cad8e501c630a0a64054c7cde395ff13ba55d0e3a70758ee97bfa94d21d0e32",
+      "title": "卡比的驭天飞行者|卡比飞天赛车|Kirby Air Ride中文",
+      "original_url": "https://nsthwj.cn/game/switch/139157",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "“卡比的飞天赛车”是由 HAL 开发、由任天堂发行在 Gamecube 上的家机竞速类游戏。本作的特点是有玩家与电脑玩家都可以控制的空中滑翔车。本作最多支持同时四个玩家游玩，并且最大可以支持同时四台 Gamecube 主机同时连接在同一局域网进行内网游戏的 NGC 游戏。玩家可以选择自己喜欢颜色的卡比、魅塔、帝帝帝进…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.3.3",
+      "updated_at": "2026-12-31T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-31T21:59:23.318540+00:00"
     },
     {
       "id": "b970beb9de3e7dcc55c57bec75477bea7d12b250fce5b8622b83d662c912a9e8",
@@ -1488,29 +1511,6 @@
       "updated_at": "2026-12-26T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-26T20:13:40.798686+00:00"
-    },
-    {
-      "id": "fb728e1426372a9029655f6ac5255f755ec777a2a134fd7ba8c1606e31495abe",
-      "title": "亚力梦|Yarimon中文",
-      "original_url": "https://nsthwj.cn/game/switch/139051",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "超过150种以上的怪兽!!内容丰富度爆表的超大型RPG。 训练你的Yarimon挑战冠军的头衔!! 就在自己的伙伴Yarimon习得超无敌的「作弊冲撞」这个世界都不一样了...",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.1.4",
-      "updated_at": "2026-12-25T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-25T06:32:31.886820+00:00"
     },
     {
       "id": "5f688a3c077262db14d4c50a853c3c8b1cec6591103a12f9ccdf985df5c8b6d4",

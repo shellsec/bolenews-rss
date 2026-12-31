@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-31T15:30:06.784376+00:00",
+  "generated_at": "2026-12-31T21:59:22.125306+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -26,6 +26,29 @@
       "updated_at": "2026-12-31T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-31T15:30:08.531954+00:00"
+    },
+    {
+      "id": "1cad8e501c630a0a64054c7cde395ff13ba55d0e3a70758ee97bfa94d21d0e32",
+      "title": "卡比的驭天飞行者|卡比飞天赛车|Kirby Air Ride中文",
+      "original_url": "https://nsthwj.cn/game/switch/139157",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "“卡比的飞天赛车”是由 HAL 开发、由任天堂发行在 Gamecube 上的家机竞速类游戏。本作的特点是有玩家与电脑玩家都可以控制的空中滑翔车。本作最多支持同时四个玩家游玩，并且最大可以支持同时四台 Gamecube 主机同时连接在同一局域网进行内网游戏的 NGC 游戏。玩家可以选择自己喜欢颜色的卡比、魅塔、帝帝帝进…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.3.3",
+      "updated_at": "2026-12-31T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-31T21:59:23.318540+00:00"
     },
     {
       "id": "721023aee0a471f6e6219233f46a9a65e9dec3b3e61754eb6b1830d4d0582cb2",
@@ -2283,29 +2306,6 @@
       "updated_at": "2026-12-15T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-16T18:08:57.968068+00:00"
-    },
-    {
-      "id": "b2748a25bc37e16db6c15c5b7f2e2cba35b958ae8b35734064ac5136781c8e77",
-      "title": "空洞骑士：丝之歌|Hollow Knight: Silksong中文",
-      "original_url": "https://nsthwj.cn/game/switch/11800",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "探索《空洞骑士：丝之歌》中庞大的诅咒王国！在这个由丝线与歌声统治的地下世界中，攀登顶峰的旅途，亦是探索、战斗与生存的考验。 化身公主骑士 扮演致命猎手“黄蜂”，踏入丝与歌统治的王国！被俘至陌生世界，在致命的朝圣之路上迎战强敌、破解远古谜团，直抵王国巅峰。 《空洞骑士：丝之歌》是动作冒险游戏《空洞骑士》的史诗续作。探索…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.1.33182",
-      "updated_at": "2026-12-14T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-14T01:09:32.932139+00:00"
     }
   ]
 }
