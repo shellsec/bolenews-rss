@@ -1,9 +1,186 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-30T23:49:33.168274+00:00",
+  "generated_at": "2026-12-31T06:55:02.932194+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
+    {
+      "id": "b970beb9de3e7dcc55c57bec75477bea7d12b250fce5b8622b83d662c912a9e8",
+      "title": "侠盗猎车手6（12.17更新·VODKA v0.7.6+LarpCity双引擎）|Grand Theft Auto VI",
+      "original_url": "https://nsthwj.cn/game/pc/138446",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《侠盗猎车手6（抢先体验版）》（Grand Theft Auto VI）2026-12-17 双引擎重磅升级！Xbox Series X|S v1.0.2.1 本体（官方简中）+ 官方 VODKA v0.7.6 中文可视化图形启动器（N卡主力，预置全套 8 个 SHA-256 离线运行库）+ 官方 LarpCity v1.3.0 正式稳定版（A卡主力/N卡备选）！同台 RTX 5080 实测 VODKA v0.7.6 户外稳锁 60 FPS、1% Low 飙至 48 FPS、…",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "v0.7.6",
+      "updated_at": "2026-12-31T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "8163982cae50c8b0c129eb7c2e43386ea8405c9b1315ed2a7564d6243dbfa3a1",
+      "title": "超级马力欧派对：空前盛会|Super Mario Party Jamboree",
+      "original_url": "https://nsthwj.cn/game/pc/139154",
+      "source_name": "NS头号玩家 PC",
+      "summary": "元旦聚会合家欢第一神作《超级马力欧派对：空前盛会》PC 原生静态重编译版（MPJ Recomp v0.1.3，对应原版 v2.3.0），无需模拟器，默认官方简体中文。收录超 110 款迷你游戏与 7 大棋盘，朋友家人跨年开黑必玩！",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "MPJ Recomp v0.1.3（对应原版v2.3.0）",
+      "updated_at": "2026-12-31T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "746193c68d69cecc98a66af327f7a715d1bd1f9198daf8861001d65b9dc00839",
+      "title": "密特罗德 究极4：穿越未知|Metroid Prime 4: Beyond",
+      "original_url": "https://nsthwj.cn/game/pc/139153",
+      "source_name": "NS头号玩家 PC",
+      "summary": "任天堂银河战士旗舰续作《密特罗德 究极4：穿越未知》PC 原生静态重编译版（含 v1.1.0 升级补丁），无需模拟器，默认官方简体中文与键鼠 FPS 精准瞄准。化身萨姆斯探索未知异星，体验顶级第一人称科幻探索与射击。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "PC原生重编译 v2026.11.26（含v1.1.0补丁）",
+      "updated_at": "2026-12-31T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "d9931f6b3f3bd416c231c09675570925d89ffcec2938402945ec8c0fca577207",
+      "title": "超级马力欧兄弟 惊奇|Super Mario Bros. Wonder",
+      "original_url": "https://nsthwj.cn/game/pc/139152",
+      "source_name": "NS头号玩家 PC",
+      "summary": "TGA 2023 最佳家庭游戏《超级马力欧兄弟 惊奇》PC 原生静态重编译版（SuperWonders v1.1.1，含原版 v1.2.1 更新），无需模拟器，默认官方简体中文与 F1 移植菜单。大象马力欧与「惊奇花」带来天马行空的 2D 横版关卡创意。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "SuperWonders v1.1.1（对应原版v1.2.1）",
+      "updated_at": "2026-12-31T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "642a5c36d27e1ff1d38a6cfd83ed658c8b0b387de8fbe781b4a0ec9b76dfc36f",
+      "title": "猎天使魔女3|Bayonetta 3",
+      "original_url": "https://nsthwj.cn/game/pc/139151",
+      "source_name": "NS头号玩家 PC",
+      "summary": "猎天使魔女3|Bayonetta 3游戏资料",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Witch Time v0.26.0（v1.2.0+旧绘本+ ）",
+      "updated_at": "2026-12-31T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2026-12-31T06:55:02.183418+00:00"
+    },
+    {
+      "id": "163998c3489d5aadb04301a0c77ee12fc810b709285ecefc3d8a244ca975049a",
+      "title": "极限国度|Riders Republic",
+      "original_url": "https://nsthwj.cn/game/pc/139150",
+      "source_name": "NS头号玩家 PC",
+      "summary": "育碧开放世界极限运动大作《极限国度》（v1.34.0 真 PC 官方简体中文版，非虚拟机）。纵横美国各大国家公园壮美地貌，自由切换山地自行车、滑雪板、单板滑雪、翼装飞行与火箭翼装，在广袤雪山峡谷中畅享肾上腺素飙升的极限特技之旅。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "v1.34.0（真PC官中版）",
+      "updated_at": "2026-12-31T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "0833791f5fb7352ec56ca2a3eec0e3f69b347965e9e6299dce88e9a5d8b23518",
+      "title": "男性止步！美女公寓的秘密|The Serena Villa Files",
+      "original_url": "https://nsthwj.cn/game/pc/139149",
+      "source_name": "NS头号玩家 PC",
+      "summary": "第一人称真人互动影游《男性止步！美女公寓的秘密》，你将意外入住一栋只限女性居住的神秘高级公寓。面对性格迥异、各怀心事的美女室友们，通过细致观察与关键对话选择揭开公寓背后的秘密，解锁多重浪漫与悬疑结局。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "完整官中版",
+      "updated_at": "2026-12-31T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "5e9c6e0d5e466e427cadeae0c02856241ef6c720a7069e5b992391675122dbd5",
+      "title": "塞尔达传说：天空之剑HD|The Legend of Zelda: Skyward Sword HD",
+      "original_url": "https://nsthwj.cn/game/pc/139148",
+      "source_name": "NS头号玩家 PC",
+      "summary": "塞尔达系列大师之剑起源神作《塞尔达传说：天空之剑HD》PC 原生静态重编译版（SkywardRecomp v0.9.0），无需模拟器，预置官方简体中文与 F1 移植设置菜单，高清重温浮空岛与海拉鲁大陆史诗冒险。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "SkywardRecomp v0.9.0（对应原版v1.0.1）",
+      "updated_at": "2026-12-31T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
     {
       "id": "721023aee0a471f6e6219233f46a9a65e9dec3b3e61754eb6b1830d4d0582cb2",
       "title": "吞食天地2：诸葛孔明传HD-2D|天地を喰らう II 諸葛孔明伝HD2D中文",
@@ -141,28 +318,6 @@
       "updated_at": "2026-12-30T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-30T17:49:43.219043+00:00"
-    },
-    {
-      "id": "b970beb9de3e7dcc55c57bec75477bea7d12b250fce5b8622b83d662c912a9e8",
-      "title": "侠盗猎车手6（12.17更新·VODKA v0.7.6+LarpCity双引擎）|Grand Theft Auto VI",
-      "original_url": "https://nsthwj.cn/game/pc/138446",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《侠盗猎车手6（抢先体验版）》（Grand Theft Auto VI）2026-12-17 双引擎重磅升级！Xbox Series X|S v1.0.2.1 本体（官方简中）+ 官方 VODKA v0.7.6 中文可视化图形启动器（N卡主力，预置全套 8 个 SHA-256 离线运行库）+ 官方 LarpCity v1.3.0 正式稳定版（A卡主力/N卡备选）！同台 RTX 5080 实测 VODKA v0.7.6 户外稳锁 60 FPS、1% Low 飙至 48 FPS、…",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v0.7.6",
-      "updated_at": "2026-12-30T00:00:00+08:00",
-      "update_date_precision": "day"
     },
     {
       "id": "9e6c86c6e55dd9de980e71569eb81bac14602a3fa784ff5b7b3334a4ebf48a98",
@@ -1197,72 +1352,6 @@
       "update_date_precision": "day"
     },
     {
-      "id": "875ebc94e8c8eaf7598b600bc3d4c249c58c1c455e5fd55f1fec2100d07d2608",
-      "title": "统一指挥2|Unity of Command II",
-      "original_url": "https://nsthwj.cn/game/pc/139079",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《统一指挥II》是迄今最受好评的战略游戏之一的续集，一名游戏评论家甚至称之为电脑战争游戏的“完美入门作品”。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "全DLC完整版",
-      "updated_at": "2026-12-27T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "5c17fbbc8f54d75feeb368096e5d39d091f57eaaa3948b6c08277accd2eb0f47",
-      "title": "日本巴士模拟器|JAPAN BUS SIMULATOR",
-      "original_url": "https://nsthwj.cn/game/pc/139078",
-      "source_name": "NS头号玩家 PC",
-      "summary": "因慢性病无法考取驾照的开发者，怀着“要是能开公交车就好了”的心情制作的公交驾驶与经营游戏。可以自己规划线路并亲自驾驶。这不是超硬核模拟，建议先看看视频再决定。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.26774185",
-      "updated_at": "2026-12-27T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "d6ea25b4d96a0d267d999edf7fcf8ba2c6740bfe50fcd1cc684c33de7eb67086",
-      "title": "YGGDRA：遗物之路|YGGDRA: Path of Relics",
-      "original_url": "https://nsthwj.cn/game/pc/139077",
-      "source_name": "NS头号玩家 PC",
-      "summary": "世界树惨遭腐化，九大界域岌岌可危。在融合北欧神话与肉鸽牌组构筑的《YGGDRA：遗物之路》中，召集各具特色的瓦尔基里战士组建专属牌组，向世界树之心进发，以精妙策略阻止末日浩劫。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27501815",
-      "updated_at": "2026-12-27T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
       "id": "77cfba1e9608a7d777363cdf22b43b4f7048b6500577b6f45e819442906becda",
       "title": "幻想三国志4|Fantasia Sango 4中文",
       "original_url": "https://nsthwj.cn/game/switch/139064",
@@ -1376,94 +1465,6 @@
       "updated_at": "2026-12-26T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-26T20:13:40.798686+00:00"
-    },
-    {
-      "id": "292b7988e624de17c52f1d5fcc5becd15230afcf81fa10686329dd8a0b6138f4",
-      "title": "卡比的驭天飞行者|Kirby Air Riders",
-      "original_url": "https://nsthwj.cn/game/pc/139072",
-      "source_name": "NS头号玩家 PC",
-      "summary": "樱井政博执导 Switch 2 独占新作《卡比的驭天飞行者》PC 原生静态重编译版（kar-recomp v0.2.1），无需模拟器，默认官方简体中文与简中移植菜单，畅玩极速飞天竞速与城市试炼大乱斗。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "kar-recomp v0.2.1（Ver.1.7.0）",
-      "updated_at": "2026-12-26T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "8e3a6fac39ef140b456636df06b13e5571a28f1ac4f968d590e89102477e0988",
-      "title": "隐藏真探|Once,in Times of Chaos",
-      "original_url": "https://nsthwj.cn/game/pc/139071",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《隐藏真探》是一款民国谍战题材的全动态真人互动影游，你将成为特工“胡杨”，亲历20世纪二十年代那段波诡云谲的民国传奇。在这个谎言与真相交织的棋局中，你能否揭开关于你自己身世的谜题，拯救你所珍视的一切？你会为了家国放弃挚爱，还是为了守护背叛信仰？破晓之前，由你拨开历史的隐藏，探寻时代的真理！",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Steam完整版",
-      "updated_at": "2026-12-26T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "280cab910524a2d6c10ff86b7318d4d25cb3800a19e7e6d583d695fe0f545f4e",
-      "title": "异度神剑X：终极版|Xenoblade Chronicles X: Definitive Edition",
-      "original_url": "https://nsthwj.cn/game/pc/139070",
-      "source_name": "NS头号玩家 PC",
-      "summary": "Switch 科幻开放世界神作《异度神剑X：终极版》PC 原生静态重编译版（XCX Recomp v0.1.22），无需模拟器，默认官方简体中文与简中移植菜单，驾驶机偶无缝探索未知行星米拉。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "XCX Recomp v0.1.22（v2.0.0）",
-      "updated_at": "2026-12-26T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "11703ae1deccca517217b0cad167c54e41bf085e51a959850f879c87028f6e95",
-      "title": "初音未来：歌姬计划 超级混音版+|Hatsune Miku: Project DIVA Mega Mix+",
-      "original_url": "https://nsthwj.cn/game/pc/139069",
-      "source_name": "NS头号玩家 PC",
-      "summary": "初音未来主演的节奏游戏最新作《初音未来 Project DIVA MEGA39's+》于Steam登场！ “Project DIVA”系列的集大成之作在升级之后重新回归。 本作收录了超过170首初音未来历史上的名曲！ 并收录有400多个模型（服装）。 此外，本作的3DPV可以在“Future Tone原版”以及“动画画风”中进行切换。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Steam完整版",
-      "updated_at": "2026-12-26T00:00:00+08:00",
-      "update_date_precision": "day"
     },
     {
       "id": "fb728e1426372a9029655f6ac5255f755ec777a2a134fd7ba8c1606e31495abe",

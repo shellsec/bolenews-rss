@@ -1,9 +1,231 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-30T23:48:59.038224+00:00",
+  "generated_at": "2026-12-31T06:54:21.042786+00:00",
   "source_url": "https://2468c.com/wp-json/wp/v2/posts?categories=53,65,111,112,141,146,147&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "加菲猫卡丁车 2：无限漂移 Garfield Kart 2: All You Can Drift",
+      "original_url": "https://2468c.com/122989.html",
+      "published_at": "2026-12-31T01:03:21Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-31T01:03:21Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5",
+      "summary_checked_at": "2026-12-31T06:54:22.937969+00:00"
+    },
+    {
+      "title": "Super Mario Bros. Wonder 超级马力欧兄弟 惊奇",
+      "original_url": "https://2468c.com/122991.html",
+      "published_at": "2026-12-31T01:03:21Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-31T01:03:21Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "宝可梦 Pokopia Pokémon Pokopia",
+      "original_url": "https://2468c.com/122993.html",
+      "published_at": "2026-12-31T01:03:21Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-31T01:03:21Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "赛博朋克2077.Cyberpunk 2077",
+      "original_url": "https://2468c.com/104075.html",
+      "published_at": "2026-12-31T01:00:10Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-31T01:03:04Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "巫师 3：狂猎 完全版 The Witcher 3: Wild Hunt – Complete Edition",
+      "original_url": "https://2468c.com/107489.html",
+      "published_at": "2026-12-31T00:31:11Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-31T00:34:52Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "生灵重塑 Reanimal",
+      "original_url": "https://2468c.com/111523.html",
+      "published_at": "2026-12-31T00:30:38Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-31T00:31:27Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "真实恐惧：被遗弃的灵魂 True Fear Forsaken Souls Part 1",
+      "original_url": "https://2468c.com/122973.html",
+      "published_at": "2026-12-31T00:26:19Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-31T00:26:19Z",
+      "platform": [
+        "ps4"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "真实恐惧：被遗弃的灵魂 第二部分 True Fear Forsaken Souls Part 2",
+      "original_url": "https://2468c.com/122975.html",
+      "published_at": "2026-12-31T00:26:18Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-31T00:26:18Z",
+      "platform": [
+        "ps4"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "真实恐惧：被遗弃的灵魂 第三部分 True Fear: Forsaken Souls – Part 3",
+      "original_url": "https://2468c.com/122977.html",
+      "published_at": "2026-12-31T00:26:18Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-31T00:26:18Z",
+      "platform": [
+        "ps4"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "瞬变：加长版 Transient: Extended Edition",
+      "original_url": "https://2468c.com/122979.html",
+      "published_at": "2026-12-31T00:26:18Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-31T00:26:18Z",
+      "platform": [
+        "ps4"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "尘路之旅 Dustborn",
+      "original_url": "https://2468c.com/122981.html",
+      "published_at": "2026-12-31T00:26:18Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-31T00:26:18Z",
+      "platform": [
+        "ps4"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "后见之明 Hindsight",
+      "original_url": "https://2468c.com/122983.html",
+      "published_at": "2026-12-31T00:26:18Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-31T00:26:18Z",
+      "platform": [
+        "ps4"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "梦幻谷 Everdream Valley",
+      "original_url": "https://2468c.com/122985.html",
+      "published_at": "2026-12-31T00:25:59Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2026-12-31T00:25:59Z",
+      "platform": [
+        "ps4"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
     {
       "title": "奥雷萨之下 Beneath Oresa",
       "original_url": "https://2468c.com/122953.html",
@@ -1516,231 +1738,6 @@
       "language": "zh-Hans",
       "evidence": "community",
       "updated_at": "2026-12-21T01:29:38Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "冒牌猫谜 Copycat",
-      "original_url": "https://2468c.com/122814.html",
-      "published_at": "2026-12-21T01:29:38Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-21T01:29:38Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "猫娘小厨 Cuisineer",
-      "original_url": "https://2468c.com/122816.html",
-      "published_at": "2026-12-21T01:29:38Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-21T01:29:38Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "小镇惊魂 2 DreadOut 2",
-      "original_url": "https://2468c.com/122818.html",
-      "published_at": "2026-12-21T01:29:38Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-21T01:29:38Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "卡玛拉 Kamla",
-      "original_url": "https://2468c.com/122820.html",
-      "published_at": "2026-12-21T01:29:38Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-21T01:29:38Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "斯盖尔之女 Maid of Sker",
-      "original_url": "https://2468c.com/122822.html",
-      "published_at": "2026-12-21T01:29:38Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-21T01:29:38Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "外星危机 Xeno Crisis",
-      "original_url": "https://2468c.com/122824.html",
-      "published_at": "2026-12-21T01:29:38Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-21T01:29:38Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "尼克卡通全明星极限网球：NEXT！ Nickelodeon Extreme Tennis Next!",
-      "original_url": "https://2468c.com/122826.html",
-      "published_at": "2026-12-21T01:29:37Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-21T01:29:37Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "巨兽龙 Gigantosaurus Dino Sports",
-      "original_url": "https://2468c.com/122828.html",
-      "published_at": "2026-12-21T01:29:16Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-21T01:29:16Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "阴阳街 YinYang Street",
-      "original_url": "https://2468c.com/121605.html",
-      "published_at": "2026-10-27T02:42:44Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-20T03:20:00Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-12-20T06:39:36.620775+00:00"
-    },
-    {
-      "title": "无限机兵 AI Limit",
-      "original_url": "https://2468c.com/112721.html",
-      "published_at": "2026-12-20T03:00:49Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-20T03:01:47Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-12-20T13:34:33.756176+00:00"
-    },
-    {
-      "title": "亚瑟王：传说骑士 King Arthur: Knight’s Tale",
-      "original_url": "https://2468c.com/122774.html",
-      "published_at": "2026-12-20T02:58:08Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-20T02:58:08Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-12-20T18:38:40.724618+00:00"
-    },
-    {
-      "title": "路易吉洋馆 3 Luigi’s Mansion 3",
-      "original_url": "https://2468c.com/122776.html",
-      "published_at": "2026-12-20T02:58:07Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-20T02:58:07Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-12-20T22:35:28.488046+00:00"
-    },
-    {
-      "title": "银白钢铁 X：1+2 双重收藏辑 Gunvolt Chronicles Luminous Avenger iX 1+2 Dual Collection",
-      "original_url": "https://2468c.com/122779.html",
-      "published_at": "2026-12-20T02:58:07Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-20T02:58:07Z",
       "platform": [
         "ps5"
       ],

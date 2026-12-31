@@ -1,9 +1,28 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-30T23:50:30.519988+00:00",
+  "generated_at": "2026-12-31T06:56:04.330475+00:00",
   "source_url": "https://g.ccplay.cc/",
   "items": [
+    {
+      "title": "光遇-跨年夜",
+      "original_url": "https://g.ccplay.cc/package/224251.html",
+      "published_at": "",
+      "updated_at": "2026-12-30T00:00:00+08:00",
+      "update_date_precision": "day",
+      "version": "0.17.1",
+      "summary": "《光·遇》奇妙之旅：珍珠季 《光·遇》性格测试版本 《光·遇》跨年夜直播 多重福利好礼··· 即将上线",
+      "image_url": "https://ws-resource.ccplay.cc/media/images/author/2026/12/31/1135-32-779/icon.png-icon.xhuge",
+      "content": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "source_name": "虫虫助手 · Android",
+      "platform": [
+        "android"
+      ],
+      "category": "discovery"
+    },
     {
       "title": "王者荣耀-S46赛季",
       "original_url": "https://g.ccplay.cc/package/103407.html",
@@ -252,25 +271,6 @@
       "category": "discovery"
     },
     {
-      "title": "光遇-红狐狸先祖",
-      "original_url": "https://g.ccplay.cc/package/224251.html",
-      "published_at": "",
-      "updated_at": "2026-12-14T00:00:00+08:00",
-      "update_date_precision": "day",
-      "version": "0.17.0",
-      "summary": "《光·遇》奇妙之旅：珍珠季 《光·遇》时装节 《光·遇》宴会节 多重福利好礼··· 即将上线",
-      "image_url": "https://ws-resource.ccplay.cc/media/images/author/2026/12/03/0947-23-642/guangy.png-icon.xhuge",
-      "content": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "source_name": "虫虫助手 · Android",
-      "platform": [
-        "android"
-      ],
-      "category": "discovery"
-    },
-    {
       "title": "碧蓝航线-9周年庆典",
       "original_url": "https://g.ccplay.cc/package/119566.html",
       "published_at": "",
@@ -290,14 +290,14 @@
       "category": "discovery"
     },
     {
-      "title": "无畏契约：源能行动-熊熊的冬日假期",
+      "title": "无畏契约：源能行动-西部未来",
       "original_url": "https://g.ccplay.cc/package/146098.html",
       "published_at": "",
       "updated_at": "2026-11-26T00:00:00+08:00",
       "update_date_precision": "day",
       "version": "1.26.0",
       "summary": "11月26日更新「新频共振」版本，主要更新内容如下： 新英雄「迷核」登场，新武器「悍狼」上线，「噬影者」、「笔械工坊」主题套装皮肤、全新赛季通行证上线",
-      "image_url": "https://ws-resource.ccplay.cc/media/packages/2025/12/09/1220-34-094/0.png-icon.xhuge",
+      "image_url": "https://ws-resource.ccplay.cc/media/images/author/2026/12/31/1135-23-151/icon.png-icon.xhuge",
       "content": "",
       "content_scope": "summary",
       "language": "zh-Hans",
@@ -385,7 +385,7 @@
       "category": "discovery"
     },
     {
-      "title": "和平精英-雪战冬日",
+      "title": "和平精英-喜灰联动",
       "original_url": "https://g.ccplay.cc/package/128242.html",
       "published_at": "",
       "updated_at": "2026-11-11T00:00:00+08:00",
@@ -404,13 +404,13 @@
       "category": "discovery"
     },
     {
-      "title": "使命召唤手游-神话传说试玩",
+      "title": "使命召唤手游-水豚噜噜联动",
       "original_url": "https://g.ccplay.cc/package/120397.html",
       "published_at": "",
       "updated_at": "2026-11-11T00:00:00+08:00",
       "update_date_precision": "day",
       "version": "1.9.59",
-      "summary": "新版本“时代在召唤”预计于11月11日10时前完成版本更新。具体时间可能因实际更新情况有稍许改动，如遇特殊情况将另行告知。 全新地图-福尔丹斯克：新地图福尔丹斯克经典回归！在城市中闪转腾挪，完成合约取得奖励。即使被淘汰也可通过复活赛卷土重来。 新手感武器—西格诺50：拥有恐怖远程火力的重型半自动狙击枪，丰富的枪匠配件也为它提供了灵活的近战能力。 新战场芯片—汽水芯片：随机获得一种口味的汽水，饮用后获得相应的增益效果。 平衡性调整：斯塔提克HV削弱、50GS调整、CBR4增强！…",
+      "summary": "亲爱的战士： 新版本“凛冬废土”预计于12月8日18时前完成版本更新。具体时间可能因实际更新情况有稍许改动，如遇特殊情况将另行告知。 新战术道具-电击陷阱：布置后敌人靠近即触发，释放电击使其短暂无法正常战斗。 新手感武器-LM-S：以精确制造工艺打造的高精度半自动射手步枪，兼备强大的杀伤能力。 平衡性调整：斯塔提克HV、钉枪削弱，DP27增强！版本开启在即，快来看看哪些枪械得到调整吧！",
       "image_url": "https://ws-resource.ccplay.cc/media/packages/2025/12/10/1012-38-117/icon-sm1210.png-icon.xhuge",
       "content": "",
       "content_scope": "summary",
@@ -442,7 +442,7 @@
       "category": "discovery"
     },
     {
-      "title": "三角洲行动-暖冬节",
+      "title": "三角洲行动-特饮调制",
       "original_url": "https://g.ccplay.cc/package/204859.html",
       "published_at": "",
       "updated_at": "2026-11-05T00:00:00+08:00",
@@ -461,14 +461,14 @@
       "category": "discovery"
     },
     {
-      "title": "洛克王国：世界-小翼龙出没",
+      "title": "洛克王国：世界-共绘祈愿",
       "original_url": "https://g.ccplay.cc/package/122653.html",
       "published_at": "",
       "updated_at": "2026-11-05T00:00:00+08:00",
       "update_date_precision": "day",
       "version": "1.112.0.116",
-      "summary": "旧印封缄，浮光往昔。 《洛克王国：世界》S5赛季「圣龙宝藏」正式开岛，神秘的传说将小洛克引向那座热热闹闹的圣龙乐园。循着往昔的浮光，一段追寻圣龙宝藏的冒险，就此开场。 >>>全新赛季主题「圣龙宝藏」上线 乐园的骰子已经擦亮，圣龙的宝藏也已埋好。在骰子滚落之时，与赛季奇遇异色精灵不期而遇，与传说精灵「冥古龙」缔结契约。还有丰富的赛季奖励，等你来「圣龙乐园」探索！ >>>全新精灵 蛋包蛋、乐乐鲨、蟹蟹椰、豆粒鹅、滴溜豚、西瓜虫、小剪影、鲸羽，8个全新赛季奇遇精灵家族出现在卡洛西亚…",
-      "image_url": "https://ws-resource.ccplay.cc/media/images/author/2026/05/21/0949-19-464/icon.jpg-icon.xhuge",
+      "summary": "心有所念，愿有所归。 《洛克王国：世界》全新版本及S6赛季「共绘祈愿」正式启幕 >>>全新赛季「共绘祈愿」上线 >>>全新区域 紫雀花从断墙间探出头，旧日的遗迹还留着没说完的故事。 S6赛季开放「艾美特遗迹群」，共 15 处区域 >>>全新精灵 善者生，恶者灭，毒系精灵王「厉毒鸩兽」正式上线！ 同时，新增约40余只全新精灵，3种新首领形态，常驻出现在新开放地区。小洛克们在冒险的途中，不妨多留意这些新伙伴的身影。 >>>全新玩法 「多人牵手」功能：最多支持四位小洛克牵手同行，期…",
+      "image_url": "https://ws-resource.ccplay.cc/media/images/author/2026/12/31/1135-56-807/icon.png-icon.xhuge",
       "content": "",
       "content_scope": "summary",
       "language": "zh-Hans",
