@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2027-01-01T11:29:46.612456+00:00",
+  "generated_at": "2027-01-01T20:08:14.297553+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
     {
@@ -49,6 +49,75 @@
       "updated_at": "2027-01-01T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2027-01-01T11:29:42.719066+00:00"
+    },
+    {
+      "id": "1efc3faf4797784614c5498cc069dd11ace84bde2b2deaf50b502fe2c31e8348",
+      "title": "求生之路2本地联机版|Left 4 Dead 2中文",
+      "original_url": "https://nsthwj.cn/game/switch/137977",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.进游戏后先设置中文 5.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.1.16",
+      "updated_at": "2027-01-01T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2027-01-01T20:08:09.124597+00:00"
+    },
+    {
+      "id": "108b00586fa199f7c683b5c76bf441493e708c8cbc6a9fd7b636554cd23228ab",
+      "title": "超级机器人大战UX|Super Robot Taisen UX中文",
+      "original_url": "https://nsthwj.cn/game/switch/139176",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "游戏集结了《机动战士高达 SEED DESTINY》《剧场版 高达 00》《苍穹之法芙娜》《魔神凯撒 SKL》《超时空要塞 F》《圣战士丹拜因》《机神咆吼》等16 部作品，其中 8 部为系列初登场；玩家指挥跨作品的机体在网格地图上回合制作战，体验原作名场面与跨世界融合的原创剧情，全篇共 52 话、含分支 74 关，并…",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.0",
+      "updated_at": "2027-01-01T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2027-01-01T20:08:10.207397+00:00"
+    },
+    {
+      "id": "f4d917b8517a22463d32a2861b99a925940eda933d5e59074b5ab42c65c20fca",
+      "title": "极度恐慌2：起源计划|F.E.A.R. 2: Project Origin中文",
+      "original_url": "https://nsthwj.cn/game/switch/139173",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 nsp前端拖入5盘安装 2.回到桌面打开游戏选择游戏按 A 键打开 3.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.13.8",
+      "updated_at": "2027-01-01T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2027-01-01T20:08:11.317370+00:00"
     },
     {
       "id": "b970beb9de3e7dcc55c57bec75477bea7d12b250fce5b8622b83d662c912a9e8",
@@ -1442,75 +1511,6 @@
       "updated_at": "2026-12-27T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-27T18:58:31.255178+00:00"
-    },
-    {
-      "id": "77cfba1e9608a7d777363cdf22b43b4f7048b6500577b6f45e819442906becda",
-      "title": "幻想三国志4|Fantasia Sango 4中文",
-      "original_url": "https://nsthwj.cn/game/switch/139064",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "《幻想三国志 4》是由宇峻奥汀研发、寰宇之星和游戏天堂联合代理的单机角色扮演游戏。 故事背景设定在第一代的约十年之后，除了开展系列作中最新进展的剧情，也继承了前几代三国战役及独特的世界观，历史人物、军师猛将也在此代出现。 公元 208 年赤壁之战后，蚩尤现世、群魔乱舞。而后蚩尤伏诛，神州各地自此宛如惊弓之鸟，各尊神佛…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-26T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-26T08:50:29.685235+00:00"
-    },
-    {
-      "id": "5eee656959f33d08fa074b5f57649b1cf59220f7693e81106c34084991f57341",
-      "title": "幻想三国志3|Fantasia Sango 3中文",
-      "original_url": "https://nsthwj.cn/game/switch/139063",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "本作是角色扮演系列单机游戏《幻想三国志》的第三部，背景设定在东汉光和年间，故事发生在二代的十数年前，即黄巾之乱前后。本作剧情走向延续前作独特世界观，发展全新主角群的故事。 特色 · 全新的双主角路线 · 新系统的创新及优化，如秘邑系统、boss 放大系统、敌人后援系统、武器纸娃娃系统等 · 全新 3D 战斗的场面 双…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-26T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-26T08:50:30.854692+00:00"
-    },
-    {
-      "id": "2e130bbeeab045eba3812edacbd85e62f681b1a0838c1a683608b94e3bd38f7f",
-      "title": "幻想三国志2|Fantasia Sango 2中文",
-      "original_url": "https://nsthwj.cn/game/switch/139062",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "本作是角色扮演系列单机游戏《幻想三国志》的第二部。本作故事约发生在一代 10 年前左右，时值公元 196 年。董卓旧部李傕、郭氾势力被灭，曹操迁献帝于许都。玩家将扮演主角楚歌——一个立志成为天下第一有钱人的穷困少年，从当时为马腾势力的西凉召德村中，展开一段乱世中的冒险。 特色 · 回合制和半即时制的战斗系统 · 以丰…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-26T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-26T08:50:31.944790+00:00"
     },
     {
       "id": "5f688a3c077262db14d4c50a853c3c8b1cec6591103a12f9ccdf985df5c8b6d4",

@@ -1,9 +1,22 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2027-01-01T11:29:08.645717+00:00",
+  "generated_at": "2027-01-01T20:07:35.640904+00:00",
   "source_url": "https://gnn.gamer.com.tw/rss.xml",
   "items": [
+    {
+      "title": "【電玩瘋】838 集 2027 年 Switch 主機 13 款期待遊戲《The Duskbloods》《星之卡比 躍然世界》等",
+      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=317773",
+      "published_at": "2027-01-01T13:00:01Z",
+      "source_name": "巴哈姆特 GNN",
+      "language": "zh-Hant",
+      "summary": "本週巴哈姆特電玩瘋將帶來預定於 2027 年發售的 Switch 與 Switch 2 期待遊戲陣容特輯，包含讓刀劍男士化身教練陪伴鍛鍊《健身拳擊 刀劍亂舞 出陣！鍛鍊本丸》、與宇宙忍者展開生死對決《密特羅德 絕境嗜生》、收錄系列史上最多任務《地球防衛軍 6 for Nintendo Switch 2》、經典雙....",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "evidence": "community",
+      "summary_origin": "publisher_feed_excerpt"
+    },
     {
       "title": "《咒術迴戰》動畫播出 5 週年紀念快閃店 1/8 登台 ED 風格與紀念商品登場",
       "original_url": "https://gnn.gamer.com.tw/detail.php?sn=317772",
@@ -1292,19 +1305,6 @@
       "source_name": "巴哈姆特 GNN",
       "language": "zh-Hant",
       "summary": "每週公布的遊戲資訊繁多，相信不少玩家都想知道哪些遊戲已經可以預購了？哪些遊戲快要推出了？大家最期待哪幾款新作？那些遊戲的預購狀況最火熱等。為了幫助玩家了解近期即將在台灣推出的新作、作為自己選購遊戲的依據，GNN 與巴哈商城合作，每週定期刊載當週實體預購排行榜，供玩家參考。 《洛克人：雙....",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "evidence": "community",
-      "summary_origin": "publisher_feed_excerpt"
-    },
-    {
-      "title": "化身為貓進行破壞！《衝破障子》在 Steam 平台上市",
-      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=317600",
-      "published_at": "2026-12-28T11:20:54Z",
-      "source_name": "巴哈姆特 GNN",
-      "language": "zh-Hant",
-      "summary": "由 Kafka Games 推出的獨立遊戲新作《衝破障子（SHOJING）》正式在 Steam 平台推出，玩家將化身為貓進行破壞。 《衝破障子》是一款休閒動作遊戲，玩家將操控貓，目標衝破一道又一道的日式拉門。遊戲玩法簡單，玩家只需要移動滑....",
       "content": "",
       "image_url": "",
       "content_scope": "summary",
