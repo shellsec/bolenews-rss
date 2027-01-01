@@ -1,9 +1,129 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2026-12-31T21:58:55.601394+00:00",
+  "generated_at": "2027-01-01T02:54:56.171201+00:00",
   "source_url": "https://2468c.com/wp-json/wp/v2/posts?categories=53,65,111,112,141,146,147&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "勇者斗恶龙：怪物仙境 4 – 枯木国的碧安卡与芙萝拉 Dragon Quest Monsters: The Withered World",
+      "original_url": "https://2468c.com/123005.html",
+      "published_at": "2027-01-01T02:25:42Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2027-01-01T02:25:42Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5",
+      "summary_checked_at": "2027-01-01T02:54:58.221963+00:00"
+    },
+    {
+      "title": "塞尔达传说：时之笛 重制版.The Legend of Zelda: Ocarina of Time",
+      "original_url": "https://2468c.com/122598.html",
+      "published_at": "2027-01-01T02:10:50Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2027-01-01T02:14:57Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "过山车之星 2：豪华版 Planet Coaster 2 Deluxe Edition",
+      "original_url": "https://2468c.com/123002.html",
+      "published_at": "2027-01-01T01:14:14Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2027-01-01T01:14:14Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "量子破碎 Quantum Break",
+      "original_url": "https://2468c.com/123000.html",
+      "published_at": "2027-01-01T01:10:19Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2027-01-01T01:10:19Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "剑星 Stellar Blade",
+      "original_url": "https://2468c.com/112329.html",
+      "published_at": "2027-01-01T01:01:54Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2027-01-01T01:02:55Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "空之轨迹 the 1st Trails in the Sky 1st Chapter",
+      "original_url": "https://2468c.com/112496.html",
+      "published_at": "2027-01-01T00:52:33Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2027-01-01T00:56:46Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "巫师 3：狂猎 – 重制版 The Witcher 3 Wild Hunt Remastered",
+      "original_url": "https://2468c.com/122925.html",
+      "published_at": "2027-01-01T00:50:03Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2027-01-01T00:53:18Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
     {
       "title": "加菲猫卡丁车 2：无限漂移 Garfield Kart 2: All You Can Drift",
       "original_url": "https://2468c.com/122989.html",
@@ -573,24 +693,6 @@
       "category": "hot",
       "source_name": "奥德彪计划 PS4 / PS5",
       "summary_checked_at": "2026-12-29T04:43:54.641021+00:00"
-    },
-    {
-      "title": "巫师 3：狂猎 – 重制版 The Witcher 3 Wild Hunt Remastered",
-      "original_url": "https://2468c.com/122925.html",
-      "published_at": "2026-12-29T01:18:03Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-29T01:18:03Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-12-29T21:22:42.489294+00:00"
     },
     {
       "title": "绿色地狱 Green Hell",
@@ -1635,111 +1737,6 @@
       "language": "zh-Hans",
       "evidence": "community",
       "updated_at": "2026-12-22T01:21:14Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "胡须水域 Whisker Waters",
-      "original_url": "https://2468c.com/122846.html",
-      "published_at": "2026-12-22T01:20:53Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-22T01:20:53Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "亚瑟王：第九军团 King Arthur: Legion IX",
-      "original_url": "https://2468c.com/122804.html",
-      "published_at": "2026-12-21T01:29:39Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-21T01:29:39Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-12-21T02:22:09.309659+00:00"
-    },
-    {
-      "title": "极速俱乐部：无限 3 Gear Club Unlimited 3",
-      "original_url": "https://2468c.com/122806.html",
-      "published_at": "2026-12-21T01:29:39Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-21T01:29:39Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-12-21T09:20:12.224843+00:00"
-    },
-    {
-      "title": "异形：火力精英 2 Aliens Fireteam Elite 2",
-      "original_url": "https://2468c.com/122808.html",
-      "published_at": "2026-12-21T01:29:39Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-21T01:29:39Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5",
-      "summary_checked_at": "2026-12-21T19:15:35.394901+00:00"
-    },
-    {
-      "title": "黑暗地图集：地狱境域 Dark Atlas Infernum",
-      "original_url": "https://2468c.com/122810.html",
-      "published_at": "2026-12-21T01:29:39Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-21T01:29:39Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "海岸豪华版 The Shore Enhanced Edition",
-      "original_url": "https://2468c.com/122812.html",
-      "published_at": "2026-12-21T01:29:38Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-21T01:29:38Z",
       "platform": [
         "ps5"
       ],
