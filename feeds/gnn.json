@@ -1,9 +1,22 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2027-01-01T02:54:58.400180+00:00",
+  "generated_at": "2027-01-01T11:29:08.645717+00:00",
   "source_url": "https://gnn.gamer.com.tw/rss.xml",
   "items": [
+    {
+      "title": "《咒術迴戰》動畫播出 5 週年紀念快閃店 1/8 登台 ED 風格與紀念商品登場",
+      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=317772",
+      "published_at": "2027-01-01T10:00:01Z",
+      "source_name": "巴哈姆特 GNN",
+      "language": "zh-Hant",
+      "summary": "為紀念動畫《咒術迴戰》播出 5 週年，「《咒術迴戰》動畫播出 5 週年紀念快閃店」將於 2027 年 1 月 8 日至 1 月 17 日在台北登場。本次特別以動畫第一季片尾曲（ED）的經典風格為主題，打造充滿街頭潮流氛圍的紀念快閃店。 本次快閃店將展出動畫第一季....",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "evidence": "community",
+      "summary_origin": "publisher_feed_excerpt"
+    },
     {
       "title": "手繪互動繪本《阿卡西》登陸 Steam 平台 把故事裡的字拖出來就會變成真的",
       "original_url": "https://gnn.gamer.com.tw/detail.php?sn=317771",
@@ -1292,19 +1305,6 @@
       "source_name": "巴哈姆特 GNN",
       "language": "zh-Hant",
       "summary": "由 Kafka Games 推出的獨立遊戲新作《衝破障子（SHOJING）》正式在 Steam 平台推出，玩家將化身為貓進行破壞。 《衝破障子》是一款休閒動作遊戲，玩家將操控貓，目標衝破一道又一道的日式拉門。遊戲玩法簡單，玩家只需要移動滑....",
-      "content": "",
-      "image_url": "",
-      "content_scope": "summary",
-      "evidence": "community",
-      "summary_origin": "publisher_feed_excerpt"
-    },
-    {
-      "title": "《LAST ORIGIN：最後的起源 R+》聖誕節活動第 2 部正式開幕 提亞瑪特＆米娜全新造型登場",
-      "original_url": "https://gnn.gamer.com.tw/detail.php?sn=317599",
-      "published_at": "2026-12-28T11:01:39Z",
-      "source_name": "巴哈姆特 GNN",
-      "language": "zh-Hant",
-      "summary": "日本遊戲公司 G・O・P 株式會社（總公司位於日本東京都，代表董事社長：申載明）宣布，旗下新世代美少女 × 策略 RPG 手機遊戲《LAST ORIGIN：最後的起源 R+》於 2026 年 12 月 28 日（一）正式推出聖誕節劇情活動「奧爾卡聖誕博覽會」第 2 部。此外，本次也新增了全新造型及 ....",
       "content": "",
       "image_url": "",
       "content_scope": "summary",

@@ -1,9 +1,55 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2027-01-01T02:55:33.772452+00:00",
+  "generated_at": "2027-01-01T11:29:39.769136+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
+    {
+      "id": "2e99b28ae8a5b7727ec7bd1cfca9f5a5d3fc29f9b977e19129bcd584173af990",
+      "title": "冒险岛[需要联网]|MapleStory中文",
+      "original_url": "https://nsthwj.cn/game/switch/138393",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "欢迎来到《MapleStory》——这款经典的横向卷轴式MMORPG，这里有精彩的冒险、激烈的战斗，还有许多好友在等待着你。游戏内容丰富，拥有数百小时的游玩时长，让你能够尽情展现自己的潜力：打造强大的英雄、挑战危险的地下城、击败可怕的BOSS、与朋友们互动……你的《MapleStory》之旅，从今天开始！",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.67",
+      "updated_at": "2027-01-01T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2027-01-01T11:29:41.490383+00:00"
+    },
+    {
+      "id": "e762a1f2ad91baccffa35815995fdb6ae248a6914a08c1e01f264e23cfa99231",
+      "title": "命令与征服：红色警戒3|Command & Conquer: Red Alert 3中文",
+      "original_url": "https://nsthwj.cn/game/switch/139162",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.18.0",
+      "updated_at": "2027-01-01T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2027-01-01T11:29:42.719066+00:00"
+    },
     {
       "id": "c6edba5d11c62df839f8f9ed21fa13680457c25da29c775de0872979d1642a6b",
       "title": "假面骑士：超巅峰英雄|Kamen Rider: Super Climax Heroes",
@@ -29,10 +75,10 @@
     },
     {
       "id": "1cad8e501c630a0a64054c7cde395ff13ba55d0e3a70758ee97bfa94d21d0e32",
-      "title": "卡比的驭天飞行者|卡比飞天赛车|Kirby Air Ride中文",
+      "title": "卡比的驭天飞行者|Kirby Air Ride中文",
       "original_url": "https://nsthwj.cn/game/switch/139157",
       "source_name": "NS头号玩家 SWITCH",
-      "summary": "“卡比的飞天赛车”是由 HAL 开发、由任天堂发行在 Gamecube 上的家机竞速类游戏。本作的特点是有玩家与电脑玩家都可以控制的空中滑翔车。本作最多支持同时四个玩家游玩，并且最大可以支持同时四台 Gamecube 主机同时连接在同一局域网进行内网游戏的 NGC 游戏。玩家可以选择自己喜欢颜色的卡比、魅塔、帝帝帝进…",
+      "summary": "由知名游戏开发者樱井政博操刀的《卡比的驭天飞行者》是继 2003 年任天堂 GameCube 游戏《卡比空中滑行》（カービィのエアライド）发售以来，睽违 22 年的《星之卡比》系列衍生竞速类型游戏。 可操控角色全面增加 除了卡比之外，本作首度加入「骑士角色选择」系统。玩家可以自由挑选系列中的人气角色作为驾驶者，包括帝…",
       "summary_origin": "publisher_description",
       "content": "",
       "image_url": "",
@@ -48,7 +94,7 @@
       "version": "最新版本：1.3.3",
       "updated_at": "2026-12-31T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-31T21:59:23.318540+00:00"
+      "summary_checked_at": "2027-01-01T11:29:43.706274+00:00"
     },
     {
       "id": "721023aee0a471f6e6219233f46a9a65e9dec3b3e61754eb6b1830d4d0582cb2",
@@ -2260,52 +2306,6 @@
       "updated_at": "2026-12-15T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-15T12:52:53.244313+00:00"
-    },
-    {
-      "id": "ce7aaee25402ecaab13c417d51850ce0ad4cd4ebf93f7d2b9951d958505ce224",
-      "title": "恶魔城：德古拉传说|Castlevania: The Adventure ReBirth",
-      "original_url": "https://nsthwj.cn/game/switch/138803",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击CastlevaniaNX进入游戏 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.2.0",
-      "updated_at": "2026-12-15T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-15T12:52:54.595606+00:00"
-    },
-    {
-      "id": "ffc54e047869ee434332168b718e2db70f22d53c349a47d9787208bce0373e37",
-      "title": "月之彼方再会之时|在月之彼岸邂逅|月の彼方で逢いましょう中文",
-      "original_url": "https://nsthwj.cn/game/switch/138816",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.1.0",
-      "updated_at": "2026-12-15T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-16T18:08:57.968068+00:00"
     }
   ]
 }

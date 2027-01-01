@@ -1,9 +1,231 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2027-01-01T02:55:37.610655+00:00",
+  "generated_at": "2027-01-01T11:29:46.612456+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
+    {
+      "id": "2e99b28ae8a5b7727ec7bd1cfca9f5a5d3fc29f9b977e19129bcd584173af990",
+      "title": "冒险岛[需要联网]|MapleStory中文",
+      "original_url": "https://nsthwj.cn/game/switch/138393",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "欢迎来到《MapleStory》——这款经典的横向卷轴式MMORPG，这里有精彩的冒险、激烈的战斗，还有许多好友在等待着你。游戏内容丰富，拥有数百小时的游玩时长，让你能够尽情展现自己的潜力：打造强大的英雄、挑战危险的地下城、击败可怕的BOSS、与朋友们互动……你的《MapleStory》之旅，从今天开始！",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：1.0.67",
+      "updated_at": "2027-01-01T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2027-01-01T11:29:41.490383+00:00"
+    },
+    {
+      "id": "e762a1f2ad91baccffa35815995fdb6ae248a6914a08c1e01f264e23cfa99231",
+      "title": "命令与征服：红色警戒3|Command & Conquer: Red Alert 3中文",
+      "original_url": "https://nsthwj.cn/game/switch/139162",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.完美运行",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.18.0",
+      "updated_at": "2027-01-01T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2027-01-01T11:29:42.719066+00:00"
+    },
+    {
+      "id": "b970beb9de3e7dcc55c57bec75477bea7d12b250fce5b8622b83d662c912a9e8",
+      "title": "侠盗猎车手6（12.17更新·VODKA v0.7.6+LarpCity双引擎）|Grand Theft Auto VI",
+      "original_url": "https://nsthwj.cn/game/pc/138446",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《侠盗猎车手6（抢先体验版）》（Grand Theft Auto VI）2026-12-17 双引擎重磅升级！Xbox Series X|S v1.0.2.1 本体（官方简中）+ 官方 VODKA v0.7.6 中文可视化图形启动器（N卡主力，预置全套 8 个 SHA-256 离线运行库）+ 官方 LarpCity v1.3.0 正式稳定版（A卡主力/N卡备选）！同台 RTX 5080 实测 VODKA v0.7.6 户外稳锁 60 FPS、1% Low 飙至 48 FPS、…",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "v0.7.6",
+      "updated_at": "2027-01-01T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "30682970930abcd37270a3fc0b2e05663cf8daebae263adc312fa96d98d2a384",
+      "title": "暗喻幻想：ReFantazio|Metaphor: ReFantazio",
+      "original_url": "https://nsthwj.cn/game/pc/139171",
+      "source_name": "NS头号玩家 PC",
+      "summary": "ATLUS《女神异闻录3/4/5》黄金原班核心团队打造、斩获 TGA 2024 最佳角色扮演/最佳叙事/最佳美术指导三项大奖的幻想 RPG 巅峰之作《暗喻幻想：ReFantazio》（Build.18330018 voices38 真 PC 破解全 DLC 官中版，非虚拟机）。驾驶铁甲战车环游王国，觉醒「阿基态」之力争夺王位！",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.18330018（voices38全DLC官中版）",
+      "updated_at": "2027-01-01T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "e3576386292b2eaa93f8c362b3a9554c0be530312e8b837b6e351ca1778601c4",
+      "title": "集合啦！动物森友会|Animal Crossing: New Horizons",
+      "original_url": "https://nsthwj.cn/game/pc/139170",
+      "source_name": "NS头号玩家 PC",
+      "summary": "现象级慢生活治愈神作《集合啦！动物森友会》PC 原生静态重编译版（Project Dodo v0.12.1，含原版 v3.0.3 +《快乐家乐园》DLC），无需模拟器，默认官方简体中文，原生支持 DLSS/FSR 缩放与帧生成，元旦开启无人岛惬意生活！",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Project Dodo v0.12.1（v3.0.3+快乐家乐园DLC）",
+      "updated_at": "2027-01-01T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "43f2bce2e7e8e4ce752f2dce4243f3912e9aea396c745875e002d0ec78974057",
+      "title": "漫威暗夜之子|Marvel's Midnight Suns",
+      "original_url": "https://nsthwj.cn/game/pc/139169",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《幽浮》原班团队 Firaxis 打造的漫威超级英雄战术 RPG 大作《漫威暗夜之子》（Build.26813415 官方简体中文真 PC 版，非虚拟机）。化身原创英雄「猎人」，与钢铁侠、金刚狼、奇异博士、恶灵骑士组建暗夜之子，用策略卡牌连携对抗莉莉丝军团。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.26813415（官方简中完整版）",
+      "updated_at": "2027-01-01T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "10d170873a3d4b974da15858881ffd69f1faac0815ddb93f15b98b4680e03598",
+      "title": "火焰纹章：风花雪月|Fire Emblem: Three Houses",
+      "original_url": "https://nsthwj.cn/game/pc/139168",
+      "source_name": "NS头号玩家 PC",
+      "summary": "TGA 2019 最佳策略游戏兼玩家之声大奖《火焰纹章：风花雪月》PC 原生静态重编译版（FE3H Recomp v0.2.13，含 v1.2.0 与完整 6 个 DLC），无需模拟器，默认官方简体中文。执教三大士官学级，谱写芙朵拉大陆史诗战棋物语。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "FE3H Recomp v0.2.13（v1.2.0+全6个DLC）",
+      "updated_at": "2027-01-01T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "3c42f0d8ff713b096188d0bfffc9b725ef18739e565fd379aded38b2e23c6f8e",
+      "title": "[PS移植]声名狼藉：私生子|inFAMOUS Second Son",
+      "original_url": "https://nsthwj.cn/game/pc/139167",
+      "source_name": "NS头号玩家 PC",
+      "summary": "索尼 Sucker Punch 打造的 PS4 独占超能力开放世界大作《声名狼藉：私生子》PC 原生移植便携版（iss_pc v1.5，对应 PS4 亚洲版 v1.07 官方繁体中文），无需模拟器。化身戴厄辛吸收烟雾、霓虹、电视与水泥超能力横扫西雅图！",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "iss_pc v1.5（PS4原生移植 v1.07）",
+      "updated_at": "2027-01-01T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "7033a399c85b3adf685d07c92e4efa6501d980701da4c6ed6b3d9ff0d3186e92",
+      "title": "皮克敏4|Pikmin 4",
+      "original_url": "https://nsthwj.cn/game/pc/139166",
+      "source_name": "NS头号玩家 PC",
+      "summary": "任天堂 TGA 2023 最佳模拟策略游戏《皮克敏4》PC 原生静态重编译版（Pluckomp v0.3.1，对应原版 v2.0.0），无需模拟器，默认官方简体中文。率领冰冻皮克敏、发光皮克敏与宇宙犬欧庆展开微观世界策略探险。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Pluckomp v0.3.1（对应原版v2.0.0）",
+      "updated_at": "2027-01-01T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "69df9bad2f0e942bb334edfe898cc616e458cbae893bb2ae4ab0486b2d7a8bf2",
+      "title": "[PS移植]死或生：沙滩排球3 幸运|Dead or Alive Xtreme 3: Fortune",
+      "original_url": "https://nsthwj.cn/game/pc/139165",
+      "source_name": "NS头号玩家 PC",
+      "summary": "光荣特库摩人气度假休闲作《死或生：沙滩排球3 幸运》PS4→PC 原生移植整合版（v1.19 + 整合 73 个 DLC），无需模拟器，默认官方简体中文与 1080p 原生渲染。与玛莉萝丝、穗香等九位角色共赴南国扎克岛畅享夏日假期。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "PS4原生移植 v1.19 + 整合73个DLC",
+      "updated_at": "2027-01-01T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
     {
       "id": "c6edba5d11c62df839f8f9ed21fa13680457c25da29c775de0872979d1642a6b",
       "title": "假面骑士：超巅峰英雄|Kamen Rider: Super Climax Heroes",
@@ -29,10 +251,10 @@
     },
     {
       "id": "1cad8e501c630a0a64054c7cde395ff13ba55d0e3a70758ee97bfa94d21d0e32",
-      "title": "卡比的驭天飞行者|卡比飞天赛车|Kirby Air Ride中文",
+      "title": "卡比的驭天飞行者|Kirby Air Ride中文",
       "original_url": "https://nsthwj.cn/game/switch/139157",
       "source_name": "NS头号玩家 SWITCH",
-      "summary": "“卡比的飞天赛车”是由 HAL 开发、由任天堂发行在 Gamecube 上的家机竞速类游戏。本作的特点是有玩家与电脑玩家都可以控制的空中滑翔车。本作最多支持同时四个玩家游玩，并且最大可以支持同时四台 Gamecube 主机同时连接在同一局域网进行内网游戏的 NGC 游戏。玩家可以选择自己喜欢颜色的卡比、魅塔、帝帝帝进…",
+      "summary": "由知名游戏开发者樱井政博操刀的《卡比的驭天飞行者》是继 2003 年任天堂 GameCube 游戏《卡比空中滑行》（カービィのエアライド）发售以来，睽违 22 年的《星之卡比》系列衍生竞速类型游戏。 可操控角色全面增加 除了卡比之外，本作首度加入「骑士角色选择」系统。玩家可以自由挑选系列中的人气角色作为驾驶者，包括帝…",
       "summary_origin": "publisher_description",
       "content": "",
       "image_url": "",
@@ -48,29 +270,7 @@
       "version": "最新版本：1.3.3",
       "updated_at": "2026-12-31T00:00:00+08:00",
       "update_date_precision": "day",
-      "summary_checked_at": "2026-12-31T21:59:23.318540+00:00"
-    },
-    {
-      "id": "b970beb9de3e7dcc55c57bec75477bea7d12b250fce5b8622b83d662c912a9e8",
-      "title": "侠盗猎车手6（12.17更新·VODKA v0.7.6+LarpCity双引擎）|Grand Theft Auto VI",
-      "original_url": "https://nsthwj.cn/game/pc/138446",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《侠盗猎车手6（抢先体验版）》（Grand Theft Auto VI）2026-12-17 双引擎重磅升级！Xbox Series X|S v1.0.2.1 本体（官方简中）+ 官方 VODKA v0.7.6 中文可视化图形启动器（N卡主力，预置全套 8 个 SHA-256 离线运行库）+ 官方 LarpCity v1.3.0 正式稳定版（A卡主力/N卡备选）！同台 RTX 5080 实测 VODKA v0.7.6 户外稳锁 60 FPS、1% Low 飙至 48 FPS、…",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v0.7.6",
-      "updated_at": "2026-12-31T00:00:00+08:00",
-      "update_date_precision": "day"
+      "summary_checked_at": "2027-01-01T11:29:43.706274+00:00"
     },
     {
       "id": "8163982cae50c8b0c129eb7c2e43386ea8405c9b1315ed2a7564d6243dbfa3a1",
@@ -1152,72 +1352,6 @@
       "update_date_precision": "day"
     },
     {
-      "id": "453f2d58018bfac9408dcd09e5d0dcdecbea369a08efa5fbe4e69690ae565bd0",
-      "title": "影廊2：雨之四葩|Shadow Corridor 2",
-      "original_url": "https://nsthwj.cn/game/pc/139096",
-      "source_name": "NS头号玩家 PC",
-      "summary": "在伸手不见五指的黑暗中不断地迷路！但却超级有趣！每次打开游戏，黑暗中的漫长回廊都会发生变化。面对恐怖的徘徊者，你只能逃走并躲避。使用有趣的道具，组合拥有特殊力量的卡牌，逃离黑暗，向出口前进吧！",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27531807",
-      "updated_at": "2026-12-28T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "2e3d9e3db0869c0b025f83cfe39689e11b935275d0c83a057dd3d474ee3c3fce",
-      "title": "梅尔沃放置2：符文世界冒险|Melvor Idle 2: A RuneScape Adventure",
-      "original_url": "https://nsthwj.cn/game/pc/139095",
-      "source_name": "NS头号玩家 PC",
-      "summary": "踏入《梅尔沃放置2》，开启一段符文世界的放置之旅。精研经典技能、迎战强敌、完成任务，并逐步揭开世界尘封的历史；在轻松自在的节奏中，走出属于你的成长之路。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27559172",
-      "updated_at": "2026-12-28T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "b9cfd3822f31df97a47e6a10515722c5212fa390330ad0d12e9ec075d9dcf238",
-      "title": "极简塔防|Minimalist Tower Defense",
-      "original_url": "https://nsthwj.cn/game/pc/139094",
-      "source_name": "NS头号玩家 PC",
-      "summary": "在天黑之前，收集资源，建造防线 然后...面对数以万计的敌人",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v1.2.21",
-      "updated_at": "2026-12-28T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
       "id": "c72273eb5bc9965f6f1d145937df048496098fba9db6cfaf4de2dc3b659ce4c6",
       "title": "咚奇刚：蕉力全开|Donkey Kong Bananza中文",
       "original_url": "https://nsthwj.cn/game/switch/138815",
@@ -1310,94 +1444,6 @@
       "summary_checked_at": "2026-12-27T18:58:31.255178+00:00"
     },
     {
-      "id": "70140153a91546c155f528715569de4120f32cf291271f88ff05233295229eb4",
-      "title": "任天堂明星大乱斗 特别版|Super Smash Bros. Ultimate",
-      "original_url": "https://nsthwj.cn/game/pc/139083",
-      "source_name": "NS头号玩家 PC",
-      "summary": "任天堂全明星格斗乱斗神作《任天堂明星大乱斗 特别版》PC 原生静态重编译版（v0.0.3，含 v13.0.4 与全 DLC 斗士及场景），无需模拟器，默认官方简体中文与 F1 简中配置界面，60帧爽快开打。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "OpenSmash-Ultimate v0.0.3（v13.0.4+全DLC）",
-      "updated_at": "2026-12-27T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "8fff83a34cc1194a5d66f0739438dbffbfa0bec5b952feaba2ec0258409431b3",
-      "title": "宝可梦传说 Z-A|Pokémon Legends: Z-A",
-      "original_url": "https://nsthwj.cn/game/pc/139082",
-      "source_name": "NS头号玩家 PC",
-      "summary": "宝可梦系列重磅新作《宝可梦传说 Z-A》PC 原生静态重编译版（v0.1.30，整合 v2.0.2 与《超次元爆涌》扩展），无需模拟器，预置中文启动页与官方简体中文，畅游密阿雷市都市冒险与超级进化即时对战。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "ZA Recomp v0.1.30（v2.0.2+超次元爆涌）",
-      "updated_at": "2026-12-27T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "18f3e41154419cb07d05dcad18363b9942bcd44898ef47bbaf7974ceb26ad7cb",
-      "title": "星际火狐|Star Fox",
-      "original_url": "https://nsthwj.cn/game/pc/139081",
-      "source_name": "NS头号玩家 PC",
-      "summary": "Nintendo Switch 2 独占科幻空战射击新作《星际火狐》PC 原生静态重编译版（SpaceAnimalsRecomp v1.1.0），无需模拟器，默认官方简体中文与 60 帧高画质，重燃莱拉特星系热血空战。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "SpaceAnimalsRecomp v1.1.0（v2.0.0）",
-      "updated_at": "2026-12-27T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "be55e4022fbde6bf2d05b04594b51df727b795a554e870f258f289c15a46c363",
-      "title": "[Xbox移植]战争机器2|Gears of War 2",
-      "original_url": "https://nsthwj.cn/game/pc/139080",
-      "source_name": "NS头号玩家 PC",
-      "summary": "Xbox 360 殿堂级第三人称射击神作《战争机器2》PC 原生静态重编译版（v0.3.7），无需模拟器，支持 F10 简中设置菜单自由调 1440p/4K 与 60+ 高帧率、原生键鼠与手柄操作，官方繁体中文。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "gears-of-war-2-pc-port v0.3.7（PC原生重编译）",
-      "updated_at": "2026-12-27T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
       "id": "77cfba1e9608a7d777363cdf22b43b4f7048b6500577b6f45e819442906becda",
       "title": "幻想三国志4|Fantasia Sango 4中文",
       "original_url": "https://nsthwj.cn/game/switch/139064",
@@ -1465,52 +1511,6 @@
       "updated_at": "2026-12-26T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-26T08:50:31.944790+00:00"
-    },
-    {
-      "id": "786ad155e9023499b6d167fab99d6ba5171374baad94d7661fb240a8a27f08c1",
-      "title": "幻想三国志1|Fantasia Sango 1中文",
-      "original_url": "https://nsthwj.cn/game/switch/139061",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "《幻想三国志》是一款由宇峻科技研制并运营的一款 RPG 单机游戏，于 2003 年 6 月 30 日发行第一部作品，为幻想三国志系列。游戏的战斗画面是 2D 画面，但是因为采用 45 度视角，故而有立体感。战斗系统则采用回合制和半即时制。 关于游戏 宇峻科技自从《新绝代双骄三》的自创脚本后，《幻想三国志》便是头一款完…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：1.0.0",
-      "updated_at": "2026-12-26T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-26T08:50:33.074986+00:00"
-    },
-    {
-      "id": "68755d0eb895390e2fe720622870d33ae501e3831dfe9bd69d8a61c8d1c70076",
-      "title": "忍者龙剑传2|Ninja Gaiden II中文",
-      "original_url": "https://nsthwj.cn/game/switch/139073",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [建议读卡器传输] 2.回到桌面按住 R键 同时触屏点击任意游戏图标进高权限模式 3.点击 NG2 Recompiled 进入游戏 4.完美运行",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：0.1.41",
-      "updated_at": "2026-12-26T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-26T20:13:40.798686+00:00"
     },
     {
       "id": "5f688a3c077262db14d4c50a853c3c8b1cec6591103a12f9ccdf985df5c8b6d4",

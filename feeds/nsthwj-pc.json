@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2027-01-01T02:55:35.549459+00:00",
+  "generated_at": "2027-01-01T11:29:44.752562+00:00",
   "source_url": "https://nsthwj.cn/pc",
   "items": [
     {
@@ -23,7 +23,161 @@
       "category": "discovery",
       "download_status": "not_verified",
       "version": "v0.7.6",
-      "updated_at": "2026-12-31T00:00:00+08:00",
+      "updated_at": "2027-01-01T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "30682970930abcd37270a3fc0b2e05663cf8daebae263adc312fa96d98d2a384",
+      "title": "暗喻幻想：ReFantazio|Metaphor: ReFantazio",
+      "original_url": "https://nsthwj.cn/game/pc/139171",
+      "source_name": "NS头号玩家 PC",
+      "summary": "ATLUS《女神异闻录3/4/5》黄金原班核心团队打造、斩获 TGA 2024 最佳角色扮演/最佳叙事/最佳美术指导三项大奖的幻想 RPG 巅峰之作《暗喻幻想：ReFantazio》（Build.18330018 voices38 真 PC 破解全 DLC 官中版，非虚拟机）。驾驶铁甲战车环游王国，觉醒「阿基态」之力争夺王位！",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.18330018（voices38全DLC官中版）",
+      "updated_at": "2027-01-01T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "e3576386292b2eaa93f8c362b3a9554c0be530312e8b837b6e351ca1778601c4",
+      "title": "集合啦！动物森友会|Animal Crossing: New Horizons",
+      "original_url": "https://nsthwj.cn/game/pc/139170",
+      "source_name": "NS头号玩家 PC",
+      "summary": "现象级慢生活治愈神作《集合啦！动物森友会》PC 原生静态重编译版（Project Dodo v0.12.1，含原版 v3.0.3 +《快乐家乐园》DLC），无需模拟器，默认官方简体中文，原生支持 DLSS/FSR 缩放与帧生成，元旦开启无人岛惬意生活！",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Project Dodo v0.12.1（v3.0.3+快乐家乐园DLC）",
+      "updated_at": "2027-01-01T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "43f2bce2e7e8e4ce752f2dce4243f3912e9aea396c745875e002d0ec78974057",
+      "title": "漫威暗夜之子|Marvel's Midnight Suns",
+      "original_url": "https://nsthwj.cn/game/pc/139169",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《幽浮》原班团队 Firaxis 打造的漫威超级英雄战术 RPG 大作《漫威暗夜之子》（Build.26813415 官方简体中文真 PC 版，非虚拟机）。化身原创英雄「猎人」，与钢铁侠、金刚狼、奇异博士、恶灵骑士组建暗夜之子，用策略卡牌连携对抗莉莉丝军团。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.26813415（官方简中完整版）",
+      "updated_at": "2027-01-01T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "10d170873a3d4b974da15858881ffd69f1faac0815ddb93f15b98b4680e03598",
+      "title": "火焰纹章：风花雪月|Fire Emblem: Three Houses",
+      "original_url": "https://nsthwj.cn/game/pc/139168",
+      "source_name": "NS头号玩家 PC",
+      "summary": "TGA 2019 最佳策略游戏兼玩家之声大奖《火焰纹章：风花雪月》PC 原生静态重编译版（FE3H Recomp v0.2.13，含 v1.2.0 与完整 6 个 DLC），无需模拟器，默认官方简体中文。执教三大士官学级，谱写芙朵拉大陆史诗战棋物语。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "FE3H Recomp v0.2.13（v1.2.0+全6个DLC）",
+      "updated_at": "2027-01-01T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "3c42f0d8ff713b096188d0bfffc9b725ef18739e565fd379aded38b2e23c6f8e",
+      "title": "[PS移植]声名狼藉：私生子|inFAMOUS Second Son",
+      "original_url": "https://nsthwj.cn/game/pc/139167",
+      "source_name": "NS头号玩家 PC",
+      "summary": "索尼 Sucker Punch 打造的 PS4 独占超能力开放世界大作《声名狼藉：私生子》PC 原生移植便携版（iss_pc v1.5，对应 PS4 亚洲版 v1.07 官方繁体中文），无需模拟器。化身戴厄辛吸收烟雾、霓虹、电视与水泥超能力横扫西雅图！",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "iss_pc v1.5（PS4原生移植 v1.07）",
+      "updated_at": "2027-01-01T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "7033a399c85b3adf685d07c92e4efa6501d980701da4c6ed6b3d9ff0d3186e92",
+      "title": "皮克敏4|Pikmin 4",
+      "original_url": "https://nsthwj.cn/game/pc/139166",
+      "source_name": "NS头号玩家 PC",
+      "summary": "任天堂 TGA 2023 最佳模拟策略游戏《皮克敏4》PC 原生静态重编译版（Pluckomp v0.3.1，对应原版 v2.0.0），无需模拟器，默认官方简体中文。率领冰冻皮克敏、发光皮克敏与宇宙犬欧庆展开微观世界策略探险。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Pluckomp v0.3.1（对应原版v2.0.0）",
+      "updated_at": "2027-01-01T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "69df9bad2f0e942bb334edfe898cc616e458cbae893bb2ae4ab0486b2d7a8bf2",
+      "title": "[PS移植]死或生：沙滩排球3 幸运|Dead or Alive Xtreme 3: Fortune",
+      "original_url": "https://nsthwj.cn/game/pc/139165",
+      "source_name": "NS头号玩家 PC",
+      "summary": "光荣特库摩人气度假休闲作《死或生：沙滩排球3 幸运》PS4→PC 原生移植整合版（v1.19 + 整合 73 个 DLC），无需模拟器，默认官方简体中文与 1080p 原生渲染。与玛莉萝丝、穗香等九位角色共赴南国扎克岛畅享夏日假期。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "PS4原生移植 v1.19 + 整合73个DLC",
+      "updated_at": "2027-01-01T00:00:00+08:00",
       "update_date_precision": "day"
     },
     {
@@ -2059,162 +2213,6 @@
       "download_status": "not_verified",
       "version": "Build.26219461",
       "updated_at": "2026-12-19T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "296a1d39b5cfdbc2599fc4cb0e31cabd2f6c25a0e500419bfbaee8dad4ccf925",
-      "title": "末日降临：我的物资摆不完！|Doomsday tidy up",
-      "original_url": "https://nsthwj.cn/game/pc/138870",
-      "source_name": "NS头号玩家 PC",
-      "summary": "末日之下，每一寸空间都弥足珍贵。在庇护所中整理各式枪械与生存物资，为杂乱的储备找到合适的位置，将有限空间变成井然有序的生存后盾。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27362455",
-      "updated_at": "2026-12-19T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "4640406cc1ee45a498077da0514ad8ae35d26bbb5090e7b76933afa14e2c6ec5",
-      "title": "汽车工业大亨|Automotive Tycoon",
-      "original_url": "https://nsthwj.cn/game/pc/138869",
-      "source_name": "NS头号玩家 PC",
-      "summary": "在1890年创立汽车制造公司，并维持经营至2040年。逐个部件设计汽车，将简易工棚扩建为工厂。在这个各国政府、战争与石油危机均未被预先写定的世界中开展销售，并消耗影响力改变历史走向。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27305195",
-      "updated_at": "2026-12-19T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "d1a388f7f81625a986adc2c84358bd5bef25f2e1345435529e3098aeeeb1c806",
-      "title": "掩蔽|Defilade",
-      "original_url": "https://nsthwj.cn/game/pc/138895",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《Defilade》是一款雄心勃勃的即时战略游戏，为这一类型带来前所未见的智能 AI 士兵系统。游戏以现代为背景，西方、东方和叛军三大阵营从复杂的堑壕战打到城市巷战，再打到沙漠平原。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v0.1.250",
-      "updated_at": "2026-12-19T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "2b7d8ce65f2f5511d99deab1a55c32294e60047661ab18ef12cb8382c20f0bfb",
-      "title": "塞尔达传说：时之笛重制版|The Legend of Zelda: Ocarina of Time",
-      "original_url": "https://nsthwj.cn/game/pc/138843",
-      "source_name": "NS头号玩家 PC",
-      "summary": "塞尔达传说：时之笛重制版|The Legend of Zelda: Ocarina of Time游戏资料",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Longshot v4.1.0 稳定版（PC 原生重编译）",
-      "updated_at": "2026-12-18T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-18T09:52:44.529506+00:00"
-    },
-    {
-      "id": "e5847a04f25bb734cf25ee92fb412b23a1cfcad9a6fd779ee1cc41fc9982ffbd",
-      "title": "咚奇刚：蕉力全开|Donkey Kong Bananza",
-      "original_url": "https://nsthwj.cn/game/pc/138842",
-      "source_name": "NS头号玩家 PC",
-      "summary": "咚奇刚：蕉力全开|Donkey Kong Bananza游戏资料",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "dkb-pc-recomp v0.5.1（游戏 v3.2.0 + DLC）",
-      "updated_at": "2026-12-18T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-18T09:52:45.686397+00:00"
-    },
-    {
-      "id": "dc253c0175c085848725ff6fe6cebfee6c9bc42db975f9c6a7bfc0722405dcf8",
-      "title": "战争机器：事变日|Gears of War: E-Day",
-      "original_url": "https://nsthwj.cn/game/pc/138841",
-      "source_name": "NS头号玩家 PC",
-      "summary": "沉浸式重温事变日——游戏史上最受赞誉的第三人称射击系列之一，其残酷的起源故事就此展开。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v20261210",
-      "updated_at": "2026-12-18T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "4d2d1b364d22aea9fd3f86cb3f4cd1485bc3cbfb91e8c38aea9c42549ce9ee27",
-      "title": "控制: 共振数字豪华版|CONTROL Resonant Digital Deluxe Edition",
-      "original_url": "https://nsthwj.cn/game/pc/138840",
-      "source_name": "NS头号玩家 PC",
-      "summary": "畅玩这款惊险刺激的动作冒险角色扮演游戏，探索濒临超自然毁灭、遭扭曲的曼哈顿。释放迪伦·法登的非凡力量，对抗扭曲现实的宇宙威胁，努力守护其人性，并为全人类的存续而战。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v20261210",
-      "updated_at": "2026-12-18T00:00:00+08:00",
       "update_date_precision": "day"
     }
   ]
