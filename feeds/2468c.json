@@ -1,9 +1,112 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2027-01-02T01:20:33.574651+00:00",
+  "generated_at": "2027-01-02T07:56:56.697742+00:00",
   "source_url": "https://2468c.com/wp-json/wp/v2/posts?categories=53,65,111,112,141,146,147&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "伊苏 8：达娜的安魂曲 Ys VIII Lacrimosa of Dana",
+      "original_url": "https://2468c.com/123022.html",
+      "published_at": "2027-01-02T03:01:30Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2027-01-02T03:01:30Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5",
+      "summary_checked_at": "2027-01-02T07:56:58.456591+00:00"
+    },
+    {
+      "title": "雷顿教授与蒸汽新世界 Professor Layton and the New World of Steam",
+      "original_url": "https://2468c.com/123013.html",
+      "published_at": "2027-01-02T02:18:01Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2027-01-02T02:18:01Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "恶魔夜疯狂 Demons’ Night Fever",
+      "original_url": "https://2468c.com/123018.html",
+      "published_at": "2027-01-02T02:18:01Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2027-01-02T02:18:01Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "希姆 SCHiM",
+      "original_url": "https://2468c.com/123020.html",
+      "published_at": "2027-01-02T02:17:59Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2027-01-02T02:17:59Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "空之軌跡 the 2nd Trails in the Sky 2nd Chapter",
+      "original_url": "https://2468c.com/121104.html",
+      "published_at": "2027-01-02T02:07:04Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2027-01-02T02:07:04Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
+    {
+      "title": "Go! Go! 5 次元游戏 海王星 re★Verse Neptunia reVerse",
+      "original_url": "https://2468c.com/112689.html",
+      "published_at": "2027-01-02T01:55:55Z",
+      "summary": "",
+      "content": "",
+      "image_url": "",
+      "content_scope": "metadata",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "updated_at": "2027-01-02T01:57:43Z",
+      "platform": [
+        "ps5"
+      ],
+      "category": "hot",
+      "source_name": "奥德彪计划 PS4 / PS5"
+    },
     {
       "title": "勇者斗恶龙：怪物仙境 4 – 枯木国的碧安卡与芙萝拉 Dragon Quest Monsters: The Withered World",
       "original_url": "https://2468c.com/123005.html",
@@ -1638,108 +1741,6 @@
       "language": "zh-Hans",
       "evidence": "community",
       "updated_at": "2026-12-22T01:21:15Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "电音狂魔 2：黑色剃刀版 Aaero2 Black Razor Edition",
-      "original_url": "https://2468c.com/122834.html",
-      "published_at": "2026-12-22T01:21:14Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-22T01:21:14Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "精灵高中：骷髅终极秘密 MONSTER HIGH Skulltimate Secrets",
-      "original_url": "https://2468c.com/122836.html",
-      "published_at": "2026-12-22T01:21:14Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-22T01:21:14Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "芭比马术之旅 Barbie Horse Trails",
-      "original_url": "https://2468c.com/122838.html",
-      "published_at": "2026-12-22T01:21:14Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-22T01:21:14Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "布鲁伊：电子游戏 Bluey The Videogame",
-      "original_url": "https://2468c.com/122840.html",
-      "published_at": "2026-12-22T01:21:14Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-22T01:21:14Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "梦工厂 盖比的娃娃屋：准备开派对 DreamWorks Gabbys Dollhouse Ready to Party",
-      "original_url": "https://2468c.com/122842.html",
-      "published_at": "2026-12-22T01:21:14Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-22T01:21:14Z",
-      "platform": [
-        "ps5"
-      ],
-      "category": "hot",
-      "source_name": "奥德彪计划 PS4 / PS5"
-    },
-    {
-      "title": "神探盖杰特：疯狂时光派对 Inspector Gadget MAD Time Party",
-      "original_url": "https://2468c.com/122844.html",
-      "published_at": "2026-12-22T01:21:14Z",
-      "summary": "",
-      "content": "",
-      "image_url": "",
-      "content_scope": "metadata",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "updated_at": "2026-12-22T01:21:14Z",
       "platform": [
         "ps5"
       ],

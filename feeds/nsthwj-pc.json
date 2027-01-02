@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2027-01-02T01:21:07.753869+00:00",
+  "generated_at": "2027-01-02T07:57:34.599706+00:00",
   "source_url": "https://nsthwj.cn/pc",
   "items": [
     {
@@ -23,7 +23,161 @@
       "category": "discovery",
       "download_status": "not_verified",
       "version": "v0.7.6",
-      "updated_at": "2027-01-01T00:00:00+08:00",
+      "updated_at": "2027-01-02T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "663698d6cefe0045805775b8b3cdd42691cf3b47bb78ae7a6273f194155765db",
+      "title": "磕磕绊绊圆舞曲|Waltz and Jam",
+      "original_url": "https://nsthwj.cn/game/pc/139198",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《磕磕绊绊圆舞曲》是一款单机动作冒险平台游戏。游戏以独特的艺术风格重新诠释七宗罪，打造出一个奇幻的死后世界，讲述纯真灵魂“华尔兹”与可爱小狗“贾姆”的冒险故事。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27083693",
+      "updated_at": "2027-01-02T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "1e9c34009c60b5a68a2e67e1d3220e97050c04ed0ea45f5d018cbaf7fc75949c",
+      "title": "农夫日记|Farmer's Diary",
+      "original_url": "https://nsthwj.cn/game/pc/139197",
+      "source_name": "NS头号玩家 PC",
+      "summary": "一款合作农场与制作模拟游戏，每项工作都需亲手完成。历经四季种植作物，在工作台上亲手烘焙、磨粉和烹饪，并完成订单，与伙伴一起还清农场的债务。90年代小镇风情，没有捷径。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27321467",
+      "updated_at": "2027-01-02T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "638b9c8472f04ce77483fb7e59410007d61137d00ffff8b79891a6d62a87a790",
+      "title": "我带过的最差一届|Worst Class Ever",
+      "original_url": "https://nsthwj.cn/game/pc/139196",
+      "source_name": "NS头号玩家 PC",
+      "summary": "这是一款支持最多8人联机的非对称派对游戏！1名玩家扮演严厉老师，其余玩家扮演调皮捣蛋学生。捣蛋学生们需要躲藏在数十名NPC学生之间，暗中完成偷吃零食、偷玩手机等恶作剧任务。而老师要从人群里揪出全部的捣蛋学生，维护课堂的纪律！",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "v1.5.1",
+      "updated_at": "2027-01-02T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "e6f2935b130e4fcbbf4001d46f4914edfe27597b194d4a4439d4da8fb022af82",
+      "title": "言葉遠征：日语学习RPG|Lexicon Odyssey: A Japanese-Learning RPG",
+      "original_url": "https://nsthwj.cn/game/pc/139195",
+      "source_name": "NS头号玩家 PC",
+      "summary": "答对题目，挥出更重的一击。从五十音打到 JLPT N1 的日语学习 RPG，很多玩家反馈真的学会了日语，对 N1 考试也有帮助。8,800+ 个词汇、690+ 个文法点、22,500+ 条例句。3.0 大型更新带来可以自己布置的 3D 营地，还有跟读、短文阅读和对话听力。收装备，打首领，开汉堡店，唱日文歌，也能和 Steam 好友答题对战。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.25536814",
+      "updated_at": "2027-01-02T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "58fc0dcd1ee7ed00facd9cd38e4ec878b244dad155e641b023ad88e06b73aade",
+      "title": "全球地缘政治模拟|Geoplanetical",
+      "original_url": "https://nsthwj.cn/game/pc/139194",
+      "source_name": "NS头号玩家 PC",
+      "summary": "一款环环相扣的地缘政治模拟游戏。从2026年1月1日起，领导212个国家和地区中的任意一个：预算、法律、贸易、外交、战争。可单人游玩，也可最多8人联机，没有结束日期。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27688700",
+      "updated_at": "2027-01-02T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "436a66a45cf4b191c3d39c17f2132fe117fd6aacbf07dd304be2603347d8204a",
+      "title": "丧尸末日：共同求生|Zombie Apocalypse Together",
+      "original_url": "https://nsthwj.cn/game/pc/139193",
+      "source_name": "NS头号玩家 PC",
+      "summary": "在每局都焕然一新的世界里，与丧尸搏杀、搜刮城市、探索荒野、狩猎、制作并建造基地。从一无所有开始，与最多 7 名好友一起活下去。每逢第七夜，血月都会把尸潮引到你的墙下。",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27510126",
+      "updated_at": "2027-01-02T00:00:00+08:00",
+      "update_date_precision": "day"
+    },
+    {
+      "id": "aa25790b716b94e3f51eb5760037379baca9b768026e66288f46c031f79737e2",
+      "title": "蠢蠢角斗士|Gladio Mori",
+      "original_url": "https://nsthwj.cn/game/pc/139192",
+      "source_name": "NS头号玩家 PC",
+      "summary": "《蠢蠢角斗士》是一款基于物理引擎的多人对战游戏，通过编辑器自定义战斗动作，选择不同的武器、盔甲，打造属于你自己的战斗风格。你还能与社区玩家共享互相使用对方的动作，来一场至死不休但又十分搞笑的对战吧！",
+      "summary_origin": "publisher_game_index",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "pc"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "Build.27475917",
+      "updated_at": "2027-01-02T00:00:00+08:00",
       "update_date_precision": "day"
     },
     {
@@ -2057,162 +2211,6 @@
       "download_status": "not_verified",
       "version": "完整中文版",
       "updated_at": "2026-12-20T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "82084142877bf8755db01a116fdefc73f4d2f7f99e2eedb62444685dded8083b",
-      "title": "闪电卡丁车|Kachow Kart Racing",
-      "original_url": "https://nsthwj.cn/game/pc/138916",
-      "source_name": "NS头号玩家 PC",
-      "summary": "与好友竞速，定制你的卡丁车，创建并壮大车队！在 Kachow Kart Racing 中漂移、加速，巧用技能击败对手。在线对战或本地分屏竞技，在排位赛中争夺第一！",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27344724",
-      "updated_at": "2026-12-20T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "496fefab9c13acc66e3aaf85332a1971f4899fddf3c873b6496e11c7157ce38e",
-      "title": "玻璃清洁模拟器|SqueeGee: Window Cleaning Simulator",
-      "original_url": "https://nsthwj.cn/game/pc/138915",
-      "source_name": "NS头号玩家 PC",
-      "summary": "SqueeGee is a cozy window cleaning game where you ride a gondola up towering skyscrapers and make every pane sparkle. Spray, squeegee and scrape away the grime, upgrade your gear, unlock abilities and robot helpers, and spot sightings from…",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27242441",
-      "updated_at": "2026-12-20T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "26b639e78fa576e6388dcaee54f77e9af4b2cc236b91a9ca04bfad9ba3763d1c",
-      "title": "马力欧赛车世界|Mario Kart World",
-      "original_url": "https://nsthwj.cn/game/pc/138875",
-      "source_name": "NS头号玩家 PC",
-      "summary": "马力欧赛车世界|Mario Kart World游戏资料",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "MKW Recomp v0.1.23（游戏 v1.8.0）",
-      "updated_at": "2026-12-19T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-19T13:25:05.437296+00:00"
-    },
-    {
-      "id": "ce8a287fa25c0d6a80d9b4ccdad043b1de572b14dce91867d23302e1148d7b20",
-      "title": "宝可梦 Pokopia|Pokémon Pokopia",
-      "original_url": "https://nsthwj.cn/game/pc/138874",
-      "source_name": "NS头号玩家 PC",
-      "summary": "宝可梦 Pokopia|Pokémon Pokopia游戏资料",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Recompia v0.25.4（游戏 v2.0.1a）",
-      "updated_at": "2026-12-19T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-19T13:25:06.585426+00:00"
-    },
-    {
-      "id": "d4789874e7a612a698f08bf752fceeb03e8c4a39969648321da10bcf0b91088c",
-      "title": "使命召唤16：现代战争|Call of Duty: Modern Warfare",
-      "original_url": "https://nsthwj.cn/game/pc/138873",
-      "source_name": "NS头号玩家 PC",
-      "summary": "体验激动人心的剧情战役，或组队踏入终极在线战场，其中包含多个特别行动、多人地图及模式。",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "v1.67",
-      "updated_at": "2026-12-19T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "7cd186799242d75bd5e826fddf49b98ea8830745ad1759d7d4d77d2499a5af61",
-      "title": "实况战争|Live War",
-      "original_url": "https://nsthwj.cn/game/pc/138872",
-      "source_name": "NS头号玩家 PC",
-      "summary": "《实况战争》是一个3D写实风格的便于操作且具有丰富而深度战术策略游戏。在这个以策略为核心玩法的游戏里面，我们可以恰当的部署和组合我们的步兵，战车，以及战机，并且根据战场环境搭配最合适的指挥官，制定最合理高效的战术，击败你的敌人！",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.27314798",
-      "updated_at": "2026-12-19T00:00:00+08:00",
-      "update_date_precision": "day"
-    },
-    {
-      "id": "6b6e43866821e72746fe90b15eab2ed070fddf432f90cfab30e9e169e2104fb5",
-      "title": "沙丘机械师：蒸汽朋克时代生存|Dune Mechanic : Survive The Steampunk Era",
-      "original_url": "https://nsthwj.cn/game/pc/138871",
-      "source_name": "NS头号玩家 PC",
-      "summary": "This is a game about the painstaking and gradual process of building a fully functional, resource-harvesting, and self-defending base in the desert from scratch. Cut, mine, dig, shoot, build, research, design, craft, explore and more in the…",
-      "summary_origin": "publisher_game_index",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "pc"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "Build.26219461",
-      "updated_at": "2026-12-19T00:00:00+08:00",
       "update_date_precision": "day"
     }
   ]

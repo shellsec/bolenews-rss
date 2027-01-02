@@ -1,9 +1,32 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2027-01-02T01:21:06.499812+00:00",
+  "generated_at": "2027-01-02T07:57:32.767315+00:00",
   "source_url": "https://nsthwj.cn/",
   "items": [
+    {
+      "id": "cfce7a22e24bc2528ecfeacb26da211a7414ec8628d454cfbcd4fd71da7cfafa",
+      "title": "神探杰克鼠|Mouse: P.I. For Hire中文",
+      "original_url": "https://nsthwj.cn/game/switch/139181",
+      "source_name": "NS头号玩家 SWITCH",
+      "summary": "1.下载压缩包解压后Switch文件夹覆盖到1盘根目录 [需要读卡器传输] 2.回到主机后用DBI工具连接电脑把nsp前端拖入5盘安装 3.回到桌面选择游戏按 A 键打开 4.成功运行 [有待优化]",
+      "summary_origin": "publisher_description",
+      "content": "",
+      "image_url": "",
+      "published_at": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "platform": [
+        "switch1"
+      ],
+      "category": "discovery",
+      "download_status": "not_verified",
+      "version": "最新版本：0.1.5",
+      "updated_at": "2027-01-02T00:00:00+08:00",
+      "update_date_precision": "day",
+      "summary_checked_at": "2027-01-02T07:57:34.063335+00:00"
+    },
     {
       "id": "2e99b28ae8a5b7727ec7bd1cfca9f5a5d3fc29f9b977e19129bcd584173af990",
       "title": "冒险岛[需要联网]|MapleStory中文",
@@ -2283,29 +2306,6 @@
       "updated_at": "2026-12-16T00:00:00+08:00",
       "update_date_precision": "day",
       "summary_checked_at": "2026-12-16T18:08:54.830516+00:00"
-    },
-    {
-      "id": "a94802361468ed538ea61376e1e828f801dbcbfae8a5793e49fbd9a46b191b9e",
-      "title": "王之出路|King Exit中文",
-      "original_url": "https://nsthwj.cn/game/switch/138826",
-      "source_name": "NS头号玩家 SWITCH",
-      "summary": "▼故事▼ 因為英雄格奧伊斯的存在，魔族被剿滅 對於初出茅廬的少女就能成為救世主，被人們津津樂道的同時 幸福快樂生活，整個世界彷彿都被那耀眼的光芒所包圍著 在那之後的3年中 英雄格奧伊斯不僅失去了住的地方，連朋友和家人都遭遇不幸 背負著巨大罪名的她被帶到了“地下監獄” ▼角色▼ 淪為囚犯的格奧伊斯 被永久性的封印了魔法…",
-      "summary_origin": "publisher_description",
-      "content": "",
-      "image_url": "",
-      "published_at": "",
-      "content_scope": "summary",
-      "language": "zh-Hans",
-      "evidence": "community",
-      "platform": [
-        "switch1"
-      ],
-      "category": "discovery",
-      "download_status": "not_verified",
-      "version": "最新版本：3.13",
-      "updated_at": "2026-12-16T00:00:00+08:00",
-      "update_date_precision": "day",
-      "summary_checked_at": "2026-12-17T06:19:53.825093+00:00"
     }
   ]
 }
