@@ -1,9 +1,89 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at": "2027-01-01T20:07:47.276457+00:00",
+  "generated_at": "2027-01-02T01:20:46.141602+00:00",
   "source_url": "https://vip.gamers520.com/wp-json/wp/v2/posts?categories=1493&per_page=100&_fields=id,date_gmt,modified_gmt,link,title,categories,excerpt",
   "items": [
+    {
+      "title": "生化危机9 安魂曲|官方中文|NUP|",
+      "original_url": "https://vip.gamers520.com/153497.html",
+      "published_at": "2027-01-01T21:11:30Z",
+      "summary": "Resident Evil Requiem 予生者恐懼。給屍者安魂。 《Resident Evil Requiem》標誌著「Resident Evil」系列和生存恐怖遊戲的新紀元即將開始 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2027-01-02T00:08:27Z",
+      "platform": [
+        "switch2"
+      ]
+    },
+    {
+      "title": "冒险家艾略特的千年奇谭|豪华中文|NUP|",
+      "original_url": "https://vip.gamers520.com/153493.html",
+      "published_at": "2027-01-01T21:10:01Z",
+      "summary": "发行日期：2026 年 6 月 18 日 游戏类型：动作 / 冒险 / 角色扮演 语言支持：简体中文 / 多国语言 游戏简介融合像素图与3DCG的“HD-2D”系列首度推出全新动作RPG！ 关于此游戏 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2027-01-02T00:08:27Z",
+      "platform": [
+        "switch2"
+      ]
+    },
+    {
+      "title": "怪物猎人物语3 命运双龙|豪华中文|NUP|",
+      "original_url": "https://vip.gamers520.com/153499.html",
+      "published_at": "2027-01-01T21:05:05Z",
+      "summary": "怪物猎人物语3 命运双龙 高级豪华版.Monster Hunter Stories 3: Twisted Reflection Premium Deluxe Edition “Monster Hunt …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2027-01-02T00:08:27Z",
+      "platform": [
+        "switch2"
+      ]
+    },
+    {
+      "title": "异度之刃3|官方中文|NUP|",
+      "original_url": "https://vip.gamers520.com/153495.html",
+      "published_at": "2027-01-01T21:05:01Z",
+      "summary": "异度神剑3|异度之刃3 為了生存而戰，為了戰鬥而生。 連繫過去與未來，生命的故事。 壯闊的自然環境連綿不斷的世界「艾歐尼翁」。 由兩個敵對國家「科維斯」和「安格努斯」引起的激烈爭鬥中，分別隸屬於兩國的 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2027-01-02T00:08:27Z",
+      "platform": [
+        "switch2"
+      ]
+    },
+    {
+      "title": "电锯甜心 RePOP|官方中文|NUP|",
+      "original_url": "https://vip.gamers520.com/153501.html",
+      "published_at": "2027-01-01T21:00:10Z",
+      "summary": "传说中的僵尸猎人朱丽叶以4K分辨率回归！ LOLLIPOP CHAINSAW RePOP（电锯甜心 重制） 关于这款游戏 無需說明！直觀享受殭屍狩獵的樂趣！！那位傳說中的殭屍獵人茱麗葉已準備就緒，重新 …",
+      "content": "",
+      "image_url": "",
+      "content_scope": "summary",
+      "language": "zh-Hans",
+      "evidence": "community",
+      "summary_origin": "publisher_excerpt",
+      "updated_at": "2027-01-02T00:08:21Z",
+      "platform": [
+        "switch2"
+      ]
+    },
     {
       "title": "祇 女神之路|官方中文|NUP|",
       "original_url": "https://vip.gamers520.com/131214.html",
